@@ -1,0 +1,679 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tv>
+  <channel id="teen-nick">
+    <display-name>Teen Nick</display-name>
+    <icon src="https://cdn.tvpassport.com/image/station/240x135/v2/s59036_h15_ac.png"/>
+  </channel>
+  <programme start="20261204110000 +0000" stop="20261204190000 +0000" channel="teen-nick">
+    <title>To Be Announced</title>
+    <desc>Programming to be announced.</desc>
+  </programme>
+  <programme start="20261204190000 +0000" stop="20261205030000 +0000" channel="teen-nick">
+    <title>To Be Announced</title>
+    <desc>Programming to be announced.</desc>
+  </programme>
+  <programme start="20261205030000 +0000" stop="20261205110000 +0000" channel="teen-nick">
+    <title>To Be Announced</title>
+    <desc>Programming to be announced.</desc>
+  </programme>
+  <programme start="20261205110000 +0000" stop="20261205112600 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Zach Attack; Flying Solo</sub-title>
+    <desc>Zach and Rusty fake an alien landing, which sends the whole town on a hunt for little green men; Clyde thinks he's guaranteed the Glee Club solo, until Lincoln accidentally auditions and lands the part.</desc>
+    <episode-num system="xmltv_ns">512</episode-num>
+  </programme>
+  <programme start="20261205112600 +0000" stop="20261205115300 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Cooked!</sub-title>
+    <desc>The kids promise to help their dad with the opening of his new restaurant by coming up with promotions, but their lack of teamwork and crazy promos lead to a nightmare in the kitchen.</desc>
+    <episode-num system="xmltv_ns">326</episode-num>
+  </programme>
+  <programme start="20261205115300 +0000" stop="20261205122000 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Summer Camp: Treasure Haunt; Summer Camp: Brawl of the Wild</sub-title>
+    <desc>When Lincoln and Clyde discover a centuries-old pirate flag, they accidentally awaken the ghost of a vengeful zombie pirate and his octopus sidekick; during a nature hike gone wrong, Leni clashes with a snarky co-counselor.</desc>
+    <episode-num system="xmltv_ns">1002</episode-num>
+  </programme>
+  <programme start="20261205122000 +0000" stop="20261205124700 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Summer Camp: Ticked Off</sub-title>
+    <desc>The Loud family and Clyde arrive for a fun-filled summer at Camp Mastodon, but Lincoln and Clyde quickly find themselves in a battle against the toughest bunk at camp.</desc>
+    <episode-num system="xmltv_ns">913</episode-num>
+  </programme>
+  <programme start="20261205124700 +0000" stop="20261205131300 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Funny Business; Snow Bored</sub-title>
+    <desc>Lincoln begins to hog the spotlight when he becomes Luan's clown assistant; the Loud children have fun on a snow day.</desc>
+    <episode-num system="xmltv_ns">124</episode-num>
+  </programme>
+  <programme start="20261205131300 +0000" stop="20261205134000 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Snow Way Out; Snow Way Down</sub-title>
+    <desc>Lana convinces the children to go to the Burpin' Burger to meet her racecar driving hero despite the heavy snowfall; when Lincoln goes on vacation with Clyde, he realizes how overprotective Clyde's parents are.</desc>
+    <episode-num system="xmltv_ns">226</episode-num>
+  </programme>
+  <programme start="20261205134000 +0000" stop="20261205140600 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Snow Escape; Snow News Day</sub-title>
+    <desc>To make it to school, the Louds must survive a monstrous Lynn when the weatherman declares it a Packing Day; when there are signs of a yeti in Royal Woods, the Action News Team sets out to prove its existence.</desc>
+    <episode-num system="xmltv_ns">623</episode-num>
+  </programme>
+  <programme start="20261205140600 +0000" stop="20261205143200 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Merry Diss-mass; Just Snow With It</sub-title>
+    <desc>Lynn is excited for her Swiss friend Henrik to visit, but she grows nervous when people think they're more than friends; Lincoln and friends start a shoveling business to raise money for David Steele on Ice tickets.</desc>
+    <episode-num system="xmltv_ns">902</episode-num>
+  </programme>
+  <programme start="20261205143200 +0000" stop="20261205145900 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Season's Cheatings; A Flipmas Carol</sub-title>
+    <desc>Lincoln tries to game the family gift swap and ends up learning a valuable lesson; a Scrooge-like Flip is visited by three ghosts in a take on </desc>
+    <episode-num system="xmltv_ns">508</episode-num>
+  </programme>
+  <programme start="20261205145900 +0000" stop="20261205152500 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Twas the Fight Before Christmas</sub-title>
+    <desc>Lincoln recruits his cousins to help end the years-long feud between Dad and Uncle Lance so they can finally celebrate Christmas together.</desc>
+    <episode-num system="xmltv_ns">717</episode-num>
+  </programme>
+  <programme start="20261205152500 +0000" stop="20261205155200 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>11 Louds a Leapin'</sub-title>
+    <desc>As the Louds prepare for Christmas, Lincoln's sled goes into their neighbor's yard, leading Lincoln and Clyde to attempt a rescue mission.</desc>
+    <episode-num system="xmltv_ns">201</episode-num>
+  </programme>
+  <programme start="20261205155200 +0000" stop="20261205161900 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Grave Danger</sub-title>
+    <desc>When Ray starts behaving strangely, Henry and Charlotte investigate and are surprised to discover the cause of his behavior.</desc>
+    <episode-num system="xmltv_ns">217</episode-num>
+  </programme>
+  <programme start="20261205161900 +0000" stop="20261205164600 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>The Secret Gets Out</sub-title>
+    <desc>Henry's life as Kid Danger is threatened when Charlotte grows suspicious about the secrets he has been keeping.</desc>
+    <episode-num system="xmltv_ns">104</episode-num>
+  </programme>
+  <programme start="20261205164600 +0000" stop="20261205171200 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Holiday Punch</sub-title>
+    <desc>When a new species of moth eats all the Christmas trees in Swellview, Captain Man and Kid Danger head over to Neighborville to buy more; on the way back they're attacked by shady tree dealers and have to fight to save Christmas.</desc>
+    <episode-num system="xmltv_ns">529</episode-num>
+  </programme>
+  <programme start="20261205171200 +0000" stop="20261205173800 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Christmas Danger</sub-title>
+    <desc>When Captain Man gets arrested for committing a petty crime, he is forced to spend Christmas in jail.</desc>
+    <episode-num system="xmltv_ns">209</episode-num>
+  </programme>
+  <programme start="20261205173800 +0000" stop="20261205180400 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Cave the Date</sub-title>
+    <desc>Henry and the gang set up a secret underground restaurant in the Man Cave for Charlotte's private dinner with music superstar Jack Swagger; when word gets out that Jack Swagger is in town, some unwanted guests crash the party.</desc>
+    <episode-num system="xmltv_ns">534</episode-num>
+  </programme>
+  <programme start="20261205180400 +0000" stop="20261205183000 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Theranos Boot</sub-title>
+    <desc>Henry and the other kids destroy Ray's prized movie prop, The Theranos Boot; to replace it, Henry and Jasper travel to an alternate universe Man Cave using Bill Evil's interdimensional transporter and steal their Theranos Boot before Ray finds out.</desc>
+    <episode-num system="xmltv_ns">532</episode-num>
+  </programme>
+  <programme start="20261205183000 +0000" stop="20261205185600 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Captain Jerk</sub-title>
+    <desc>Captain Man tries to boost his image by holding a contest where three winners get a tour of his secret lair.</desc>
+    <episode-num system="xmltv_ns">122</episode-num>
+  </programme>
+  <programme start="20261205185600 +0000" stop="20261205192200 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Christmas Danger</sub-title>
+    <desc>When Captain Man gets arrested for committing a petty crime, he is forced to spend Christmas in jail.</desc>
+    <episode-num system="xmltv_ns">209</episode-num>
+  </programme>
+  <programme start="20261205192200 +0000" stop="20261205194900 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Saturday Night Lies</sub-title>
+    <desc>When Ray runs into an ex-girlfriend, he tries to impress her by pretending that Henry, Charlotte and Jasper are his children.</desc>
+    <episode-num system="xmltv_ns">414</episode-num>
+  </programme>
+  <programme start="20261205194900 +0000" stop="20261205201500 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Holiday Punch</sub-title>
+    <desc>When a new species of moth eats all the Christmas trees in Swellview, Captain Man and Kid Danger head over to Neighborville to buy more; on the way back they're attacked by shady tree dealers and have to fight to save Christmas.</desc>
+    <episode-num system="xmltv_ns">529</episode-num>
+  </programme>
+  <programme start="20261205201500 +0000" stop="20261205204200 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Spoiler Alert</sub-title>
+    <desc>Henry and Ray must deal with an annoying new villain called the Spoiler; Piper tries to join a popular Captain Man fan club.</desc>
+    <episode-num system="xmltv_ns">113</episode-num>
+  </programme>
+  <programme start="20261205204200 +0000" stop="20261205210800 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Ox Pox</sub-title>
+    <desc>When Piper gets a mysterious illness, Captain Man must travel back in time to the 1700s to find the only cure.</desc>
+    <episode-num system="xmltv_ns">218</episode-num>
+  </programme>
+  <programme start="20261205210800 +0000" stop="20261205213400 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Charlotte Gets Ghosted</sub-title>
+    <desc>Schwoz invents a vacuum to help Henry clean his house, but it accidentally sucks Charlotte inside; when Henry's family hears Charlotte and thinks the vacuum is haunted, Ray must distract them while Henry finds a way to get her out.</desc>
+    <episode-num system="xmltv_ns">515</episode-num>
+  </programme>
+  <programme start="20261205213400 +0000" stop="20261205220100 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Let's Make a Steal</sub-title>
+    <desc>In an attempt to investigate a string of robberies, Captain Man gets Henry a spot on his favorite game show.</desc>
+    <episode-num system="xmltv_ns">114</episode-num>
+  </programme>
+  <programme start="20261205220100 +0000" stop="20261205222800 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Mo' Danger, Mo' Problems</sub-title>
+    <desc>As Henry tries to adjust to his new role as Kid Danger, he struggles to balance his schedule between crime-fighting, school and family.</desc>
+    <episode-num system="xmltv_ns">103</episode-num>
+  </programme>
+  <programme start="20261205222800 +0000" stop="20261205225400 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Christmas Danger</sub-title>
+    <desc>When Captain Man gets arrested for committing a petty crime, he is forced to spend Christmas in jail.</desc>
+    <episode-num system="xmltv_ns">209</episode-num>
+  </programme>
+  <programme start="20261205225400 +0000" stop="20261205232100 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Holiday Punch</sub-title>
+    <desc>When a new species of moth eats all the Christmas trees in Swellview, Captain Man and Kid Danger head over to Neighborville to buy more; on the way back they're attacked by shady tree dealers and have to fight to save Christmas.</desc>
+    <episode-num system="xmltv_ns">529</episode-num>
+  </programme>
+  <programme start="20261205232100 +0000" stop="20261205234800 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>The Rock Box Dump</sub-title>
+    <desc>When a report comes out that declares Kid Danger's superpower an illness, Kid Danger has to convince Swellview that it is a huge misunderstanding.</desc>
+    <episode-num system="xmltv_ns">406</episode-num>
+  </programme>
+  <programme start="20261205234800 +0000" stop="20261206001500 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Spelling Bee Hard</sub-title>
+    <desc>Dr. Minyak challenges Captain Man to a spelling bee.</desc>
+    <episode-num system="xmltv_ns">419</episode-num>
+  </programme>
+  <programme start="20261206001500 +0000" stop="20261206004200 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Holey Moley</sub-title>
+    <desc>The gang thinks it has found the perfect tunnels to access all of Swellview, until it is confronted by the tunnels' original inhabitants.</desc>
+    <episode-num system="xmltv_ns">517</episode-num>
+  </programme>
+  <programme start="20261206004200 +0000" stop="20261206010900 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>JAM Session</sub-title>
+    <desc>When Ray hears that Piper is going to Junior Anger Management to work on her anger issues, he makes a wager with Henry that he can make her lose her temper before the night ends.</desc>
+    <episode-num system="xmltv_ns">309</episode-num>
+  </programme>
+  <programme start="20261206010900 +0000" stop="20261206013600 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Christmas Danger</sub-title>
+    <desc>When Captain Man gets arrested for committing a petty crime, he is forced to spend Christmas in jail.</desc>
+    <episode-num system="xmltv_ns">209</episode-num>
+  </programme>
+  <programme start="20261206013600 +0000" stop="20261206020300 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Holiday Punch</sub-title>
+    <desc>When a new species of moth eats all the Christmas trees in Swellview, Captain Man and Kid Danger head over to Neighborville to buy more; on the way back they're attacked by shady tree dealers and have to fight to save Christmas.</desc>
+    <episode-num system="xmltv_ns">529</episode-num>
+  </programme>
+  <programme start="20261206020300 +0000" stop="20261206023000 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Merry Diss-mass; Just Snow With It</sub-title>
+    <desc>Lynn is excited for her Swiss friend Henrik to visit, but she grows nervous when people think they're more than friends; Lincoln and friends start a shoveling business to raise money for David Steele on Ice tickets.</desc>
+    <episode-num system="xmltv_ns">902</episode-num>
+  </programme>
+  <programme start="20261206023000 +0000" stop="20261206025700 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Twas the Fight Before Christmas</sub-title>
+    <desc>Lincoln recruits his cousins to help end the years-long feud between Dad and Uncle Lance so they can finally celebrate Christmas together.</desc>
+    <episode-num system="xmltv_ns">717</episode-num>
+  </programme>
+  <programme start="20261206025700 +0000" stop="20261206032400 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>11 Louds a Leapin'</sub-title>
+    <desc>As the Louds prepare for Christmas, Lincoln's sled goes into their neighbor's yard, leading Lincoln and Clyde to attempt a rescue mission.</desc>
+    <episode-num system="xmltv_ns">201</episode-num>
+  </programme>
+  <programme start="20261206032400 +0000" stop="20261206035100 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Season's Cheatings; A Flipmas Carol</sub-title>
+    <desc>Lincoln tries to game the family gift swap and ends up learning a valuable lesson; a Scrooge-like Flip is visited by three ghosts in a take on </desc>
+    <episode-num system="xmltv_ns">508</episode-num>
+  </programme>
+  <programme start="20261206035100 +0000" stop="20261206041800 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Snow Escape; Snow News Day</sub-title>
+    <desc>To make it to school, the Louds must survive a monstrous Lynn when the weatherman declares it a Packing Day; when there are signs of a yeti in Royal Woods, the Action News Team sets out to prove its existence.</desc>
+    <episode-num system="xmltv_ns">623</episode-num>
+  </programme>
+  <programme start="20261206041800 +0000" stop="20261206044500 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Snow Way Out; Snow Way Down</sub-title>
+    <desc>Lana convinces the children to go to the Burpin' Burger to meet her racecar driving hero despite the heavy snowfall; when Lincoln goes on vacation with Clyde, he realizes how overprotective Clyde's parents are.</desc>
+    <episode-num system="xmltv_ns">226</episode-num>
+  </programme>
+  <programme start="20261206044500 +0000" stop="20261206051200 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Funny Business; Snow Bored</sub-title>
+    <desc>Lincoln begins to hog the spotlight when he becomes Luan's clown assistant; the Loud children have fun on a snow day.</desc>
+    <episode-num system="xmltv_ns">124</episode-num>
+  </programme>
+  <programme start="20261206051200 +0000" stop="20261206053900 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Pasture Bedtime; Shop Girl</sub-title>
+    <desc>The boys struggle with whether to attend Liam's barn sleepover or Girl Jordan's awesome pool party; the kids worry that Leni is too weak, and they try to teach her how to be more aggressive.</desc>
+    <episode-num system="xmltv_ns">311</episode-num>
+  </programme>
+  <programme start="20261206053900 +0000" stop="20261206060600 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Merry Diss-mass; Just Snow With It</sub-title>
+    <desc>Lynn is excited for her Swiss friend Henrik to visit, but she grows nervous when people think they're more than friends; Lincoln and friends start a shoveling business to raise money for David Steele on Ice tickets.</desc>
+    <episode-num system="xmltv_ns">902</episode-num>
+  </programme>
+  <programme start="20261206060600 +0000" stop="20261206063300 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Twas the Fight Before Christmas</sub-title>
+    <desc>Lincoln recruits his cousins to help end the years-long feud between Dad and Uncle Lance so they can finally celebrate Christmas together.</desc>
+    <episode-num system="xmltv_ns">717</episode-num>
+  </programme>
+  <programme start="20261206063300 +0000" stop="20261206070000 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>11 Louds a Leapin'</sub-title>
+    <desc>As the Louds prepare for Christmas, Lincoln's sled goes into their neighbor's yard, leading Lincoln and Clyde to attempt a rescue mission.</desc>
+    <episode-num system="xmltv_ns">201</episode-num>
+  </programme>
+  <programme start="20261206070000 +0000" stop="20261206072400 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Season's Cheatings; A Flipmas Carol</sub-title>
+    <desc>Lincoln tries to game the family gift swap and ends up learning a valuable lesson; a Scrooge-like Flip is visited by three ghosts in a take on </desc>
+    <episode-num system="xmltv_ns">508</episode-num>
+  </programme>
+  <programme start="20261206072400 +0000" stop="20261206074800 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Lincoln Loud: Girl Guru; Come Sale Away</sub-title>
+    <desc>Lincoln and Clyde must start a business for a class assignment, so they decide to sell Lincoln's girl expertise; the children are determined to out-sell each other at the Loud family's annual garage sale.</desc>
+    <episode-num system="xmltv_ns">119</episode-num>
+  </programme>
+  <programme start="20261206074800 +0000" stop="20261206081200 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Picture Perfect; Undie Pressure</sub-title>
+    <desc>Lincoln hatches a plan to capture the perfect family photograph for his parents' anniversary gift; Lincoln and his sisters make a bet on who can go the longest without engaging in their most annoying habits.</desc>
+    <episode-num system="xmltv_ns">107</episode-num>
+  </programme>
+  <programme start="20261206081200 +0000" stop="20261206083600 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Fam Scam; Farm to Unstable</sub-title>
+    <desc>Embarrassed by her family, Lola pretends to be a McBride to impress her new sophisticated pageant friend; after realizing farm work with Liam is harder than they thought, Lincoln and the gang look for shortcuts.</desc>
+    <episode-num system="xmltv_ns">522</episode-num>
+  </programme>
+  <programme start="20261206083600 +0000" stop="20261206090000 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Wheel and Deal; Feast or Family</sub-title>
+    <desc>Lana and Lincoln enter to compete in a soap box derby; Luan must enroll in a culinary class.</desc>
+    <episode-num system="xmltv_ns">423</episode-num>
+  </programme>
+  <programme start="20261206090000 +0000" stop="20261206092400 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Cat-astrophe; Prize Fighter</sub-title>
+    <desc>The McBrides plan a birthday party for Nana Gayle; Lola worries she's a washed-up pageant star.</desc>
+    <episode-num system="xmltv_ns">611</episode-num>
+  </programme>
+  <programme start="20261206092400 +0000" stop="20261206094800 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Suite and Sour; Back in Black</sub-title>
+    <desc>When the Loud parents win a trip to a resort, they decide to take the children with them because the children have promised to behave; when Lucy gets a crush on a </desc>
+    <episode-num system="xmltv_ns">204</episode-num>
+  </programme>
+  <programme start="20261206094800 +0000" stop="20261206101200 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Music to my Fears; Fluff and Foiled</sub-title>
+    <desc>Luna and the Moon Goats have to find a replacement guitarist for the band when Luna injures her hands from playing; to make it to Udder Madness Day at Dairyland, Lincoln is determined to get laundry duty finished quickly.</desc>
+    <episode-num system="xmltv_ns">710</episode-num>
+  </programme>
+  <programme start="20261206101200 +0000" stop="20261206103600 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Party Fowl; Sleepless in Royal Woods</sub-title>
+    <desc>When Sergio stays at the Louds', he soon gets into trouble when he doesn't want to hang out with the rest of the pets; unable to get Lily to go to sleep, Mom takes her for a drive, and they happen to witness a burglary.</desc>
+    <episode-num system="xmltv_ns">712</episode-num>
+  </programme>
+  <programme start="20261206103600 +0000" stop="20261206110000 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Waking History; Pranks Fore Nothing</sub-title>
+    <desc>Eager to uncover secrets from the past, Lisa uses her technology to wake up a frozen caveman; to win the prank war between Fairway University and their rival Par College, Lori recruits the help of Luan.</desc>
+    <episode-num system="xmltv_ns">701</episode-num>
+  </programme>
+  <programme start="20261206110000 +0000" stop="20261206112600 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Christmas Danger</sub-title>
+    <desc>When Captain Man gets arrested for committing a petty crime, he is forced to spend Christmas in jail.</desc>
+    <episode-num system="xmltv_ns">209</episode-num>
+  </programme>
+  <programme start="20261206112600 +0000" stop="20261206115300 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Up the Stairs!</sub-title>
+    <desc>Henry and Ray's friendship is put to the ultimate test when they have to endure the half-mile trek up the Man Cave stairs in order to make a surprise meal by a celebrity chef in Junk-N-Stuff.</desc>
+    <episode-num system="xmltv_ns">422</episode-num>
+  </programme>
+  <programme start="20261206115300 +0000" stop="20261206122000 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Holiday Punch</sub-title>
+    <desc>When a new species of moth eats all the Christmas trees in Swellview, Captain Man and Kid Danger head over to Neighborville to buy more; on the way back they're attacked by shady tree dealers and have to fight to save Christmas.</desc>
+    <episode-num system="xmltv_ns">529</episode-num>
+  </programme>
+  <programme start="20261206122000 +0000" stop="20261206124700 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Elevator Kiss</sub-title>
+    <desc>Kid Danger rescues Bianca, and they share a kiss; Henry is upset when he realizes that Bianca kissed Kid Danger.</desc>
+    <episode-num system="xmltv_ns">118</episode-num>
+  </programme>
+  <programme start="20261206124700 +0000" stop="20261206131300 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Toon in for Danger</sub-title>
+    <desc>Henry and Ray get a copy of the new Kid Danger and Captain Man cartoon and see that it's horrible; they must hurry to fix the cartoon before the big premiere party.</desc>
+    <episode-num system="xmltv_ns">411</episode-num>
+  </programme>
+  <programme start="20261206131300 +0000" stop="20261206134000 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>EnvyGram Wall</sub-title>
+    <desc>Captain Man and Kid Danger guard Swellview's newest attraction, the EnvyGram Wall; when Captain Man destroys the wall while trying to eliminate a small bird, Kid Danger and Captain Man have to figure out a way to replace it.</desc>
+    <episode-num system="xmltv_ns">530</episode-num>
+  </programme>
+  <programme start="20261206134000 +0000" stop="20261206140600 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>I Know Your Secret</sub-title>
+    <desc>When Henry receives a series of mysterious notes from someone, he begins to worry that the sender may know his secret identity.</desc>
+    <episode-num system="xmltv_ns">219</episode-num>
+  </programme>
+  <programme start="20261206140600 +0000" stop="20261206143200 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Green Fingers</sub-title>
+    <desc>After Schwoz creates a disease that accidentally affects Charlotte, Henry, his family, and even Ray, he quarantines them in Henry's house in order to find a cure.</desc>
+    <episode-num system="xmltv_ns">310</episode-num>
+  </programme>
+  <programme start="20261206143200 +0000" stop="20261206145900 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>A Tale of Two Pipers</sub-title>
+    <desc>Henry gets an unexpected visitor claiming to be from the future; when a boy-robot killing machine steps onto the scene, the gang must find a way to save everyone from an apocalyptic future.</desc>
+    <episode-num system="xmltv_ns">523</episode-num>
+  </programme>
+  <programme start="20261206145900 +0000" stop="20261206152500 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Love Muffin</sub-title>
+    <desc>Henry and Charlotte discover things are not what they seem when Captain Man suddenly announces his plans to marry.</desc>
+    <episode-num system="xmltv_ns">302</episode-num>
+  </programme>
+  <programme start="20261206152500 +0000" stop="20261206155200 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>A Fiñata Full of Death Bugs</sub-title>
+    <desc>When a dangerous piñata winds up at a child's birthday party, Kid Danger and Captain Man must go undercover to step in before it is too late.</desc>
+    <episode-num system="xmltv_ns">301</episode-num>
+  </programme>
+  <programme start="20261206155200 +0000" stop="20261206161900 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>The Beat Goes On</sub-title>
+    <desc>Henry finds himself in danger when he realizes Dr. Minyak has transformed Charlotte into a super strong being set to capture Kid Danger and Captain Man.</desc>
+    <episode-num system="xmltv_ns">201</episode-num>
+  </programme>
+  <programme start="20261206161900 +0000" stop="20261206164600 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>The Whole Bilsky Family</sub-title>
+    <desc>Henry's nerves are tested when Piper invites her new boyfriend and his family over for dinner.</desc>
+    <episode-num system="xmltv_ns">512</episode-num>
+  </programme>
+  <programme start="20261206164600 +0000" stop="20261206171200 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Henry's Frittle Problem</sub-title>
+    <desc>When Henry's dad gets an offer for a new job in Bordertown, Henry and Ray go undercover to try and stop him from getting the job and prevent Henry from having to move.</desc>
+    <episode-num system="xmltv_ns">415</episode-num>
+  </programme>
+  <programme start="20261206171200 +0000" stop="20261206173800 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Holiday Punch</sub-title>
+    <desc>When a new species of moth eats all the Christmas trees in Swellview, Captain Man and Kid Danger head over to Neighborville to buy more; on the way back they're attacked by shady tree dealers and have to fight to save Christmas.</desc>
+    <episode-num system="xmltv_ns">529</episode-num>
+  </programme>
+  <programme start="20261206173800 +0000" stop="20261206180400 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Christmas Danger</sub-title>
+    <desc>When Captain Man gets arrested for committing a petty crime, he is forced to spend Christmas in jail.</desc>
+    <episode-num system="xmltv_ns">209</episode-num>
+  </programme>
+  <programme start="20261206180400 +0000" stop="20261206183000 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Balloons of Doom</sub-title>
+    <desc>When Dr. Minyak takes the Man Fans hostage, Captain Man and Kid Danger have to find a way to rescue them without Dr. Minyak seeing them move.</desc>
+    <episode-num system="xmltv_ns">318</episode-num>
+  </programme>
+  <programme start="20261206183000 +0000" stop="20261206185600 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Double Date Danger</sub-title>
+    <desc>When Miss Shapen's niece comes into town and chooses Jasper over Henry, he discovers that she has much bigger plans in the works.</desc>
+    <episode-num system="xmltv_ns">314</episode-num>
+  </programme>
+  <programme start="20261206185600 +0000" stop="20261206192200 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>The Trouble With Frittles</sub-title>
+    <desc>Captain Man and Kid Danger find themselves in the middle of a debate about Swellview's favorite snack.</desc>
+    <episode-num system="xmltv_ns">304</episode-num>
+  </programme>
+  <programme start="20261206192200 +0000" stop="20261206194900 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Captain Mom</sub-title>
+    <desc>When labor pains leave Captain Man helpless, Kid Danger and Piper step up to take on a couple of slick grease thieves.</desc>
+    <episode-num system="xmltv_ns">526</episode-num>
+  </programme>
+  <programme start="20261206194900 +0000" stop="20261206201500 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Escape Room</sub-title>
+    <desc>Kid Danger and Captain Man enter an escape room by a factory owner with a </desc>
+    <episode-num system="xmltv_ns">536</episode-num>
+  </programme>
+  <programme start="20261206201500 +0000" stop="20261206204200 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>The Beginning of the End</sub-title>
+    <desc>Kid Danger reveals to Captain Man that he doesn't want to be stuck in Swellview and be his sidekick forever; to make matters worse, Kid Danger is recruited by another town to be their hero.</desc>
+    <episode-num system="xmltv_ns">537</episode-num>
+  </programme>
+  <programme start="20261206204200 +0000" stop="20261206210800 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>My Phony Valentine</sub-title>
+    <desc>When Henry's crush goes on a date with someone else, Schwoz provides an android to make her jealous; Ray has an unpleasant date with one of Henry's teachers.</desc>
+    <episode-num system="xmltv_ns">116</episode-num>
+  </programme>
+  <programme start="20261206210800 +0000" stop="20261206213400 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Caved In</sub-title>
+    <desc>Henry, Charlotte and Ray are trapped inside when Jasper accidentally triggers the emergency lockdown mode for Junk-N-Stuff and the Man Cave.</desc>
+    <episode-num system="xmltv_ns">117</episode-num>
+  </programme>
+  <programme start="20261206213400 +0000" stop="20261206220100 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>My Dinner With Bigfoot</sub-title>
+    <desc>When the gang befriends Bigfoot in the woods, Kid Danger and Captain Man try to help get rid of a pesky hunter that's been trying to capture him.</desc>
+    <episode-num system="xmltv_ns">514</episode-num>
+  </programme>
+  <programme start="20261206220100 +0000" stop="20261206222800 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Brawl in the Hall</sub-title>
+    <desc>When Charlotte is challenged to a fight at school, Captain Man and Kid Danger step in to try and help Charlotte defend herself.</desc>
+    <episode-num system="xmltv_ns">405</episode-num>
+  </programme>
+  <programme start="20261206222800 +0000" stop="20261206225400 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Grand Theft Otto</sub-title>
+    <desc>When Piper's school parrot, Otto, starts to repeat that Henry is Kid Danger, Henry and Jasper have to stall until Ray, Charlotte and Schwoz can find a way to fix things.</desc>
+    <episode-num system="xmltv_ns">511</episode-num>
+  </programme>
+  <programme start="20261206225400 +0000" stop="20261206232100 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>License to Fly</sub-title>
+    <desc>Ray agrees to let Henry fly his helicopter, but Ray starts to act like a nervous parent; Charlotte, Jasper and Piper find a cotton candy machine.</desc>
+    <episode-num system="xmltv_ns">315</episode-num>
+  </programme>
+  <programme start="20261206232100 +0000" stop="20261206234800 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>The Great Cactus Con</sub-title>
+    <desc>Jasper gets the chance to take his crush to Cactus Con, but when a mysterious villain gets involved in the convention, the entire gang is forced into action.</desc>
+    <episode-num system="xmltv_ns">505</episode-num>
+  </programme>
+  <programme start="20261206234800 +0000" stop="20261207001500 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Christmas Danger</sub-title>
+    <desc>When Captain Man gets arrested for committing a petty crime, he is forced to spend Christmas in jail.</desc>
+    <episode-num system="xmltv_ns">209</episode-num>
+  </programme>
+  <programme start="20261207001500 +0000" stop="20261207004200 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Holiday Punch</sub-title>
+    <desc>When a new species of moth eats all the Christmas trees in Swellview, Captain Man and Kid Danger head over to Neighborville to buy more; on the way back they're attacked by shady tree dealers and have to fight to save Christmas.</desc>
+    <episode-num system="xmltv_ns">529</episode-num>
+  </programme>
+  <programme start="20261207004200 +0000" stop="20261207010900 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Henry's Jelly</sub-title>
+    <desc>After Jasper is lauded for being a local hero, Henry becomes jealous that Kid Danger is the one getting all the thanks.</desc>
+    <episode-num system="xmltv_ns">208</episode-num>
+  </programme>
+  <programme start="20261207010900 +0000" stop="20261207013600 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Text, Lies &amp;amp; Video</sub-title>
+    <desc>When a video of Henry and Ray transforming into Kid Danger and Captain Man gets out, Henry must go to great lengths to retrieve it and protect his secret identity.</desc>
+    <episode-num system="xmltv_ns">212</episode-num>
+  </programme>
+  <programme start="20261207013600 +0000" stop="20261207020300 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Whistlin' Susie</sub-title>
+    <desc>After activating an atomic bomb in the Man Cave, Ray and Henry decide to drive it out into the Swellview desert in order to save their city.</desc>
+    <episode-num system="xmltv_ns">504</episode-num>
+  </programme>
+  <programme start="20261207020300 +0000" stop="20261207023000 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Jasper's Real Girlfriend</sub-title>
+    <desc>When Jasper's summer camp girlfriend comes to town, she quickly grows jealous thinking that Charlotte is in love with Jasper.</desc>
+    <episode-num system="xmltv_ns">126</episode-num>
+  </programme>
+  <programme start="20261207023000 +0000" stop="20261207025700 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Mouth Candy</sub-title>
+    <desc>When Jasper is falsely accused of a burglary and sent to jail, Henry and Ray must find a way to set him free.</desc>
+    <episode-num system="xmltv_ns">305</episode-num>
+  </programme>
+  <programme start="20261207025700 +0000" stop="20261207032400 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Love Bytes</sub-title>
+    <desc>Things get a little buggy when Schwoz installs a new operating system on the Man Cave computer designed to detect and eliminate threats all over Swellview.</desc>
+    <episode-num system="xmltv_ns">518</episode-num>
+  </programme>
+  <programme start="20261207032400 +0000" stop="20261207035100 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Knight &amp;amp; Danger</sub-title>
+    <desc>When the Knight Squad's archenemy, Ryker, is unleashed on Swellview, Kid Danger and Captain Man take him down to Burger Castle only to be tricked into joining forces with the villain.</desc>
+    <episode-num system="xmltv_ns">509</episode-num>
+  </programme>
+  <programme start="20261207035100 +0000" stop="20261207041800 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Gas or Fail</sub-title>
+    <desc>When Captain Man finds himself trapped underground, Henry must devise a way to sneak out of his school's standardized testing to save Ray.</desc>
+    <episode-num system="xmltv_ns">306</episode-num>
+  </programme>
+  <programme start="20261207041800 +0000" stop="20261207044500 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Scream Machine</sub-title>
+    <desc>When Charlotte's invention for a TV show is accidentally destroyed and then rebuilt, Charlotte worries that the attention she gets could expose Kid Danger and Captain Man's secret identity.</desc>
+    <episode-num system="xmltv_ns">303</episode-num>
+  </programme>
+  <programme start="20261207044500 +0000" stop="20261207051200 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>The Time Jerker</sub-title>
+    <desc>When Kid Danger and Captain Man battle the Time Jerker, Kid Danger accidentally falls into the Time Jerker's time machine and relives the same day over again.</desc>
+    <episode-num system="xmltv_ns">206</episode-num>
+  </programme>
+  <programme start="20261207051200 +0000" stop="20261207053900 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Opposite Universe</sub-title>
+    <desc>Henry and Charlotte travel to an opposite universe where evil counterparts of Ray and Schwoz want to destroy Piper.</desc>
+    <episode-num system="xmltv_ns">213</episode-num>
+  </programme>
+  <programme start="20261207053900 +0000" stop="20261207060600 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Christmas Danger</sub-title>
+    <desc>When Captain Man gets arrested for committing a petty crime, he is forced to spend Christmas in jail.</desc>
+    <episode-num system="xmltv_ns">209</episode-num>
+  </programme>
+  <programme start="20261207060600 +0000" stop="20261207063300 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Jasper Danger</sub-title>
+    <desc>When Jasper dresses as Kid Danger for Halloween, a case of mistaken identity causes the real Kid Danger and Captain Man to come to his rescue.</desc>
+    <episode-num system="xmltv_ns">107</episode-num>
+  </programme>
+  <programme start="20261207063300 +0000" stop="20261207070000 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Holiday Punch</sub-title>
+    <desc>When a new species of moth eats all the Christmas trees in Swellview, Captain Man and Kid Danger head over to Neighborville to buy more; on the way back they're attacked by shady tree dealers and have to fight to save Christmas.</desc>
+    <episode-num system="xmltv_ns">529</episode-num>
+  </programme>
+  <programme start="20261207070000 +0000" stop="20261207072400 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Stuck in Two Holes</sub-title>
+    <desc>Charlotte and Jasper must come to the rescue when Captain Man and Kid Danger are each stuck in a hole.</desc>
+    <episode-num system="xmltv_ns">317</episode-num>
+  </programme>
+  <programme start="20261207072400 +0000" stop="20261207074800 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Secret Room</sub-title>
+    <desc>Captain Man reveals a Crime fighters Only room in the Man Cave; when Charlotte, Jasper and Schwoz make a cooler room to show them up, the gang fights over who gets the better room and things get blown out of proportion.</desc>
+    <episode-num system="xmltv_ns">513</episode-num>
+  </programme>
+  <programme start="20261207074800 +0000" stop="20261207081200 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Super Volcano</sub-title>
+    <desc>Henry and Ray think the world is ending when a dormant super volcano under Swellview becomes active; Piper is convinced that she has gluten intolerance.</desc>
+    <episode-num system="xmltv_ns">115</episode-num>
+  </programme>
+  <programme start="20261207081200 +0000" stop="20261207083600 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Story Tank</sub-title>
+    <desc>Big steaks are on the line when Henry claims he can't be scared; Schwoz uses a machine that allows Henry to virtually experience the spooky stories that everyone in the Man Cave tells him in an attempt to prove Henry wrong.</desc>
+    <episode-num system="xmltv_ns">528</episode-num>
+  </programme>
+  <programme start="20261207083600 +0000" stop="20261207090000 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Man of the House</sub-title>
+    <desc>After Henry's mother's purse is stolen, Captain Man decides he must move in with Henry's family in order to protect them.</desc>
+    <episode-num system="xmltv_ns">119</episode-num>
+  </programme>
+  <programme start="20261207090000 +0000" stop="20261207092400 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Invisible Brad</sub-title>
+    <desc>Captain Man's friend, who was accidentally turned invisible, shows up for a visit, but quickly overstays his welcome.</desc>
+    <episode-num system="xmltv_ns">112</episode-num>
+  </programme>
+  <programme start="20261207092400 +0000" stop="20261207094800 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Twin Henrys</sub-title>
+    <desc>Henry has a shape-shifting android fill in at a family dinner so that he can watch an MMA fight with Charlotte and Ray.</desc>
+    <episode-num system="xmltv_ns">216</episode-num>
+  </programme>
+  <programme start="20261207094800 +0000" stop="20261207101200 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Game of Phones</sub-title>
+    <desc>When a young girl chains herself outside Junk-N-Stuff, Kid Danger and Captain Man are forced to help find her beloved phone; while on a stakeout, they unexpectedly run across some familiar faces with a devious plan.</desc>
+    <episode-num system="xmltv_ns">535</episode-num>
+  </programme>
+  <programme start="20261207101200 +0000" stop="20261207103600 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Toddler Invasion</sub-title>
+    <desc>When the Toddler takes control of the Man Cave, Charlotte and Jasper have to find a way to sneak in and free Kid Danger and Captain Man.</desc>
+    <episode-num system="xmltv_ns">416</episode-num>
+  </programme>
+  <programme start="20261207103600 +0000" stop="20261207110000 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Budget Cuts</sub-title>
+    <desc>When the Vice Mayor cuts Captain Man and Kid Danger's budget to build a high-speed railway in Swellview, the duo must figure out creative ways to save money.</desc>
+    <episode-num system="xmltv_ns">410</episode-num>
+  </programme>
+</tv>

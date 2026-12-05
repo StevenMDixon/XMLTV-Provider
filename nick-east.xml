@@ -1,0 +1,571 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tv>
+  <channel id="nick-east">
+    <display-name>Nick East</display-name>
+    <icon src="https://cdn.tvpassport.com/image/station/240x135/v2/s11006_h15_ab.png"/>
+  </channel>
+  <programme start="20261204110000 +0000" stop="20261204113000 +0000" channel="nick-east">
+    <title>The Neighborhood</title>
+    <sub-title>Welcome to the Bachelor Party</sub-title>
+    <desc>A bombshell about Marty's future plans leaves Calvin and Tina reeling; Dave unleashes his wild side at Marty's bachelor party.</desc>
+    <episode-num system="xmltv_ns">512</episode-num>
+  </programme>
+  <programme start="20261204113000 +0000" stop="20261204120000 +0000" channel="nick-east">
+    <title>SpongeBob SquarePants</title>
+    <sub-title>Tango Tangle; Necro-Nom-Nom-Nom-I-Con</sub-title>
+    <desc>Plankton and Karen take dance lessons; equipped with a magical spell book, SpongeBob cooks up chaos in the Krusty Krab kitchen.</desc>
+    <episode-num system="xmltv_ns">299</episode-num>
+  </programme>
+  <programme start="20261204120000 +0000" stop="20261204123000 +0000" channel="nick-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save a Snowboard Competition; Pups Save a Chicken of the Sea</sub-title>
+    <desc>Jake and Everest are excited about the snowboard competition, but the course is buried under snow; the PAW Patrol sets out to retrieve Cap'n Turbot's sunken diving bell.</desc>
+    <episode-num system="xmltv_ns">223</episode-num>
+  </programme>
+  <programme start="20261204123000 +0000" stop="20261204130000 +0000" channel="nick-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Stop a Gold Finding Machine; Pups Help Mayor Humdinger Out of a Jam</sub-title>
+    <desc>The PAW Patrol springs into action when a digging machine goes out-of-control and takes Uncle Otis on a wild ride; Digi and Tal try to help Mayor Humdinger but leave the Mayor covered in jam, so the Pups must rescue him from hungry animals.</desc>
+    <episode-num system="xmltv_ns">1009</episode-num>
+  </programme>
+  <programme start="20261204130000 +0000" stop="20261204133000 +0000" channel="nick-east">
+    <title>PAW Patrol</title>
+    <sub-title>Fire Rescue: Pups Save a Baby Goat Birthday; Fire Rescue: Pups Save a S'more-Mergency</sub-title>
+    <desc>When Farmer Yumi and Al's baby goat birthday party goes up in flames, they call on the Fire Rescue Pups to put it out; Mayor Humdinger goes camping and has just one thing on his mind: s'mores, but roasting marshmallows turns into a disaster.</desc>
+  </programme>
+  <programme start="20261204133000 +0000" stop="20261204140000 +0000" channel="nick-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups and Cats Save HumCatDingerMan; Pups Save a Turbot Tournament</sub-title>
+    <desc>Mayor Humdinger becomes HumCatDingerMan to steal the spotlight from Cat Pack; the pups must save Tilly during the Turbot Tournament.</desc>
+    <episode-num system="xmltv_ns">1021</episode-num>
+  </programme>
+  <programme start="20261204140000 +0000" stop="20261204143000 +0000" channel="nick-east">
+    <title>PAW Patrol</title>
+    <sub-title>The Pups Winter Wonder Show</sub-title>
+    <desc>When Mayor Humdinger escapes with Cap'n Turbot's performing penguins right before the Adventure Bay Snow Show, Tracker and the PAW Patrol must get them back.</desc>
+    <episode-num system="xmltv_ns">322</episode-num>
+  </programme>
+  <programme start="20261204143000 +0000" stop="20261204150000 +0000" channel="nick-east">
+    <title>PAW Patrol</title>
+    <sub-title>A Jr. Patrollers' Christmas</sub-title>
+    <desc>At a Christmas Eve sleepover, the Jr. Patrollers are fooled into helping Mayor Humdinger steal everyone's stockings so he can get all the presents.</desc>
+    <episode-num system="xmltv_ns">1114</episode-num>
+  </programme>
+  <programme start="20261204150000 +0000" stop="20261204153000 +0000" channel="nick-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save a Sleigh Team!</sub-title>
+    <desc>PAW Patrol is a CG action-adventure preschool series starring a pack of six heroic puppies led by a tech-savvy 10-year-old boy named Ryder.</desc>
+    <episode-num system="xmltv_ns">1412</episode-num>
+  </programme>
+  <programme start="20261204153000 +0000" stop="20261204160000 +0000" channel="nick-east">
+    <title>Mr. Crocodile</title>
+    <sub-title>Croc Holiday</sub-title>
+    <desc>Mr. Crocodile and his best friend Daisy cheerfully navigate life with boundless enthusiasm and comical misunderstandings due to his instinctive crocodile logic.</desc>
+  </programme>
+  <programme start="20261204160000 +0000" stop="20261204163000 +0000" channel="nick-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save the Hiding Elephants; Pups Save a Yodeler</sub-title>
+    <desc>Elephants become trapped in the Monkey Temple after a bee frightens them away from their watering hole; Wingnut runs away from wolves that are attracted to his yodeling and he ends up trapped in a canyon.</desc>
+    <episode-num system="xmltv_ns">807</episode-num>
+  </programme>
+  <programme start="20261204163000 +0000" stop="20261204170000 +0000" channel="nick-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save a Frozen Camp-Out; Pups Save the Fizzy Pickles</sub-title>
+    <desc>A freak snowstorm hits while Alex and Mr. Porter are camping on a tropical island; Mr. Porter is delivering his fizzy pickles to people around town when a bumpy road shakes up the deliveries and causes the pickle juice to spill.</desc>
+    <episode-num system="xmltv_ns">523</episode-num>
+  </programme>
+  <programme start="20261204170000 +0000" stop="20261204173000 +0000" channel="nick-east">
+    <title>Rubble &amp;amp; Crew</title>
+    <sub-title>The Crew Builds a Santa's Village; The Crew Builds a Giant Dreidel</sub-title>
+    <desc>Santa visits Builder Cove but is tricked by Speed Meister until Rubble and Crew save him; the team enhances Builder Cove's Hanukkah celebration by constructing a giant dreidel.</desc>
+  </programme>
+  <programme start="20261204173000 +0000" stop="20261204180000 +0000" channel="nick-east">
+    <title>PAW Patrol</title>
+    <sub-title>Jungle Pups: Pups Save the Big, Big Animals</sub-title>
+    <desc>When the Hidden Jungle animals appear to be uncharacteristically frightened, Marshall discovers a saber-tooth tiger has been stalking them; the big-fanged tiger is not the only creature strangely awakening from long, long ago.</desc>
+    <episode-num system="xmltv_ns">1006</episode-num>
+  </programme>
+  <programme start="20261204180000 +0000" stop="20261204183000 +0000" channel="nick-east">
+    <title>PAW Patrol</title>
+    <sub-title>Big Truck Pups: Pups Save the Bridge</sub-title>
+    <desc>Ryder and the Pups team up with Al to save Adventure Bay's big bridge from collapsing.</desc>
+    <episode-num system="xmltv_ns">909</episode-num>
+  </programme>
+  <programme start="20261204183000 +0000" stop="20261204190000 +0000" channel="nick-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save the Hum-Sprayer; Pups Save the Hot Springs</sub-title>
+    <desc>Mayor Humdinger makes a mess when he steals paint from Rubble's cousin Mix; two mountain goats cause trouble at adventure bay's hot springs.</desc>
+  </programme>
+  <programme start="20261204190000 +0000" stop="20261204193000 +0000" channel="nick-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save a Windswept Polar Bear Cub; Pups Save a Drive-In</sub-title>
+    <desc>When a windstorm sends a polar bear cub down to Adventure Bay, it's up to Ryder, Everest, and the pups to bring the baby bear back to its family; the pups must save Mayor Humdinger from a runaway movie projector.</desc>
+    <episode-num system="xmltv_ns">1004</episode-num>
+  </programme>
+  <programme start="20261204193000 +0000" stop="20261204200000 +0000" channel="nick-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save a Sleigh Team!</sub-title>
+    <desc>PAW Patrol is a CG action-adventure preschool series starring a pack of six heroic puppies led by a tech-savvy 10-year-old boy named Ryder.</desc>
+    <episode-num system="xmltv_ns">1412</episode-num>
+  </programme>
+  <programme start="20261204200000 +0000" stop="20261204220000 +0000" channel="nick-east">
+    <title>Movie</title>
+    <sub-title>The Secret Life of Pets 2</sub-title>
+    <desc>Explore the emotional lives of pets and the deep bond between them and the families that love them as Max, Gidget, Snowball and the rest of the gang take on new adventures and push themselves to find the courage to become their own heroes.</desc>
+  </programme>
+  <programme start="20261204220000 +0000" stop="20261205000000 +0000" channel="nick-east">
+    <title>Movie</title>
+    <sub-title>Minions: The Rise of Gru</sub-title>
+    <desc>In the 1970s, young Gru tries to join a group of supervillains called the Vicious 6 after they oust their legendary leader. When the interview turns disastrous, Gru and his Minions find themselves on the run with the Vicious 6 hot on their tails.</desc>
+  </programme>
+  <programme start="20261205000000 +0000" stop="20261205020000 +0000" channel="nick-east">
+    <title>Movie</title>
+    <sub-title>Shrek the Third</sub-title>
+    <desc>When the King falls ill, Shrek finds and trains an heir apparent while Princess Fiona fends off Prince Charming's advances.</desc>
+  </programme>
+  <programme start="20261205020000 +0000" stop="20261205023000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With the Cooking Class</sub-title>
+    <desc>A food critic blasts Monica's cooking in a newspaper review; a cute saleswoman riles Rachel when she flirts with Ross; Phoebe coaches Chandler for a job interview.</desc>
+    <episode-num system="onscreen">191/227419</episode-num>
+  </programme>
+  <programme start="20261205023000 +0000" stop="20261205030000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One Where Rachel Is Late</sub-title>
+    <desc>Monica and Phoebe make a bet after Rachel passes her delivery date; Chandler falls asleep at the premiere screening of Joey's new film.</desc>
+    <episode-num system="onscreen">192/227420</episode-num>
+  </programme>
+  <programme start="20261205030000 +0000" stop="20261205033000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One Where Rachel Has a Baby</sub-title>
+    <desc>Rachel goes into labor, enduring endless pain while anxious Ross hovers nearby and her waiting friends wreak havoc in the hospital.</desc>
+    <episode-num system="onscreen">193/227422</episode-num>
+  </programme>
+  <programme start="20261205033000 +0000" stop="20261205040000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One Where Rachel Has a Baby</sub-title>
+    <desc>After Rachel gives birth to her baby, she must confront relationship issues around her.</desc>
+    <episode-num system="onscreen">194/227423</episode-num>
+  </programme>
+  <programme start="20261205040000 +0000" stop="20261205043000 +0000" channel="nick-east">
+    <title>The Big Bang Theory</title>
+    <sub-title>The Cooper-Hofstadter Polarization</sub-title>
+    <desc>Penny tries to mediate when Sheldon and Leonard disagree on whether to present their joint findings at a physics conference.</desc>
+    <episode-num system="xmltv_ns">9</episode-num>
+  </programme>
+  <programme start="20261205043000 +0000" stop="20261205050000 +0000" channel="nick-east">
+    <title>The Big Bang Theory</title>
+    <sub-title>The Loobenfeld Decay</sub-title>
+    <desc>Leonard and Sheldon try to avoid seeing Penny perform after hearing her sing, but the elaborate lie Sheldon tells leads to an unexpected result.</desc>
+    <episode-num system="xmltv_ns">10</episode-num>
+  </programme>
+  <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="nick-east">
+    <title>The Big Bang Theory</title>
+    <sub-title>The Pancake Batter Anomaly</sub-title>
+    <desc>Leonard and the boys avoid Sheldon when he gets sick, leaving Penny to nurse him back to health.</desc>
+    <episode-num system="xmltv_ns">11</episode-num>
+  </programme>
+  <programme start="20261205053000 +0000" stop="20261205060000 +0000" channel="nick-east">
+    <title>The Big Bang Theory</title>
+    <sub-title>The Jerusalem Duality</sub-title>
+    <desc>Sheldon and Leonard look for a way to derail a 15-year-old physics prodigy's research.</desc>
+    <episode-num system="xmltv_ns">12</episode-num>
+  </programme>
+  <programme start="20261205060000 +0000" stop="20261205063000 +0000" channel="nick-east">
+    <title>The Big Bang Theory</title>
+    <sub-title>The Bat Jar Conjecture</sub-title>
+    <desc>When Sheldon tries to prove his mental superiority as they train for the Physics Bowl, the guys kick him off the team and bring his nemesis (Sara Gilbert) aboard.</desc>
+    <episode-num system="xmltv_ns">13</episode-num>
+  </programme>
+  <programme start="20261205063000 +0000" stop="20261205070000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One Where No One Proposes</sub-title>
+    <desc>Joey finds himself engaged to Rachel soon after she delivers her baby girl, while Phoebe assumes Ross is the one who proposed; Joey sneaks a peek as Rachel tries unsuccessfully to nurse; Monica and Chandler retire to a supply closet for privacy.</desc>
+    <episode-num system="onscreen">195/175251</episode-num>
+  </programme>
+  <programme start="20261205070000 +0000" stop="20261205073000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One Where Emma Cries</sub-title>
+    <desc>Joey seeks forgiveness from Ross, while Rachel tries to quell Emma's incessant crying.</desc>
+    <episode-num system="onscreen">196/175252</episode-num>
+  </programme>
+  <programme start="20261205073000 +0000" stop="20261205080000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With the Pediatrician</sub-title>
+    <desc>Emma's pediatrician drops her as a patient because of Rachel's constant calls.</desc>
+    <episode-num system="xmltv_ns">197</episode-num>
+  </programme>
+  <programme start="20261205080000 +0000" stop="20261205083000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With the Male Nanny</sub-title>
+    <desc>Ross mocks Rachel's new male nanny (Freddie Prinze Jr.); Chandler becomes upset when Monica says that somebody from her job is the funniest guy she's ever met.</desc>
+    <episode-num system="onscreen">200/175256</episode-num>
+  </programme>
+  <programme start="20261205083000 +0000" stop="20261205090000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With Ross' Inappropriate Song</sub-title>
+    <desc>Chandler and Joey find a videotape while checking out Richard's apartment; Ross sings Emma an off-color lullaby.</desc>
+    <episode-num system="onscreen">201/175257</episode-num>
+  </programme>
+  <programme start="20261205090000 +0000" stop="20261205093000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With Rachel's Other Sister</sub-title>
+    <desc>Rachel has a bone to pick with her self-centered sister (Christina Applegate) on Thanksgiving; Monica protects her good wedding china; Joey forgets to join his TV cast mates for the Thanksgiving parade.</desc>
+    <episode-num system="xmltv_ns">202</episode-num>
+  </programme>
+  <programme start="20261205093000 +0000" stop="20261205100000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With Rachel's Phone Number</sub-title>
+    <desc>Rachel impulsively gives her telephone number to a handsome guy but worries he will call when Ross is there.</desc>
+    <episode-num system="onscreen">203/175259</episode-num>
+  </programme>
+  <programme start="20261205100000 +0000" stop="20261205103000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With Christmas in Tulsa</sub-title>
+    <desc>Monica fears the worst when she learns Chandler will be spending Christmas in Tulsa working on a deadline with a beautiful co-worker (Selma Blair).</desc>
+    <episode-num system="xmltv_ns">204</episode-num>
+  </programme>
+  <programme start="20261205103000 +0000" stop="20261205110000 +0000" channel="nick-east">
+    <title>The Neighborhood</title>
+    <sub-title>Welcome to the Last Dance</sub-title>
+    <desc>The Butlers and Johnsons come together to support Marty in the aftermath of a major life change.</desc>
+    <episode-num system="xmltv_ns">513</episode-num>
+  </programme>
+  <programme start="20261205110000 +0000" stop="20261205120000 +0000" channel="nick-east">
+    <title>SpongeBob SquarePants</title>
+    <sub-title>Merry Christmas, Mr Plankton Part 1</sub-title>
+    <desc>When Plankton takes over the North Pole, SpongeBob, Mr. Krabs and a group of misfits team up to save Christmas.</desc>
+  </programme>
+  <programme start="20261205120000 +0000" stop="20261205123000 +0000" channel="nick-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save a Runaway Rooster; Pups Save a Snowbound Cow</sub-title>
+    <desc>Chickaletta and Roosterio run away from a chicken show and get stuck on top of a runaway drone. When Bettina wanders up Jake's mountain and gets caught in a snowstorm, it's up to the PAW Patrol to bring her safely down.</desc>
+    <episode-num system="xmltv_ns">801</episode-num>
+  </programme>
+  <programme start="20261205123000 +0000" stop="20261205130000 +0000" channel="nick-east">
+    <title>PAW Patrol</title>
+    <sub-title>Charger's Christmas Adventure; Pups Save Great Uncle Smiley's Cup</sub-title>
+    <desc>Charger helps the PAW Patrol rescue Santa and his helpers when a blizzard at the North Pole threatens to close down Christmas; Mayor Humdinger enlists Digi and Tal to help him win a hockey game; it's up to the pups to undo the mayhem the team causes.</desc>
+    <episode-num system="xmltv_ns">1014</episode-num>
+  </programme>
+  <programme start="20261205130000 +0000" stop="20261205133000 +0000" channel="nick-east">
+    <title>PAW Patrol</title>
+    <sub-title>A Jr. Patrollers' Christmas</sub-title>
+    <desc>At a Christmas Eve sleepover, the Jr. Patrollers are fooled into helping Mayor Humdinger steal everyone's stockings so he can get all the presents.</desc>
+    <episode-num system="xmltv_ns">1114</episode-num>
+  </programme>
+  <programme start="20261205133000 +0000" stop="20261205140000 +0000" channel="nick-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save a Sleigh Team!</sub-title>
+    <desc>PAW Patrol is a CG action-adventure preschool series starring a pack of six heroic puppies led by a tech-savvy 10-year-old boy named Ryder.</desc>
+    <episode-num system="xmltv_ns">1412</episode-num>
+  </programme>
+  <programme start="20261205140000 +0000" stop="20261205143000 +0000" channel="nick-east">
+    <title>SpongeBob SquarePants</title>
+    <sub-title>Potato Puff; There Will Be Grease!</sub-title>
+    <desc>Mrs. Puff's new substitute teacher gives SpongeBob a crash course in driving; Mr. Krabs and Plankton must work together after discovering a well of miracle-grease under their restaurants.</desc>
+    <episode-num system="xmltv_ns">273</episode-num>
+  </programme>
+  <programme start="20261205143000 +0000" stop="20261205150000 +0000" channel="nick-east">
+    <title>SpongeBob SquarePants</title>
+    <sub-title>Whale Watching; Krusty Kleaners</sub-title>
+    <desc>Mr. Krabs hires Squidward to babysit Pearl for the night, but she just wants to sneak out to a cool teen party; after spilling a milkshake during a delivery, SpongeBob vows to return and clean the entire building.</desc>
+    <episode-num system="xmltv_ns">233</episode-num>
+  </programme>
+  <programme start="20261205150000 +0000" stop="20261205170000 +0000" channel="nick-east">
+    <title>Movie</title>
+    <sub-title>Minions: The Rise of Gru</sub-title>
+    <desc>In the 1970s, young Gru tries to join a group of supervillains called the Vicious 6 after they oust their legendary leader. When the interview turns disastrous, Gru and his Minions find themselves on the run with the Vicious 6 hot on their tails.</desc>
+  </programme>
+  <programme start="20261205170000 +0000" stop="20261205190000 +0000" channel="nick-east">
+    <title>Movie</title>
+    <sub-title>Shrek the Third</sub-title>
+    <desc>When the King falls ill, Shrek finds and trains an heir apparent while Princess Fiona fends off Prince Charming's advances.</desc>
+  </programme>
+  <programme start="20261205190000 +0000" stop="20261205210000 +0000" channel="nick-east">
+    <title>Movie</title>
+    <sub-title>Hotel Transylvania 3: Summer Vacation</sub-title>
+    <desc>While embarking on a luxury cruise with his monstrous pack, Dracula finds himself unexpectedly captivated by a mysterious and dangerous woman, leading to unforeseen complications.</desc>
+  </programme>
+  <programme start="20261205210000 +0000" stop="20261205230000 +0000" channel="nick-east">
+    <title>Movie</title>
+    <sub-title>The SpongeBob Movie: Sponge Out of Water</sub-title>
+    <desc>Perpetual adversaries SpongeBob and Plankton join forces and come ashore to battle a pirate who has plans for the stolen Krabby Patties recipe.</desc>
+  </programme>
+  <programme start="20261205230000 +0000" stop="20261206000000 +0000" channel="nick-east">
+    <title>SpongeBob SquarePants</title>
+    <sub-title>Merry Christmas, Mr Plankton Part 1</sub-title>
+    <desc>When Plankton takes over the North Pole, SpongeBob, Mr. Krabs and a group of misfits team up to save Christmas.</desc>
+  </programme>
+  <programme start="20261206000000 +0000" stop="20261206023000 +0000" channel="nick-east">
+    <title>Movie</title>
+    <sub-title>Sonic the Hedgehog</sub-title>
+    <desc>The world needed a hero and it got a hedgehog. Powered with incredible speed, Sonic races across the globe to stop uncool evil genius Dr. Robotnik from achieving world domination.</desc>
+  </programme>
+  <programme start="20261206023000 +0000" stop="20261206030000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One Where Rachel Goes Back to Work</sub-title>
+    <desc>Rachel crosses swords with her temporary replacement (Dermot Mulroney) at the shop; Phoebe wreaks havoc on the set of Joey's soap opera.</desc>
+    <episode-num system="onscreen">205/175261</episode-num>
+  </programme>
+  <programme start="20261206030000 +0000" stop="20261206033000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With Phoebe's Rats</sub-title>
+    <desc>Monica invites Rachel's workplace rival (Dermot Mulroney) to her birthday party; Joey flirts with Emma's new nanny (Melissa George); Phoebe and Mike (Paul Rudd) take care of a litter of rats.</desc>
+    <episode-num system="onscreen">206/175262</episode-num>
+  </programme>
+  <programme start="20261206033000 +0000" stop="20261206040000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One Where Monica Sings</sub-title>
+    <desc>Monica exults in the applause she receives on karaoke night, unaware that the cheering audience can see through her blouse.</desc>
+    <episode-num system="onscreen">207/175263</episode-num>
+  </programme>
+  <programme start="20261206040000 +0000" stop="20261206043000 +0000" channel="nick-east">
+    <title>The Big Bang Theory</title>
+    <sub-title>The Nerdvana Annihilation</sub-title>
+    <desc>Leonard and the guys buy a time machine prop from a classic movie; Penny tells the guys their obsession with comics and toys is pathetic.</desc>
+    <episode-num system="xmltv_ns">14</episode-num>
+  </programme>
+  <programme start="20261206043000 +0000" stop="20261206050000 +0000" channel="nick-east">
+    <title>The Big Bang Theory</title>
+    <sub-title>The Pork Chop Indeterminacy</sub-title>
+    <desc>Leonard devises a plan to eliminate his rivals when he, Wolowitz and Koothrappali all fall for Sheldon's twin sister, but his plan backfires when Sheldon decides to choose who his sister dates.</desc>
+    <episode-num system="xmltv_ns">15</episode-num>
+  </programme>
+  <programme start="20261206050000 +0000" stop="20261206053000 +0000" channel="nick-east">
+    <title>The Big Bang Theory</title>
+    <sub-title>The Peanut Reaction</sub-title>
+    <desc>Penny learns that Leonard does not celebrate birthdays, so she plans a surprise party; Sheldon unexpectedly gets to live out one of his biggest fantasies in an electronics store.</desc>
+    <episode-num system="xmltv_ns">16</episode-num>
+  </programme>
+  <programme start="20261206053000 +0000" stop="20261206060000 +0000" channel="nick-east">
+    <title>The Big Bang Theory</title>
+    <sub-title>The Tangerine Factor</sub-title>
+    <desc>When Leonard finally works up the courage to ask Penny out on a date, they each turn to Sheldon for advice.</desc>
+    <episode-num system="xmltv_ns">17</episode-num>
+  </programme>
+  <programme start="20261206060000 +0000" stop="20261206063000 +0000" channel="nick-east">
+    <title>The Big Bang Theory</title>
+    <sub-title>The Bad Fish Paradigm</sub-title>
+    <desc>Penny's first date with Leonard goes awry; Penny finds Sheldon to be an unwilling confidant.</desc>
+    <episode-num system="xmltv_ns">18</episode-num>
+  </programme>
+  <programme start="20261206063000 +0000" stop="20261206070000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With the Blind Dates</sub-title>
+    <desc>Joey and Phoebe conspire to send Rachel and Ross on disastrous blind dates; the ovulating Monica wants to get intimate with Chandler.</desc>
+    <episode-num system="onscreen">208/175265</episode-num>
+  </programme>
+  <programme start="20261206070000 +0000" stop="20261206073000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With the Mugging</sub-title>
+    <desc>Joey stumbles upon a way to impress a famous actor (Jeff Goldblum) during an audition; Ross learns the identity of a long-ago mugger; Chandler accepts an internship at a shoe company.</desc>
+    <episode-num system="onscreen">209/175264</episode-num>
+  </programme>
+  <programme start="20261206073000 +0000" stop="20261206080000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With the Boob Job</sub-title>
+    <desc>Both Monica and Chandler secretly approach Joey for a loan; Phoebe invites Mike (Paul Rudd) to move in with her; Rachel baby-proofs the apartment.</desc>
+    <episode-num system="onscreen">210/175266</episode-num>
+  </programme>
+  <programme start="20261206080000 +0000" stop="20261206083000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With the Memorial Service</sub-title>
+    <desc>Ross and Chandler trade barbed insults on their alma mater's Website; Phoebe's resolve not to call ex-boyfriend Mike (Paul Rudd) weakens.</desc>
+    <episode-num system="onscreen">211/175267</episode-num>
+  </programme>
+  <programme start="20261206083000 +0000" stop="20261206090000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With the Lottery</sub-title>
+    <desc>The gang buys scads of lottery tickets for the multimillion-dollar jackpot; Rachel suspects baby Emma is on the verge of saying her first word.</desc>
+    <episode-num system="onscreen">212/175268</episode-num>
+  </programme>
+  <programme start="20261206090000 +0000" stop="20261206093000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With Rachel's Dream</sub-title>
+    <desc>Rachel's visit to a soap opera set inspires her to dream about Joey; Chandler takes Ross on a weekend getaway after Monica cannot take time off from work.</desc>
+    <episode-num system="onscreen">213/175269</episode-num>
+  </programme>
+  <programme start="20261206093000 +0000" stop="20261206100000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With the Soap Opera Party</sub-title>
+    <desc>Ross invites an attractive paleontologist (Aisha Tyler) to a rooftop </desc>
+    <episode-num system="onscreen">214/175270</episode-num>
+  </programme>
+  <programme start="20261206100000 +0000" stop="20261206103000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With the Fertility Test</sub-title>
+    <desc>Monica and Chandler run into an old acquaintance when they secretly go to a fertility clinic; Ross helps Joey woo the same professor (Aisha Tyler) he wants to date.</desc>
+    <episode-num system="xmltv_ns">215</episode-num>
+  </programme>
+  <programme start="20261206103000 +0000" stop="20261206110000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With the Donor</sub-title>
+    <desc>Monica and Chandler interview unsuspecting candidates, hoping to find the right man to father their baby.</desc>
+    <episode-num system="xmltv_ns">216</episode-num>
+  </programme>
+  <programme start="20261206110000 +0000" stop="20261206113000 +0000" channel="nick-east">
+    <title>SpongeBob SquarePants</title>
+    <sub-title>The Nerds; The SquarePants Method</sub-title>
+    <desc>When Squidward sets out to prove that anyone can write a comic book, his work garners an obsessed fan base; an actor shadows SpongeBob in preparation for his next big movie, but his dedication to the role becomes a headache for SpongeBob.</desc>
+  </programme>
+  <programme start="20261206113000 +0000" stop="20261206120000 +0000" channel="nick-east">
+    <title>SpongeBob SquarePants</title>
+    <sub-title>Kiss of the Nematode; Brainless Bawn</sub-title>
+    <desc>When SpongeBob unknowingly breaks a witch's curse, its victim insists on being cursed again; Larry begins to emulate Patrick when he finds out about his secret super strength.</desc>
+  </programme>
+  <programme start="20261206120000 +0000" stop="20261206123000 +0000" channel="nick-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save a Sleigh Team!</sub-title>
+    <desc>PAW Patrol is a CG action-adventure preschool series starring a pack of six heroic puppies led by a tech-savvy 10-year-old boy named Ryder.</desc>
+    <episode-num system="xmltv_ns">1412</episode-num>
+  </programme>
+  <programme start="20261206123000 +0000" stop="20261206130000 +0000" channel="nick-east">
+    <title>PAW Patrol</title>
+    <sub-title>Fire Rescue Pups and the Missing Water Mystery; Pups Save a Squirrely Cabin</sub-title>
+    <desc>Mr. Park's rooftop garden catches fire and there's no water in Adventure Bay; a trio of mischievous squirrels have concocted a plan to take over Jake's cozy mountain cabin.</desc>
+  </programme>
+  <programme start="20261206130000 +0000" stop="20261206133000 +0000" channel="nick-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save the Farm Festival; Pups and the Bubble Bath Bay!</sub-title>
+    <desc>At the Farm Fair, a mysterious critter chews up everything in sight, and the pups must save the day; Rocky dreams a sudsy accident turns Adventure Bay into a giant bubble bath, putting everyone at risk!</desc>
+  </programme>
+  <programme start="20261206133000 +0000" stop="20261206153000 +0000" channel="nick-east">
+    <title>Movie</title>
+    <sub-title>The Boss Baby</sub-title>
+    <desc>A wildly imaginative 7-year-old discovers that his new brother, Boss Baby, is actually a spy on a secret mission, and only he can help thwart a dastardly plot that involves an epic battle between puppies and babies.</desc>
+  </programme>
+  <programme start="20261206153000 +0000" stop="20261206173000 +0000" channel="nick-east">
+    <title>Movie</title>
+    <sub-title>Hotel Transylvania 3: Summer Vacation</sub-title>
+    <desc>While embarking on a luxury cruise with his monstrous pack, Dracula finds himself unexpectedly captivated by a mysterious and dangerous woman, leading to unforeseen complications.</desc>
+  </programme>
+  <programme start="20261206173000 +0000" stop="20261206193000 +0000" channel="nick-east">
+    <title>Movie</title>
+    <sub-title>The SpongeBob Movie: Sponge Out of Water</sub-title>
+    <desc>Perpetual adversaries SpongeBob and Plankton join forces and come ashore to battle a pirate who has plans for the stolen Krabby Patties recipe.</desc>
+  </programme>
+  <programme start="20261206193000 +0000" stop="20261206220000 +0000" channel="nick-east">
+    <title>Movie</title>
+    <sub-title>Sonic the Hedgehog</sub-title>
+    <desc>The world needed a hero and it got a hedgehog. Powered with incredible speed, Sonic races across the globe to stop uncool evil genius Dr. Robotnik from achieving world domination.</desc>
+  </programme>
+  <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="nick-east">
+    <title>Movie</title>
+    <sub-title>The Boss Baby</sub-title>
+    <desc>A wildly imaginative 7-year-old discovers that his new brother, Boss Baby, is actually a spy on a secret mission, and only he can help thwart a dastardly plot that involves an epic battle between puppies and babies.</desc>
+  </programme>
+  <programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="nick-east">
+    <title>Movie</title>
+    <sub-title>Dr. Seuss' the Lorax</sub-title>
+    <desc>To find the one thing that will win him the girl of his dreams, a boy delves into the story of a grumpy forest creature who fights to protect his world.</desc>
+  </programme>
+  <programme start="20261207020000 +0000" stop="20261207023000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One After Joey &amp;amp; Rachel Kiss</sub-title>
+    <desc>In Barbados, Monica, Chandler and Phoebe eavesdrop on their friends' passionate encounters; Monica styles her hair to look like a blowfish; Phoebe and Mike rekindle their romance.</desc>
+    <episode-num system="onscreen">219/176251</episode-num>
+  </programme>
+  <programme start="20261207023000 +0000" stop="20261207030000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One Where Ross Is Fine</sub-title>
+    <desc>Ross drinks too much alcohol at dinner with Rachel, Joey and Charlie; Frank Jr. (Giovanni Ribisi) cannot cope with his precocious triplets.</desc>
+    <episode-num system="onscreen">220/176252</episode-num>
+  </programme>
+  <programme start="20261207030000 +0000" stop="20261207033000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With Ross's Tan</sub-title>
+    <desc>Rachel and Joey nervously anticipate their first real date; Monica and Phoebe try to avoid an obnoxious friend with a fake British accent; Ross emerges from a tanning booth with a two-toned appearance.</desc>
+    <episode-num system="onscreen">221/176253</episode-num>
+  </programme>
+  <programme start="20261207033000 +0000" stop="20261207040000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With the Cake</sub-title>
+    <desc>Rachel gets Monica and Chandler to delay their trip to Vermont for Emma's first birthday bash.</desc>
+    <episode-num system="onscreen">222/176254</episode-num>
+  </programme>
+  <programme start="20261207040000 +0000" stop="20261207043000 +0000" channel="nick-east">
+    <title>The Big Bang Theory</title>
+    <sub-title>The Codpiece Topology</sub-title>
+    <desc>After seeing Penny with a handsome new guy, Leonard rushes into a rebound relationship with Sheldon's nemesis, Leslie Winkle.</desc>
+    <episode-num system="xmltv_ns">19</episode-num>
+  </programme>
+  <programme start="20261207043000 +0000" stop="20261207050000 +0000" channel="nick-east">
+    <title>The Big Bang Theory</title>
+    <sub-title>The Barbarian Sublimation</sub-title>
+    <desc>Sheldon creates a monster when he introduces Penny to online gaming.</desc>
+    <episode-num system="xmltv_ns">20</episode-num>
+  </programme>
+  <programme start="20261207050000 +0000" stop="20261207053000 +0000" channel="nick-east">
+    <title>The Big Bang Theory</title>
+    <sub-title>The Griffin Equivalency</sub-title>
+    <desc>Raj gets an inflated ego and makes a play for Penny after being referenced in a magazine article.</desc>
+    <episode-num system="xmltv_ns">21</episode-num>
+  </programme>
+  <programme start="20261207053000 +0000" stop="20261207060000 +0000" channel="nick-east">
+    <title>The Big Bang Theory</title>
+    <sub-title>The Euclid Alternative</sub-title>
+    <desc>Leonard and his friends stage an intervention to force Sheldon to face his fear of driving.</desc>
+    <episode-num system="xmltv_ns">22</episode-num>
+  </programme>
+  <programme start="20261207060000 +0000" stop="20261207063000 +0000" channel="nick-east">
+    <title>The Big Bang Theory</title>
+    <sub-title>The Cooper-Nowitzki Theorem</sub-title>
+    <desc>Sheldon and the gang are confused when a young grad student is attracted to him.</desc>
+    <episode-num system="xmltv_ns">23</episode-num>
+  </programme>
+  <programme start="20261207063000 +0000" stop="20261207070000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One Where Rachel's Sister Baby-Sits</sub-title>
+    <desc>Rachel feels like her younger sister, Amy, is finally on the verge of making a major change in her attitude; in order to help Amy become a more responsible person, Rachel overrides Ross' strong protests and allows Amy to baby-sit Emma.</desc>
+    <episode-num system="onscreen">223/176255</episode-num>
+  </programme>
+  <programme start="20261207070000 +0000" stop="20261207073000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With Ross's Grant</sub-title>
+    <desc>When Ross interviews with Charlie's ex-boyfriend (Greg Kinnear) for a prized grant, the doctor makes a shocking stipulation; Chandler lies about watching Joey's bizarre audition tape.</desc>
+    <episode-num system="onscreen">224/176256</episode-num>
+  </programme>
+  <programme start="20261207073000 +0000" stop="20261207080000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With the Home Study</sub-title>
+    <desc>Monica and Chandler fuss over their apartment as they expect a visit from the adoption worker, Laura; Phoebe and Mike opt for a small wedding and donate the extra money to a children's charity.</desc>
+    <episode-num system="onscreen">225/176257</episode-num>
+  </programme>
+  <programme start="20261207080000 +0000" stop="20261207083000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With the Late Thanksgiving</sub-title>
+    <desc>Monica prepares a Thanksgiving feast for the gang, then becomes enraged when everyone shows up late; Phoebe convinces Rachel to enter Emma in a baby beauty contest.</desc>
+    <episode-num system="onscreen">226/176259</episode-num>
+  </programme>
+  <programme start="20261207083000 +0000" stop="20261207090000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With the Birth Mother</sub-title>
+    <desc>A prospective birth mother (Anna Faris) labors under a misconception about Monica and Chandler's respective occupations.</desc>
+    <episode-num system="onscreen">227/176258</episode-num>
+  </programme>
+  <programme start="20261207090000 +0000" stop="20261207093000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One Where Chandler Gets Caught</sub-title>
+    <desc>Rachel and Phoebe spot Chandler getting into a car with a mystery blonde; the friends reminisce about memorable moments.</desc>
+    <episode-num system="onscreen">228/176268</episode-num>
+  </programme>
+  <programme start="20261207093000 +0000" stop="20261207100000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One Where the Stripper Cries</sub-title>
+    <desc>Joey appears as a celebrity contestant on </desc>
+    <episode-num system="onscreen">229/176260</episode-num>
+  </programme>
+  <programme start="20261207100000 +0000" stop="20261207103000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With Phoebe's Wedding</sub-title>
+    <desc>A blizzard causes Phoebe and Mike's wedding to spiral out of control; uptight Monica steps in as her friend's wedding planner, then drives everyone crazy.</desc>
+    <episode-num system="onscreen">230/176262</episode-num>
+  </programme>
+  <programme start="20261207103000 +0000" stop="20261207110000 +0000" channel="nick-east">
+    <title>The Neighborhood</title>
+    <sub-title>Welcome to the Future</sub-title>
+    <desc>Calvin and Marty encounter difficulties trying to secure financing for their new business; Dave invites his boss to Grover's 13th birthday party, much to Gemma's frustration.</desc>
+    <episode-num system="xmltv_ns">518</episode-num>
+  </programme>
+</tv>

@@ -1,0 +1,466 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tv>
+  <channel id="as-east">
+    <display-name>As East</display-name>
+    <icon src="https://cdn.tvpassport.com/image/station/240x135/v2/s26769_h15_ab.png"/>
+  </channel>
+  <programme start="20261204210000 +0000" stop="20261204213000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>Black Mystery Month</sub-title>
+    <desc>While researching George Washington Carver, Steve uncovers a conspiracy that has been ongoing since the Civil War.</desc>
+    <episode-num system="onscreen">2AJN20</episode-num>
+  </programme>
+  <programme start="20261204213000 +0000" stop="20261204220000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>The Magnificent Steven</sub-title>
+    <desc>Stan is prosecuted for sending contaminated cattle to a slaughterhouse; Roger unintentionally starts a fight between Francine and Haley.</desc>
+    <episode-num system="onscreen">2AJN21</episode-num>
+  </programme>
+  <programme start="20261204220000 +0000" stop="20261204223000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>Emmy-Winning Episode</sub-title>
+    <desc>Peter embarks on a campaign to win an Emmy for Family Guy by making the show more like Emmy-winning shows.</desc>
+    <episode-num system="onscreen">FACX06</episode-num>
+  </programme>
+  <programme start="20261204223000 +0000" stop="20261204230000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>Foxx in the Men House</sub-title>
+    <desc>Peter befriends the coolest guy ever and dumps Quagmire, Joe, and Cleveland.</desc>
+    <episode-num system="onscreen">EACX20</episode-num>
+  </programme>
+  <programme start="20261204230000 +0000" stop="20261204233000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>The Good Buck</sub-title>
+    <desc>Buck turns to Luanne for Bible tutoring after his past catches up with him and his wife asks for a divorce.</desc>
+    <episode-num system="onscreen">7ABE13</episode-num>
+  </programme>
+  <programme start="20261204233000 +0000" stop="20261205000000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>I Never Promised You an Organic Garden</sub-title>
+    <desc>Peggy secretly uses pesticides in the school's organic garden.</desc>
+    <episode-num system="onscreen">7ABE14</episode-num>
+  </programme>
+  <programme start="20261205000000 +0000" stop="20261205003000 +0000" channel="as-east">
+    <title>Bob's Burgers</title>
+    <sub-title>Wharf Horse (or How Bob Saves/Destroys the Town)</sub-title>
+    <desc>Motivated by the promise of a beachside burger restaurant, Bob helps Felix (Zach Galifianakis) talk Mr. Fischoeder (Kevin Kline) into selling Wonder Wharf.</desc>
+    <episode-num system="onscreen">4ASA09</episode-num>
+  </programme>
+  <programme start="20261205003000 +0000" stop="20261205010000 +0000" channel="as-east">
+    <title>Bob's Burgers</title>
+    <sub-title>World Wharf II: The Wharfening (or How Bob Saves/Destroys the Town)</sub-title>
+    <desc>Linda and the kids must save the day when Felix's desperate measures put Bob and Mr. Fischoeder in danger.</desc>
+    <episode-num system="onscreen">4ASA10</episode-num>
+  </programme>
+  <programme start="20261205010000 +0000" stop="20261205013000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>Black Mystery Month</sub-title>
+    <desc>While researching George Washington Carver, Steve uncovers a conspiracy that has been ongoing since the Civil War.</desc>
+    <episode-num system="onscreen">2AJN20</episode-num>
+  </programme>
+  <programme start="20261205013000 +0000" stop="20261205020000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>The Magnificent Steven</sub-title>
+    <desc>Stan is prosecuted for sending contaminated cattle to a slaughterhouse; Roger unintentionally starts a fight between Francine and Haley.</desc>
+    <episode-num system="onscreen">2AJN21</episode-num>
+  </programme>
+  <programme start="20261205020000 +0000" stop="20261205023000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>Emmy-Winning Episode</sub-title>
+    <desc>Peter embarks on a campaign to win an Emmy for Family Guy by making the show more like Emmy-winning shows.</desc>
+    <episode-num system="onscreen">FACX06</episode-num>
+  </programme>
+  <programme start="20261205023000 +0000" stop="20261205030000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>Foxx in the Men House</sub-title>
+    <desc>Peter befriends the coolest guy ever and dumps Quagmire, Joe, and Cleveland.</desc>
+    <episode-num system="onscreen">EACX20</episode-num>
+  </programme>
+  <programme start="20261205030000 +0000" stop="20261205033000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>The Good Buck</sub-title>
+    <desc>Buck turns to Luanne for Bible tutoring after his past catches up with him and his wife asks for a divorce.</desc>
+    <episode-num system="onscreen">7ABE13</episode-num>
+  </programme>
+  <programme start="20261205033000 +0000" stop="20261205040000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>I Never Promised You an Organic Garden</sub-title>
+    <desc>Peggy secretly uses pesticides in the school's organic garden.</desc>
+    <episode-num system="onscreen">7ABE14</episode-num>
+  </programme>
+  <programme start="20261205040000 +0000" stop="20261205043000 +0000" channel="as-east">
+    <title>Rick and Morty</title>
+    <sub-title>Interdimensional Cable 2: Tempting Fate</sub-title>
+    <desc>Jerry is rushed to hospital after consuming a developing bacterium from Rick's fridge shelf; Rick works on the hospital TV.</desc>
+    <episode-num system="xmltv_ns">208</episode-num>
+  </programme>
+  <programme start="20261205043000 +0000" stop="20261205044500 +0000" channel="as-east">
+    <title>Robot Chicken</title>
+    <sub-title>Botched Jewel Heist</sub-title>
+    <desc>Sexual politics with The Disney Characters; Jason Voorhees and Michael Meyers meet; a new rap for pescatarians.</desc>
+  </programme>
+  <programme start="20261205044500 +0000" stop="20261205050000 +0000" channel="as-east">
+    <title>Robot Chicken</title>
+    <sub-title>Robot Chicken's Half-Assed Christmas Special</sub-title>
+    <desc>Hermey the Elf sucks at being a dentist; Santa's sled crashes, and he's cast away on a desert island; all Sally wants is a love note, but for Linus, it's misery; a nerd is stuffed into a locker and falls into the magical and confusing land of Narnia.</desc>
+    <episode-num system="xmltv_ns">50</episode-num>
+  </programme>
+  <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="as-east">
+    <title>Bob's Burgers</title>
+    <sub-title>Wharf Horse (or How Bob Saves/Destroys the Town)</sub-title>
+    <desc>Motivated by the promise of a beachside burger restaurant, Bob helps Felix (Zach Galifianakis) talk Mr. Fischoeder (Kevin Kline) into selling Wonder Wharf.</desc>
+    <episode-num system="onscreen">4ASA09</episode-num>
+  </programme>
+  <programme start="20261205053000 +0000" stop="20261205060000 +0000" channel="as-east">
+    <title>Bob's Burgers</title>
+    <sub-title>World Wharf II: The Wharfening (or How Bob Saves/Destroys the Town)</sub-title>
+    <desc>Linda and the kids must save the day when Felix's desperate measures put Bob and Mr. Fischoeder in danger.</desc>
+    <episode-num system="onscreen">4ASA10</episode-num>
+  </programme>
+  <programme start="20261205060000 +0000" stop="20261205063000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>Black Mystery Month</sub-title>
+    <desc>While researching George Washington Carver, Steve uncovers a conspiracy that has been ongoing since the Civil War.</desc>
+    <episode-num system="onscreen">2AJN20</episode-num>
+  </programme>
+  <programme start="20261205063000 +0000" stop="20261205070000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>The Magnificent Steven</sub-title>
+    <desc>Stan is prosecuted for sending contaminated cattle to a slaughterhouse; Roger unintentionally starts a fight between Francine and Haley.</desc>
+    <episode-num system="onscreen">2AJN21</episode-num>
+  </programme>
+  <programme start="20261205070000 +0000" stop="20261205073000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>Emmy-Winning Episode</sub-title>
+    <desc>Peter embarks on a campaign to win an Emmy for Family Guy by making the show more like Emmy-winning shows.</desc>
+    <episode-num system="onscreen">FACX06</episode-num>
+  </programme>
+  <programme start="20261205073000 +0000" stop="20261205080000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>Foxx in the Men House</sub-title>
+    <desc>Peter befriends the coolest guy ever and dumps Quagmire, Joe, and Cleveland.</desc>
+    <episode-num system="onscreen">EACX20</episode-num>
+  </programme>
+  <programme start="20261205080000 +0000" stop="20261205083000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>The Good Buck</sub-title>
+    <desc>Buck turns to Luanne for Bible tutoring after his past catches up with him and his wife asks for a divorce.</desc>
+    <episode-num system="onscreen">7ABE13</episode-num>
+  </programme>
+  <programme start="20261205083000 +0000" stop="20261205090000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>I Never Promised You an Organic Garden</sub-title>
+    <desc>Peggy secretly uses pesticides in the school's organic garden.</desc>
+    <episode-num system="onscreen">7ABE14</episode-num>
+  </programme>
+  <programme start="20261205090000 +0000" stop="20261205093000 +0000" channel="as-east">
+    <title>Bob and Margaret</title>
+    <sub-title>Undefended Border</sub-title>
+    <desc>Bob and Margaret go shopping in the U.S. and must transport their booty through customs.</desc>
+  </programme>
+  <programme start="20261205093000 +0000" stop="20261205100000 +0000" channel="as-east">
+    <title>Bob and Margaret</title>
+    <sub-title>On Location</sub-title>
+    <desc>A film crew begins shooting a movie on Bob and Margaret's street.</desc>
+  </programme>
+  <programme start="20261205100000 +0000" stop="20261205210000 +0000" channel="as-east">
+    <title>Off Air</title>
+    <sub-title>Off Air</sub-title>
+    <desc>Off Air</desc>
+  </programme>
+  <programme start="20261205210000 +0000" stop="20261205213000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Be True to Your Fool</sub-title>
+    <desc>The guys boot Bill out of the group after they catch head lice from him and have trouble curing the problem.</desc>
+    <episode-num system="onscreen">7ABE12</episode-num>
+  </programme>
+  <programme start="20261205213000 +0000" stop="20261205220000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Racist Dawg</sub-title>
+    <desc>Ladybird attacks a black repairman (Bernie Mac), who accuses the dog of being racist.</desc>
+    <episode-num system="onscreen">7ABE17</episode-num>
+  </programme>
+  <programme start="20261205220000 +0000" stop="20261205223000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Night and Deity</sub-title>
+    <desc>Dale calls upon a master exterminator (Janeane Garofalo) when he cannot rid the neighborhood of pigeons.</desc>
+    <episode-num system="onscreen">7ABE16</episode-num>
+  </programme>
+  <programme start="20261205223000 +0000" stop="20261205230000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>When a Stan Loves a Woman</sub-title>
+    <desc>Hoping to rekindle their romance, Francine insists on a divorce, so Stan can live like a bachelor again; Steve becomes addicted to an energy drink.</desc>
+    <episode-num system="onscreen">2AJN23</episode-num>
+  </programme>
+  <programme start="20261205230000 +0000" stop="20261205233000 +0000" channel="as-east">
+    <title>Bob's Burgers</title>
+    <sub-title>The Nightmare 2 Days Before Christmas</sub-title>
+    <desc>When the power goes out two days before Christmas, the Belchers must spend the holiday at Mr. Fischoeder's family's old hunting lodge.</desc>
+    <episode-num system="xmltv_ns">1309</episode-num>
+  </programme>
+  <programme start="20261205233000 +0000" stop="20261206000000 +0000" channel="as-east">
+    <title>Bob's Burgers</title>
+    <sub-title>Dog Christmas Day After Afternoon</sub-title>
+    <desc>A family trip to see Christmas lights turns into a rescue mission, in more ways than one.</desc>
+    <episode-num system="xmltv_ns">1402</episode-num>
+  </programme>
+  <programme start="20261206000000 +0000" stop="20261206003000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>Nanny Goats</sub-title>
+    <desc>The Griffins get a nanny for the kids; Peter and Lois get an opportunity to reconnect.</desc>
+    <episode-num system="onscreen">FACX02</episode-num>
+  </programme>
+  <programme start="20261206003000 +0000" stop="20261206010000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>Follow the Money</sub-title>
+    <desc>After Chris gets a special $1 bill for his birthday and quickly loses it, the dollar gets passed from character to character throughout Quahog.</desc>
+    <episode-num system="onscreen">EACX15</episode-num>
+  </programme>
+  <programme start="20261206010000 +0000" stop="20261206013000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>Three Directors</sub-title>
+    <desc>In a special anthology-style episode, Peter gets fired from the brewery in the signature styles of three famous Hollywood film directors.</desc>
+    <episode-num system="onscreen">EACX18</episode-num>
+  </programme>
+  <programme start="20261206013000 +0000" stop="20261206020000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Be True to Your Fool</sub-title>
+    <desc>The guys boot Bill out of the group after they catch head lice from him and have trouble curing the problem.</desc>
+    <episode-num system="onscreen">7ABE12</episode-num>
+  </programme>
+  <programme start="20261206020000 +0000" stop="20261206023000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Racist Dawg</sub-title>
+    <desc>Ladybird attacks a black repairman (Bernie Mac), who accuses the dog of being racist.</desc>
+    <episode-num system="onscreen">7ABE17</episode-num>
+  </programme>
+  <programme start="20261206023000 +0000" stop="20261206030000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Night and Deity</sub-title>
+    <desc>Dale calls upon a master exterminator (Janeane Garofalo) when he cannot rid the neighborhood of pigeons.</desc>
+    <episode-num system="onscreen">7ABE16</episode-num>
+  </programme>
+  <programme start="20261206030000 +0000" stop="20261206044500 +0000" channel="as-east">
+    <title>Movie</title>
+    <sub-title>Mortal Kombat Legends: Cage Match</sub-title>
+    <desc>Action superstar Johnny Cage squares off against a sinister secret society that's plotting a nefarious scheme. However, the brutal fight against the bloodthirsty warriors of the Netherrealm is just the beginning.</desc>
+  </programme>
+  <programme start="20261206044500 +0000" stop="20261206050000 +0000" channel="as-east">
+    <title>PSI Cops!</title>
+    <sub-title>The Shadows of Death</sub-title>
+    <desc>Juggling guns, flying planes and driving backwards, just a few of the things that you should do to avoid being killed by the Shadows of Death.</desc>
+  </programme>
+  <programme start="20261206050000 +0000" stop="20261206053000 +0000" channel="as-east">
+    <title>Kite Man: Hell Yeah!</title>
+    <sub-title>Episode 5</sub-title>
+    <desc>Kite Man, Golden Glider and Bane attempt a complicated rescue mission at The Pit; back at Noonan's, Malice fields unexpected visits from her boyfriend and a Gotham City health inspector.</desc>
+  </programme>
+  <programme start="20261206053000 +0000" stop="20261206060000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>When a Stan Loves a Woman</sub-title>
+    <desc>Hoping to rekindle their romance, Francine insists on a divorce, so Stan can live like a bachelor again; Steve becomes addicted to an energy drink.</desc>
+    <episode-num system="onscreen">2AJN23</episode-num>
+  </programme>
+  <programme start="20261206060000 +0000" stop="20261206063000 +0000" channel="as-east">
+    <title>President Curtis</title>
+    <sub-title>Purchase</sub-title>
+    <desc>After discovering an addendum on the Louisiana Purchase receipt, Curtis and his team must race against old enemies and friends to maintain control of the Louisiana Purchase territory.</desc>
+  </programme>
+  <programme start="20261206063000 +0000" stop="20261206070000 +0000" channel="as-east">
+    <title>Rick and Morty</title>
+    <sub-title>The Wedding Squanchers</sub-title>
+    <desc>Things go ham in this one bro. They all done mussed up this time. The whole family mussed up bro.</desc>
+    <episode-num system="xmltv_ns">209</episode-num>
+  </programme>
+  <programme start="20261206070000 +0000" stop="20261206084500 +0000" channel="as-east">
+    <title>Movie</title>
+    <sub-title>Mortal Kombat Legends: Cage Match</sub-title>
+    <desc>Action superstar Johnny Cage squares off against a sinister secret society that's plotting a nefarious scheme. However, the brutal fight against the bloodthirsty warriors of the Netherrealm is just the beginning.</desc>
+  </programme>
+  <programme start="20261206084500 +0000" stop="20261206090000 +0000" channel="as-east">
+    <title>PSI Cops!</title>
+    <sub-title>The Shadows of Death</sub-title>
+    <desc>Juggling guns, flying planes and driving backwards, just a few of the things that you should do to avoid being killed by the Shadows of Death.</desc>
+  </programme>
+  <programme start="20261206090000 +0000" stop="20261206104500 +0000" channel="as-east">
+    <title>Movie</title>
+    <sub-title>Mortal Kombat Legends: Cage Match</sub-title>
+    <desc>Action superstar Johnny Cage squares off against a sinister secret society that's plotting a nefarious scheme. However, the brutal fight against the bloodthirsty warriors of the Netherrealm is just the beginning.</desc>
+  </programme>
+  <programme start="20261206100000 +0000" stop="20261206210000 +0000" channel="as-east">
+    <title>Off Air</title>
+    <sub-title>Off Air</sub-title>
+    <desc>Off Air</desc>
+  </programme>
+  <programme start="20261206210000 +0000" stop="20261206213000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Maid in Arlen</sub-title>
+    <desc>Kahn is aghast when he discovers his mother has become a housekeeper for the Hills and other neighbors.</desc>
+    <episode-num system="onscreen">7ABE18</episode-num>
+  </programme>
+  <programme start="20261206213000 +0000" stop="20261206220000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>The Witches of East Arlen</sub-title>
+    <desc>Bobby gets a set of tarot cards and befriends a group of youngsters who practice black magic. David Cross and John Ritter guest star.</desc>
+    <episode-num system="onscreen">7ABE20</episode-num>
+  </programme>
+  <programme start="20261206220000 +0000" stop="20261206223000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Patch Boomhauer</sub-title>
+    <desc>Boomhauer is thrown for a loop when his brother (Brad Pitt) marries the love of Boomhauer's life, Katherine (Laura Dern).</desc>
+    <episode-num system="onscreen">8ABE01</episode-num>
+  </programme>
+  <programme start="20261206223000 +0000" stop="20261206230000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>Joint Custody</sub-title>
+    <desc>Roger and Stan race cross-country to turn in Jeff, who is wanted for smuggling marijuana into Florida.</desc>
+    <episode-num system="onscreen">2AJN24</episode-num>
+  </programme>
+  <programme start="20261206230000 +0000" stop="20261206233000 +0000" channel="as-east">
+    <title>Bob's Burgers</title>
+    <sub-title>Now We're Not Cooking With Gas</sub-title>
+    <desc>Bob is determined to do whatever it takes to cook a rare heritage turkey after the gas goes out on Thanksgiving.</desc>
+    <episode-num system="xmltv_ns">907</episode-num>
+  </programme>
+  <programme start="20261206233000 +0000" stop="20261207000000 +0000" channel="as-east">
+    <title>Bob's Burgers</title>
+    <sub-title>Bob Rest Ye Merry Gentle-Mannequin</sub-title>
+    <desc>The family has high hopes when Bob inherits a storage unit; when they learn a man named Chet (Zach Galifianakis) is living inside the unit, Linda invites Chet to stay at the restaurant.</desc>
+    <episode-num system="onscreen">2ASA18</episode-num>
+  </programme>
+  <programme start="20261207000000 +0000" stop="20261207003000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>The D in Apartment 23</sub-title>
+    <desc>The Griffins force Brian to move out after he posts an offensive tweet that goes viral.</desc>
+    <episode-num system="onscreen">FACX03</episode-num>
+  </programme>
+  <programme start="20261207003000 +0000" stop="20261207010000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>Petey IV</sub-title>
+    <desc>Vladimir Putin visits Quahog after Peter writes to him about discovering an alternate ending in the Russian version of one of his favorite films; Brian gets a job at a suicide hotline center and attempts a romance with a co-worker.</desc>
+    <episode-num system="onscreen">FACX04</episode-num>
+  </programme>
+  <programme start="20261207010000 +0000" stop="20261207013000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>Crimes and Meg's Demeanor</sub-title>
+    <desc>Meg takes up drinking, which both concerns and delights her father; Brian spies on his neighbors and suspects Principal Shepherd of a crime.</desc>
+    <episode-num system="onscreen">FACX05</episode-num>
+  </programme>
+  <programme start="20261207013000 +0000" stop="20261207020000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Maid in Arlen</sub-title>
+    <desc>Kahn is aghast when he discovers his mother has become a housekeeper for the Hills and other neighbors.</desc>
+    <episode-num system="onscreen">7ABE18</episode-num>
+  </programme>
+  <programme start="20261207020000 +0000" stop="20261207023000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>The Witches of East Arlen</sub-title>
+    <desc>Bobby gets a set of tarot cards and befriends a group of youngsters who practice black magic. David Cross and John Ritter guest star.</desc>
+    <episode-num system="onscreen">7ABE20</episode-num>
+  </programme>
+  <programme start="20261207023000 +0000" stop="20261207030000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Patch Boomhauer</sub-title>
+    <desc>Boomhauer is thrown for a loop when his brother (Brad Pitt) marries the love of Boomhauer's life, Katherine (Laura Dern).</desc>
+    <episode-num system="onscreen">8ABE01</episode-num>
+  </programme>
+  <programme start="20261207030000 +0000" stop="20261207033000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>Joint Custody</sub-title>
+    <desc>Roger and Stan race cross-country to turn in Jeff, who is wanted for smuggling marijuana into Florida.</desc>
+    <episode-num system="onscreen">2AJN24</episode-num>
+  </programme>
+  <programme start="20261207033000 +0000" stop="20261207040000 +0000" channel="as-east">
+    <title>Rick and Morty</title>
+    <sub-title>Ricktional Mortpoon's Rickmas Mortcation</sub-title>
+    <desc>What starts as a merry Christmas in the Smith household takes an ugly turn when Morty uncovers a betrayal, thanks to a gift from a galaxy far, far away.</desc>
+    <episode-num system="xmltv_ns">608</episode-num>
+  </programme>
+  <programme start="20261207040000 +0000" stop="20261207041500 +0000" channel="as-east">
+    <title>Robot Chicken</title>
+    <sub-title>Robot Chicken's DP Christmas Special</sub-title>
+    <desc>The very first Christmas; Kevin McCallister's traps do not work as intended; Batman and Robin consider their Christmas jingle; comparing the speed of Santa Claus and Superman.</desc>
+    <episode-num system="xmltv_ns">86</episode-num>
+  </programme>
+  <programme start="20261207041500 +0000" stop="20261207043000 +0000" channel="as-east">
+    <title>Robot Chicken</title>
+    <sub-title>Born Again Virgin Christmas Special</sub-title>
+    <desc>The origins of Heat Miser and Cold Miser; Ebenezer Scrooge learns the true meaning of Christmas.</desc>
+  </programme>
+  <programme start="20261207043000 +0000" stop="20261207050000 +0000" channel="as-east">
+    <title>President Curtis</title>
+    <sub-title>Synths</sub-title>
+    <desc>With Christmas spirit at an all-time low across the country, Curtis attempts to find a fix by deploying a group of synthetic beings, custom-designed to spread cheer.</desc>
+  </programme>
+  <programme start="20261207050000 +0000" stop="20261207051500 +0000" channel="as-east">
+    <title>The Terrors of Jordan Mendoza</title>
+    <sub-title>I'm in Love!</sub-title>
+    <desc>I think I'm in love; well, at least I love my sister, but in a different way; she and I just met our dad.</desc>
+  </programme>
+  <programme start="20261207051500 +0000" stop="20261207053000 +0000" channel="as-east">
+    <title>The Terrors of Jordan Mendoza</title>
+    <sub-title>Death</sub-title>
+    <desc>We work right next to the Tiny Desk Concerts; what a perk!</desc>
+  </programme>
+  <programme start="20261207053000 +0000" stop="20261207060000 +0000" channel="as-east">
+    <title>Rick and Morty</title>
+    <sub-title>Ricktional Mortpoon's Rickmas Mortcation</sub-title>
+    <desc>What starts as a merry Christmas in the Smith household takes an ugly turn when Morty uncovers a betrayal, thanks to a gift from a galaxy far, far away.</desc>
+    <episode-num system="xmltv_ns">608</episode-num>
+  </programme>
+  <programme start="20261207060000 +0000" stop="20261207061500 +0000" channel="as-east">
+    <title>Robot Chicken</title>
+    <sub-title>Robot Chicken's DP Christmas Special</sub-title>
+    <desc>The very first Christmas; Kevin McCallister's traps do not work as intended; Batman and Robin consider their Christmas jingle; comparing the speed of Santa Claus and Superman.</desc>
+    <episode-num system="xmltv_ns">86</episode-num>
+  </programme>
+  <programme start="20261207061500 +0000" stop="20261207063000 +0000" channel="as-east">
+    <title>Robot Chicken</title>
+    <sub-title>Born Again Virgin Christmas Special</sub-title>
+    <desc>The origins of Heat Miser and Cold Miser; Ebenezer Scrooge learns the true meaning of Christmas.</desc>
+  </programme>
+  <programme start="20261207063000 +0000" stop="20261207070000 +0000" channel="as-east">
+    <title>President Curtis</title>
+    <sub-title>Synths</sub-title>
+    <desc>With Christmas spirit at an all-time low across the country, Curtis attempts to find a fix by deploying a group of synthetic beings, custom-designed to spread cheer.</desc>
+  </programme>
+  <programme start="20261207070000 +0000" stop="20261207071500 +0000" channel="as-east">
+    <title>The Terrors of Jordan Mendoza</title>
+    <sub-title>I'm in Love!</sub-title>
+    <desc>I think I'm in love; well, at least I love my sister, but in a different way; she and I just met our dad.</desc>
+  </programme>
+  <programme start="20261207071500 +0000" stop="20261207073000 +0000" channel="as-east">
+    <title>The Terrors of Jordan Mendoza</title>
+    <sub-title>Death</sub-title>
+    <desc>We work right next to the Tiny Desk Concerts; what a perk!</desc>
+  </programme>
+  <programme start="20261207073000 +0000" stop="20261207074500 +0000" channel="as-east">
+    <title>Smiling Friends</title>
+    <sub-title>Charlie Dies and Doesn't Come Back</sub-title>
+    <desc>Charlie actually dies for real.</desc>
+  </programme>
+  <programme start="20261207074500 +0000" stop="20261207080000 +0000" channel="as-east">
+    <title>Smiling Friends</title>
+    <sub-title>The Glep Ep</sub-title>
+    <desc>We learn about Glep, the green character who sits on the bean bag and spits on the ground and stuff like that.</desc>
+  </programme>
+  <programme start="20261207080000 +0000" stop="20261207083000 +0000" channel="as-east">
+    <title>Get Jiro!</title>
+    <sub-title>Your Guests Have Arrived</sub-title>
+    <desc>Jiro is forced to cook a meal using a taboo ingredient; Ichigo is summoned to LA; Cynda tries to figure out Jiro's endgame.</desc>
+  </programme>
+  <programme start="20261207083000 +0000" stop="20261207090000 +0000" channel="as-east">
+    <title>Ninja Kamui</title>
+    <desc>The CEO of AUZA dreams of taking total control of the country's energy infrastructure using Yamaji's ninja organization; Emma makes it her personal goal to stop them with Higan's help; Jason and Mike are still on the run.</desc>
+  </programme>
+  <programme start="20261207090000 +0000" stop="20261207093000 +0000" channel="as-east">
+    <title>Common Side Effects</title>
+    <sub-title>Dumpsite</sub-title>
+    <desc>Marshall buys a plot of land near a chemical waste site with a plan to grow more mushrooms; Frances rushes home from Europe after a huge development; Copano and Harrington investigate a connection between Marshall and Frances.</desc>
+  </programme>
+  <programme start="20261207093000 +0000" stop="20261207100000 +0000" channel="as-east">
+    <title>Genndy Tartakovsky's Primal</title>
+    <sub-title>Vengeance of Death</sub-title>
+    <desc>Spear's lifeless body is reanimated to enact brutal vengeance.</desc>
+  </programme>
+</tv>
