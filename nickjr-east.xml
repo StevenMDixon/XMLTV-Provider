@@ -1,0 +1,829 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tv>
+  <channel id="nickjr-east">
+    <display-name>Nickjr East</display-name>
+    <icon src="https://cdn.tvpassport.com/image/station/240x135/v2/s19211_h15_ac.png"/>
+  </channel>
+  <programme start="20261210110000 +0000" stop="20261210113000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Stop a Super Shaker; Pups Save a Flying Farmhouse</sub-title>
+    <desc>Farmer Al's harvest machine goes haywire and shakes up Adventure Bay, even threatening to rock the Lookout off its foundation; Farmer Al has a wild dream that the PAW Patrol must rescue him and Yumi when his animals start acting like humans.</desc>
+    <episode-num system="xmltv_ns">816</episode-num>
+  </programme>
+  <programme start="20261210113000 +0000" stop="20261210120000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save Big Paw; Pups Save a Hum-Mover</sub-title>
+    <desc>When an ancient relic goes missing from Carlos' archaeological dig, Tracker and Skye must track down the creature that may have taken it; Mayor Humdinger pretends to break his toe to win a race.</desc>
+    <episode-num system="xmltv_ns">502</episode-num>
+  </programme>
+  <programme start="20261210120000 +0000" stop="20261210123000 +0000" channel="nickjr-east">
+    <title>Bubble Guppies</title>
+    <sub-title>The Spring Chicken Is Coming</sub-title>
+    <desc>The Bubble Guppies must grow a flower for the Spring Chicken.</desc>
+    <episode-num system="xmltv_ns">113</episode-num>
+  </programme>
+  <programme start="20261210123000 +0000" stop="20261210130000 +0000" channel="nickjr-east">
+    <title>Bubble Guppies</title>
+    <sub-title>The Unidentified Flying Orchestra!</sub-title>
+    <desc>After Gil and Molly meet a conductor, the Guppies want to join an orchestra.</desc>
+    <episode-num system="xmltv_ns">314</episode-num>
+  </programme>
+  <programme start="20261210130000 +0000" stop="20261210133000 +0000" channel="nickjr-east">
+    <title>Bubble Guppies</title>
+    <sub-title>The Lonely Rhino</sub-title>
+    <desc>The Guppies learn about the zoo while trying to find a friend for a lonely rhinoceros.</desc>
+    <episode-num system="xmltv_ns">203</episode-num>
+  </programme>
+  <programme start="20261210133000 +0000" stop="20261210140000 +0000" channel="nickjr-east">
+    <title>Bubble Guppies</title>
+    <sub-title>Have a Cow!</sub-title>
+    <desc>The Bubble Guppies learn about farm animals.</desc>
+    <episode-num system="xmltv_ns">111</episode-num>
+  </programme>
+  <programme start="20261210140000 +0000" stop="20261210143000 +0000" channel="nickjr-east">
+    <title>Bubble Guppies</title>
+    <sub-title>A Big Splash!</sub-title>
+    <desc>On the Shimmy-Shimmy Islands, everyone's preparing for Queen Zooli's dance party, but each time they practice, a huge wave splashes them.</desc>
+    <episode-num system="xmltv_ns">611</episode-num>
+  </programme>
+  <programme start="20261210143000 +0000" stop="20261210150000 +0000" channel="nickjr-east">
+    <title>Bubble Guppies</title>
+    <sub-title>Bubble Medics to the Rescue!</sub-title>
+    <desc>In Ancient Greece, paramedics Zooli and Gil get a call for help from Nonny, so they fly toward him in their chariot ambulance; on the way, they're pursued by a Cyclops.</desc>
+    <episode-num system="xmltv_ns">613</episode-num>
+  </programme>
+  <programme start="20261210150000 +0000" stop="20261210153000 +0000" channel="nickjr-east">
+    <title>Bubble Guppies</title>
+    <sub-title>The Super Ballet Bowl!</sub-title>
+    <desc>Molly and the Guppies want to learn how to tell a story through dance.</desc>
+    <episode-num system="xmltv_ns">307</episode-num>
+  </programme>
+  <programme start="20261210153000 +0000" stop="20261210160000 +0000" channel="nickjr-east">
+    <title>Bubble Guppies</title>
+    <sub-title>Batterball!</sub-title>
+    <desc>Molly and Gil see how bubble-cakes are made when they step into Chef Stef's kitchen; the Guppies get their turn when they take the field to play batterbal; it'll take teamwork to run the kitchen-station bases and bake a treat!</desc>
+    <episode-num system="xmltv_ns">408</episode-num>
+  </programme>
+  <programme start="20261210160000 +0000" stop="20261210163000 +0000" channel="nickjr-east">
+    <title>Bubble Guppies</title>
+    <sub-title>The Sizzling Scampinis!</sub-title>
+    <desc>The Bubble Brothers Circus is coming to town, and all the Guppies are getting into the act: Goby the clown, Gil the acrobat, and Oona the lion tamer.</desc>
+    <episode-num system="xmltv_ns">211</episode-num>
+  </programme>
+  <programme start="20261210163000 +0000" stop="20261210170000 +0000" channel="nickjr-east">
+    <title>Bubble Guppies</title>
+    <sub-title>Bubble Kitty!</sub-title>
+    <desc>When Molly and Gil find a lost kitten named Bubble Kitty, they help take the cat home to Meownt Rushmore.</desc>
+    <episode-num system="xmltv_ns">322</episode-num>
+  </programme>
+  <programme start="20261210170000 +0000" stop="20261210173000 +0000" channel="nickjr-east">
+    <title>Bubble Guppies</title>
+    <sub-title>Swinging in the Rainforest!</sub-title>
+    <desc>City-slicker umbrella sellers Molly and Gil set up shop in the Amazon rainforest.</desc>
+    <episode-num system="xmltv_ns">517</episode-num>
+  </programme>
+  <programme start="20261210173000 +0000" stop="20261210180000 +0000" channel="nickjr-east">
+    <title>Bubble Guppies</title>
+    <sub-title>The Summer Camp Games!</sub-title>
+    <desc>Molly, Gil and the Guppies celebrate summer with lots of outdoor fun; Gil uses his camping skills to rescue Bubble Puppy during the Summer Camp Games.</desc>
+    <episode-num system="xmltv_ns">413</episode-num>
+  </programme>
+  <programme start="20261210180000 +0000" stop="20261210183000 +0000" channel="nickjr-east">
+    <title>Bubble Guppies</title>
+    <sub-title>Fishketball!</sub-title>
+    <desc>The Guppies prepare for a game of fishketball by practicing bouncing, throwing, catching and playing together as a team.</desc>
+    <episode-num system="xmltv_ns">102</episode-num>
+  </programme>
+  <programme start="20261210183000 +0000" stop="20261210190000 +0000" channel="nickjr-east">
+    <title>Bubble Guppies</title>
+    <sub-title>A Tooth on the Looth!</sub-title>
+    <desc>Deema has a loose tooth; the Guppies learn about keeping a healthy smile.</desc>
+    <episode-num system="xmltv_ns">209</episode-num>
+  </programme>
+  <programme start="20261210190000 +0000" stop="20261210193000 +0000" channel="nickjr-east">
+    <title>Peppa Pig</title>
+    <sub-title>Christmas Cards; Grandpa's Christmas Present; Christmas With Kylie Kangaroo; Igloo; The Holiday</sub-title>
+    <desc>At playgroup, the children, Madame Gazelle and Granny Sheep create a giant Christmas card to say thanks to Father Christmas; Father Christmas delivers a present to Grandpa Pig; Peppa and her family spend Christmas in Australia.</desc>
+    <episode-num system="xmltv_ns">200</episode-num>
+  </programme>
+  <programme start="20261210193000 +0000" stop="20261210200000 +0000" channel="nickjr-east">
+    <title>Peppa Pig</title>
+    <sub-title>The Outback; Surfing; The Great Barrier Reef; The Boomerang; Nature Trail</sub-title>
+    <desc>Peppa, George, Mummy Pig and Daddy Pig go to visit the Kangaroo family in Australia and get to explore the Outback.</desc>
+  </programme>
+  <programme start="20261210200000 +0000" stop="20261210203000 +0000" channel="nickjr-east">
+    <title>Peppa Pig</title>
+    <sub-title>Camping Holiday; Compost; Richard Rabbit Comes to Play; Fun Run; The Rainbow</sub-title>
+    <desc>Peppa's family goes on holiday in their camper van; Peppa and George learn about compost; Richard Rabbit comes to play with George; Daddy Pig runs a race to raise money; Peppa sees a rainbow.</desc>
+  </programme>
+  <programme start="20261210203000 +0000" stop="20261210210000 +0000" channel="nickjr-east">
+    <title>Peppa Pig</title>
+    <sub-title>Dinosaurs Alive!; Larenzo Lion; Calling Kylie; Hot Dry Day; Playgroup Garden</sub-title>
+    <desc>The playgroup is visiting the zoo today. Mummy Pig and Peppa are at the zoo and meet Lorenzo Lion who lives there. It's bedtime and Peppa calls Kylie Kangaroo and is surprised to learn it's not morning.</desc>
+  </programme>
+  <programme start="20261210210000 +0000" stop="20261210213000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Search and Rescue: Pups Help the Chickens Cross the Road; Search and Rescue: Pups Save a Lost Ryder</sub-title>
+    <desc>Chickaletta's family is scattered around town, causing traffic jams; the Safety and Rescue Pups have to help the chickens cross the road; Chase leads a mission to rescue a lost Ryder which involves clues, tools and Chewington.</desc>
+  </programme>
+  <programme start="20261210213000 +0000" stop="20261210220000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save a Splashy Bottom; Pups Save a Daring Tour Guide</sub-title>
+    <desc>The Pups are on the case when mechanical issues occur at the new water park, Splashy Bottom; the Pups have to save ancient relics when hijinks ensue at Danny's new job at the Museum.</desc>
+  </programme>
+  <programme start="20261210220000 +0000" stop="20261210223000 +0000" channel="nickjr-east">
+    <title>Rubble &amp;amp; Crew</title>
+    <sub-title>The Crew Demolishes A Rock Mountain</sub-title>
+    <desc>In this special episode, Speed Meister sabotages a speeding train, accidentally sending it towards a huge mountain! Rubble and Crew introduce their new demolition vehicles to smash through the mountain and build a tunnel to save the day!</desc>
+  </programme>
+  <programme start="20261210223000 +0000" stop="20261210230000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Search and Rescue: Pups Save the Bike Race</sub-title>
+    <desc>In Adventure Bay, a major bike race is underway, and nearly the entire town is participating; with so many bikes on the roads, maintaining safety is a challenge; Chase and his team of Safety and Rescue Pups are on the job.</desc>
+  </programme>
+  <programme start="20261210230000 +0000" stop="20261210233000 +0000" channel="nickjr-east">
+    <title>Blaze and the Monster Machines</title>
+    <sub-title>The Jungle Horn</sub-title>
+    <desc>When Crusher steals Stripes' jungle horn, Blaze and Stripes speed after him in a chase to get it back.</desc>
+    <episode-num system="xmltv_ns">109</episode-num>
+  </programme>
+  <programme start="20261210233000 +0000" stop="20261211000000 +0000" channel="nickjr-east">
+    <title>Blaze and the Monster Machines</title>
+    <sub-title>The Midnight Mile</sub-title>
+    <desc>All the trucks in Axle City stay up late for the ultimate race, the Midnight Mile, with the first truck to cross the finish line winning the Glow-in-the-Dark trophy.</desc>
+    <episode-num system="xmltv_ns">420</episode-num>
+  </programme>
+  <programme start="20261211000000 +0000" stop="20261211003000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Stop a Topiary Tal; Pups Save a Hum-Ball</sub-title>
+    <desc>Mr. Park has a Chickaletta topiary, but when Digi and Tal try to help, things get worse; Humdinger creates havoc with a moose and geyser as he tours Yellowbone Park in his rolling Hum-Ball.</desc>
+  </programme>
+  <programme start="20261211003000 +0000" stop="20261211010000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Fire Rescue: Pups Save a Baby Goat Birthday; Fire Rescue: Pups Save a S'more-Mergency</sub-title>
+    <desc>When Farmer Yumi and Al's baby goat birthday party goes up in flames, they call on the Fire Rescue Pups to put it out; Mayor Humdinger goes camping and has just one thing on his mind: s'mores, but roasting marshmallows turns into a disaster.</desc>
+  </programme>
+  <programme start="20261211010000 +0000" stop="20261211013000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save a Runaway Rooster; Pups Save a Snowbound Cow</sub-title>
+    <desc>Chickaletta and Roosterio run away from a chicken show and get stuck on top of a runaway drone. When Bettina wanders up Jake's mountain and gets caught in a snowstorm, it's up to the PAW Patrol to bring her safely down.</desc>
+    <episode-num system="xmltv_ns">801</episode-num>
+  </programme>
+  <programme start="20261211013000 +0000" stop="20261211020000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save a Sleigh Team!</sub-title>
+    <desc>When Humdinger spills magic flying powder and sends Santa's reindeer, his sleigh and all the presents floating across the North Pole, it's up to Skye and the pups to save Christmas!</desc>
+    <episode-num system="xmltv_ns">1412</episode-num>
+  </programme>
+  <programme start="20261211020000 +0000" stop="20261211023000 +0000" channel="nickjr-east">
+    <title>Rubble &amp;amp; Crew</title>
+    <sub-title>The Crew Builds A Cooking Store; The Crew Builds A Food Truck Zipline</sub-title>
+    <desc>When the pups need to make the new cooking store look special, Mix gets an idea to build with giant pasta noodles; Rubble and Grandpa Gravel build a giant zip line to help them win an awesome food truck race against Speed Meister and Mr. McTurtle!</desc>
+  </programme>
+  <programme start="20261211023000 +0000" stop="20261211030000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Katie's Arctic Road Trip; Pups Save a Magical Mishap</sub-title>
+    <desc>Skye, Everest, Liberty and Katie go on a camping adventure where they encounter a polar bear with a sweet tooth; when Julia and Julius put on a magic show, they are convinced they accidentally turned Mr. Carter into a rabbit.</desc>
+  </programme>
+  <programme start="20261211030000 +0000" stop="20261211033000 +0000" channel="nickjr-east">
+    <title>Peppa Pig</title>
+    <sub-title>Mr. Dinosaur is Lost; Muddy Puddles; Fancy Dress Party; Camping; Very Hot Day</sub-title>
+    <desc>Mr. Dinosaur is George's favorite toy; the rain makes Peppa sad; Peppa and George have a fancy dress party; Peppa and her family go camping; Peppa and George want to jump in mud puddles.</desc>
+  </programme>
+  <programme start="20261211033000 +0000" stop="20261211040000 +0000" channel="nickjr-east">
+    <title>Peppa Pig</title>
+    <sub-title>Mountain Climbing; Trampolines; Skateboarding; Hoops; Soft Play</sub-title>
+    <desc>Grampy Rabbit teaches mountain climbing; Peppa goes to a trampoline park; Peppa and George play with their skateboards; Madame Gazelle and the class workout; Grandpa Pig takes Peppa sailing.</desc>
+  </programme>
+  <programme start="20261211040000 +0000" stop="20261211043000 +0000" channel="nickjr-east">
+    <title>Peppa Pig</title>
+    <sub-title>Danny's Pirate Party; The Train Ride; Teddy Playgroup; A Trip to the Moon; Numbers</sub-title>
+    <desc>Danny Dog's birthday arrives; Peppa and her friends go on a train ride; Peppa brings home a teddy; Peppa's family goes to a Moon Exhibition; Peppa and her friends learn how to count.</desc>
+  </programme>
+  <programme start="20261211043000 +0000" stop="20261211050000 +0000" channel="nickjr-east">
+    <title>Peppa Pig</title>
+    <sub-title>George's Birthday; Pretend Friend; Painting; The Baby Piggy; Grandpa's Little Train</sub-title>
+    <desc>The family plans a special day for George's birthday; Suzy Sheep comes over to play with Peppa; Peppa and George are painting; Peppa and George visit their cousin; Grandpa Pig builds a train.</desc>
+  </programme>
+  <programme start="20261211050000 +0000" stop="20261211052800 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save a Melon Festival; Pups Save a Cow</sub-title>
+    <desc>Mayor Humdinger's plan to win the giant melon contest goes off the rails when his </desc>
+    <episode-num system="xmltv_ns">603</episode-num>
+  </programme>
+  <programme start="20261211052800 +0000" stop="20261211055600 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save the Treasure Cruise; Pups Save Rocket Ryder</sub-title>
+    <desc>Mayor Humdinger tricks people into sailing icy waters in search of an Antarctic treasure, but they all need to be rescued when they get stranded on shore; the pups need to rescue Ryder and Alex when they get out of control on a rocket-powered ATV.</desc>
+    <episode-num system="xmltv_ns">809</episode-num>
+  </programme>
+  <programme start="20261211055600 +0000" stop="20261211062400 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save a Sweet Mayor; Pups Save a Magic Trick</sub-title>
+    <desc>Encased in a huge chocolate bunny, Humdinger is carried away by hungry raccoons; when a magic trick goes awry, the Adventure Bay Easter Festival is overrun by wild bunnies.</desc>
+    <episode-num system="xmltv_ns">802</episode-num>
+  </programme>
+  <programme start="20261211062400 +0000" stop="20261211065100 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save Baby Humdinger; Pups Save a Pinata</sub-title>
+    <desc>Tracker dreams that Mayor Humdinger turns into a baby, and the pups must find a special coconut to reverse the spell; Alex hosts a fun party in Adventure Bay.</desc>
+    <episode-num system="xmltv_ns">425</episode-num>
+  </programme>
+  <programme start="20261211065100 +0000" stop="20261211071500 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Stop a Gold Finding Machine; Pups Help Mayor Humdinger Out of a Jam</sub-title>
+    <desc>The PAW Patrol springs into action when a digging machine goes out-of-control and takes Uncle Otis on a wild ride; Digi and Tal try to help Mayor Humdinger but leave the Mayor covered in jam, so the Pups must rescue him from hungry animals.</desc>
+    <episode-num system="xmltv_ns">1009</episode-num>
+  </programme>
+  <programme start="20261211071500 +0000" stop="20261211073900 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save an Extreme Lunch; Pups Save a Cat Burglar</sub-title>
+    <desc>Daring Danny X is harnessed over a canyon eating an extreme lunch when the wind blows him upside down; during Pie Swap Day in Adventure Bay, Humdinger sends Rocky Kitty to take one of Mr. Porter's pies so he can join the contest.</desc>
+    <episode-num system="xmltv_ns">505</episode-num>
+  </programme>
+  <programme start="20261211073900 +0000" stop="20261211080400 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups and the Stinky Bubble Trouble; Pups Save the Baby Ostriches</sub-title>
+    <desc>A strange odor chases jungle animals away from their homes; after Olivia the Ostrich falls into a canyon, the pups work together to lift her to safety and protect her soon-to-hatch eggs.</desc>
+    <episode-num system="xmltv_ns">606</episode-num>
+  </programme>
+  <programme start="20261211080400 +0000" stop="20261211082800 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save the Dizzy Dust Express; Pups Save the Treetop Trekkers</sub-title>
+    <desc>When the Dizzy Dust Express appears with no one aboard, the PAW Patrol must stop the runaway train and find the missing passengers; Ms. Marjorie, Tilly Turbot and Mayor Goodway get stranded in the treetops on their jungle zip-lining adventure.</desc>
+    <episode-num system="xmltv_ns">808</episode-num>
+  </programme>
+  <programme start="20261211082800 +0000" stop="20261211085200 +0000" channel="nickjr-east">
+    <title>Rubble &amp;amp; Crew</title>
+    <sub-title>The Crew Builds a Post Office; The Crew Builds a Farm Animal Wash</sub-title>
+    <desc>Builder Cove needs a post office but when construction gets squirrely, it's up to the pups to find a construction solution; using construction skills to convert the super car wash and clean Farmer Zoe's extra muddy animals.</desc>
+    <episode-num system="xmltv_ns">220</episode-num>
+  </programme>
+  <programme start="20261211085200 +0000" stop="20261211091700 +0000" channel="nickjr-east">
+    <title>Rubble &amp;amp; Crew</title>
+    <sub-title>The Crew Builds a Playground; The Crew Fixes a Roof</sub-title>
+    <desc>After Speed Meister builds an unsafe playground, Rubble &amp;amp; Crew get creative and build a new one with old materials; the town Chili Cookaroo is threatened when City Hall's roof starts to cave in; luckily, the pups know just how to fix it.</desc>
+    <episode-num system="xmltv_ns">104</episode-num>
+  </programme>
+  <programme start="20261211091700 +0000" stop="20261211094100 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Rescue Knights: Pups Save a Dozing Dragon</sub-title>
+    <desc>When the Duke and Claw use a magic cauldron to put the people of Barkingburg to sleep, their plan backfires when the enchanted fog works on Sparks; it's up to the PAW Patrol to wake up the Dragon along with everyone else in town.</desc>
+    <episode-num system="xmltv_ns">818</episode-num>
+  </programme>
+  <programme start="20261211094100 +0000" stop="20261211100500 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Big Truck Pups: Pups Save the Bridge</sub-title>
+    <desc>Ryder and the Pups team up with Al to save Adventure Bay's big bridge from collapsing.</desc>
+    <episode-num system="xmltv_ns">909</episode-num>
+  </programme>
+  <programme start="20261211100500 +0000" stop="20261211103000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Cat Pack/PAW Patrol Rescue: The Cat That Roared; Cat Pack/PAW Patrol Rescue: Saving the Safe</sub-title>
+    <desc>Leo and Rory join the PAW Patrol on a visit to the jungle; they end up rescuing a baby monkey; when Mayor Humdinger rebuilds Meow Meow to break into Mayor Goodway's new safe, the Cat Pack joins the PAW Patrol to save the day.</desc>
+    <episode-num system="xmltv_ns">904</episode-num>
+  </programme>
+  <programme start="20261211103000 +0000" stop="20261211110000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save the Chalk Art; Pups Save the Hot Potato</sub-title>
+    <desc>The Mini Patrol and the Pups race to save a mural before it rains; Farmer Al and Yumi discover their garden is full of holes and their one-of-a-kind potato is missing.</desc>
+    <episode-num system="xmltv_ns">716</episode-num>
+  </programme>
+  <programme start="20261211110000 +0000" stop="20261211113000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save a T-Rex Tyke; Pups Save a Playful Elephant Calf</sub-title>
+    <desc>When a baby T. rex gets lost, Ryder and the pups go on a mission to the Dino Wilds to help find him; when Everest joins the PAW Patrol for a visit to the jungle, she makes friends with a clumsy elephant calf and then must help rescue him.</desc>
+    <episode-num system="xmltv_ns">915</episode-num>
+  </programme>
+  <programme start="20261211113000 +0000" stop="20261211120000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save the Bears; Pups Save a Farmerless Farm</sub-title>
+    <desc>The PAW Patrol works quietly to save sleeping bears and return them to their cave; with the farmers out of town, Mayor Goodway calls the PAW Patrol to wrangle animals and control the chaos on a farmerless farm.</desc>
+    <episode-num system="xmltv_ns">617</episode-num>
+  </programme>
+  <programme start="20261211120000 +0000" stop="20261211123000 +0000" channel="nickjr-east">
+    <title>Bubble Guppies</title>
+    <sub-title>Ocean Patrol!</sub-title>
+    <desc>The Ocean Patrol tries to stop Windy Pete when he sails around the world and blasts tropical climates with snow.</desc>
+    <episode-num system="xmltv_ns">505</episode-num>
+  </programme>
+  <programme start="20261211123000 +0000" stop="20261211130000 +0000" channel="nickjr-east">
+    <title>Bubble Guppies</title>
+    <sub-title>Get Ready for School!</sub-title>
+    <desc>Oona's friend is worried about his first day of school; the guppies reveal that school is a great place to learn, play and meet new friends.</desc>
+    <episode-num system="xmltv_ns">304</episode-num>
+  </programme>
+  <programme start="20261211130000 +0000" stop="20261211133000 +0000" channel="nickjr-east">
+    <title>Bubble Guppies</title>
+    <sub-title>The New Doghouse!</sub-title>
+    <desc>When an accident destroys Bubble Puppy's doghouse, the Guppies team up with the entire neighborhood to build Bubble Puppy's dream home.</desc>
+    <episode-num system="xmltv_ns">401</episode-num>
+  </programme>
+  <programme start="20261211133000 +0000" stop="20261211140000 +0000" channel="nickjr-east">
+    <title>Bubble Guppies</title>
+    <sub-title>Come to Your Senses!</sub-title>
+    <desc>When Nonny breaks his glasses, he must use his other senses to reach the glasses store.</desc>
+    <episode-num system="xmltv_ns">315</episode-num>
+  </programme>
+  <programme start="20261211140000 +0000" stop="20261211143000 +0000" channel="nickjr-east">
+    <title>Bubble Guppies</title>
+    <sub-title>Zooli's New Pet!</sub-title>
+    <desc>Excited that Zooli is getting a new pet, the Guppies try to guess what kind of animal it is; Zooli loves many creatures, so her new pet could be anything in the animal kingdom.</desc>
+    <episode-num system="xmltv_ns">621</episode-num>
+  </programme>
+  <programme start="20261211143000 +0000" stop="20261211150000 +0000" channel="nickjr-east">
+    <title>Bubble Guppies</title>
+    <sub-title>Ducks in a Row</sub-title>
+    <desc>Nonnie must figure out how to lead the marching band when a duck gets in its way.</desc>
+    <episode-num system="xmltv_ns">117</episode-num>
+  </programme>
+  <programme start="20261211150000 +0000" stop="20261211153000 +0000" channel="nickjr-east">
+    <title>Bubble Guppies</title>
+    <sub-title>The Three Guppeteers!</sub-title>
+    <desc>When a Gargoyle steals all the gifts and decorations for Countess Molly's surprise party, the French villagers call in the Three Guppeteers.</desc>
+    <episode-num system="xmltv_ns">626</episode-num>
+  </programme>
+  <programme start="20261211153000 +0000" stop="20261211160000 +0000" channel="nickjr-east">
+    <title>Bubble Guppies</title>
+    <sub-title>The Mighty, Untidy Titans!</sub-title>
+    <desc>When some untidy Titans (played by Guppies) start messing up Zooli, Nonny and Oona's goat farm, the goat herders must journey to the Titans' cloud realm to ask them to tidy up.</desc>
+    <episode-num system="xmltv_ns">514</episode-num>
+  </programme>
+  <programme start="20261211160000 +0000" stop="20261211163000 +0000" channel="nickjr-east">
+    <title>Bubble Guppies</title>
+    <sub-title>The SS Friendship!</sub-title>
+    <desc>Capt. Deema and first mate Gil pilot their steampunk sub to different ocean habitats so they can deliver Friendship Day bubblegrams to all their friends; along the way, they find themselves being chased by a kraken.</desc>
+    <episode-num system="xmltv_ns">604</episode-num>
+  </programme>
+  <programme start="20261211163000 +0000" stop="20261211170000 +0000" channel="nickjr-east">
+    <title>Bubble Guppies</title>
+    <sub-title>The Cowgirl Parade!</sub-title>
+    <desc>Molly wants to be a cowgirl like Dusty.</desc>
+    <episode-num system="xmltv_ns">207</episode-num>
+  </programme>
+  <programme start="20261211170000 +0000" stop="20261211173000 +0000" channel="nickjr-east">
+    <title>Bubble Guppies</title>
+    <sub-title>Call a Clambulance</sub-title>
+    <desc>Oona's friend must visit a doctor when he breaks a bone in his tail.</desc>
+    <episode-num system="xmltv_ns">106</episode-num>
+  </programme>
+  <programme start="20261211173000 +0000" stop="20261211180000 +0000" channel="nickjr-east">
+    <title>Bubble Guppies</title>
+    <sub-title>Party at Sea!</sub-title>
+    <desc>The Guppies must use their nautical knowledge to save their party at sea when a giant ball of snow cone ice threatens to sink the party ship.</desc>
+    <episode-num system="xmltv_ns">313</episode-num>
+  </programme>
+  <programme start="20261211180000 +0000" stop="20261211183000 +0000" channel="nickjr-east">
+    <title>Bubble Guppies</title>
+    <sub-title>Super Baby!</sub-title>
+    <desc>When supervillain Lady Goo Goo starts changing everyone into babies, it's up to Guppy Girl and Bubble Boy to stop her before they get turned into babies too!</desc>
+    <episode-num system="xmltv_ns">513</episode-num>
+  </programme>
+  <programme start="20261211183000 +0000" stop="20261211190000 +0000" channel="nickjr-east">
+    <title>Bubble Guppies</title>
+    <sub-title>Fogzilla!</sub-title>
+    <desc>It's lighthouse keeper Deema's birthday, but when a monster named Fogzilla keeps blowing out her lighthouse, she needs to figure out how to get Capt. Molly's ship, carrying her birthday cake to shore, or there won't be a party.</desc>
+    <episode-num system="xmltv_ns">520</episode-num>
+  </programme>
+  <programme start="20261211190000 +0000" stop="20261211193000 +0000" channel="nickjr-east">
+    <title>Peppa Pig</title>
+    <sub-title>Grandpa's Christmas Present; Grandpa Pig's Metal Detector; Grandpa's Rock Garden; Grandpa Pig's Pond</sub-title>
+    <desc>Father Christmas delivers a present to Grandpa Pig; Grandpa Pig uses his metal detector to find a lost key; Grandpa Pig is making a rock garden; Grandpa Pig digs a new pond for his garden; Grandpa Pig shares with Peppa his love of building toys.</desc>
+  </programme>
+  <programme start="20261211193000 +0000" stop="20261211200000 +0000" channel="nickjr-east">
+    <title>Peppa Pig</title>
+    <sub-title>Grandpa's Toy Plane; Mr. Bull's New Road; Caves; The Rainy Day Game; The Noisy Night</sub-title>
+    <desc>Grandpa Pig shares with Peppa and George his love of building toy planes; Grampy Rabbit leads the family on a tour of the caves; Peppa and George stay indoors on a rainy day; baby Alexander's crying keeps everyone awake.</desc>
+  </programme>
+  <programme start="20261211200000 +0000" stop="20261211203000 +0000" channel="nickjr-east">
+    <title>Peppa Pig</title>
+    <sub-title>Work and Play; Washing; The Camper Van; The Library; Pedro's Cough</sub-title>
+    <desc>Peppa and Suzy learn about work; Daddy Pig's clean shirt gets muddy; Peppa's family go on holiday in a special van; Daddy Pig keeps a library book for too long; Pedro has a cough.</desc>
+  </programme>
+  <programme start="20261211203000 +0000" stop="20261211210000 +0000" channel="nickjr-east">
+    <title>Peppa Pig</title>
+    <sub-title>The Cycle Ride; Dens; Zoe Zebra the Postman's Daughter; Cuckoo Clock; Ice Skating</sub-title>
+    <desc>Peppa's family goes for a cycle ride; Peppa and George play in their tree house; the postman's daughter helps him; the cuckoo clock is broken; Peppa and George go ice skating.</desc>
+  </programme>
+  <programme start="20261211210000 +0000" stop="20261211213000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save a Solar System; Pups Save the Suitcase</sub-title>
+    <desc>Francois builds a person-sized solar system attraction to celebrate the appearance of a shooting star; Lizzy returns from Adventure City with a priceless family heirloom; but her bag gets mixed up with Danny's stunt bag.</desc>
+  </programme>
+  <programme start="20261211213000 +0000" stop="20261211220000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save Hummy Mummy's New Home; Pups Save Adventure Bakes</sub-title>
+    <desc>A pair of alligators take Mayor Humdinger's mother, Helga Humdinger, on a wild ride across Foggy Bottom!; Winnie Winnington is determined to beat Mayor Goodway and Chickaletta in a cooking competition to find Adventure Bay's best bakers.</desc>
+  </programme>
+  <programme start="20261211220000 +0000" stop="20261211223000 +0000" channel="nickjr-east">
+    <title>Rubble &amp;amp; Crew</title>
+    <sub-title>The Crew Demolishes An Iceberg</sub-title>
+    <desc>When the pups find kittens inside an old building, they think fast to bring the cats to safety before tearing the building down! / Motor's big drum performance in the symphony is almost ruined when the pups need to do loud demolition next door.</desc>
+  </programme>
+  <programme start="20261211223000 +0000" stop="20261211230000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save a Big Brother; Pups Save a Giant Baby</sub-title>
+    <desc>Farmer Yumi dreams about what her new baby will be like when she's bigger.</desc>
+  </programme>
+  <programme start="20261211230000 +0000" stop="20261211233000 +0000" channel="nickjr-east">
+    <title>Blaze and the Monster Machines</title>
+    <sub-title>Cake-tastrophe!</sub-title>
+    <desc>When Crusher accidentally turns the baker truck's baker bots to messy mode, they sprout wheels and drive away.</desc>
+    <episode-num system="xmltv_ns">111</episode-num>
+  </programme>
+  <programme start="20261211233000 +0000" stop="20261212000000 +0000" channel="nickjr-east">
+    <title>Blaze and the Monster Machines</title>
+    <sub-title>A Blazing Amazing Christmas</sub-title>
+    <desc>On Christmas Eve, Blaze, AJ, Crusher and Pickle help Santa ready his sleigh for delivery; when Crusher discovers he won't get a present, Blaze offers to help him do good deeds.</desc>
+    <episode-num system="xmltv_ns">626</episode-num>
+  </programme>
+  <programme start="20261212000000 +0000" stop="20261212003000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Skye's Road Trip Rescue</sub-title>
+    <desc>Skye, Liberty and Everest take off on a road trip to Yellowstone National Park and need to use their mini-rescue rides to save a bunch of baby animals.</desc>
+  </programme>
+  <programme start="20261212003000 +0000" stop="20261212010000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save a Goldfish; Pups Save a Flying Florist</sub-title>
+    <desc>Uncle Otis accidentally slips and tosses Julia and Julius's new goldfish, Marigold, into the river! When Ms. Marjorie and Mr. Park don wingsuits to see a rare flower, a flying squirrel sends them off course!</desc>
+  </programme>
+  <programme start="20261212010000 +0000" stop="20261212013000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save Christmas</sub-title>
+    <desc>When Santa's Sleigh crashes and the reindeer run off, Ryder and the PAW Patrol have to help Santa finish delivering presents and save Christmas.</desc>
+    <episode-num system="xmltv_ns">111</episode-num>
+  </programme>
+  <programme start="20261212013000 +0000" stop="20261212020000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Stop a Coconut Catapult; Pups Save Humdinger's Goose</sub-title>
+    <desc>The pups leap into action when Digi and Tal's coconut catapult goes rampant and rockets off through the jungle targeting birds and monkeys.</desc>
+    <episode-num system="xmltv_ns">1203</episode-num>
+  </programme>
+  <programme start="20261212020000 +0000" stop="20261212023000 +0000" channel="nickjr-east">
+    <title>Rubble &amp;amp; Crew</title>
+    <sub-title>The Crew Fixes A Blocked Pipe/The Crew Builds A Construction Basketball Show</sub-title>
+    <desc>The pups enlist a kitten named Marble to go inside a pipe and fix the blockage; when a traveling basketball team fails to show up, the construction pups gear up and put on their own basketball show.</desc>
+  </programme>
+  <programme start="20261212023000 +0000" stop="20261212030000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>A Jr. Patrollers' Christmas</sub-title>
+    <desc>At a Christmas Eve sleepover, the Jr. Patrollers are fooled into helping Mayor Humdinger steal everyone's stockings so he can get all the presents.</desc>
+    <episode-num system="xmltv_ns">1114</episode-num>
+  </programme>
+  <programme start="20261212030000 +0000" stop="20261212033000 +0000" channel="nickjr-east">
+    <title>Peppa Pig</title>
+    <sub-title>The Big Announcement; Being Babies; Mr. Cat's Cafe; Folk Music Band; Staying up Late</sub-title>
+    <desc>Mummy and Daddy Pig have big news to tell Peppa and George; Peppa and Rebecca Rabbit pretend to be babies; Peppa is on a play date with Candy Cat at Mr. Cat's Café; Peppa and George listen to Granny's friends play folk music.</desc>
+  </programme>
+  <programme start="20261212033000 +0000" stop="20261212040000 +0000" channel="nickjr-east">
+    <title>Peppa Pig</title>
+    <sub-title>Strawberries; Pizza! Pizza!; Grandpa Pig's Birthday; Pancakes; Teddy's Day Out</sub-title>
+    <desc>Grandpa and Granny Pig have been growing strawberries; Peppa and family make pizzas; Peppa and her family celebrate Grandpa Pig's birthday; Daddy Pig thinks he's an expert pancake maker; Peppa loses Teddy at a picnic.</desc>
+  </programme>
+  <programme start="20261212040000 +0000" stop="20261212043000 +0000" channel="nickjr-east">
+    <title>Peppa Pig</title>
+    <sub-title>The Long Grass; Dentist; Nature Trail; Rebecca Rabbit; School Bus Trip</sub-title>
+    <desc>The grass grows very long; Peppa and George go to the dentist; the family drives to the countryside; Peppa and George go to Rebecca Rabbit's house; Peppa and her friends go on a bus trip.</desc>
+  </programme>
+  <programme start="20261212043000 +0000" stop="20261212050000 +0000" channel="nickjr-east">
+    <title>Peppa Pig</title>
+    <sub-title>Stone Age Granny; Space Adventure!; Fire Station Practice; Science Museum; Mr. Bull the Teacher</sub-title>
+    <desc>Granny and her friends' historical reenactment society are being cave people today; Peppa and George are reenacting the Apollo moon landing.</desc>
+  </programme>
+  <programme start="20261212050000 +0000" stop="20261212052800 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Rescue Wheels: Pups Save the Teetering Tower; Rescue Wheels: Pups Save the Spelunkers</sub-title>
+    <desc>When Speed Meister's rollercoaster sends a pet playdate out of control, Rubble and Crew save the day with a bigger, better, and safer coaster; the Bark Yard safety inspection is set for today.</desc>
+    <episode-num system="xmltv_ns">1101</episode-num>
+  </programme>
+  <programme start="20261212052800 +0000" stop="20261212055600 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Stop the Cheetah</sub-title>
+    <desc>The cheetah has a nefarious plan to destroy the jungle and build the cheating-est racetrack ever.</desc>
+    <episode-num system="xmltv_ns">804</episode-num>
+  </programme>
+  <programme start="20261212055600 +0000" stop="20261212062400 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Stop a Big Leak; Pups Save a Baby Anteater; Pups Save a Hatch Day; Pups Save the Munchie Mobile</sub-title>
+    <desc>The pups rescue Francois from a water tower geyser; the pups rescue a baby anteater stuck on a bucking RoboHorse; the pups rescue Ace and her special delivery for Chickaletta's party; the pups rescue Mr. Porter and his stranded food truck.</desc>
+    <episode-num system="xmltv_ns">826</episode-num>
+  </programme>
+  <programme start="20261212062400 +0000" stop="20261212065100 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Ultimate Rescue: Pups Save the Movie Monster</sub-title>
+    <desc>Envious Mayor Humdinger tries to draw the Adventure Bay Monster Movie production to Foggy Bottom by commandeering the mechanical movie monster, but he can't control the fire-breathing robot.</desc>
+    <episode-num system="xmltv_ns">517</episode-num>
+  </programme>
+  <programme start="20261212065100 +0000" stop="20261212071500 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save the Bunnies; Pup-Tacular</sub-title>
+    <desc>The PAW Patrol must investigate when Farmer Yumi's carrots disappear; Katie wants to enter one of the PAW Patrol in a puppy grooming competition.</desc>
+    <episode-num system="xmltv_ns">113</episode-num>
+  </programme>
+  <programme start="20261212071500 +0000" stop="20261212073900 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save a Stinky Flower; Pups Save a Monkey-Naut</sub-title>
+    <desc>Mayor Humdinger gives Mayor Goodway a flower that spreads a horrible stink when it blooms; a UFO with a monkey astronaut splashes down in Adventure Bay.</desc>
+    <episode-num system="xmltv_ns">310</episode-num>
+  </programme>
+  <programme start="20261212073900 +0000" stop="20261212080400 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Jungle Pups: Pups Save the Big, Big Animals</sub-title>
+    <desc>When the Hidden Jungle animals appear to be uncharacteristically frightened, Marshall discovers a saber-tooth tiger has been stalking them; the big-fanged tiger is not the only creature strangely awakening from long, long ago.</desc>
+    <episode-num system="xmltv_ns">1006</episode-num>
+  </programme>
+  <programme start="20261212080400 +0000" stop="20261212082800 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>All-Star Pups!; Pups Save Sports Day</sub-title>
+    <desc>The pups play kickball against Raimondo's team, until an eagle steals the ball; the All-Star pups are ready to compete in the summer sports day when Daring Danny X turns the field into an ice rink.</desc>
+    <episode-num system="xmltv_ns">317</episode-num>
+  </programme>
+  <programme start="20261212082800 +0000" stop="20261212085200 +0000" channel="nickjr-east">
+    <title>Rubble &amp;amp; Crew</title>
+    <sub-title>The Crew Builds a Beaver Home; The Crew Fixes a Road</sub-title>
+    <desc>When the pups find out a beaver is to blame for the power being out, they build it a new home to bring the power back.</desc>
+    <episode-num system="xmltv_ns">107</episode-num>
+  </programme>
+  <programme start="20261212085200 +0000" stop="20261212091700 +0000" channel="nickjr-east">
+    <title>Rubble &amp;amp; Crew</title>
+    <sub-title>The Crew Builds a Pig Barn; The Crew Builds a Giant Runway</sub-title>
+    <desc>A new farmer in town asks Rubble &amp;amp; Crew to build a barn for her pig in time for the big Pig Party; Motor's super special birthday present gets delayed, and the pups realize Builder Cove's airport needs a bigger runway.</desc>
+    <episode-num system="xmltv_ns">110</episode-num>
+  </programme>
+  <programme start="20261212091700 +0000" stop="20261212094100 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save the Treats; Pups Get a Lift</sub-title>
+    <desc>Mr. Porter's van full of puppy food and treats slides on the ice; the PAW Patrol comes to the rescue when Katie and her cat are trapped on a ski lift.</desc>
+    <episode-num system="xmltv_ns">109</episode-num>
+  </programme>
+  <programme start="20261212094100 +0000" stop="20261212100500 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Sea Patrol: Pups Save the Pirated Sea Patroller</sub-title>
+    <desc>Sid the Pirate and Arrby steal the Ferris wheel; when the pups set out to bring it back to Adventure Bay, Sid comes up with a sneaky plan to steal the Sea Patroller.</desc>
+    <episode-num system="xmltv_ns">509</episode-num>
+  </programme>
+  <programme start="20261212100500 +0000" stop="20261212103000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save a Tour Bus; Pups Save Midnight at the Museum</sub-title>
+    <desc>Mayor Humdinger's tour bus goes out of control when he tries to bring tourists to Foggy Bottom; a fun museum sleepover is interrupted when Alex and the mini-patrol go missing, and Mayor Goodway gets stranded on a T. rex.</desc>
+    <episode-num system="xmltv_ns">626</episode-num>
+  </programme>
+  <programme start="20261212103000 +0000" stop="20261212110000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups and the Lighthouse Boogie; Pups Save Ryder</sub-title>
+    <desc>When a storm sends Mayor Goodway's rowboat drifting out to sea, the PAW Patrol must come to the rescue; Ryder gets stranded while trying to rescue a goat who is stuck on the edge of a cliff.</desc>
+    <episode-num system="xmltv_ns">124</episode-num>
+  </programme>
+  <programme start="20261212110000 +0000" stop="20261212113000 +0000" channel="nickjr-east">
+    <title>Peppa Pig</title>
+    <sub-title>Christmas With Kylie Kangaroo; Winter Games; London; George's Wooly Hat; Doctor Hamster's Big Presen</sub-title>
+    <desc>Peppa and her family spend Christmas in Australia; Madame Gazelle takes the whole class to London for the day; George has a new hat, and Peppa and her family take Goldie the Fish to Doctor Hamster for her check-up.</desc>
+  </programme>
+  <programme start="20261212113000 +0000" stop="20261212120000 +0000" channel="nickjr-east">
+    <title>Peppa Pig</title>
+    <sub-title>Hearing Test; Favorite Sound; Hospital Sleepover; Caring for Grandpa Pig; Granny Sheep Moves In</sub-title>
+    <desc>During a hearing test, Peppa and her family find out George needs a hearing aid; now that George can hear much better with his new hearing aid, Peppa makes it her mission to show him her favorite sounds!</desc>
+  </programme>
+  <programme start="20261212120000 +0000" stop="20261212123000 +0000" channel="nickjr-east">
+    <title>Peppa Pig</title>
+    <sub-title>The Sleepover; Daddy Pig's Office; Pirate Island; George Catches a Cold; Cold Winter's Day</sub-title>
+    <desc>Peppa attends a sleepover; Peppa and George visit Daddy Pig's office; Granny and Grandpa Pig take everyone on a boat trip; Peppa and George jump in mud puddles; cold day.</desc>
+  </programme>
+  <programme start="20261212123000 +0000" stop="20261212130000 +0000" channel="nickjr-east">
+    <title>Peppa Pig</title>
+    <sub-title>Igloo; Clouds; Mr Bull Digs Up the River; Little Swift</sub-title>
+    <desc>It's a snowy day, and Peppa's family build a snowman and an igloo; Mummy, Daddy, Peppa, and George go to the seaside; Grandpa Pig takes Peppa and George for a day on his boat; Peppa and her family take a sick Swift to the vet.</desc>
+  </programme>
+  <programme start="20261212130000 +0000" stop="20261212133000 +0000" channel="nickjr-east">
+    <title>My Friend Maisy</title>
+    <sub-title>Shopping</sub-title>
+    <desc>Maisy is curious, creative and independent; Maisy can go anywhere and be anything, adventuring with her lovable group of friends.</desc>
+  </programme>
+  <programme start="20261212133000 +0000" stop="20261212140000 +0000" channel="nickjr-east">
+    <title>It's Andrew!</title>
+    <sub-title>Naptime; Balloon Chase; Lots of Hats</sub-title>
+    <desc>Andrew is determined to find out what the adults get up to during Littlecorns' naptime; Andrew and Dasha go on an adventure chasing a hot air balloon; on a careers field trip, Andrew tries to decide what he wants to be when he grows up.</desc>
+  </programme>
+  <programme start="20261212140000 +0000" stop="20261212143000 +0000" channel="nickjr-east">
+    <title>Peppa Pig</title>
+    <sub-title>Long Train Journey; Madame Gazelle's House; Suzy Goes Away; Tiny Land; Grampy Rabbit's Boatyard</sub-title>
+    <desc>Daddy Pig receives a letter saying he must go away on business to test some very important concrete; Peppa, George, Mummy and Daddy Pig go to visit Madame Gazelle and her wonky house.</desc>
+  </programme>
+  <programme start="20261212143000 +0000" stop="20261212150000 +0000" channel="nickjr-east">
+    <title>Peppa Pig</title>
+    <sub-title>Danny's Pirate Bedroom; Undersea Party; Woodland Club; Guinea Pigs; Bird Spotting</sub-title>
+    <desc>Peppa helps with a makeover; it's Goldie's birthday; Peppa is shown woodcraft; Madame Gazelle shows her pet to the children; Peppa and George go birdwatching with Grandpa Pig.</desc>
+  </programme>
+  <programme start="20261212150000 +0000" stop="20261212153000 +0000" channel="nickjr-east">
+    <title>Peppa Pig</title>
+    <sub-title>Recycling; The Boat Pond; Traffic Jam; Bedtime; Sports Day</sub-title>
+    <desc>Peppa and George tidy up; Peppa's family goes to the pond; Granny and Grandpa Pig invite Peppa to lunch; Peppa and George still want to play at bedtime; sports day.</desc>
+  </programme>
+  <programme start="20261212153000 +0000" stop="20261212160000 +0000" channel="nickjr-east">
+    <title>Peppa Pig</title>
+    <sub-title>Jumping Stick; Racquet Games; Adventure Caravan; Caravan Friends; Bowling</sub-title>
+    <desc>Daddy Pig receives a jumping stick in the post; Miss Rabbit gives Peppa and friends a tennis lesson; Peppa and her family are on a caravan adventure; after Peppa and family visit a tourist spot, the caravan unhooks from the car.</desc>
+  </programme>
+  <programme start="20261212160000 +0000" stop="20261212163000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save a Flamingo Dancer; Pups Save a Mayor and Her Mini</sub-title>
+    <desc>The PAW Patrol searches for Julia, Julius, and a flamingo when they go missing from a dance contest; the PAW Patrol comes to the rescue when Mayor Goodway and her niece Julia get stuck on a runaway art installation.</desc>
+    <episode-num system="xmltv_ns">921</episode-num>
+  </programme>
+  <programme start="20261212163000 +0000" stop="20261212170000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save a Sleigh Team!</sub-title>
+    <desc>When Humdinger spills magic flying powder and sends Santa's reindeer, his sleigh and all the presents floating across the North Pole, it's up to Skye and the pups to save Christmas!</desc>
+    <episode-num system="xmltv_ns">1412</episode-num>
+  </programme>
+  <programme start="20261212170000 +0000" stop="20261212190000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Best of Rubble</sub-title>
+    <desc>Rubble joins the PAW Patrol; Ryder helps keep a giant busy; corn maze; Jake is trapped in a cave; Mayor Humdinger steals a treasure map; Rubble gets into trouble; a train is trapped by a rockslide; Rubble and Marshall lead the PAW Patrol Band.</desc>
+    <episode-num system="xmltv_ns">894</episode-num>
+  </programme>
+  <programme start="20261212190000 +0000" stop="20261212193000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Fire Rescue: Pups Save the Flaming Flounder; Fire Rescue: Pups Make the News</sub-title>
+    <desc>Francois' pants catch on fire, sending both the Lighthouse and Cap'n Turbot's Flounder up in flames; a news crew is in town when Chickaletta accidentally causes a fire in Adventure Bay's new parkette.</desc>
+  </programme>
+  <programme start="20261212193000 +0000" stop="20261212200000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save a Trash-Dinger; Pups Save the Royal Armor</sub-title>
+    <desc>When Mayor Humdinger's trash-compacting truck messes up the beach, Rocky's new Re-Use It Truck comes to the rescue; when a gift of armor for the Princess gets scattered all over town, Rocky uses his Re-Use It Truck to put the armor back together.</desc>
+    <episode-num system="xmltv_ns">721</episode-num>
+  </programme>
+  <programme start="20261212200000 +0000" stop="20261212203000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save the Baby Space Rocks; Pups Save the Eddies and Emmys</sub-title>
+    <desc>When a mysterious storm drops hailstones that hatch into Baby Space Rocks, the Pups must find a way to keep them safe; a 3D printer leads to trouble when Eddie and Emmy make 3D reproductions of themselves and play pranks.</desc>
+    <episode-num system="xmltv_ns">925</episode-num>
+  </programme>
+  <programme start="20261212203000 +0000" stop="20261212210000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save Gustavo's Guitar; Pups Save the Yoga Goats</sub-title>
+    <desc>The pups need to find Gustavo Goodway's missing guitar before the evening's campfire concert; Farmer Yumi's new yoga goat class is a hit, until her goats go missing.</desc>
+    <episode-num system="xmltv_ns">607</episode-num>
+  </programme>
+  <programme start="20261212210000 +0000" stop="20261212213000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Jungle Pups: Pups Save a Golden Sweetie; Jungle Pups: Pups Save the Giant Ants</sub-title>
+    <desc>The pups rescue Sweetie when she sneaks into the hidden jungle and finds a mysterious orb, which causes everything she touches to turn to gold; the pups must save a colony of giant ants from destroying the hidden jungle and themselves.</desc>
+    <episode-num system="xmltv_ns">1008</episode-num>
+  </programme>
+  <programme start="20261212213000 +0000" stop="20261212220000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save the Hatchlings; Pups Save a Wrongway Farmhand</sub-title>
+    <desc>When Mayor Humdinger decides to make the world's biggest omelet, he accidentally orders the wrong kind of eggs: ones that hatch; traveling Travis volunteers to watch farmer Yumi and farmer Al's farm and characteristically messes up everything.</desc>
+    <episode-num system="xmltv_ns">908</episode-num>
+  </programme>
+  <programme start="20261212220000 +0000" stop="20261213000000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Air Rescue: Pups Save the Airport Opening/Air Rescue: Pups Save a Hum-stronaut/Air Rescue: Pups Stop</sub-title>
+    <desc>Join the PAW Patrol as they go on their air rescues.</desc>
+    <episode-num system="xmltv_ns">854</episode-num>
+  </programme>
+  <programme start="20261213000000 +0000" stop="20261213003000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Charger's Christmas Adventure; Pups Save Great Uncle Smiley's Cup</sub-title>
+    <desc>Charger helps the PAW Patrol rescue Santa and his helpers when a blizzard at the North Pole threatens to close down Christmas; Mayor Humdinger enlists Digi and Tal to help him win a hockey game; it's up to the pups to undo the mayhem the team causes.</desc>
+    <episode-num system="xmltv_ns">1014</episode-num>
+  </programme>
+  <programme start="20261213003000 +0000" stop="20261213010000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save Apollo; Pups Save the Hippos</sub-title>
+    <desc>The pups must invade the Spider King's lair to rescue Apollo; Ryder and the others must rebuild a trapeze before a show.</desc>
+    <episode-num system="xmltv_ns">307</episode-num>
+  </programme>
+  <programme start="20261213010000 +0000" stop="20261213013000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save a Waiter-Bot; Pups Stop a Pie-Clone</sub-title>
+    <desc>Mr. Porter's new high-tech waiter robot helps around the café, but it can't stop cleaning; it's up to the pups to clean up the mess; Mayor Humdinger creates a cyclone of delicious pies, and the pups must stop it before the town is covered.</desc>
+    <episode-num system="xmltv_ns">705</episode-num>
+  </programme>
+  <programme start="20261213013000 +0000" stop="20261213020000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Rescue Wheels: Pups Save Adventure Bay</sub-title>
+    <desc>Two competitive truckers come to town for a monster truck rally, one of them befriends the pups, the other stirs up lots of trouble.</desc>
+    <episode-num system="xmltv_ns">1023</episode-num>
+  </programme>
+  <programme start="20261213020000 +0000" stop="20261213023000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Dino Rescue: Pups Save a Hum-Dino</sub-title>
+    <desc>Mayor Humdinger and his Kitties go to Dino Wilds for Dino acting lessons but somehow find themselves bound for Adventure Bay.</desc>
+    <episode-num system="xmltv_ns">708</episode-num>
+  </programme>
+  <programme start="20261213023000 +0000" stop="20261213030000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Stop the Falling Space Junk; Pups Stop the Giant Cuckoo</sub-title>
+    <desc>When Digi and Tal's space vacuum breaks, it's up to the pups to save Mayor Humdinger from falling space debris; Humdinger's cuckoo clock goes out of control; Ryder and the Pups must rescue Travis and get control of the cuckoo to save Humdinger.</desc>
+    <episode-num system="xmltv_ns">1011</episode-num>
+  </programme>
+  <programme start="20261213030000 +0000" stop="20261213033000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Big Truck Pups Stop a Flood</sub-title>
+    <desc>The PAW Patrol uses its new big trucks and the help of new pup pal Al to repair a dam before Adventure Bay is flooded.</desc>
+    <episode-num system="xmltv_ns">906</episode-num>
+  </programme>
+  <programme start="20261213033000 +0000" stop="20261213040000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save a Rubble-Double; Pups Save a Clown</sub-title>
+    <desc>Rubble dreams that he's been taken aboard a spaceship and meets his alien double; the Pups must save Humdinger and his kittens when they mess around with Blinky the Clown's tiny clown car.</desc>
+    <episode-num system="xmltv_ns">803</episode-num>
+  </programme>
+  <programme start="20261213040000 +0000" stop="20261213043000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save a Big Bad Bird Crew; Pups Save a Soapbox Derby</sub-title>
+    <desc>Myrna the Mynah bird leads her new feathered friends astray, and it's up to the PAW Patrol to rescue the wayward flock; Adventure Bay is holding a </desc>
+    <episode-num system="xmltv_ns">710</episode-num>
+  </programme>
+  <programme start="20261213043000 +0000" stop="20261213050000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Big Truck Pups Save a Sliding Chalet; Big Truck Pups Save a Really Big Dish</sub-title>
+    <desc>The pups try to save Jake's chalet from crashing; the mayor downs a satellite dish.</desc>
+    <episode-num system="xmltv_ns">910</episode-num>
+  </programme>
+  <programme start="20261213050000 +0000" stop="20261213052800 +0000" channel="nickjr-east">
+    <title>Bubble Guppies</title>
+    <sub-title>Bubble Scrubbies!</sub-title>
+    <desc>The Guppies perform a </desc>
+    <episode-num system="xmltv_ns">319</episode-num>
+  </programme>
+  <programme start="20261213052800 +0000" stop="20261213055600 +0000" channel="nickjr-east">
+    <title>Bubble Guppies</title>
+    <sub-title>It's a Lizard!</sub-title>
+    <desc>When showman Gil's real live dragon (actually a Komodo dragon) gets loose in the small town of Bubbleville, it's up to Pet Finders Oona and Zooli to track the lizard down and return it to its home on Komodo Island.</desc>
+    <episode-num system="xmltv_ns">516</episode-num>
+  </programme>
+  <programme start="20261213055600 +0000" stop="20261213062400 +0000" channel="nickjr-east">
+    <title>Bubble Guppies</title>
+    <sub-title>The Crayon Prix</sub-title>
+    <desc>The Bubble Guppies learn about colors while car racing.</desc>
+    <episode-num system="xmltv_ns">116</episode-num>
+  </programme>
+  <programme start="20261213062400 +0000" stop="20261213065100 +0000" channel="nickjr-east">
+    <title>Team Umizoomi</title>
+    <sub-title>Haircut Hijinx</sub-title>
+    <desc>The team works to retrieve their friend's money when it blows away in the wind.</desc>
+    <episode-num system="xmltv_ns">309</episode-num>
+  </programme>
+  <programme start="20261213065100 +0000" stop="20261213071500 +0000" channel="nickjr-east">
+    <title>Team Umizoomi</title>
+    <sub-title>The Great UmiCar Rescue</sub-title>
+    <desc>The team must rush to save UmiCar when he gets stranded on a far away iceberg.</desc>
+    <episode-num system="xmltv_ns">217</episode-num>
+  </programme>
+  <programme start="20261213071500 +0000" stop="20261213073900 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Moto Pups: Pups Save the Donuts; Moto Pups: Pups Save the Kitties</sub-title>
+    <desc>When the Ruff-Ruff Pack steals Mr. Porter's mini-donut maker, the Moto Pups set off to get the machine back in one piece; the Ruff-Ruff Pack takes over Humdinger's lair and runs off with his kitties.</desc>
+    <episode-num system="xmltv_ns">722</episode-num>
+  </programme>
+  <programme start="20261213073900 +0000" stop="20261213080400 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save the Tooth Fairy; Pups Solve the Mystery of the Missing Art</sub-title>
+    <desc>Julius loses his tooth and has a dream that the PAW Patrol saves a bumbling tooth fairy; when all the paintings mysteriously disappear from the Art Museum Festival, the PAW Patrol must solve the missing art mystery and return all the paintings.</desc>
+    <episode-num system="xmltv_ns">907</episode-num>
+  </programme>
+  <programme start="20261213080400 +0000" stop="20261213082800 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Charger Visits the Pups; Pups Save a Shiny Ride</sub-title>
+    <desc>Rubble's cousin Charger visits Adventure Bay just in time to help out when a Humdinger-caused geyser destroys Mr. Porter's café; Mayor Humdinger hatches a plan to sabotage the Shiniest Ride Contest, so it's up to the PAW Patrol to save the day.</desc>
+    <episode-num system="xmltv_ns">926</episode-num>
+  </programme>
+  <programme start="20261213082800 +0000" stop="20261213085200 +0000" channel="nickjr-east">
+    <title>Rubble &amp;amp; Crew</title>
+    <sub-title>The Crew Demolishes An Iceberg</sub-title>
+    <desc>When the pups find kittens inside an old building, they think fast to bring the cats to safety before tearing the building down! / Motor's big drum performance in the symphony is almost ruined when the pups need to do loud demolition next door.</desc>
+  </programme>
+  <programme start="20261213085200 +0000" stop="20261213091700 +0000" channel="nickjr-east">
+    <title>Rubble &amp;amp; Crew</title>
+    <sub-title>The Crew Builds a Treehouse; The Crew Builds a Chicken Feeder</sub-title>
+    <desc>Park Ranger Rose's favorite old tree is off limits for fun climbing, unless Rubble and Grandpa can come up with a construction solution; Rubble and Crew are building a feeder for Farmer Zoe's chickens.</desc>
+    <episode-num system="xmltv_ns">126</episode-num>
+  </programme>
+  <programme start="20261213091700 +0000" stop="20261213094100 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save a Pluck-O-Matic; Pups Save a Mascot</sub-title>
+    <desc>Yumi's new Robo-Corn Plucker goes haywire; Ryder and the </desc>
+    <episode-num system="xmltv_ns">524</episode-num>
+  </programme>
+  <programme start="20261213094100 +0000" stop="20261213100500 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save a Bat; Pups Save a Toof</sub-title>
+    <desc>A baby Bat decides to take a nap hanging from the Town Hall's bell so Mayor Goodway can't ring it; Chase and the pups show Alex how fear of the dentist can be conquered.</desc>
+    <episode-num system="xmltv_ns">121</episode-num>
+  </programme>
+  <programme start="20261213100500 +0000" stop="20261213103000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save the Space Kitty; Pups Save the Sea Sponges</sub-title>
+    <desc>When Humdinger puts on a cat costume, the Alien Kid mistakes him for a real kitty in need of a home and beams Humdinger into his UFO; after a tiring deep-sea dive, Zuma dozes off and dreams about the life he might have.</desc>
+    <episode-num system="xmltv_ns">1126</episode-num>
+  </programme>
+  <programme start="20261213103000 +0000" stop="20261213110000 +0000" channel="nickjr-east">
+    <title>PAW Patrol</title>
+    <sub-title>Ultimate Rescue: Pups Save the Mountain Climbers; Ultimate Rescue: Pup Save Captain Gordy</sub-title>
+    <desc>Rubble leads the pups in building an emergency landing pad for Captain Gordy; Mayor Goodway, Danny and the Turbots are stuck in a canyon in the mountains.</desc>
+    <episode-num system="xmltv_ns">605</episode-num>
+  </programme>
+</tv>

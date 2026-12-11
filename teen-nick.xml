@@ -1,0 +1,940 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tv>
+  <channel id="teen-nick">
+    <display-name>Teen Nick</display-name>
+    <icon src="https://cdn.tvpassport.com/image/station/240x135/v2/s59036_h15_ac.png"/>
+  </channel>
+  <programme start="20261210110000 +0000" stop="20261210112600 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Season's Cheatings; A Flipmas Carol</sub-title>
+    <desc>Lincoln tries to game the family gift swap and ends up learning a valuable lesson; a Scrooge-like Flip is visited by three ghosts in a take on </desc>
+    <episode-num system="xmltv_ns">508</episode-num>
+  </programme>
+  <programme start="20261210112600 +0000" stop="20261210115300 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Twas the Fight Before Christmas</sub-title>
+    <desc>Lincoln recruits his cousins to help end the years-long feud between Dad and Uncle Lance so they can finally celebrate Christmas together.</desc>
+    <episode-num system="xmltv_ns">717</episode-num>
+  </programme>
+  <programme start="20261210115300 +0000" stop="20261210122000 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Merry Diss-mass; Just Snow With It</sub-title>
+    <desc>Lynn is excited for her Swiss friend Henrik to visit, but she grows nervous when people think they're more than friends; Lincoln and friends start a shoveling business to raise money for David Steele on Ice tickets.</desc>
+    <episode-num system="xmltv_ns">902</episode-num>
+  </programme>
+  <programme start="20261210122000 +0000" stop="20261210124700 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>11 Louds a Leapin'</sub-title>
+    <desc>As the Louds prepare for Christmas, Lincoln's sled goes into their neighbor's yard, leading Lincoln and Clyde to attempt a rescue mission.</desc>
+    <episode-num system="xmltv_ns">201</episode-num>
+  </programme>
+  <programme start="20261210124700 +0000" stop="20261210131300 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Face the Music With the Casagrandes; Pranks for the Memories With the Casagrandes</sub-title>
+    <desc>When Ronnie Anne discovers that each family member will perform at Hector's birthday, she turns to Sid for help; Ronnie Anne's attempts to bond with her cool older cousin Carlota lead to a prank war against the boy cousins.</desc>
+    <episode-num system="xmltv_ns">404</episode-num>
+  </programme>
+  <programme start="20261210131300 +0000" stop="20261210134000 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>City Slickers; Fool Me Twice</sub-title>
+    <desc>Lori and Lincoln visit the city, where Lori struggles to be a city girl; Lincoln finds that Ronnie Anne has changed; the family uses stunt doubles in its plan to avoid Luan's April Fool's Day pranking.</desc>
+    <episode-num system="xmltv_ns">305</episode-num>
+  </programme>
+  <programme start="20261210134000 +0000" stop="20261210140600 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Road Trip: Screen Queen; Road Trip: Hide and Sneak</sub-title>
+    <desc>When the Louds' road trip takes them to Hollywood, Lola is determined to become a star and land a leading role; to help Mom make the deadline for her column, the Louds have to avoid the Casagrandes when they visit Great Lakes City.</desc>
+    <episode-num system="xmltv_ns">708</episode-num>
+  </programme>
+  <programme start="20261210140600 +0000" stop="20261210143200 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Present Danger; Stressed for the Part</sub-title>
+    <desc>Dressed as David Steele, Lincoln is on the hunt for his stolen birthday present before it's destroyed; after landing a role in a Dairyland production, Luan must hide this news from Mrs. Bernardo, whom she beat out.</desc>
+    <episode-num system="xmltv_ns">601</episode-num>
+  </programme>
+  <programme start="20261210143200 +0000" stop="20261210145900 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Out of Step; Too Cool for School</sub-title>
+    <desc>Clyde and Nana Gayle are in stiff competition when they make the finals of a Grandmother/Grandson Dance Contest; Lincoln and friends need to get school back to normal when Principal Ramirez implements new fishy rules.</desc>
+    <episode-num system="xmltv_ns">709</episode-num>
+  </programme>
+  <programme start="20261210145900 +0000" stop="20261210152500 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>The Hurt Lockers; Love Stinks</sub-title>
+    <desc>When a sinkhole opens up at school, Lincoln and his classmates are forced to share lockers; when Lana brings home a skunk to rehabilitate, Lola grows attached when she finds the skunk has finer tastes.</desc>
+    <episode-num system="xmltv_ns">626</episode-num>
+  </programme>
+  <programme start="20261210152500 +0000" stop="20261210155200 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Toads and Tiaras; Two Boys and a Baby</sub-title>
+    <desc>When Lola gets sick and is unable to compete in a pageant, Lincoln coaches Lana to take her place; thinking it will be easy, Lincoln and Clyde decide to take on the task of baby-sitting Lily.</desc>
+    <episode-num system="xmltv_ns">114</episode-num>
+  </programme>
+  <programme start="20261210155200 +0000" stop="20261210161900 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Charlotte Gets Ghosted</sub-title>
+    <desc>Schwoz invents a vacuum to help Henry clean his house, but it accidentally sucks Charlotte inside; when Henry's family hears Charlotte and thinks the vacuum is haunted, Ray must distract them while Henry finds a way to get her out.</desc>
+    <episode-num system="xmltv_ns">515</episode-num>
+  </programme>
+  <programme start="20261210161900 +0000" stop="20261210164600 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Holiday Punch</sub-title>
+    <desc>When a new species of moth eats all the Christmas trees in Swellview, Captain Man and Kid Danger head over to Neighborville to buy more; on the way back they're attacked by shady tree dealers and have to fight to save Christmas.</desc>
+    <episode-num system="xmltv_ns">529</episode-num>
+  </programme>
+  <programme start="20261210164600 +0000" stop="20261210171200 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Mo' Danger, Mo' Problems</sub-title>
+    <desc>As Henry tries to adjust to his new role as Kid Danger, he struggles to balance his schedule between crime-fighting, school and family.</desc>
+    <episode-num system="xmltv_ns">103</episode-num>
+  </programme>
+  <programme start="20261210171200 +0000" stop="20261210173800 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>The Great Cactus Con</sub-title>
+    <desc>Jasper gets the chance to take his crush to Cactus Con, but when a mysterious villain gets involved in the convention, the entire gang is forced into action.</desc>
+    <episode-num system="xmltv_ns">505</episode-num>
+  </programme>
+  <programme start="20261210173800 +0000" stop="20261210180400 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Grave Danger</sub-title>
+    <desc>When Ray starts behaving strangely, Henry and Charlotte investigate and are surprised to discover the cause of his behavior.</desc>
+    <episode-num system="xmltv_ns">217</episode-num>
+  </programme>
+  <programme start="20261210180400 +0000" stop="20261210183000 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Secret Room</sub-title>
+    <desc>Captain Man reveals a Crime fighters Only room in the Man Cave; when Charlotte, Jasper and Schwoz make a cooler room to show them up, the gang fights over who gets the better room and things get blown out of proportion.</desc>
+    <episode-num system="xmltv_ns">513</episode-num>
+  </programme>
+  <programme start="20261210183000 +0000" stop="20261210185600 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Henry's Jelly</sub-title>
+    <desc>After Jasper is lauded for being a local hero, Henry becomes jealous that Kid Danger is the one getting all the thanks.</desc>
+    <episode-num system="xmltv_ns">208</episode-num>
+  </programme>
+  <programme start="20261210185600 +0000" stop="20261210192200 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Text, Lies &amp;amp; Video</sub-title>
+    <desc>When a video of Henry and Ray transforming into Kid Danger and Captain Man gets out, Henry must go to great lengths to retrieve it and protect his secret identity.</desc>
+    <episode-num system="xmltv_ns">212</episode-num>
+  </programme>
+  <programme start="20261210192200 +0000" stop="20261210194900 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Christmas Danger</sub-title>
+    <desc>When Captain Man gets arrested for committing a petty crime, he is forced to spend Christmas in jail.</desc>
+    <episode-num system="xmltv_ns">209</episode-num>
+  </programme>
+  <programme start="20261210194900 +0000" stop="20261210201500 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Jasper's Real Girlfriend</sub-title>
+    <desc>When Jasper's summer camp girlfriend comes to town, she quickly grows jealous thinking that Charlotte is in love with Jasper.</desc>
+    <episode-num system="xmltv_ns">126</episode-num>
+  </programme>
+  <programme start="20261210201500 +0000" stop="20261210204200 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Mouth Candy</sub-title>
+    <desc>When Jasper is falsely accused of a burglary and sent to jail, Henry and Ray must find a way to set him free.</desc>
+    <episode-num system="xmltv_ns">305</episode-num>
+  </programme>
+  <programme start="20261210204200 +0000" stop="20261210210800 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Love Bytes</sub-title>
+    <desc>Things get a little buggy when Schwoz installs a new operating system on the Man Cave computer designed to detect and eliminate threats all over Swellview.</desc>
+    <episode-num system="xmltv_ns">518</episode-num>
+  </programme>
+  <programme start="20261210210800 +0000" stop="20261210213400 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Knight &amp;amp; Danger</sub-title>
+    <desc>When the Knight Squad's archenemy, Ryker, is unleashed on Swellview, Kid Danger and Captain Man take him down to Burger Castle only to be tricked into joining forces with the villain.</desc>
+    <episode-num system="xmltv_ns">509</episode-num>
+  </programme>
+  <programme start="20261210213400 +0000" stop="20261210220100 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Gas or Fail</sub-title>
+    <desc>When Captain Man finds himself trapped underground, Henry must devise a way to sneak out of his school's standardized testing to save Ray.</desc>
+    <episode-num system="xmltv_ns">306</episode-num>
+  </programme>
+  <programme start="20261210220100 +0000" stop="20261210222800 +0000" channel="teen-nick">
+    <title>The Thundermans</title>
+    <sub-title>The Neverfriending Story</sub-title>
+    <desc>When Phoebe and Max's friends begin spending time with each other, the twins worry that they will be stuck together all the time.</desc>
+    <episode-num system="xmltv_ns">211</episode-num>
+  </programme>
+  <programme start="20261210222800 +0000" stop="20261210225400 +0000" channel="teen-nick">
+    <title>The Thundermans</title>
+    <sub-title>Winter Thunderland</sub-title>
+    <desc>Max is visited by the Ghosts of Christmas Past, Present and Future on Christmas Eve, in hopes of putting him in the holiday spirit.</desc>
+    <episode-num system="xmltv_ns">215</episode-num>
+  </programme>
+  <programme start="20261210225400 +0000" stop="20261210232100 +0000" channel="teen-nick">
+    <title>The Thundermans</title>
+    <sub-title>Weekend Guest</sub-title>
+    <desc>Phoebe volunteers to take home the class's Venus flytrap for the weekend; Max performs an experiment on a plant, causing it to grow continuously.</desc>
+    <episode-num system="xmltv_ns">106</episode-num>
+  </programme>
+  <programme start="20261210232100 +0000" stop="20261210234800 +0000" channel="teen-nick">
+    <title>The Thundermans</title>
+    <sub-title>Orange Is the New Max</sub-title>
+    <desc>Phoebe worries that Max will revert to his evil ways after he is asked to give a </desc>
+    <episode-num system="xmltv_ns">411</episode-num>
+  </programme>
+  <programme start="20261210234800 +0000" stop="20261211001500 +0000" channel="teen-nick">
+    <title>The Thundermans</title>
+    <sub-title>The Girl With the Dragon Snafu</sub-title>
+    <desc>Phoebe joins the cool group for a class project, but quickly discovers that they do not want to work as hard as she does.</desc>
+    <episode-num system="xmltv_ns">225</episode-num>
+  </programme>
+  <programme start="20261211001500 +0000" stop="20261211004200 +0000" channel="teen-nick">
+    <title>The Thundermans</title>
+    <sub-title>On the Straight and Arrow</sub-title>
+    <desc>Cherry asks Max to use his superpowers to help her get her driver's license; Phoebe's jealousy threatens her relationship with her best friend.</desc>
+    <episode-num system="xmltv_ns">301</episode-num>
+  </programme>
+  <programme start="20261211004200 +0000" stop="20261211010900 +0000" channel="teen-nick">
+    <title>The Thundermans</title>
+    <sub-title>Blue Detective</sub-title>
+    <desc>Max tries to find the culprit when his skin turns blue during a date.</desc>
+    <episode-num system="xmltv_ns">217</episode-num>
+  </programme>
+  <programme start="20261211010900 +0000" stop="20261211013600 +0000" channel="teen-nick">
+    <title>The Thundermans: Undercover</title>
+    <sub-title>The Mastermind Unmasked: Part 2</sub-title>
+    <desc>When B.C. forces Chloe to steal a magical amulet that grants him superhero powers, the Thundermans unite to stop his plan; Chloe must reveal her identity to save her friends.</desc>
+  </programme>
+  <programme start="20261211013600 +0000" stop="20261211020300 +0000" channel="teen-nick">
+    <title>The Thundermans: Undercover</title>
+    <sub-title>The Most Thunderful Time Of The Year</sub-title>
+    <desc>Phoebe and Max tell holiday stories to compete in the Thundermans Story Slam, but it's Chloe's story that makes them understand the meaning of the holiday.</desc>
+  </programme>
+  <programme start="20261211020300 +0000" stop="20261211023000 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Store Wars With the Casagrandes; Lucha Fever With the Casagrandes</sub-title>
+    <desc>When a fancy grocery store opens on the block, Bobby rallies the family to do everything they can to compete; Ronnie Anne fakes being sick to watch a Lucha Libre match, which proves to be more difficult than anticipated.</desc>
+    <episode-num system="xmltv_ns">405</episode-num>
+  </programme>
+  <programme start="20261211023000 +0000" stop="20261211025700 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>11 Louds a Leapin'</sub-title>
+    <desc>As the Louds prepare for Christmas, Lincoln's sled goes into their neighbor's yard, leading Lincoln and Clyde to attempt a rescue mission.</desc>
+    <episode-num system="xmltv_ns">201</episode-num>
+  </programme>
+  <programme start="20261211025700 +0000" stop="20261211032400 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Season's Cheatings; A Flipmas Carol</sub-title>
+    <desc>Lincoln tries to game the family gift swap and ends up learning a valuable lesson; a Scrooge-like Flip is visited by three ghosts in a take on </desc>
+    <episode-num system="xmltv_ns">508</episode-num>
+  </programme>
+  <programme start="20261211032400 +0000" stop="20261211035100 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Snow Way Out; Snow Way Down</sub-title>
+    <desc>Lana convinces the children to go to the Burpin' Burger to meet her racecar driving hero despite the heavy snowfall; when Lincoln goes on vacation with Clyde, he realizes how overprotective Clyde's parents are.</desc>
+    <episode-num system="xmltv_ns">226</episode-num>
+  </programme>
+  <programme start="20261211035100 +0000" stop="20261211041800 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Twas the Fight Before Christmas</sub-title>
+    <desc>Lincoln recruits his cousins to help end the years-long feud between Dad and Uncle Lance so they can finally celebrate Christmas together.</desc>
+    <episode-num system="xmltv_ns">717</episode-num>
+  </programme>
+  <programme start="20261211041800 +0000" stop="20261211044500 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Merry Diss-mass; Just Snow With It</sub-title>
+    <desc>Lynn is excited for her Swiss friend Henrik to visit, but she grows nervous when people think they're more than friends; Lincoln and friends start a shoveling business to raise money for David Steele on Ice tickets.</desc>
+    <episode-num system="xmltv_ns">902</episode-num>
+  </programme>
+  <programme start="20261211044500 +0000" stop="20261211051200 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Snow Escape; Snow News Day</sub-title>
+    <desc>To make it to school, the Louds must survive a monstrous Lynn when the weatherman declares it a Packing Day; when there are signs of a yeti in Royal Woods, the Action News Team sets out to prove its existence.</desc>
+    <episode-num system="xmltv_ns">623</episode-num>
+  </programme>
+  <programme start="20261211051200 +0000" stop="20261211053900 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Gown and Out; Breaking Dad</sub-title>
+    <desc>When Lola advances to a regional pageant she worries she could lose for the first time; Dad has Mr. Grouse watch Lily while he goes to a concert, but things quickly start to go wrong.</desc>
+    <episode-num system="xmltv_ns">312</episode-num>
+  </programme>
+  <programme start="20261211053900 +0000" stop="20261211060600 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Head Poet's Anxiety</sub-title>
+    <desc>Luan mentors Lucy, teaching her how to manage the ups and downs of pursuing a life in the arts.</desc>
+    <episode-num system="onscreen">308B</episode-num>
+  </programme>
+  <programme start="20261211060600 +0000" stop="20261211063300 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>The Write Stuff; Racing Hearts</sub-title>
+    <desc>Mom takes over when Lucy quits the writing club at school due to the by-the-book way Huggins runs the club; Luna and Sam embark on a challenge taking place across Royal Woods and discover they have less in common than they thought.</desc>
+    <episode-num system="xmltv_ns">324</episode-num>
+  </programme>
+  <programme start="20261211063300 +0000" stop="20261211070000 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Crashed Course; Puns and Buns</sub-title>
+    <desc>The Loud siblings intervene when they think Lori is failing out of Fairway U; Benny struggles to rein in Luan and her practical jokes when she becomes his coworker at the Burpin' Burger.</desc>
+    <episode-num system="xmltv_ns">613</episode-num>
+  </programme>
+  <programme start="20261211070000 +0000" stop="20261211072400 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Blinded by Science; Band Together</sub-title>
+    <desc>Lisa searches for the next big scientific breakthrough; Luna decides whether to play in a band with her friends or play with professionals.</desc>
+    <episode-num system="xmltv_ns">506</episode-num>
+  </programme>
+  <programme start="20261211072400 +0000" stop="20261211074800 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Nonna Your Business/Alpining Away</sub-title>
+    <desc>The Louds journey to Naples, Italy to taste the world's best pizza, made by a secretive and legendary chef; When Lynn crushes on a boy in the Swiss Alps, Lori and Leni become her crush-coaches to help her talk to him.</desc>
+    <episode-num system="xmltv_ns">806</episode-num>
+  </programme>
+  <programme start="20261211074800 +0000" stop="20261211081200 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Silence of the Luans; Undercover Mom</sub-title>
+    <desc>Luan is locked in a cell in the basement; Mom goes undercover as a student at the high school and becomes best friends with Leni, Luna and Luan.</desc>
+    <episode-num system="xmltv_ns">510</episode-num>
+  </programme>
+  <programme start="20261211081200 +0000" stop="20261211083600 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>The Mad Scientist; Missed Connection</sub-title>
+    <desc>Lisa gets invited to work at an institute and get away from her crazy family; Lori and Bobby worry that long-distance dating is causing them to lose their connection.</desc>
+    <episode-num system="xmltv_ns">309</episode-num>
+  </programme>
+  <programme start="20261211083600 +0000" stop="20261211090000 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Deep Cuts; Game Off</sub-title>
+    <desc>When Luna discovers that the high school music club will be axed due to budget cuts, she leads a protest; desperate to play Lincoln's trash-themed video game, Lana conspires to distract her brother away from the console.</desc>
+    <episode-num system="xmltv_ns">416</episode-num>
+  </programme>
+  <programme start="20261211090000 +0000" stop="20261211092400 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Back Out There; Spell It Out</sub-title>
+    <desc>Clyde, worried that Lincoln is hung up on Ronnie Anne, tries to cure his post-breakup blues; tired of her siblings walking all over her, Lucy turns to a spell book to teach her siblings a lesson.</desc>
+    <episode-num system="xmltv_ns">215</episode-num>
+  </programme>
+  <programme start="20261211092400 +0000" stop="20261211094800 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Legends; Mall of Duty</sub-title>
+    <desc>Dad and Lincoln get on </desc>
+    <episode-num system="xmltv_ns">222</episode-num>
+  </programme>
+  <programme start="20261211094800 +0000" stop="20261211101200 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Candy Crushed; Master of Delusion</sub-title>
+    <desc>Lola struggles to dampen her sweet tooth when mom challenges her to go an entire week without added sugar; Lincoln strives to impress the Amazing Brailster when he's chosen to be his assistant at the Illusion Château.</desc>
+    <episode-num system="xmltv_ns">703</episode-num>
+  </programme>
+  <programme start="20261211101200 +0000" stop="20261211103600 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>House of Lies; Game Boys</sub-title>
+    <desc>After witnessing an excess of lying in the family, Lisa invents lie-detecting glasses to try and curb the fibs; Lincoln asks to borrow Clyde's new gaming system, but Clyde struggles to trust that it's safe with him.</desc>
+    <episode-num system="xmltv_ns">318</episode-num>
+  </programme>
+  <programme start="20261211103600 +0000" stop="20261211110000 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Sister Act; House Flip</sub-title>
+    <desc>To get out of doing things they don't like, Lana and Lola secretly switch places and pretend to be the other; after causing Flip to get hurt, the kids sneak him into the attic to care for him without Mom and Dad knowing.</desc>
+    <episode-num system="xmltv_ns">419</episode-num>
+  </programme>
+  <programme start="20261211110000 +0000" stop="20261211112700 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Waking History; Pranks Fore Nothing</sub-title>
+    <desc>Eager to uncover secrets from the past, Lisa uses her technology to wake up a frozen caveman; to win the prank war between Fairway University and their rival Par College, Lori recruits the help of Luan.</desc>
+    <episode-num system="xmltv_ns">701</episode-num>
+  </programme>
+  <programme start="20261211112700 +0000" stop="20261211115400 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Bummer Camp; Sleepstakes</sub-title>
+    <desc>When Gramps struggles to run Camp Mastodon, the kids come to his rescue; the Loud kids help Lana get over her fear of sleepovers.</desc>
+    <episode-num system="xmltv_ns">610</episode-num>
+  </programme>
+  <programme start="20261211115400 +0000" stop="20261211122100 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Flip This Flip; Haunted House Call</sub-title>
+    <desc>The Loud kids help Flip clean up his image to impress his middle school crush; when the Mortician's Club can't afford tickets to Casket Con, they decide to start a business to raise money.</desc>
+    <episode-num system="xmltv_ns">603</episode-num>
+  </programme>
+  <programme start="20261211122100 +0000" stop="20261211124800 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Leave No Van Behind; Sponsor Tripped</sub-title>
+    <desc>When Vanzilla seems too broken down to ever drive again, Lana, Dad and Gramps band together to fix her; Lynn and friends enjoy free perks around Royal Woods when their team gets sponsored by local businesses.</desc>
+    <episode-num system="xmltv_ns">711</episode-num>
+  </programme>
+  <programme start="20261211124800 +0000" stop="20261211131500 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Merry Diss-mass; Just Snow With It</sub-title>
+    <desc>Lynn is excited for her Swiss friend Henrik to visit, but she grows nervous when people think they're more than friends; Lincoln and friends start a shoveling business to raise money for David Steele on Ice tickets.</desc>
+    <episode-num system="xmltv_ns">902</episode-num>
+  </programme>
+  <programme start="20261211131500 +0000" stop="20261211134200 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Gags to Riches; Sole Searching</sub-title>
+    <desc>After Luan pranks Grouse with a fake lottery ticket, she has to deal with the consequences of his massive shopping spree; Lynn desperately searches for a popular brand of basketball shoes after she narrowly misses out on buying a pair.</desc>
+    <episode-num system="xmltv_ns">910</episode-num>
+  </programme>
+  <programme start="20261211134200 +0000" stop="20261211140800 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Lock 'N Loud; The Whole Picture</sub-title>
+    <desc>When Dad gets upset with the children for never locking the front door, they decide to take home security to the next level; when Lincoln accidentally erases his childhood photos, he and Clyde attempt to recreate them before his memory fades.</desc>
+    <episode-num system="xmltv_ns">207</episode-num>
+  </programme>
+  <programme start="20261211140800 +0000" stop="20261211143500 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Stall Monitor; A Pimple Plan</sub-title>
+    <desc>Worried that his teacher has bad things to say about him, Lincoln tries to delay his parent-teacher conference; Luan wakes up with a pimple on the day of her first date with Benny, so she turns to the siblings for help.</desc>
+    <episode-num system="xmltv_ns">412</episode-num>
+  </programme>
+  <programme start="20261211143500 +0000" stop="20261211150200 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Diss the Cook; For Sale by Loner</sub-title>
+    <desc>Lincoln is convinced the middle school lunch lady is holding a grudge against him and his older sisters; Mr. Grouse attempts to find some peace and quiet after moving away from the Louds.</desc>
+    <episode-num system="xmltv_ns">523</episode-num>
+  </programme>
+  <programme start="20261211150200 +0000" stop="20261211152900 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Camped!</sub-title>
+    <desc>When Dad discovers that his childhood camp is closing, he decides to take the family for one final visit; they soon uncover a map that could lead to a treasure big enough to save the camp and prove the existence of an old camp legend.</desc>
+    <episode-num system="xmltv_ns">518</episode-num>
+  </programme>
+  <programme start="20261211152900 +0000" stop="20261211155600 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>A Star Is Scorned; Senior Moment</sub-title>
+    <desc>Lola realizes that double the cuteness could help her break into show business, so she teams up with Lily; Lori vows to make up for lost time in her senior year.</desc>
+    <episode-num system="xmltv_ns">422</episode-num>
+  </programme>
+  <programme start="20261211155600 +0000" stop="20261211162300 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Scream Machine</sub-title>
+    <desc>When Charlotte's invention for a TV show is accidentally destroyed and then rebuilt, Charlotte worries that the attention she gets could expose Kid Danger and Captain Man's secret identity.</desc>
+    <episode-num system="xmltv_ns">303</episode-num>
+  </programme>
+  <programme start="20261211162300 +0000" stop="20261211165000 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>The Time Jerker</sub-title>
+    <desc>When Kid Danger and Captain Man battle the Time Jerker, Kid Danger accidentally falls into the Time Jerker's time machine and relives the same day over again.</desc>
+    <episode-num system="xmltv_ns">206</episode-num>
+  </programme>
+  <programme start="20261211165000 +0000" stop="20261211171700 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Opposite Universe</sub-title>
+    <desc>Henry and Charlotte travel to an opposite universe where evil counterparts of Ray and Schwoz want to destroy Piper.</desc>
+    <episode-num system="xmltv_ns">213</episode-num>
+  </programme>
+  <programme start="20261211171700 +0000" stop="20261211174300 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Jasper Danger</sub-title>
+    <desc>When Jasper dresses as Kid Danger for Halloween, a case of mistaken identity causes the real Kid Danger and Captain Man to come to his rescue.</desc>
+    <episode-num system="xmltv_ns">107</episode-num>
+  </programme>
+  <programme start="20261211174300 +0000" stop="20261211181000 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Stuck in Two Holes</sub-title>
+    <desc>Charlotte and Jasper must come to the rescue when Captain Man and Kid Danger are each stuck in a hole.</desc>
+    <episode-num system="xmltv_ns">317</episode-num>
+  </programme>
+  <programme start="20261211181000 +0000" stop="20261211183700 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Christmas Danger</sub-title>
+    <desc>When Captain Man gets arrested for committing a petty crime, he is forced to spend Christmas in jail.</desc>
+    <episode-num system="xmltv_ns">209</episode-num>
+  </programme>
+  <programme start="20261211183700 +0000" stop="20261211190400 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Super Volcano</sub-title>
+    <desc>Henry and Ray think the world is ending when a dormant super volcano under Swellview becomes active; Piper is convinced that she has gluten intolerance.</desc>
+    <episode-num system="xmltv_ns">115</episode-num>
+  </programme>
+  <programme start="20261211190400 +0000" stop="20261211193100 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Story Tank</sub-title>
+    <desc>Big steaks are on the line when Henry claims he can't be scared; Schwoz uses a machine that allows Henry to virtually experience the spooky stories that everyone in the Man Cave tells him in an attempt to prove Henry wrong.</desc>
+    <episode-num system="xmltv_ns">528</episode-num>
+  </programme>
+  <programme start="20261211193100 +0000" stop="20261211195800 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Man of the House</sub-title>
+    <desc>After Henry's mother's purse is stolen, Captain Man decides he must move in with Henry's family in order to protect them.</desc>
+    <episode-num system="xmltv_ns">119</episode-num>
+  </programme>
+  <programme start="20261211195800 +0000" stop="20261211202500 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Invisible Brad</sub-title>
+    <desc>Captain Man's friend, who was accidentally turned invisible, shows up for a visit, but quickly overstays his welcome.</desc>
+    <episode-num system="xmltv_ns">112</episode-num>
+  </programme>
+  <programme start="20261211202500 +0000" stop="20261211205200 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Twin Henrys</sub-title>
+    <desc>Henry has a shape-shifting android fill in at a family dinner so that he can watch an MMA fight with Charlotte and Ray.</desc>
+    <episode-num system="xmltv_ns">216</episode-num>
+  </programme>
+  <programme start="20261211205200 +0000" stop="20261211211900 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Game of Phones</sub-title>
+    <desc>When a young girl chains herself outside Junk-N-Stuff, Kid Danger and Captain Man are forced to help find her beloved phone; while on a stakeout, they unexpectedly run across some familiar faces with a devious plan.</desc>
+    <episode-num system="xmltv_ns">535</episode-num>
+  </programme>
+  <programme start="20261211211900 +0000" stop="20261211214600 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Toddler Invasion</sub-title>
+    <desc>When the Toddler takes control of the Man Cave, Charlotte and Jasper have to find a way to sneak in and free Kid Danger and Captain Man.</desc>
+    <episode-num system="xmltv_ns">416</episode-num>
+  </programme>
+  <programme start="20261211214600 +0000" stop="20261211221300 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Holiday Punch</sub-title>
+    <desc>When a new species of moth eats all the Christmas trees in Swellview, Captain Man and Kid Danger head over to Neighborville to buy more; on the way back they're attacked by shady tree dealers and have to fight to save Christmas.</desc>
+    <episode-num system="xmltv_ns">529</episode-num>
+  </programme>
+  <programme start="20261211221300 +0000" stop="20261211224000 +0000" channel="teen-nick">
+    <title>The Thundermans</title>
+    <sub-title>Winter Thunderland</sub-title>
+    <desc>Max is visited by the Ghosts of Christmas Past, Present and Future on Christmas Eve, in hopes of putting him in the holiday spirit.</desc>
+    <episode-num system="xmltv_ns">215</episode-num>
+  </programme>
+  <programme start="20261211224000 +0000" stop="20261211230700 +0000" channel="teen-nick">
+    <title>The Thundermans</title>
+    <sub-title>You Stole My Thunder, Man</sub-title>
+    <desc>Phoebe plots revenge when Max wins the school election that she had been working hard for.</desc>
+    <episode-num system="xmltv_ns">113</episode-num>
+  </programme>
+  <programme start="20261211230700 +0000" stop="20261211233400 +0000" channel="teen-nick">
+    <title>The Thundermans</title>
+    <sub-title>Weird Science Fair</sub-title>
+    <desc>Phoebe and Max get carried away while helping Billy and Nora with their science fair projects; Barb tries to catch Hank copying her notes in book club.</desc>
+    <episode-num system="xmltv_ns">105</episode-num>
+  </programme>
+  <programme start="20261211233400 +0000" stop="20261212000100 +0000" channel="teen-nick">
+    <title>The Thundermans</title>
+    <sub-title>Max to the Future</sub-title>
+    <desc>Max is concerned that he is not considered a valuable superhero, so he creates a machine that can predict future crimes.</desc>
+    <episode-num system="xmltv_ns">406</episode-num>
+  </programme>
+  <programme start="20261212000100 +0000" stop="20261212002800 +0000" channel="teen-nick">
+    <title>The Thundermans</title>
+    <sub-title>Four Supes and a Baby</sub-title>
+    <desc>The children wind up bringing home a real baby instead of Nora's doll when Phoebe drags Billy and Nora to the park to meet her crush and his baby brother.</desc>
+    <episode-num system="xmltv_ns">201</episode-num>
+  </programme>
+  <programme start="20261212002800 +0000" stop="20261212005500 +0000" channel="teen-nick">
+    <title>The Thundermans</title>
+    <sub-title>Doppel-Gamers</sub-title>
+    <desc>Max and Phoebe realize they have been neglecting their younger siblings when Billy and Nora bond with an outgoing pair of teens at a gamer's convention.</desc>
+    <episode-num system="xmltv_ns">308</episode-num>
+  </programme>
+  <programme start="20261212005500 +0000" stop="20261212012200 +0000" channel="teen-nick">
+    <title>The Thundermans</title>
+    <sub-title>Are You Afraid of the Park?</sub-title>
+    <desc>Max and Phoebe start a fight between Billy and Nora so they can avoid riding a scary roller coaster, but their scheme backfires when the feud escalates.</desc>
+    <episode-num system="xmltv_ns">305</episode-num>
+  </programme>
+  <programme start="20261212012200 +0000" stop="20261212014900 +0000" channel="teen-nick">
+    <title>The Thundermans: Undercover</title>
+    <sub-title>The Parent Zap</sub-title>
+    <desc>After Phoebe and Max let Chloe's friends watch a horror movie and eat candy, Jinx and Booch's parents want to meet Chloe's; with Hank and Barb away, Max and Phoebe transform into them to help Chloe; it goes well until the real Hank and Barb show up.</desc>
+  </programme>
+  <programme start="20261212014900 +0000" stop="20261212021600 +0000" channel="teen-nick">
+    <title>The Thundermans: Undercover</title>
+    <sub-title>The Most Thunderful Time Of The Year</sub-title>
+    <desc>Phoebe and Max tell holiday stories to compete in the Thundermans Story Slam, but it's Chloe's story that makes them understand the meaning of the holiday.</desc>
+  </programme>
+  <programme start="20261212021600 +0000" stop="20261212032900 +0000" channel="teen-nick">
+    <title>Movie</title>
+    <sub-title>Santa Hunters</sub-title>
+    <desc>A boy (Benjamin </desc>
+  </programme>
+  <programme start="20261212032900 +0000" stop="20261212044500 +0000" channel="teen-nick">
+    <title>Movie</title>
+    <sub-title>Tiny Christmas</sub-title>
+    <desc>When a clumsy elf accidentally shrinks two kids on Christmas Eve, they get scooped up into Santa's sack. When they are dropped off across the street, the tiny kids have to navigate holiday hazards to make it home safely.</desc>
+  </programme>
+  <programme start="20261212044500 +0000" stop="20261212051200 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>No Laughing Matter; No Spoilers</sub-title>
+    <desc>When Luan overhears her siblings complaining about her comedy, she decides to give it up; knowing Leni's history of spoiling surprises, the children decide not to tell her about their mother's upcoming party.</desc>
+    <episode-num system="xmltv_ns">221</episode-num>
+  </programme>
+  <programme start="20261212051200 +0000" stop="20261212053900 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Europe Road Trip: A Bite in Transylvania; Greece Is the Word</sub-title>
+    <desc>When the Loud's bus gets a flat tire, they're invited to stay the night in a spooky couple's mysterious castle; during a tour of the Parthenon, Lincoln puts on a soldier's helmet which sends him back to Ancient Greece.</desc>
+    <episode-num system="xmltv_ns">807</episode-num>
+  </programme>
+  <programme start="20261212053900 +0000" stop="20261212060600 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>School of Shock; Electshunned</sub-title>
+    <desc>Lisa takes over her first-grade classroom and learns that there's more to teaching than just knowing facts; Leni goes toe-to-toe with the mayor in a citywide Royal Woods election.</desc>
+    <episode-num system="xmltv_ns">511</episode-num>
+  </programme>
+  <programme start="20261212060600 +0000" stop="20261212063300 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Change of Heart; Health Kicked</sub-title>
+    <desc>Clyde is desperate to learn how to act normal around Lori, so he enlists Leni's help; worried that their parents are hurting their health from not being active, the children encourage them to exercise.</desc>
+    <episode-num system="xmltv_ns">218</episode-num>
+  </programme>
+  <programme start="20261212063300 +0000" stop="20261212070000 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Twas the Fight Before Christmas</sub-title>
+    <desc>Lincoln recruits his cousins to help end the years-long feud between Dad and Uncle Lance so they can finally celebrate Christmas together.</desc>
+    <episode-num system="xmltv_ns">717</episode-num>
+  </programme>
+  <programme start="20261212070000 +0000" stop="20261212072400 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Kings of the Con</sub-title>
+    <desc>Eager to be named Kings of the Con at the Ace Savvy convention, Lincoln and Clyde convince the sisters to go with them as the Full Deck; when the girls get more attention, the boys do whatever it takes to gain focus.</desc>
+    <episode-num system="xmltv_ns">413</episode-num>
+  </programme>
+  <programme start="20261212072400 +0000" stop="20261212074800 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Home of the Fave; Hero Today, Gone Tomorrow</sub-title>
+    <desc>After a pun-filled trip to the grocery store with Luan and Lola, Dad worries Lola thinks he plays favorites; when Lynn's friend Margo is celebrated for a one-in-a-million soccer goal, Lynn tries to be supportive.</desc>
+    <episode-num system="xmltv_ns">323</episode-num>
+  </programme>
+  <programme start="20261212074800 +0000" stop="20261212081200 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>The Price of Admission; One Flu Over the Loud House</sub-title>
+    <desc>Lincoln is unable to sleep after watching a scary movie, so he stays awake all night; when a common cold spreads through the Loud house, Lincoln believes his sisters have turned into zombies.</desc>
+    <episode-num system="xmltv_ns">125</episode-num>
+  </programme>
+  <programme start="20261212081200 +0000" stop="20261212083600 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Fright Bite; The Loudly Bones</sub-title>
+    <desc>When a vampire moves into Royal Woods, Lucy must convince him to turn the Mortician's Club into vampires. Sunset Canyon is falling apart and Lincoln and Clyde are determined to find out why.</desc>
+    <episode-num system="xmltv_ns">524</episode-num>
+  </programme>
+  <programme start="20261212083600 +0000" stop="20261212090000 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>11 Louds a Leapin'</sub-title>
+    <desc>As the Louds prepare for Christmas, Lincoln's sled goes into their neighbor's yard, leading Lincoln and Clyde to attempt a rescue mission.</desc>
+    <episode-num system="xmltv_ns">201</episode-num>
+  </programme>
+  <programme start="20261212090000 +0000" stop="20261212092400 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Hand-Me-Downer; Sleuth or Consequences</sub-title>
+    <desc>After Lincoln gets a pink hand-me-down bike from Lori, he borrows Lynn's cool BMX bike without telling her; when someone clogs the toilet, Lincoln investigates to find the culprit.</desc>
+    <episode-num system="xmltv_ns">110</episode-num>
+  </programme>
+  <programme start="20261212092400 +0000" stop="20261212094800 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Merry Diss-mass; Just Snow With It</sub-title>
+    <desc>Lynn is excited for her Swiss friend Henrik to visit, but she grows nervous when people think they're more than friends; Lincoln and friends start a shoveling business to raise money for David Steele on Ice tickets.</desc>
+    <episode-num system="xmltv_ns">902</episode-num>
+  </programme>
+  <programme start="20261212094800 +0000" stop="20261212101200 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Good Sports; Geri-Antics</sub-title>
+    <desc>Lynn finds an unexpected TV sports-watching buddy in the family's next-door neighbor, Mr. Grouse; when Lisa realizes that Pop Pop won't be around forever, she turns to science to ensure his longevity.</desc>
+    <episode-num system="xmltv_ns">414</episode-num>
+  </programme>
+  <programme start="20261212101200 +0000" stop="20261212103600 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Season's Cheatings; A Flipmas Carol</sub-title>
+    <desc>Lincoln tries to game the family gift swap and ends up learning a valuable lesson; a Scrooge-like Flip is visited by three ghosts in a take on </desc>
+    <episode-num system="xmltv_ns">508</episode-num>
+  </programme>
+  <programme start="20261212103600 +0000" stop="20261212110000 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>The Loudest Mission: Relative Chaos</sub-title>
+    <desc>When Ronnie Anne and Bobby visit their crazy extended family, Bobby fits in great, but Ronnie Anne struggles with the smothering nature of their relatives.</desc>
+    <episode-num system="xmltv_ns">213</episode-num>
+  </programme>
+  <programme start="20261212110000 +0000" stop="20261212112600 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Out of the Picture; Room With a Feud</sub-title>
+    <desc>Afraid they will be forgotten, Lincoln and Clyde want to make a splash in the yearbook and crash group photos; seeing his sisters fight with their roommates, Lincoln suggests a room shuffle based on a compatibility test.</desc>
+    <episode-num system="xmltv_ns">214</episode-num>
+  </programme>
+  <programme start="20261212112600 +0000" stop="20261212115200 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Scoop Snoop; Eye Can't</sub-title>
+    <desc>The Action News team struggles to find out how Katherine Mulligan is scooping their news leads; trying to avoid a trip to the eye doctor, Lisa makes a new pair of glasses that actually makes her eyesight worse.</desc>
+    <episode-num system="xmltv_ns">607</episode-num>
+  </programme>
+  <programme start="20261212115200 +0000" stop="20261212121800 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Potty Mouth; L Is for Love</sub-title>
+    <desc>When the children hear Lily curse, they become worried that they have been a bad influence on her; when a love letter addressed to L. Loud arrives, the family tries to figure out who it was meant for.</desc>
+    <episode-num system="xmltv_ns">212</episode-num>
+  </programme>
+  <programme start="20261212121800 +0000" stop="20261212124400 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Funny Business; Snow Bored</sub-title>
+    <desc>Lincoln begins to hog the spotlight when he becomes Luan's clown assistant; the Loud children have fun on a snow day.</desc>
+    <episode-num system="xmltv_ns">124</episode-num>
+  </programme>
+  <programme start="20261212124400 +0000" stop="20261212131000 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Hand-Me-Downer; Sleuth or Consequences</sub-title>
+    <desc>After Lincoln gets a pink hand-me-down bike from Lori, he borrows Lynn's cool BMX bike without telling her; when someone clogs the toilet, Lincoln investigates to find the culprit.</desc>
+    <episode-num system="xmltv_ns">110</episode-num>
+  </programme>
+  <programme start="20261212131000 +0000" stop="20261212133700 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Twas the Fight Before Christmas</sub-title>
+    <desc>Lincoln recruits his cousins to help end the years-long feud between Dad and Uncle Lance so they can finally celebrate Christmas together.</desc>
+    <episode-num system="xmltv_ns">717</episode-num>
+  </programme>
+  <programme start="20261212133700 +0000" stop="20261212140300 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Snow Way Out; Snow Way Down</sub-title>
+    <desc>Lana convinces the children to go to the Burpin' Burger to meet her racecar driving hero despite the heavy snowfall; when Lincoln goes on vacation with Clyde, he realizes how overprotective Clyde's parents are.</desc>
+    <episode-num system="xmltv_ns">226</episode-num>
+  </programme>
+  <programme start="20261212140300 +0000" stop="20261212142900 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>11 Louds a Leapin'</sub-title>
+    <desc>As the Louds prepare for Christmas, Lincoln's sled goes into their neighbor's yard, leading Lincoln and Clyde to attempt a rescue mission.</desc>
+    <episode-num system="xmltv_ns">201</episode-num>
+  </programme>
+  <programme start="20261212142900 +0000" stop="20261212155800 +0000" channel="teen-nick">
+    <title>Movie</title>
+    <sub-title>A Loud House Christmas Movie: Naughty or Nice</sub-title>
+    <desc>Desperate to get off Santa's naughty list, Lincoln hacks into the North Pole computers and puts himself on the nice list. However, when the hack gets out of control, he ends up reversing the lists around the world.</desc>
+  </programme>
+  <programme start="20261212155800 +0000" stop="20261212162500 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Holiday Punch</sub-title>
+    <desc>When a new species of moth eats all the Christmas trees in Swellview, Captain Man and Kid Danger head over to Neighborville to buy more; on the way back they're attacked by shady tree dealers and have to fight to save Christmas.</desc>
+    <episode-num system="xmltv_ns">529</episode-num>
+  </programme>
+  <programme start="20261212162500 +0000" stop="20261212165100 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Elevator Kiss</sub-title>
+    <desc>Kid Danger rescues Bianca, and they share a kiss; Henry is upset when he realizes that Bianca kissed Kid Danger.</desc>
+    <episode-num system="xmltv_ns">118</episode-num>
+  </programme>
+  <programme start="20261212165100 +0000" stop="20261212171700 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Toon in for Danger</sub-title>
+    <desc>Henry and Ray get a copy of the new Kid Danger and Captain Man cartoon and see that it's horrible; they must hurry to fix the cartoon before the big premiere party.</desc>
+    <episode-num system="xmltv_ns">411</episode-num>
+  </programme>
+  <programme start="20261212171700 +0000" stop="20261212174300 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>EnvyGram Wall</sub-title>
+    <desc>Captain Man and Kid Danger guard Swellview's newest attraction, the EnvyGram Wall; when Captain Man destroys the wall while trying to eliminate a small bird, Kid Danger and Captain Man have to figure out a way to replace it.</desc>
+    <episode-num system="xmltv_ns">530</episode-num>
+  </programme>
+  <programme start="20261212174300 +0000" stop="20261212180900 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>I Know Your Secret</sub-title>
+    <desc>When Henry receives a series of mysterious notes from someone, he begins to worry that the sender may know his secret identity.</desc>
+    <episode-num system="xmltv_ns">219</episode-num>
+  </programme>
+  <programme start="20261212180900 +0000" stop="20261212183500 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Green Fingers</sub-title>
+    <desc>After Schwoz creates a disease that accidentally affects Charlotte, Henry, his family, and even Ray, he quarantines them in Henry's house in order to find a cure.</desc>
+    <episode-num system="xmltv_ns">310</episode-num>
+  </programme>
+  <programme start="20261212183500 +0000" stop="20261212190100 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>A Tale of Two Pipers</sub-title>
+    <desc>Henry gets an unexpected visitor claiming to be from the future; when a boy-robot killing machine steps onto the scene, the gang must find a way to save everyone from an apocalyptic future.</desc>
+    <episode-num system="xmltv_ns">523</episode-num>
+  </programme>
+  <programme start="20261212190100 +0000" stop="20261212192700 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Christmas Danger</sub-title>
+    <desc>When Captain Man gets arrested for committing a petty crime, he is forced to spend Christmas in jail.</desc>
+    <episode-num system="xmltv_ns">209</episode-num>
+  </programme>
+  <programme start="20261212192700 +0000" stop="20261212195400 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>A Fiñata Full of Death Bugs</sub-title>
+    <desc>When a dangerous piñata winds up at a child's birthday party, Kid Danger and Captain Man must go undercover to step in before it is too late.</desc>
+    <episode-num system="xmltv_ns">301</episode-num>
+  </programme>
+  <programme start="20261212195400 +0000" stop="20261212202000 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>The Beat Goes On</sub-title>
+    <desc>Henry finds himself in danger when he realizes Dr. Minyak has transformed Charlotte into a super strong being set to capture Kid Danger and Captain Man.</desc>
+    <episode-num system="xmltv_ns">201</episode-num>
+  </programme>
+  <programme start="20261212202000 +0000" stop="20261212204600 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>The Whole Bilsky Family</sub-title>
+    <desc>Henry's nerves are tested when Piper invites her new boyfriend and his family over for dinner.</desc>
+    <episode-num system="xmltv_ns">512</episode-num>
+  </programme>
+  <programme start="20261212204600 +0000" stop="20261212211200 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Henry's Frittle Problem</sub-title>
+    <desc>When Henry's dad gets an offer for a new job in Bordertown, Henry and Ray go undercover to try and stop him from getting the job and prevent Henry from having to move.</desc>
+    <episode-num system="xmltv_ns">415</episode-num>
+  </programme>
+  <programme start="20261212211200 +0000" stop="20261212213800 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Balloons of Doom</sub-title>
+    <desc>When Dr. Minyak takes the Man Fans hostage, Captain Man and Kid Danger have to find a way to rescue them without Dr. Minyak seeing them move.</desc>
+    <episode-num system="xmltv_ns">318</episode-num>
+  </programme>
+  <programme start="20261212213800 +0000" stop="20261212220500 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Double Date Danger</sub-title>
+    <desc>When Miss Shapen's niece comes into town and chooses Jasper over Henry, he discovers that she has much bigger plans in the works.</desc>
+    <episode-num system="xmltv_ns">314</episode-num>
+  </programme>
+  <programme start="20261212220500 +0000" stop="20261212223200 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Holiday Punch</sub-title>
+    <desc>When a new species of moth eats all the Christmas trees in Swellview, Captain Man and Kid Danger head over to Neighborville to buy more; on the way back they're attacked by shady tree dealers and have to fight to save Christmas.</desc>
+    <episode-num system="xmltv_ns">529</episode-num>
+  </programme>
+  <programme start="20261212223200 +0000" stop="20261212225800 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Captain Mom</sub-title>
+    <desc>When labor pains leave Captain Man helpless, Kid Danger and Piper step up to take on a couple of slick grease thieves.</desc>
+    <episode-num system="xmltv_ns">526</episode-num>
+  </programme>
+  <programme start="20261212225800 +0000" stop="20261212232500 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Escape Room</sub-title>
+    <desc>Kid Danger and Captain Man enter an escape room by a factory owner with a </desc>
+    <episode-num system="xmltv_ns">536</episode-num>
+  </programme>
+  <programme start="20261212232500 +0000" stop="20261212235100 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>The Beginning of the End</sub-title>
+    <desc>Kid Danger reveals to Captain Man that he doesn't want to be stuck in Swellview and be his sidekick forever; to make matters worse, Kid Danger is recruited by another town to be their hero.</desc>
+    <episode-num system="xmltv_ns">537</episode-num>
+  </programme>
+  <programme start="20261212235100 +0000" stop="20261213001800 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>My Phony Valentine</sub-title>
+    <desc>When Henry's crush goes on a date with someone else, Schwoz provides an android to make her jealous; Ray has an unpleasant date with one of Henry's teachers.</desc>
+    <episode-num system="xmltv_ns">116</episode-num>
+  </programme>
+  <programme start="20261213001800 +0000" stop="20261213004500 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Caved In</sub-title>
+    <desc>Henry, Charlotte and Ray are trapped inside when Jasper accidentally triggers the emergency lockdown mode for Junk-N-Stuff and the Man Cave.</desc>
+    <episode-num system="xmltv_ns">117</episode-num>
+  </programme>
+  <programme start="20261213004500 +0000" stop="20261213011100 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Christmas Danger</sub-title>
+    <desc>When Captain Man gets arrested for committing a petty crime, he is forced to spend Christmas in jail.</desc>
+    <episode-num system="xmltv_ns">209</episode-num>
+  </programme>
+  <programme start="20261213011100 +0000" stop="20261213013700 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Brawl in the Hall</sub-title>
+    <desc>When Charlotte is challenged to a fight at school, Captain Man and Kid Danger step in to try and help Charlotte defend herself.</desc>
+    <episode-num system="xmltv_ns">405</episode-num>
+  </programme>
+  <programme start="20261213013700 +0000" stop="20261213020400 +0000" channel="teen-nick">
+    <title>Henry Danger</title>
+    <sub-title>Grand Theft Otto</sub-title>
+    <desc>When Piper's school parrot, Otto, starts to repeat that Henry is Kid Danger, Henry and Jasper have to stall until Ray, Charlotte and Schwoz can find a way to fix things.</desc>
+    <episode-num system="xmltv_ns">511</episode-num>
+  </programme>
+  <programme start="20261213020400 +0000" stop="20261213033200 +0000" channel="teen-nick">
+    <title>Movie</title>
+    <sub-title>A Loud House Christmas Movie: Naughty or Nice</sub-title>
+    <desc>Desperate to get off Santa's naughty list, Lincoln hacks into the North Pole computers and puts himself on the nice list. However, when the hack gets out of control, he ends up reversing the lists around the world.</desc>
+  </programme>
+  <programme start="20261213033200 +0000" stop="20261213035800 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Snow Escape; Snow News Day</sub-title>
+    <desc>To make it to school, the Louds must survive a monstrous Lynn when the weatherman declares it a Packing Day; when there are signs of a yeti in Royal Woods, the Action News Team sets out to prove its existence.</desc>
+    <episode-num system="xmltv_ns">623</episode-num>
+  </programme>
+  <programme start="20261213035800 +0000" stop="20261213042400 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Friended! With the Casagrandes</sub-title>
+    <desc>Ronnie Anne makes friends with Sid, a girl whose family wants to rent the apartment upstairs; when it looks like another couple might get it first, the girls resort to sabotage to try and dissuade them.</desc>
+    <episode-num system="xmltv_ns">401</episode-num>
+  </programme>
+  <programme start="20261213042400 +0000" stop="20261213045000 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Season's Cheatings; A Flipmas Carol</sub-title>
+    <desc>Lincoln tries to game the family gift swap and ends up learning a valuable lesson; a Scrooge-like Flip is visited by three ghosts in a take on </desc>
+    <episode-num system="xmltv_ns">508</episode-num>
+  </programme>
+  <programme start="20261213045000 +0000" stop="20261213051600 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Deal Me Out; Friendzy</sub-title>
+    <desc>Lincoln and Clyde worry that they may be too old to still be playing Ace Savvy; Lincoln discovers that having a friend over means getting special privileges, and he takes advantage of that.</desc>
+    <episode-num system="xmltv_ns">310</episode-num>
+  </programme>
+  <programme start="20261213051600 +0000" stop="20261213054200 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Waking History; Pranks Fore Nothing</sub-title>
+    <desc>Eager to uncover secrets from the past, Lisa uses her technology to wake up a frozen caveman; to win the prank war between Fairway University and their rival Par College, Lori recruits the help of Luan.</desc>
+    <episode-num system="xmltv_ns">701</episode-num>
+  </programme>
+  <programme start="20261213054200 +0000" stop="20261213060800 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Zach Attack; Flying Solo</sub-title>
+    <desc>Zach and Rusty fake an alien landing, which sends the whole town on a hunt for little green men; Clyde thinks he's guaranteed the Glee Club solo, until Lincoln accidentally auditions and lands the part.</desc>
+    <episode-num system="xmltv_ns">512</episode-num>
+  </programme>
+  <programme start="20261213060800 +0000" stop="20261213063400 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Cooked!</sub-title>
+    <desc>The kids promise to help their dad with the opening of his new restaurant by coming up with promotions, but their lack of teamwork and crazy promos lead to a nightmare in the kitchen.</desc>
+    <episode-num system="xmltv_ns">326</episode-num>
+  </programme>
+  <programme start="20261213063400 +0000" stop="20261213070000 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Summer Camp: Treasure Haunt; Summer Camp: Brawl of the Wild</sub-title>
+    <desc>When Lincoln and Clyde discover a centuries-old pirate flag, they accidentally awaken the ghost of a vengeful zombie pirate and his octopus sidekick; during a nature hike gone wrong, Leni clashes with a snarky co-counselor.</desc>
+    <episode-num system="xmltv_ns">1002</episode-num>
+  </programme>
+  <programme start="20261213070000 +0000" stop="20261213072400 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Summer Camp: Ticked Off</sub-title>
+    <desc>The Loud family and Clyde arrive for a fun-filled summer at Camp Mastodon, but Lincoln and Clyde quickly find themselves in a battle against the toughest bunk at camp.</desc>
+    <episode-num system="xmltv_ns">913</episode-num>
+  </programme>
+  <programme start="20261213072400 +0000" stop="20261213074800 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Lights, Camera, Nuclear Reaction; Food Courting</sub-title>
+    <desc>Lincoln and Clyde's David Steele movie turns high-stakes when Lisa builds a nuclear reactor; when Leni realizes Miguel has a crush on Gavin, the new food court employee, she sets out to help Miguel woo him.</desc>
+    <episode-num system="xmltv_ns">614</episode-num>
+  </programme>
+  <programme start="20261213074800 +0000" stop="20261213081200 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Crystal Ballin'; The Most Dangerous Gamer</sub-title>
+    <desc>Lynn tries to take control of her future when Lucy's crystal ball shows a lackluster vision of her future; Lincoln, Clyde, and Kara compete for the chance to meet ThumbZ and beta test his latest game.</desc>
+    <episode-num system="xmltv_ns">901</episode-num>
+  </programme>
+  <programme start="20261213081200 +0000" stop="20261213083600 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>11 Louds a Leapin'</sub-title>
+    <desc>As the Louds prepare for Christmas, Lincoln's sled goes into their neighbor's yard, leading Lincoln and Clyde to attempt a rescue mission.</desc>
+    <episode-num system="xmltv_ns">201</episode-num>
+  </programme>
+  <programme start="20261213083600 +0000" stop="20261213090000 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Pet Project; Cuff Break</sub-title>
+    <desc>When Mom and the twins win a raffle to spend a weekend at a resort, Lana struggles to leave her pets behind. After Lincoln tests a magic trick on Grouse, they get handcuffed together and Grouse has to spend the day at middle school.</desc>
+    <episode-num system="xmltv_ns">904</episode-num>
+  </programme>
+  <programme start="20261213090000 +0000" stop="20261213092400 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Merry Diss-mass; Just Snow With It</sub-title>
+    <desc>Lynn is excited for her Swiss friend Henrik to visit, but she grows nervous when people think they're more than friends; Lincoln and friends start a shoveling business to raise money for David Steele on Ice tickets.</desc>
+    <episode-num system="xmltv_ns">902</episode-num>
+  </programme>
+  <programme start="20261213092400 +0000" stop="20261213094800 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Rough Patch; The GLOAT</sub-title>
+    <desc>After Lynn sees cousin Shiloh's athletic skills, she gets overly competitive to prove she's the greatest Loud of all time.</desc>
+    <episode-num system="xmltv_ns">906</episode-num>
+  </programme>
+  <programme start="20261213094800 +0000" stop="20261213101200 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Twas the Fight Before Christmas</sub-title>
+    <desc>Lincoln recruits his cousins to help end the years-long feud between Dad and Uncle Lance so they can finally celebrate Christmas together.</desc>
+    <episode-num system="xmltv_ns">717</episode-num>
+  </programme>
+  <programme start="20261213101200 +0000" stop="20261213103600 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Ship Wreckers; Writer's Retreat</sub-title>
+    <desc>Leni and Luna accidentally wreck Gramps's boat when their small viewing party gets out of control. Lucy struggles to come up with ideas when she's given the opportunity to write an original story for the Royal Wood's Gazette.</desc>
+  </programme>
+  <programme start="20261213103600 +0000" stop="20261213110000 +0000" channel="teen-nick">
+    <title>The Loud House</title>
+    <sub-title>Season's Cheatings; A Flipmas Carol</sub-title>
+    <desc>Lincoln tries to game the family gift swap and ends up learning a valuable lesson; a Scrooge-like Flip is visited by three ghosts in a take on </desc>
+    <episode-num system="xmltv_ns">508</episode-num>
+  </programme>
+</tv>

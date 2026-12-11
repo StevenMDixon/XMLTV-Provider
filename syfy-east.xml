@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tv>
+  <channel id="syfy-east">
+    <display-name>Syfy East</display-name>
+    <icon src="https://cdn.tvpassport.com/image/station/240x135/v2/s11097_h15_ae.png"/>
+  </channel>
+  <programme start="20261210110000 +0000" stop="20261210113000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Two</sub-title>
+    <desc>A man (Charles Bronson) and a woman (Elizabeth Montgomery) -- the sole survivors of a devastating global war -- meet in the shambles of a city destroyed six years prior.</desc>
+    <episode-num system="xmltv_ns">66</episode-num>
+  </programme>
+  <programme start="20261210113000 +0000" stop="20261210120000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Ring-a-Ding Girl</sub-title>
+    <desc>Movie star Bunny Blake receives an opal ring from her hometown fan club which enables her to see images of her friends and family.</desc>
+    <episode-num system="xmltv_ns">116</episode-num>
+  </programme>
+  <programme start="20261210120000 +0000" stop="20261210123000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>One More Pallbearer</sub-title>
+    <desc>A wealthy man devises an elaborate hoax to force three people to apologize for humiliating him earlier in his life.</desc>
+    <episode-num system="xmltv_ns">82</episode-num>
+  </programme>
+  <programme start="20261210123000 +0000" stop="20261210130000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>The Jungle</sub-title>
+    <desc>A prospector, threatened with death by a native conjuror for violating African land, feels himself stalked in the deserted streets of Manhattan by some giant jungle beast.</desc>
+    <episode-num system="xmltv_ns">77</episode-num>
+  </programme>
+  <programme start="20261210130000 +0000" stop="20261210133000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Queen of the Nile</sub-title>
+    <desc>The everlasting youth of a movie star arouses the curiosity of a magazine writer.</desc>
+    <episode-num system="xmltv_ns">126</episode-num>
+  </programme>
+  <programme start="20261210133000 +0000" stop="20261210140000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>The Rip Van Winkle Caper</sub-title>
+    <desc>Four men pull off a perfect gold heist, then plan to hide out until they can safely spend their loot.</desc>
+    <episode-num system="xmltv_ns">60</episode-num>
+  </programme>
+  <programme start="20261210140000 +0000" stop="20261210143000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Come Wander With Me</sub-title>
+    <desc>A popular folk singer persuades a backwoods girl to sing an authentic ballad into his tape recorder and finds the song coming tragically true.</desc>
+    <episode-num system="xmltv_ns">136</episode-num>
+  </programme>
+  <programme start="20261210143000 +0000" stop="20261210163000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>Spirit Untamed</sub-title>
+    <desc>Lucky Prescott's life changes when she moves from her home in the city to a small frontier town and befriends a wild mustang named Spirit.</desc>
+  </programme>
+  <programme start="20261210163000 +0000" stop="20261210183000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>Please Don't Destroy: The Treasure of Foggy Mountain</sub-title>
+    <desc>It follows three friends who live together. When they realize that they don't like their life trajectory, they set off to find a gold treasure that is rumored to be buried in the nearby mountain.</desc>
+  </programme>
+  <programme start="20261210183000 +0000" stop="20261210210000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>Half Brothers</sub-title>
+    <desc>A Mexican aviation executive is shocked to discover he has an American half brother he never knew about. They soon embark on a road trip, masterminded by their ailing father, tracing the path he took as an immigrant from Mexico to America.</desc>
+  </programme>
+  <programme start="20261210210000 +0000" stop="20261210230000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>1992</sub-title>
+    <desc>Mercer is trying to rebuild his life and his relationship with his son amid the turbulent Los Angeles riots in 1992. Across town, another father and son put their own strained relationship to the test as they plan a risky heist where Mercer works.</desc>
+  </programme>
+  <programme start="20261210230000 +0000" stop="20261211020000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>Snowpiercer</sub-title>
+    <desc>A post-apocalyptic ice age forces humanity's last survivors aboard a globe-spanning supertrain. One man will risk everything to lead a revolt for control of the engine and the future of the world.</desc>
+  </programme>
+  <programme start="20261211020000 +0000" stop="20261211050000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>Ambulance</sub-title>
+    <desc>A decorated veteran teams up with his adoptive brother to steal $32 million from a Los Angeles bank. When their getaway goes wrong, the desperate thieves hijack an ambulance that's carrying a wounded cop and an EMT worker.</desc>
+  </programme>
+  <programme start="20261211050000 +0000" stop="20261211070000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>1992</sub-title>
+    <desc>Mercer is trying to rebuild his life and his relationship with his son amid the turbulent Los Angeles riots in 1992. Across town, another father and son put their own strained relationship to the test as they plan a risky heist where Mercer works.</desc>
+  </programme>
+  <programme start="20261211070000 +0000" stop="20261211073000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Ninety Years Without Slumbering</sub-title>
+    <desc>A retired watchmaker (Ed Wynn) fears that when his grandfather's clock stops ticking, his own life will end.</desc>
+    <episode-num system="xmltv_ns">115</episode-num>
+  </programme>
+  <programme start="20261211073000 +0000" stop="20261211080000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>The Mighty Casey</sub-title>
+    <desc>The manager of a baseball team on a losing streak hires a robot pitcher called Casey.</desc>
+    <episode-num system="xmltv_ns">35</episode-num>
+  </programme>
+  <programme start="20261211080000 +0000" stop="20261211083000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Person or Persons Unknown</sub-title>
+    <desc>A man awakens one morning to find that no one recognizes him, not even his mother.</desc>
+    <episode-num system="xmltv_ns">92</episode-num>
+  </programme>
+  <programme start="20261211083000 +0000" stop="20261211090000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>A Kind of Stopwatch</sub-title>
+    <desc>Thomas Patrick McNulty is given a watch that possesses a strange power.</desc>
+    <episode-num system="xmltv_ns">106</episode-num>
+  </programme>
+  <programme start="20261211090000 +0000" stop="20261211093000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Nightmare as a Child</sub-title>
+    <desc>A teacher returns to her apartment to find a child waiting for her.</desc>
+    <episode-num system="xmltv_ns">29</episode-num>
+  </programme>
+  <programme start="20261211093000 +0000" stop="20261211103000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Valley of the Shadow</sub-title>
+    <desc>A reporter (Ed Nelson) visits a town whose inhabitants can manipulate time, energy and matter. With James Doohan.</desc>
+    <episode-num system="xmltv_ns">6</episode-num>
+  </programme>
+  <programme start="20261211103000 +0000" stop="20261211110000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>A Short Drink From a Certain Fountain</sub-title>
+    <desc>When a man takes a youth serum, the potion goes beyond its intended effect, and he regresses to infancy.</desc>
+    <episode-num system="onscreen">1088-01</episode-num>
+  </programme>
+  <programme start="20261211110000 +0000" stop="20261211120000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Mute</sub-title>
+    <desc>Parents raise their daughter (Ann Jillian) without verbal communication in order to fully develop her telepathic powers.</desc>
+    <episode-num system="xmltv_ns">3</episode-num>
+  </programme>
+  <programme start="20261211120000 +0000" stop="20261211123000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>The Midnight Sun</sub-title>
+    <desc>The Earth falls out of its orbit and starts moving toward the sun.</desc>
+    <episode-num system="xmltv_ns">75</episode-num>
+  </programme>
+  <programme start="20261211123000 +0000" stop="20261211130000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>The After Hours</sub-title>
+    <desc>Marsha White goes to a department store to buy a gold thimble.</desc>
+    <episode-num system="xmltv_ns">34</episode-num>
+  </programme>
+  <programme start="20261211130000 +0000" stop="20261211133000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Young Man's Fancy</sub-title>
+    <desc>Newlywed Alex Walker returns to his home and yearns for the days of his childhood.</desc>
+    <episode-num system="xmltv_ns">100</episode-num>
+  </programme>
+  <programme start="20261211133000 +0000" stop="20261211153000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>Dragon Dynasty</sub-title>
+    <desc>An Italian explorer (Federico Castelluccio) and his men battle two dragons sent by an evil wizard to destroy their homeland.</desc>
+  </programme>
+  <programme start="20261211153000 +0000" stop="20261211180000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>Half Brothers</sub-title>
+    <desc>A Mexican aviation executive is shocked to discover he has an American half brother he never knew about. They soon embark on a road trip, masterminded by their ailing father, tracing the path he took as an immigrant from Mexico to America.</desc>
+  </programme>
+  <programme start="20261211180000 +0000" stop="20261211210000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>Snowpiercer</sub-title>
+    <desc>A post-apocalyptic ice age forces humanity's last survivors aboard a globe-spanning supertrain. One man will risk everything to lead a revolt for control of the engine and the future of the world.</desc>
+  </programme>
+  <programme start="20261211210000 +0000" stop="20261212000000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>Ambulance</sub-title>
+    <desc>A decorated veteran teams up with his adoptive brother to steal $32 million from a Los Angeles bank. When their getaway goes wrong, the desperate thieves hijack an ambulance that's carrying a wounded cop and an EMT worker.</desc>
+  </programme>
+  <programme start="20261212000000 +0000" stop="20261212020000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>The Forever Purge</sub-title>
+    <desc>All the rules are broken as a sect of lawless marauders decides that the annual Purge does not stop at daybreak and instead should never end.</desc>
+  </programme>
+  <programme start="20261212020000 +0000" stop="20261212050000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>Kingsman: The Secret Service</sub-title>
+    <desc>A top-secret spy agency recruits an uncouth but promising street kid into its highly competitive training program, just as a twisted technological genius threatens the world.</desc>
+  </programme>
+  <programme start="20261212050000 +0000" stop="20261212073000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>Halloween Kills</sub-title>
+    <desc>The nightmare isn't over as unstoppable killer Michael Myers continues his ritual bloodbath in Haddonfield, Ill. Taking matters into its own hands, an angry mob of vigilantes hunts down Myers to end his reign of terror once and for all.</desc>
+  </programme>
+  <programme start="20261212073000 +0000" stop="20261212080000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>The Lonely</sub-title>
+    <desc>Convicted of murder, a man is sent to a deserted asteroid in space to serve a 50-year prison sentence.</desc>
+    <episode-num system="xmltv_ns">7</episode-num>
+  </programme>
+  <programme start="20261212080000 +0000" stop="20261212083000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>I Am the Night, Color Me Black</sub-title>
+    <desc>On the morning that a man is to hang for killing one of his bigoted neighbors, the townspeople find themselves thrown into an unending night.</desc>
+    <episode-num system="xmltv_ns">129</episode-num>
+  </programme>
+  <programme start="20261212083000 +0000" stop="20261212090000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>The Howling Man</sub-title>
+    <desc>Taking refuge in a European monastery during a storm, a man hears someone howling and is told it's the Devil who is being held prisoner.</desc>
+    <episode-num system="xmltv_ns">41</episode-num>
+  </programme>
+  <programme start="20261212090000 +0000" stop="20261212093000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Walking Distance</sub-title>
+    <desc>A man's need to escape the pressure of his work takes him back to his childhood.</desc>
+    <episode-num system="xmltv_ns">5</episode-num>
+  </programme>
+  <programme start="20261212093000 +0000" stop="20261212100000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>I Sing the Body Electric</sub-title>
+    <desc>A widower rents an android grandmother to take care of his three children.</desc>
+    <episode-num system="xmltv_ns">101</episode-num>
+  </programme>
+  <programme start="20261212100000 +0000" stop="20261212103000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>The Grave</sub-title>
+    <desc>A hired gunman defies a western outlaw's warning that if he ever came near his grave he'd reach up and snatch away his life.</desc>
+    <episode-num system="xmltv_ns">72</episode-num>
+  </programme>
+  <programme start="20261212103000 +0000" stop="20261212110000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Five Characters in Search of an Exit</sub-title>
+    <desc>Five people - a ballet dancer, a major, a clown, a tramp and a bagpipe player - trapped in a featureless enclosure with no idea how they got there attempt to escape.</desc>
+    <episode-num system="xmltv_ns">79</episode-num>
+  </programme>
+  <programme start="20261212110000 +0000" stop="20261212113000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Static</sub-title>
+    <desc>An old radio picks up signals from the past that unexpectedly rejuvenate a pair of elderly lovers.</desc>
+    <episode-num system="xmltv_ns">56</episode-num>
+  </programme>
+  <programme start="20261212113000 +0000" stop="20261212120000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>What's in the Box?</sub-title>
+    <desc>A man (William Demarest) sees himself on television, killing his wife (Joan Blondell).</desc>
+    <episode-num system="xmltv_ns">127</episode-num>
+  </programme>
+  <programme start="20261212120000 +0000" stop="20261212123000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Sounds and Silences</sub-title>
+    <desc>A man (John McGiver) who enjoys loud noises is driven crazy when trivial sounds become deafening to him.</desc>
+    <episode-num system="onscreen">1088-02</episode-num>
+  </programme>
+  <programme start="20261212123000 +0000" stop="20261212130000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Once Upon a Time</sub-title>
+    <desc>A janitor mischievously puts on a helmet which really is a time machine.</desc>
+    <episode-num system="xmltv_ns">78</episode-num>
+  </programme>
+  <programme start="20261212130000 +0000" stop="20261212133000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Caesar and Me</sub-title>
+    <desc>A down-at-the heels ventriloquist is the victim of both his gangster-like dummy and a strangely evil little girl.</desc>
+    <episode-num system="xmltv_ns">131</episode-num>
+  </programme>
+  <programme start="20261212133000 +0000" stop="20261212140000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Still Valley</sub-title>
+    <desc>Confederate scout Paradine is given a book of magic which will help the Confederacy win the Civil War.</desc>
+    <episode-num system="xmltv_ns">76</episode-num>
+  </programme>
+  <programme start="20261212140000 +0000" stop="20261212143000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>The Passersby</sub-title>
+    <desc>A crippled Civil War soldier comes to realize that he and the people around him are not walking away from battle. They are dead.</desc>
+    <episode-num system="xmltv_ns">69</episode-num>
+  </programme>
+  <programme start="20261212143000 +0000" stop="20261212150000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>The Long Morrow</sub-title>
+    <desc>An astronaut returns from a 30-year mission to find that his girlfriend hasn't aged at all.</desc>
+    <episode-num system="xmltv_ns">119</episode-num>
+  </programme>
+  <programme start="20261212150000 +0000" stop="20261212160000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Jess-Belle</sub-title>
+    <desc>A girl (Anne Francis) strikes a bargain with a witch to win a young man's heart. With James Best, Jeanette Nolan.</desc>
+    <episode-num system="xmltv_ns">4</episode-num>
+  </programme>
+  <programme start="20261212160000 +0000" stop="20261212183000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>Lisa Frankenstein</sub-title>
+    <desc>A misunderstood teenager and a reanimated corpse embark on a murderous journey to find love, happiness and a few missing body parts.</desc>
+  </programme>
+  <programme start="20261212183000 +0000" stop="20261212203000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>The Forever Purge</sub-title>
+    <desc>All the rules are broken as a sect of lawless marauders decides that the annual Purge does not stop at daybreak and instead should never end.</desc>
+  </programme>
+  <programme start="20261212203000 +0000" stop="20261212230000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>Halloween Kills</sub-title>
+    <desc>The nightmare isn't over as unstoppable killer Michael Myers continues his ritual bloodbath in Haddonfield, Ill. Taking matters into its own hands, an angry mob of vigilantes hunts down Myers to end his reign of terror once and for all.</desc>
+  </programme>
+  <programme start="20261212230000 +0000" stop="20261213020000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>Kingsman: The Secret Service</sub-title>
+    <desc>A top-secret spy agency recruits an uncouth but promising street kid into its highly competitive training program, just as a twisted technological genius threatens the world.</desc>
+  </programme>
+  <programme start="20261213020000 +0000" stop="20261213050000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>Fast &amp;amp; Furious Presents: Hobbs &amp;amp; Shaw</sub-title>
+    <desc>Hulking lawman Luke Hobbs teams up with lawless operative Deckard Shaw to battle a cybernetically enhanced soldier who possesses superhuman strength, a brilliant mind and a lethal pathogen that could wipe out half of the world's population.</desc>
+  </programme>
+  <programme start="20261213050000 +0000" stop="20261213073000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>Lisa Frankenstein</sub-title>
+    <desc>A misunderstood teenager and a reanimated corpse embark on a murderous journey to find love, happiness and a few missing body parts.</desc>
+  </programme>
+  <programme start="20261213073000 +0000" stop="20261213083000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>No Time Like the Past</sub-title>
+    <desc>A man (Dana Andrews) travels backward in time and tries to change events surrounding Hiroshima, Hitler and the Lusitania.</desc>
+    <episode-num system="xmltv_ns">10</episode-num>
+  </programme>
+  <programme start="20261213083000 +0000" stop="20261213090000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>The Mind and the Matter</sub-title>
+    <desc>A book about thought gives a clerk the power to accomplish anything just by willing it, leaving him free to create an ideal world.</desc>
+    <episode-num system="xmltv_ns">63</episode-num>
+  </programme>
+  <programme start="20261213090000 +0000" stop="20261213093000 +0000" channel="syfy-east">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261213093000 +0000" stop="20261213100000 +0000" channel="syfy-east">
+    <title>Ready for a safer shower? Enjoy a one-day bath remodel with Jacuzzi.</title>
+    <desc>Trusted brand Jacuzzi Bath Remodel and interior designer Christina Hall share their secrets on how you can easily and affordably transform your bathroom into a gorgeous custom, safe, stylish space in 1 day! Call for a FREE quote &amp;amp; installation.</desc>
+  </programme>
+  <programme start="20261213100000 +0000" stop="20261213103000 +0000" channel="syfy-east">
+    <title>See Wrinkles and Bags Vanish Instantly With GEN90!!</title>
+    <desc>GEN90 Instant Wrinkle Treatment with Retinol will turn back the clock! The Pharmacist's solution for wrinkles, instant and long-term! Visibly reduces the appearance of crow's feet and fine lines instantly! Get fast, visible, long-lasting results!</desc>
+  </programme>
+  <programme start="20261213103000 +0000" stop="20261213110000 +0000" channel="syfy-east">
+    <title>CSN Mint - 2027 Silver Eagles MS70 First Strike Presale</title>
+    <desc>Be among the first to reserve the new 2027 Silver American Eagle! CSN Mint offers these stunning coins certified PERFECT MS70 First Strike by ANACS, individually numbered out of 35,000; don't miss this exclusive presale opportunity!</desc>
+  </programme>
+</tv>

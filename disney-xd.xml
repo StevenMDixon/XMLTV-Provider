@@ -1,0 +1,814 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tv>
+  <channel id="disney-xd">
+    <display-name>Disney Xd</display-name>
+    <icon src="https://cdn.tvpassport.com/image/station/240x135/v2/s18279_h15_aa.png"/>
+  </channel>
+  <programme start="20261210110000 +0000" stop="20261210113000 +0000" channel="disney-xd">
+    <title>Kiff</title>
+    <sub-title>Everyday I'm Riddlin' Riddlin'; Life on the Inside</sub-title>
+    <desc>Kiff and Barry help a local bridge troll but discover he has some tricky riddles; Kiff and Barry get detention and meet a ragtag team of students who help them plot an escape.</desc>
+    <episode-num system="xmltv_ns">117</episode-num>
+  </programme>
+  <programme start="20261210113000 +0000" stop="20261210120000 +0000" channel="disney-xd">
+    <title>Kiff</title>
+    <sub-title>Weird Delivery; No Dad Ideas</sub-title>
+    <desc>Kiff and Barry want to go home, but get into a strange adventure; when he realizes Kiff doesn't know what his job is, Martin wants to prove his inventing prowess.</desc>
+    <episode-num system="xmltv_ns">118</episode-num>
+  </programme>
+  <programme start="20261210120000 +0000" stop="20261210123000 +0000" channel="disney-xd">
+    <title>Kiff</title>
+    <sub-title>Faculty Lounge; Personal Assistant</sub-title>
+    <desc>Kiff wants to see the inside of the faculty lounge, but once inside struggles to escape; Kiff tries to fail at being Helen's personal assistant so she can retake her career test.</desc>
+    <episode-num system="xmltv_ns">119</episode-num>
+  </programme>
+  <programme start="20261210123000 +0000" stop="20261210130000 +0000" channel="disney-xd">
+    <title>Kiff</title>
+    <sub-title>I Like to Move It; Hive Got an Idea</sub-title>
+    <desc>Kiff and Barry agree to move a piano for Helen in exchange for a wish, but can't agree on the wish; Kiff shows a new kid around school but can't stop his family from interfering.</desc>
+    <episode-num system="xmltv_ns">121</episode-num>
+  </programme>
+  <programme start="20261210130000 +0000" stop="20261210133000 +0000" channel="disney-xd">
+    <title>Kiff</title>
+    <sub-title>You Can't Handle the Tooth; Blooper Quest</sub-title>
+    <desc>Kiff has a lot to do today, but brushing her tooth is not on the list; Kiff, Barry and the crew set out to make a movie so they can have a fun blooper reel, but blooping is hard.</desc>
+    <episode-num system="xmltv_ns">122</episode-num>
+  </programme>
+  <programme start="20261210133000 +0000" stop="20261210140000 +0000" channel="disney-xd">
+    <title>Kiff</title>
+    <sub-title>When You Mow You Mow; Harry's Maturity Crisis</sub-title>
+    <desc>Reggie is the first kid in Table Town to mow his own lawn, and Kiff wants to be the second; when Harry runs away, Barry and Kiff do anything they can to bring him back.</desc>
+    <episode-num system="xmltv_ns">123</episode-num>
+  </programme>
+  <programme start="20261210140000 +0000" stop="20261210143000 +0000" channel="disney-xd">
+    <title>Kiff</title>
+    <sub-title>Silly Moods; Chatterly vs. Chatterly</sub-title>
+    <desc>Kiff and Barry, in a silly mood, threaten a trip to Table Town Museum; when a leftover slice of pizza goes missing in the Chatterley home, they must settle the matter in family court.</desc>
+    <episode-num system="xmltv_ns">124</episode-num>
+  </programme>
+  <programme start="20261210143000 +0000" stop="20261210150000 +0000" channel="disney-xd">
+    <title>Kiff</title>
+    <sub-title>Hungee Squirrel; Foreverangees</sub-title>
+    <desc>An unflattering photo of Kiff goes viral; a curse puts friendships to the test; Kiff and Barry's relationship is in trouble.</desc>
+    <episode-num system="xmltv_ns">125</episode-num>
+  </programme>
+  <programme start="20261210150000 +0000" stop="20261210153000 +0000" channel="disney-xd">
+    <title>Kiff</title>
+    <sub-title>Snow More Ketchup; Kiff and Barry Go To Prom</sub-title>
+    <desc>Tensions rise when everyone is trapped in the Fox mansion during a snowstorm and ketchup shortage; Kiff, Barry and Trevor crash the high school prom to feed their gossip hunger.</desc>
+    <episode-num system="xmltv_ns">126</episode-num>
+  </programme>
+  <programme start="20261210153000 +0000" stop="20261210160000 +0000" channel="disney-xd">
+    <title>Kiff</title>
+    <sub-title>Kiff Is Good at Sports; Mushroommates</sub-title>
+    <desc>Kiff discovers a hidden talent and finds out she is good at sports; unwelcome intruders overtake the Chatterley's backyard.</desc>
+    <episode-num system="xmltv_ns">127</episode-num>
+  </programme>
+  <programme start="20261210160000 +0000" stop="20261210163000 +0000" channel="disney-xd">
+    <title>Kiff</title>
+    <sub-title>Principal Helen; Dial B for Butt</sub-title>
+    <desc>Kiff and Barry intervene when Helen fills in for Principal Secretary; Kiff and her mom receive an ominous butt dial.</desc>
+    <episode-num system="xmltv_ns">128</episode-num>
+  </programme>
+  <programme start="20261210163000 +0000" stop="20261210170000 +0000" channel="disney-xd">
+    <title>Kiff</title>
+    <sub-title>Fun Uncle Pat; Kiff Escape!</sub-title>
+    <desc>Kiff's favorite uncle visits; Kiff and the crew solve an escape room.</desc>
+    <episode-num system="xmltv_ns">129</episode-num>
+  </programme>
+  <programme start="20261210170000 +0000" stop="20261210173000 +0000" channel="disney-xd">
+    <title>Kiff</title>
+    <sub-title>Beach Day; Sun's Out Buns Out</sub-title>
+    <desc>Barry and the Chatterleys go to the beach; Barry learns to swim.</desc>
+    <episode-num system="xmltv_ns">130</episode-num>
+  </programme>
+  <programme start="20261210173000 +0000" stop="20261210180000 +0000" channel="disney-xd">
+    <title>Kiff</title>
+    <sub-title>Kiff Has to Sneeze; Never Meet Your Mailboxes</sub-title>
+    <desc>Kiff has an unsneezed sneeze trapped in her head so she and Barry try everything to get it out; Kiff and Barry meet their favorite actor, but does he not like them?</desc>
+  </programme>
+  <programme start="20261210180000 +0000" stop="20261210183000 +0000" channel="disney-xd">
+    <title>Dragon Striker</title>
+    <sub-title>The Sum of its Parts</sub-title>
+    <desc>The team's unity is in jeopardy in the run-up to their first official game against The Shadows.</desc>
+  </programme>
+  <programme start="20261210183000 +0000" stop="20261210190000 +0000" channel="disney-xd">
+    <title>Bakugan</title>
+    <sub-title>Just Jump In; B.A.M. Boost</sub-title>
+    <desc>After going in search of the Bakugan brawling tournament, the Misfit Clan finds itself in a brawl, and losing isn't an option.</desc>
+  </programme>
+  <programme start="20261210190000 +0000" stop="20261210193000 +0000" channel="disney-xd">
+    <title>Yu-Gi-Oh! GO RUSH!!</title>
+    <sub-title>To Freeze or Not To Freeze</sub-title>
+    <desc>Team Earth and Team Terror team up to take down The Luug!</desc>
+  </programme>
+  <programme start="20261210193000 +0000" stop="20261210200000 +0000" channel="disney-xd">
+    <title>Pokémon the Series: Indigo League</title>
+    <sub-title>The School of Hard Knocks</sub-title>
+    <desc>Ash discovers a school for Pokémon trainers that bullies the kids to make the stronger; Misty challenges the ringleader, Giselle, to a battle.</desc>
+    <episode-num system="xmltv_ns">109</episode-num>
+  </programme>
+  <programme start="20261210200000 +0000" stop="20261210203000 +0000" channel="disney-xd">
+    <title>Beyblade X</title>
+    <sub-title>Unknown</sub-title>
+    <desc>Blader X and Ryu Isshin face off.</desc>
+  </programme>
+  <programme start="20261210203000 +0000" stop="20261210210000 +0000" channel="disney-xd">
+    <title>Lilo &amp;amp; Stitch</title>
+    <sub-title>Wishy Washy</sub-title>
+    <desc>Lilo learns about the dangers of wishes.</desc>
+    <episode-num system="xmltv_ns">220</episode-num>
+  </programme>
+  <programme start="20261210210000 +0000" stop="20261210213000 +0000" channel="disney-xd">
+    <title>Lilo &amp;amp; Stitch</title>
+    <sub-title>Lax</sub-title>
+    <desc>Stitch becomes too relaxed after he is zapped by Lax; Lilo teams up with the Recess gang in order to save her friend.</desc>
+    <episode-num system="xmltv_ns">258</episode-num>
+  </programme>
+  <programme start="20261210213000 +0000" stop="20261210220000 +0000" channel="disney-xd">
+    <title>Lilo &amp;amp; Stitch</title>
+    <sub-title>Bugby</sub-title>
+    <desc>Lilo and her friends are turned into bugs after she captures an experiment for her bug collection.</desc>
+    <episode-num system="xmltv_ns">262</episode-num>
+  </programme>
+  <programme start="20261210220000 +0000" stop="20261210223000 +0000" channel="disney-xd">
+    <title>Lilo &amp;amp; Stitch</title>
+    <sub-title>Glitch; Woops</sub-title>
+    <desc>Jumba's automated house attacks its occupants; a clumsy experiment affects Pleakley's sporting chances.</desc>
+    <episode-num system="xmltv_ns">223</episode-num>
+  </programme>
+  <programme start="20261210223000 +0000" stop="20261210230000 +0000" channel="disney-xd">
+    <title>Lilo &amp;amp; Stitch</title>
+    <sub-title>Snafu</sub-title>
+    <desc>Lilo plans a rescue mission.</desc>
+    <episode-num system="xmltv_ns">224</episode-num>
+  </programme>
+  <programme start="20261210230000 +0000" stop="20261210233000 +0000" channel="disney-xd">
+    <title>Lilo &amp;amp; Stitch</title>
+    <sub-title>Shush</sub-title>
+    <desc>Lilo winds up in trouble after an experiment helps her eavesdrop on conversations.</desc>
+    <episode-num system="xmltv_ns">225</episode-num>
+  </programme>
+  <programme start="20261210233000 +0000" stop="20261211000000 +0000" channel="disney-xd">
+    <title>Lilo &amp;amp; Stitch</title>
+    <sub-title>Morpholomew</sub-title>
+    <desc>Lilo enters a skateboarding contest; Jake Long and his grandfather visit the island.</desc>
+    <episode-num system="xmltv_ns">226</episode-num>
+  </programme>
+  <programme start="20261211000000 +0000" stop="20261211003000 +0000" channel="disney-xd">
+    <title>Lizzie McGuire</title>
+    <sub-title>Party Over Here</sub-title>
+    <desc>The gang sneaks off to an unchaperoned birthday party that gets out of hand; Matt and Sam are selected to star in a commercial.</desc>
+    <episode-num system="xmltv_ns">209</episode-num>
+  </programme>
+  <programme start="20261211003000 +0000" stop="20261211010000 +0000" channel="disney-xd">
+    <title>Lizzie McGuire</title>
+    <sub-title>She Said, He Said, She Said</sub-title>
+    <desc>Lizzie, Kate and Tudgeman land in detention after a food fight, but they each have a different version of what happened.</desc>
+    <episode-num system="xmltv_ns">222</episode-num>
+  </programme>
+  <programme start="20261211010000 +0000" stop="20261211013000 +0000" channel="disney-xd">
+    <title>Lizzie McGuire</title>
+    <sub-title>Lizzie's Eleven</sub-title>
+    <desc>Lizzie tries to get 11 of her pictures into the yearbook.</desc>
+    <episode-num system="xmltv_ns">229</episode-num>
+  </programme>
+  <programme start="20261211013000 +0000" stop="20261211020000 +0000" channel="disney-xd">
+    <title>Lizzie McGuire</title>
+    <sub-title>Dear Lizzie</sub-title>
+    <desc>Lizzie gives bad advice and must try to undo it; Matt falls victim to a fellow prankster.</desc>
+    <episode-num system="xmltv_ns">230</episode-num>
+  </programme>
+  <programme start="20261211020000 +0000" stop="20261211023000 +0000" channel="disney-xd">
+    <title>Lizzie McGuire</title>
+    <sub-title>Clueless</sub-title>
+    <desc>Lizzie and gang take part in a whodunit, and Lizzie realizes her true feelings for Gordo.</desc>
+    <episode-num system="xmltv_ns">232</episode-num>
+  </programme>
+  <programme start="20261211023000 +0000" stop="20261211030000 +0000" channel="disney-xd">
+    <title>Lizzie McGuire</title>
+    <sub-title>Bye Bye Hillridge Junior High</sub-title>
+    <desc>Gordo and Lizzie reminisce about middle school and look ahead to high school; Gordo signs Lizzie's yearbook.</desc>
+    <episode-num system="xmltv_ns">234</episode-num>
+  </programme>
+  <programme start="20261211030000 +0000" stop="20261211033000 +0000" channel="disney-xd">
+    <title>Lizzie McGuire</title>
+    <sub-title>Bunkies</sub-title>
+    <desc>Matt bunks with Lizzie after a water pipe bursts in his room; Lizzie, Gordo and Miranda participate in a school unity project.</desc>
+    <episode-num system="xmltv_ns">220</episode-num>
+  </programme>
+  <programme start="20261211033000 +0000" stop="20261211040000 +0000" channel="disney-xd">
+    <title>Lizzie McGuire</title>
+    <sub-title>A Gordo Story</sub-title>
+    <desc>Gordo learns why Parker turned down his invitation to the dance; Matt embellishes his family tree for school.</desc>
+    <episode-num system="xmltv_ns">215</episode-num>
+  </programme>
+  <programme start="20261211040000 +0000" stop="20261211043000 +0000" channel="disney-xd">
+    <title>Lizzie McGuire</title>
+    <sub-title>Grubby Longjohn's Olde Tyme Revue</sub-title>
+    <desc>Lizzie learns the value of spending time with her family.</desc>
+    <episode-num system="xmltv_ns">219</episode-num>
+  </programme>
+  <programme start="20261211043000 +0000" stop="20261211050000 +0000" channel="disney-xd">
+    <title>Lizzie McGuire</title>
+    <sub-title>The Greatest Crush of All</sub-title>
+    <desc>Lizzie, Miranda, Kate and Veruca vie for a teacher's attention; the McGuires babysit Matt's favorite chimp.</desc>
+    <episode-num system="xmltv_ns">224</episode-num>
+  </programme>
+  <programme start="20261211050000 +0000" stop="20261211053000 +0000" channel="disney-xd">
+    <title>Lizzie McGuire</title>
+    <sub-title>Grande Ole Grandma</sub-title>
+    <desc>Gordo's grandmother pays a visit; Lizzie and Matt have the run of the house.</desc>
+    <episode-num system="xmltv_ns">226</episode-num>
+  </programme>
+  <programme start="20261211053000 +0000" stop="20261211060000 +0000" channel="disney-xd">
+    <title>Lizzie McGuire</title>
+    <sub-title>My Fair Larry</sub-title>
+    <desc>Tudge goes to a party in disguise; Melina and Matt do community service with senior citizens.</desc>
+    <episode-num system="xmltv_ns">227</episode-num>
+  </programme>
+  <programme start="20261211060000 +0000" stop="20261211063000 +0000" channel="disney-xd">
+    <title>Lizzie McGuire</title>
+    <sub-title>Gordo Shuffle</sub-title>
+    <desc>Gordo maxes out his credit card trying to make a movie; Matt goes overboard on a science project.</desc>
+    <episode-num system="xmltv_ns">231</episode-num>
+  </programme>
+  <programme start="20261211063000 +0000" stop="20261211070000 +0000" channel="disney-xd">
+    <title>Lizzie McGuire</title>
+    <sub-title>My Dinner With Mr. Dig</sub-title>
+    <desc>Mr. Dig comes to Lizzie's house for dinner; Matt tries to get a good grade by inviting his teacher to dinner.</desc>
+    <episode-num system="xmltv_ns">228</episode-num>
+  </programme>
+  <programme start="20261211070000 +0000" stop="20261211073000 +0000" channel="disney-xd">
+    <title>Lizzie McGuire</title>
+    <sub-title>One of the Guys</sub-title>
+    <desc>Lizzie worries that her athleticism will be a big turn-off to the guys after she makes a game-saving tackle.</desc>
+    <episode-num system="xmltv_ns">225</episode-num>
+  </programme>
+  <programme start="20261211073000 +0000" stop="20261211080000 +0000" channel="disney-xd">
+    <title>Lizzie McGuire</title>
+    <sub-title>Magic Train</sub-title>
+    <desc>Lizzie and Miranda must face the taunts of their classmates after Kate catches them in an embarrassing situation.</desc>
+    <episode-num system="xmltv_ns">221</episode-num>
+  </programme>
+  <programme start="20261211080000 +0000" stop="20261211083000 +0000" channel="disney-xd">
+    <title>Lizzie McGuire</title>
+    <sub-title>Rumors</sub-title>
+    <desc>Lizzie accidentally starts a rumor about Kate; trouble ensues.</desc>
+    <episode-num system="xmltv_ns">103</episode-num>
+  </programme>
+  <programme start="20261211083000 +0000" stop="20261211090000 +0000" channel="disney-xd">
+    <title>Lizzie McGuire</title>
+    <sub-title>When Moms Attack</sub-title>
+    <desc>Lizzie (Hilary Duff) looks forward to a field trip until she finds out that her mother is one of the chaperons.</desc>
+    <episode-num system="xmltv_ns">105</episode-num>
+  </programme>
+  <programme start="20261211090000 +0000" stop="20261211093000 +0000" channel="disney-xd">
+    <title>Lizzie McGuire</title>
+    <sub-title>Pool Party</sub-title>
+    <desc>When Lizzie (Hilary Duff) cannot go to the year's hottest party, her friend Miranda threatens to go without her.</desc>
+    <episode-num system="xmltv_ns">101</episode-num>
+  </programme>
+  <programme start="20261211093000 +0000" stop="20261211100000 +0000" channel="disney-xd">
+    <title>Lizzie McGuire</title>
+    <sub-title>I've Got Rhythmic</sub-title>
+    <desc>Lizzie discovers that she is good at the geeky sport of rhythmic gymnastics.</desc>
+    <episode-num system="xmltv_ns">104</episode-num>
+  </programme>
+  <programme start="20261211100000 +0000" stop="20261211103000 +0000" channel="disney-xd">
+    <title>Phineas and Ferb</title>
+    <sub-title>The O.W.C.A. Files, Part II</sub-title>
+    <desc>In the midst of training three new animal agents, Doof and Perry have a serious falling out.</desc>
+  </programme>
+  <programme start="20261211103000 +0000" stop="20261211110000 +0000" channel="disney-xd">
+    <title>Phineas and Ferb</title>
+    <sub-title>For Your Ice Only; Happy New Year!</sub-title>
+    <desc>NHL superstar Luc Robitaille offers his assistance when Phineas and Ferb take an ice hockey game to the extreme; Phineas and Ferb plan their own New Year's Eve ball drop.</desc>
+    <episode-num system="xmltv_ns">402</episode-num>
+  </programme>
+  <programme start="20261211110000 +0000" stop="20261211113000 +0000" channel="disney-xd">
+    <title>Phineas and Ferb</title>
+    <sub-title>Summer Block Buster; Cloudy with a Chance of Mom</sub-title>
+    <desc>The boys decide to ramp up their local summer block party with supersized attractions; the kids work to save Mom after she is hit by Doof's inator.</desc>
+  </programme>
+  <programme start="20261211113000 +0000" stop="20261211120000 +0000" channel="disney-xd">
+    <title>Phineas and Ferb</title>
+    <sub-title>Submarine Sandwich Submarine; License to Bust</sub-title>
+    <desc>The kids build a giant submarine sandwich submarine while Doof steals food; Candace tries to bust the boys while taking her driving test; Doof causes chaos in traffic.</desc>
+  </programme>
+  <programme start="20261211120000 +0000" stop="20261211123000 +0000" channel="disney-xd">
+    <title>Phineas and Ferb</title>
+    <sub-title>Vendpocalypse: The Musical</sub-title>
+    <desc>Doof starts the vendpocalypse; Doof saves Norm.</desc>
+  </programme>
+  <programme start="20261211123000 +0000" stop="20261211130000 +0000" channel="disney-xd">
+    <title>Phineas and Ferb</title>
+    <sub-title>Dry Another Day; Deconstructing Doof</sub-title>
+    <desc>The boys build an endless ice luge to beat the heat while Doof brings oil to a water park; Candace and Doof see the same psychologist, who thinks their experiences may be connected.</desc>
+  </programme>
+  <programme start="20261211130000 +0000" stop="20261211133000 +0000" channel="disney-xd">
+    <title>Phineas and Ferb</title>
+    <sub-title>Tropey McTropeface; Biblio-Blast!</sub-title>
+    <desc>The boys build a zoetrope that goes on an adventure of its own; the kids build a bookcase that gets attacked by an army of Doof-plants.</desc>
+  </programme>
+  <programme start="20261211133000 +0000" stop="20261211140000 +0000" channel="disney-xd">
+    <title>Phineas and Ferb</title>
+    <sub-title>A Chip to the Vet; More Than an Intern</sub-title>
+    <desc>The boys bring Perry to the vet for a checkup and build a pet wash while they wait; Carl tries to help Perry stop Doof while working three other part-time jobs.</desc>
+  </programme>
+  <programme start="20261211140000 +0000" stop="20261211143000 +0000" channel="disney-xd">
+    <title>Phineas and Ferb</title>
+    <sub-title>The Aurora Perry-Alis; Lord of the Firesides</sub-title>
+    <desc>The Flynn-Fletchers take a cruise; Doof steals shrunken goods; Isabella struggles to lead the Fireside Girls on her own, while Doof renews his evil business license.</desc>
+  </programme>
+  <programme start="20261211143000 +0000" stop="20261211150000 +0000" channel="disney-xd">
+    <title>Phineas and Ferb</title>
+    <sub-title>The Candace Suit; Agent T (for Teen)</sub-title>
+    <desc>Candace puts Mom in a Candace costume in hopes that she'll finally see the boys' invention; Stacy takes on an agent role with OWCA to rescue Perry from some evil scientists.</desc>
+  </programme>
+  <programme start="20261211150000 +0000" stop="20261211153000 +0000" channel="disney-xd">
+    <title>Phineas and Ferb</title>
+    <sub-title>The Haberdasher; Out of Character</sub-title>
+    <desc>Doof becomes a Mothman; the boys make a movie set.</desc>
+  </programme>
+  <programme start="20261211153000 +0000" stop="20261211160000 +0000" channel="disney-xd">
+    <title>Phineas and Ferb</title>
+    <sub-title>The Chronicles of Meap: Meap Me in St. Louis</sub-title>
+    <desc>Meap enlists Candace and the kids to help bust his nemesis, Mitch, before he can steal a long-lost treasure hidden somewhere on Earth.</desc>
+  </programme>
+  <programme start="20261211160000 +0000" stop="20261211163000 +0000" channel="disney-xd">
+    <title>Phineas and Ferb</title>
+    <sub-title>No Slumber Party; The Ballad of Bubba Doof</sub-title>
+    <desc>The kids have a sleepover; Doof's cousin traps Perry.</desc>
+  </programme>
+  <programme start="20261211163000 +0000" stop="20261211170000 +0000" channel="disney-xd">
+    <title>Phineas and Ferb</title>
+    <sub-title>Attack of the Candace Suit; Book Flub</sub-title>
+    <desc>Buford's Candace suit comes to life and tries to take over the real Candace's life; Candace ignores her brothers for a day in order to help her Mom with a bust of her own.</desc>
+  </programme>
+  <programme start="20261211170000 +0000" stop="20261211173000 +0000" channel="disney-xd">
+    <title>Phineas and Ferb</title>
+    <sub-title>The Bad Old Days; Mantis Fact</sub-title>
+    <desc>Vanessa and Doof travel to Drusselstein while the boys dig for Mom's lost wedding ring; the kids build a bird mansion for a rare macaw while Doof deals with giant praying mantises.</desc>
+  </programme>
+  <programme start="20261211173000 +0000" stop="20261211180000 +0000" channel="disney-xd">
+    <title>Phineas and Ferb</title>
+    <sub-title>The Nightmare-Inator; Doof in Retrograde</sub-title>
+    <desc>Doof's dream-project-inator misfires and projects people's dreams for all to see; Doof becomes the center of his own solar system while Irving tries to impress Phineas and Ferb.</desc>
+  </programme>
+  <programme start="20261211180000 +0000" stop="20261211183000 +0000" channel="disney-xd">
+    <title>Dragon Striker</title>
+    <sub-title>Dragon Fever</sub-title>
+    <desc>Key struggles to control his tama when the Shadows accuse the Knights of stealing Pregrina's diadem.</desc>
+  </programme>
+  <programme start="20261211183000 +0000" stop="20261211190000 +0000" channel="disney-xd">
+    <title>Bakugan</title>
+    <sub-title>Terrible Bitter History; We're Great With Rodents!</sub-title>
+    <desc>Drago tells his friends about the war that resulted in the Bakugan arriving on Earth; the Misfits find out that Mia's dad has a Vestroian weapon.</desc>
+  </programme>
+  <programme start="20261211190000 +0000" stop="20261211193000 +0000" channel="disney-xd">
+    <title>Yu-Gi-Oh! GO RUSH!!</title>
+    <sub-title>The Zuwijo</sub-title>
+    <desc>The Zuwijo manipulates The Luug to spread chaos like never before!</desc>
+  </programme>
+  <programme start="20261211193000 +0000" stop="20261211200000 +0000" channel="disney-xd">
+    <title>Pokémon the Series: Indigo League</title>
+    <sub-title>Bulbasaur and the Hidden Village</sub-title>
+    <desc>The gang finds themselves in a town where Melanie takes care of injured or abandoned Pokémon; Ash earns a battle with Melanie.</desc>
+    <episode-num system="xmltv_ns">110</episode-num>
+  </programme>
+  <programme start="20261211200000 +0000" stop="20261211203000 +0000" channel="disney-xd">
+    <title>Beyblade X</title>
+    <sub-title>Foxes Enchant, Tanukis Bewitch</sub-title>
+    <desc>After hinting at some knowledge of how Team Persona reached 100 white stars, Yoko demands a third round of the Super Pinnacle Challenger Chooser; Multi accepts; Yoko might have an objectively higher skill, but Multi's got a crafty scheme!</desc>
+  </programme>
+  <programme start="20261211203000 +0000" stop="20261211210000 +0000" channel="disney-xd">
+    <title>Gravity Falls</title>
+    <sub-title>Blendin's Game</sub-title>
+    <desc>Blendin Blandin returns to face off with Dipper and Mabel.</desc>
+    <episode-num system="xmltv_ns">208</episode-num>
+  </programme>
+  <programme start="20261211210000 +0000" stop="20261211213000 +0000" channel="disney-xd">
+    <title>Gravity Falls</title>
+    <sub-title>The Love God</sub-title>
+    <desc>Mabel takes matchmaking too far when she steals a love potion from a real love god.</desc>
+    <episode-num system="xmltv_ns">209</episode-num>
+  </programme>
+  <programme start="20261211213000 +0000" stop="20261211220000 +0000" channel="disney-xd">
+    <title>Gravity Falls</title>
+    <sub-title>Northwest Mansion Mystery</sub-title>
+    <desc>Pacifica enlists Dipper's help to rid the Northwest Mansion of a ghost.</desc>
+    <episode-num system="xmltv_ns">211</episode-num>
+  </programme>
+  <programme start="20261211220000 +0000" stop="20261211223000 +0000" channel="disney-xd">
+    <title>Gravity Falls</title>
+    <sub-title>Not What He Seems</sub-title>
+    <desc>After government agents take Stan into custody, Dipper and Mabel question how much they really know about their Grunkle Stan.</desc>
+    <episode-num system="xmltv_ns">210</episode-num>
+  </programme>
+  <programme start="20261211223000 +0000" stop="20261211230500 +0000" channel="disney-xd">
+    <title>Gravity Falls</title>
+    <sub-title>A Tale of Two Stans</sub-title>
+    <desc>Cornered underneath the Mystery Shack, Stan must finally reveal the secrets of his past and his mysterious portal to Dipper and Mabel.</desc>
+    <episode-num system="xmltv_ns">214</episode-num>
+  </programme>
+  <programme start="20261211230500 +0000" stop="20261211233000 +0000" channel="disney-xd">
+    <title>Gravity Falls</title>
+    <sub-title>Dungeons, Dungeons and More Dungeons</sub-title>
+    <desc>Dipper finds an unlikely friend to join him with his newest obsession, a board game called Dungeons, Dungeons &amp;amp; More Dungeons.</desc>
+    <episode-num system="xmltv_ns">212</episode-num>
+  </programme>
+  <programme start="20261211233000 +0000" stop="20261212000000 +0000" channel="disney-xd">
+    <title>Gravity Falls</title>
+    <sub-title>The Stanchurian Candidate</sub-title>
+    <desc>When Grunkle Stan decides to run for mayor, Dipper and Mabel have their work cut out for them.</desc>
+    <episode-num system="xmltv_ns">213</episode-num>
+  </programme>
+  <programme start="20261212000000 +0000" stop="20261212003000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>Grandmas Don't Let Your Babies Grow Up to Play Favorites</sub-title>
+    <desc>Hannah performs for the Queen of England; in town for a surprise visit, Miley's grandmother helps Jackson prepare for his big match.</desc>
+    <episode-num system="xmltv_ns">109</episode-num>
+  </programme>
+  <programme start="20261212003000 +0000" stop="20261212010000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>It's a Mannequin's World</sub-title>
+    <desc>Robby goes astray when picking a gift for Miley, who winds up having to wear a tacky sweater to her birthday party.</desc>
+    <episode-num system="xmltv_ns">110</episode-num>
+  </programme>
+  <programme start="20261212010000 +0000" stop="20261212013000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>Mascot Love</sub-title>
+    <desc>Lilly decides to be a cheerleader so she can spend more time with Miley.</desc>
+    <episode-num system="xmltv_ns">111</episode-num>
+  </programme>
+  <programme start="20261212013000 +0000" stop="20261212020000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>Ooo, Ooo, Itchy Woman</sub-title>
+    <desc>Miley, Lilly and Oliver get revenge on Amber and Ashley during a camping trip, but what they do rebounds on Miley in her Hannah Montana identity. Meanwhile, Jackson and Robbie have a mouse problem.</desc>
+    <episode-num system="xmltv_ns">104</episode-num>
+  </programme>
+  <programme start="20261212020000 +0000" stop="20261212023000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>O Say, Can You Remember the Words?</sub-title>
+    <desc>Oliver is upset when he overhears Miley saying she doesn't want him to help with the drama class performance because of his stage fright. Then she gets nervous and forgets the words to the national anthem.</desc>
+    <episode-num system="xmltv_ns">113</episode-num>
+  </programme>
+  <programme start="20261212023000 +0000" stop="20261212030000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>Oops! I Meddled Again</sub-title>
+    <desc>Miley and Lilly decide to play matchmaker for Hannah Montana's fan Becca, who fancies Oliver. The couple do get together, but Oliver is not impressed with her snooping.</desc>
+    <episode-num system="xmltv_ns">105</episode-num>
+  </programme>
+  <programme start="20261212030000 +0000" stop="20261212033000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>On the Road Again</sub-title>
+    <desc>Robbie misses performing himself, now that he is just his daughter Hannah's manager. He agrees to do a five-night stint at an out-of-town club, with disastrous consequences.</desc>
+    <episode-num system="xmltv_ns">112</episode-num>
+  </programme>
+  <programme start="20261212033000 +0000" stop="20261212040000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>You're So Vain, You Probably Think This Zit Is About You</sub-title>
+    <desc>Lilly's dog eats her contact lenses, and she is forced to wear her old, big, black-framed glasses. Miley tells her not to be vain, but then Miley herself complains when a spot is added to her face on a poster of a skincare ad.</desc>
+    <episode-num system="xmltv_ns">106</episode-num>
+  </programme>
+  <programme start="20261212040000 +0000" stop="20261212043000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>New Kid in School</sub-title>
+    <desc>A new pupil turns out to be Jake Ryan, who stars in a hit TV show. Most people are thrilled, and he gets lots of attention, which makes Miley jealous.</desc>
+    <episode-num system="xmltv_ns">114</episode-num>
+  </programme>
+  <programme start="20261212043000 +0000" stop="20261212050000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>More Than a Zombie to Me</sub-title>
+    <desc>Miley declines Jake's invitation to the school dance but later changes her mind and finds out he has asked Lilly.</desc>
+    <episode-num system="xmltv_ns">116</episode-num>
+  </programme>
+  <programme start="20261212050000 +0000" stop="20261212053000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>Good Golly, Miss Dolly</sub-title>
+    <desc>Miley, Lilly and Miley's godmother, from Tennessee, must retrieve a videotape telling of Miley's feelings for Jake.</desc>
+    <episode-num system="xmltv_ns">118</episode-num>
+  </programme>
+  <programme start="20261212053000 +0000" stop="20261212060000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>Torn Between Two Hannahs</sub-title>
+    <desc>It's Halloween but the only thing frightening Hannah is her cousin Luann, who is threatening to tell the world that Miley and Hannah are the same person.</desc>
+    <episode-num system="xmltv_ns">126</episode-num>
+  </programme>
+  <programme start="20261212060000 +0000" stop="20261212063000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>People Who Use People</sub-title>
+    <desc>Miley is determined to make Jake jealous, but her plan backfires when the boy she chooses embarrassingly turns out to be very young. However, Jake does ask her out again in four months.</desc>
+    <episode-num system="xmltv_ns">119</episode-num>
+  </programme>
+  <programme start="20261212063000 +0000" stop="20261212070000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>Money for Nothing, Guilt for Free</sub-title>
+    <desc>Miley, Lilly and Oliver attempt to raise the most money for a school fundraiser; Jackson wants to beat Robbie at ping pong.</desc>
+    <episode-num system="xmltv_ns">115</episode-num>
+  </programme>
+  <programme start="20261212070000 +0000" stop="20261212073000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>Debt It Be</sub-title>
+    <desc>Miley goes on a spending spree and is afraid Robbie will find out, so Jackson plans to auction off some of Hannah's old clothes.</desc>
+    <episode-num system="xmltv_ns">120</episode-num>
+  </programme>
+  <programme start="20261212073000 +0000" stop="20261212080000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>My Boyfriend's Jackson and There's Gonna Be Trouble</sub-title>
+    <desc>A sneaky photographer takes a picture of Hannah and Jackson, leading everyone to believe they are an item. Hannah wants to own up, but Jackson's enjoying the limelight.</desc>
+    <episode-num system="xmltv_ns">124</episode-num>
+  </programme>
+  <programme start="20261212080000 +0000" stop="20261212083000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>We Are Family: Now Get Me Some Water!</sub-title>
+    <desc>Hannah gets her brother sacked from his beach bar job, so she's forced to make him her assistant, but that proves a disaster when he's always getting things wrong.</desc>
+    <episode-num system="xmltv_ns">122</episode-num>
+  </programme>
+  <programme start="20261212083000 +0000" stop="20261212090000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>Schooly Bully</sub-title>
+    <desc>Miley asks Roxy for help in dealing with a bully; a blizzard strands Robbie and Jackson in a cabin.</desc>
+    <episode-num system="xmltv_ns">125</episode-num>
+  </programme>
+  <programme start="20261212090000 +0000" stop="20261212093000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>The Idol Side of Me</sub-title>
+    <desc>Miley and Lilly plot revenge against Amber and Ashley; a barking dog annoys Robbie and Jackson.</desc>
+    <episode-num system="xmltv_ns">117</episode-num>
+  </programme>
+  <programme start="20261212093000 +0000" stop="20261212100000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>Smells Like Teen Sellout</sub-title>
+    <desc>Miley hates the smell of a perfume that Hannah endorses; Jackson tries out to a TV survival show.</desc>
+    <episode-num system="xmltv_ns">123</episode-num>
+  </programme>
+  <programme start="20261212100000 +0000" stop="20261212103000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>Bad Moose Rising</sub-title>
+    <desc>Miley and Jackson baby-sit for a neighbor's bratty niece; Robbie gets the flu.</desc>
+    <episode-num system="xmltv_ns">121</episode-num>
+  </programme>
+  <programme start="20261212103000 +0000" stop="20261212110000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>Me and Rico Down by the School Yard</sub-title>
+    <desc>Miley fears that a new classmate knows her secret; Jackson befriends a new student.</desc>
+    <episode-num system="xmltv_ns">203</episode-num>
+  </programme>
+  <programme start="20261212110000 +0000" stop="20261212113000 +0000" channel="disney-xd">
+    <title>Chibiverse</title>
+    <sub-title>The Chibi Quiz Challenge</sub-title>
+    <desc>Everyone's favorite squirrel, Kiff, hosts a game show.</desc>
+    <episode-num system="xmltv_ns">201</episode-num>
+  </programme>
+  <programme start="20261212113000 +0000" stop="20261212120000 +0000" channel="disney-xd">
+    <title>Bakugan</title>
+    <sub-title>Lesser Lifeforms; Exploding Sphere</sub-title>
+    <desc>At the top of the Illusion Tech building, Drago brawls against Nillious to stop his plan for world domination; the clans band together to try and defeat Nillious once and for all.</desc>
+  </programme>
+  <programme start="20261212120000 +0000" stop="20261212123000 +0000" channel="disney-xd">
+    <title>Yu-Gi-Oh! GO RUSH!!</title>
+    <sub-title>Home Away From Home</sub-title>
+    <desc>Yuhi, Yuamu and Yuga arrive in Goha City where they learn about the past, present and future of Rush Duels!</desc>
+  </programme>
+  <programme start="20261212123000 +0000" stop="20261212130000 +0000" channel="disney-xd">
+    <title>Beyblade X</title>
+    <sub-title>Crafter vs. Crafter</sub-title>
+    <desc>Five Cross shows up at Komaba Sushi to demand a battle with Jaxon.</desc>
+  </programme>
+  <programme start="20261212130000 +0000" stop="20261212133000 +0000" channel="disney-xd">
+    <title>Pokémon</title>
+    <sub-title>Pikachu's Goodbye</sub-title>
+    <desc>Could this be the end for Ash and Pikachu?</desc>
+    <episode-num system="xmltv_ns">51</episode-num>
+  </programme>
+  <programme start="20261212133000 +0000" stop="20261212140000 +0000" channel="disney-xd">
+    <title>Dragon Striker</title>
+    <sub-title>Fifth Banner, The</sub-title>
+    <desc>Ssyelle searches for a way to compete in the Tournament with Key and Milo.</desc>
+  </programme>
+  <programme start="20261212140000 +0000" stop="20261212143000 +0000" channel="disney-xd">
+    <title>Chibiverse</title>
+    <sub-title>Candace's Old Year Resolutions; Snowball BattleRoyale; Love Boat Liars</sub-title>
+    <desc>Candace tries to finish all her New Year's resolutions in one day; chibis battle for hot cocoa in a snowball war; Helen and Scratch pretend to be a couple to board a cruise ship.</desc>
+  </programme>
+  <programme start="20261212143000 +0000" stop="20261212150000 +0000" channel="disney-xd">
+    <title>Miraculous: Tales of Ladybug and Cat Noir</title>
+    <sub-title>Sublimation</sub-title>
+    <desc>Adrien makes a new friend whom Marinette is determined to befriend too; but Marinette has no clue how to become friends with someone who doesn't need to be helped.</desc>
+  </programme>
+  <programme start="20261212150000 +0000" stop="20261212153000 +0000" channel="disney-xd">
+    <title>Miraculous: Tales of Ladybug and Cat Noir</title>
+    <sub-title>Daddycop</sub-title>
+    <desc>To celebrate her hundredth kiss with Adrien, Marinette has planned a romantic evening - forgetting that she'd already planned a movie night with her girlfriends at the same time!</desc>
+  </programme>
+  <programme start="20261212153000 +0000" stop="20261212160000 +0000" channel="disney-xd">
+    <title>Phineas and Ferb</title>
+    <sub-title>Dinner Reservations; Bread Bowl Hot Tub</sub-title>
+    <desc>Vanessa and Monty bring their warring fathers, Doof and Monogram, to a </desc>
+  </programme>
+  <programme start="20261212160000 +0000" stop="20261212163000 +0000" channel="disney-xd">
+    <title>Phineas and Ferb</title>
+    <sub-title>Doofercise; Croquet Y-8</sub-title>
+    <desc>Doof gathers energy from people exercising while the kids pilot a boat that surfs concrete; Candace and Jeremy make a Perry documentary as the kids play an extreme game of croquet.</desc>
+  </programme>
+  <programme start="20261212163000 +0000" stop="20261212170000 +0000" channel="disney-xd">
+    <title>Phineas and Ferb</title>
+    <sub-title>Space Adventure; Droogenfest</sub-title>
+    <desc>While Buford is sick, Baljeet makes him watch an episode of his favorite show, </desc>
+  </programme>
+  <programme start="20261212170000 +0000" stop="20261212173000 +0000" channel="disney-xd">
+    <title>Chip 'n' Dale Rescue Rangers</title>
+    <sub-title>Parental Discretion Retired</sub-title>
+    <desc>Monty's father takes charge when he comes for a visit.</desc>
+    <episode-num system="xmltv_ns">8</episode-num>
+  </programme>
+  <programme start="20261212173000 +0000" stop="20261212180000 +0000" channel="disney-xd">
+    <title>Chip 'n' Dale Rescue Rangers</title>
+    <sub-title>A Lad in the Lamp</sub-title>
+    <desc>A genie trapped in a lamp tricks greedy Monty into trading places.</desc>
+  </programme>
+  <programme start="20261212180000 +0000" stop="20261212183000 +0000" channel="disney-xd">
+    <title>Chip 'n' Dale Rescue Rangers</title>
+    <sub-title>The Luck Stops Here</sub-title>
+    <desc>Gadget tries to help out an inventor who has had a streak of bad luck.</desc>
+  </programme>
+  <programme start="20261212183000 +0000" stop="20261212190000 +0000" channel="disney-xd">
+    <title>Chip 'n' Dale Rescue Rangers</title>
+    <sub-title>Battle of the Bulge</sub-title>
+    <desc>Monty's exercise routine hinders Chip and Dale's pursuit of flying jewel thieves.</desc>
+    <episode-num system="xmltv_ns">15</episode-num>
+  </programme>
+  <programme start="20261212190000 +0000" stop="20261212193000 +0000" channel="disney-xd">
+    <title>Chip 'n' Dale Rescue Rangers</title>
+    <sub-title>Ghost of a Chance</sub-title>
+    <desc>While trying to prevent the theft of the crown jewels, Monty releases the spirit of a dead relative.</desc>
+  </programme>
+  <programme start="20261212193000 +0000" stop="20261212200000 +0000" channel="disney-xd">
+    <title>Chip 'n' Dale Rescue Rangers</title>
+    <sub-title>An Elephant Never Suspects</sub-title>
+    <desc>The Rangers try to find out who is stealing peanuts from the elephants at the zoo.</desc>
+    <episode-num system="xmltv_ns">18</episode-num>
+  </programme>
+  <programme start="20261212200000 +0000" stop="20261212203000 +0000" channel="disney-xd">
+    <title>Chip 'n' Dale Rescue Rangers</title>
+    <sub-title>Fake Me to Your Leader</sub-title>
+    <desc>Nimnul's latest invention causes Zipper to grow at an alarming rate.</desc>
+  </programme>
+  <programme start="20261212203000 +0000" stop="20261212210000 +0000" channel="disney-xd">
+    <title>Chip 'n' Dale Rescue Rangers</title>
+    <sub-title>Last Train to Cashville</sub-title>
+    <desc>A missing toy train leads the Rangers to Fat Cat's plan to rob a bank.</desc>
+    <episode-num system="xmltv_ns">22</episode-num>
+  </programme>
+  <programme start="20261212210000 +0000" stop="20261212213000 +0000" channel="disney-xd">
+    <title>Chip 'n' Dale Rescue Rangers</title>
+    <sub-title>A Case of Stage Blight</sub-title>
+    <desc>The Rangers search the sewer system for an insane alligator.</desc>
+    <episode-num system="xmltv_ns">19</episode-num>
+  </programme>
+  <programme start="20261212213000 +0000" stop="20261212220000 +0000" channel="disney-xd">
+    <title>Chip 'n' Dale Rescue Rangers</title>
+    <sub-title>The Case of the Cola Cult</sub-title>
+    <desc>The Rangers discover a cult of rats that worships a soft drink.</desc>
+    <episode-num system="xmltv_ns">23</episode-num>
+  </programme>
+  <programme start="20261212220000 +0000" stop="20261212223000 +0000" channel="disney-xd">
+    <title>Chip 'n' Dale Rescue Rangers</title>
+    <sub-title>Throw Mummy From the Train</sub-title>
+    <desc>The Rangers search for an archaeologist who stole a mummy's ring.</desc>
+    <episode-num system="xmltv_ns">24</episode-num>
+  </programme>
+  <programme start="20261212223000 +0000" stop="20261212230000 +0000" channel="disney-xd">
+    <title>Chip 'n' Dale Rescue Rangers</title>
+    <sub-title>A Wolf in Cheap Clothing</sub-title>
+    <desc>Nimnul's new invention allows him to change bodies with other animals.</desc>
+    <episode-num system="xmltv_ns">25</episode-num>
+  </programme>
+  <programme start="20261212230000 +0000" stop="20261212233000 +0000" channel="disney-xd">
+    <title>Chip 'n' Dale Rescue Rangers</title>
+    <sub-title>Robocat</sub-title>
+    <desc>The Rangers' mechanical cat becomes deadly when Fat Cat rewrites its program.</desc>
+    <episode-num system="xmltv_ns">27</episode-num>
+  </programme>
+  <programme start="20261212233000 +0000" stop="20261213000000 +0000" channel="disney-xd">
+    <title>Chip 'n' Dale Rescue Rangers</title>
+    <sub-title>Does Pavlov Ring a Bell?</sub-title>
+    <desc>Chip and Dale become jealous when a lab rat takes a liking to Gadget.</desc>
+    <episode-num system="xmltv_ns">28</episode-num>
+  </programme>
+  <programme start="20261213000000 +0000" stop="20261213020000 +0000" channel="disney-xd">
+    <title>Movie</title>
+    <sub-title>Full-Court Miracle</sub-title>
+    <desc>Jewish schoolboys convince a former college-basketball player (Richard T. Jones) to coach their winless team.</desc>
+  </programme>
+  <programme start="20261213020000 +0000" stop="20261213023000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Mathter and Fervent</sub-title>
+    <desc>Ron's dad becomes his hero after the team encounters a villain named Matthew; he zaps Ron and afterward, everything Ron touches explodes; dad saves him by winning a math game.</desc>
+    <episode-num system="xmltv_ns">412</episode-num>
+  </programme>
+  <programme start="20261213023000 +0000" stop="20261213030000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>The Mentor of Our Discontent</sub-title>
+    <desc>Professor Dementor steals the Ultimate Remote Control, which has power over everything; Kim and Ron must foil his evil plans to take over the world.</desc>
+    <episode-num system="xmltv_ns">416</episode-num>
+  </programme>
+  <programme start="20261213030000 +0000" stop="20261213033000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Oh No! Yono!</sub-title>
+    <desc>Kim and Ron realize that Ron's step-sister, Han, is in fact a super world-saving ninja baby; Draken knows this too and is trying to destroy her.</desc>
+    <episode-num system="xmltv_ns">417</episode-num>
+  </programme>
+  <programme start="20261213033000 +0000" stop="20261213040000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Clean Slate</sub-title>
+    <desc>Drakken has another plan for world domination, but he's forgotten what it is; he steals a memory recovery machine to help him and when it explodes, Kim loses her memory too.</desc>
+    <episode-num system="xmltv_ns">418</episode-num>
+  </programme>
+  <programme start="20261213040000 +0000" stop="20261213043000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Homecoming Upset</sub-title>
+    <desc>It's time for the Homecoming Dance at Middleton High, but when Ron is crowned King and Bonnie is Queen, Kim gets jealous; she also has to cope with the mystery of a kidnapped scientist.</desc>
+    <episode-num system="xmltv_ns">419</episode-num>
+  </programme>
+  <programme start="20261213043000 +0000" stop="20261213050000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Nursery Crimes; Chasing Rufus</sub-title>
+    <desc>Kim and Ron battle henchmen to retrieve a missing pacifier; Ron accidentally leaves Rufus in Greece after a mission.</desc>
+    <episode-num system="xmltv_ns">414</episode-num>
+  </programme>
+  <programme start="20261213050000 +0000" stop="20261213053000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Larry's Birthday</sub-title>
+    <desc>Cousin Larry thinks Dementor's attack is a birthday game engineered by Kim.</desc>
+    <episode-num system="xmltv_ns">420</episode-num>
+  </programme>
+  <programme start="20261213053000 +0000" stop="20261213060000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Graduation</sub-title>
+    <desc>High school graduation is approaching and Ron is worried about how his life will change; soon he has other things to worry about, as Warmonga returns and Team Possible must mobilize to save the planet again.</desc>
+    <episode-num system="xmltv_ns">421</episode-num>
+  </programme>
+  <programme start="20261213060000 +0000" stop="20261213063000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Graduation</sub-title>
+    <desc>Kim and Drakken are kidnapped by Warmonga. Ron's determined to save them; he discovers a previously unknown power which helps him save the planet and Kim, so they can graduate on time.</desc>
+    <episode-num system="xmltv_ns">422</episode-num>
+  </programme>
+  <programme start="20261213063000 +0000" stop="20261213070000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Crush</sub-title>
+    <desc>Kim battles a giant robot as well as her fear of asking Josh to a school dance.</desc>
+    <episode-num system="xmltv_ns">113</episode-num>
+  </programme>
+  <programme start="20261213070000 +0000" stop="20261213073000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>The New Ron</sub-title>
+    <desc>Ron's new haircut makes him more popular.</desc>
+    <episode-num system="xmltv_ns">105</episode-num>
+  </programme>
+  <programme start="20261213073000 +0000" stop="20261213080000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Sink or Swim</sub-title>
+    <desc>Ron and the cheerleading squad are stranded at Camp Wannaweep.</desc>
+    <episode-num system="xmltv_ns">111</episode-num>
+  </programme>
+  <programme start="20261213080000 +0000" stop="20261213083000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Tick-Tick-Tick</sub-title>
+    <desc>A pimplelike explosive gets stuck to Kim's nose just before detention.</desc>
+    <episode-num system="xmltv_ns">101</episode-num>
+  </programme>
+  <programme start="20261213083000 +0000" stop="20261213090000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Downhill</sub-title>
+    <desc>Mutants terrorize a ski resort, while Kim's parents chaperon a school trip.</desc>
+    <episode-num system="xmltv_ns">116</episode-num>
+  </programme>
+  <programme start="20261213090000 +0000" stop="20261213093000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Bueno Nacho</sub-title>
+    <desc>Drakken plans to cover the state of Wisconsin in magma.</desc>
+    <episode-num system="xmltv_ns">102</episode-num>
+  </programme>
+  <programme start="20261213093000 +0000" stop="20261213100000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Number One</sub-title>
+    <desc>Kim teams up with a high-strung agent to find the world's most dangerous golfer.</desc>
+    <episode-num system="xmltv_ns">112</episode-num>
+  </programme>
+  <programme start="20261213100000 +0000" stop="20261213103000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Mind Games</sub-title>
+    <desc>Kim and Ron try to thwart Drakken's mind-switching device.</desc>
+    <episode-num system="xmltv_ns">106</episode-num>
+  </programme>
+  <programme start="20261213103000 +0000" stop="20261213110000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Attack of the Killer Bebes</sub-title>
+    <desc>Robotic warrior women threaten to kidnap the country's top scientists.</desc>
+    <episode-num system="xmltv_ns">104</episode-num>
+  </programme>
+</tv>

@@ -1,0 +1,1405 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tv>
+  <channel id="boomerang-east">
+    <display-name>Boomerang East</display-name>
+    <icon src="https://cdn.tvpassport.com/image/station/240x135/v2/s21883_h15_ab.png"/>
+  </channel>
+  <programme start="20261210110000 +0000" stop="20261210111000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Little Boy Boo</sub-title>
+    <desc>Foghorn attempts to woo the widowed Miss Prissy by babysitting her son.</desc>
+  </programme>
+  <programme start="20261210111000 +0000" stop="20261210112000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Devil May Hare</sub-title>
+    <desc>After reading an article about a Tasmanian devil, Bugs runs into the real thing, which wants to eat him.</desc>
+    <episode-num system="xmltv_ns">25935955</episode-num>
+  </programme>
+  <programme start="20261210112000 +0000" stop="20261210113000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Bewitched Bunny</sub-title>
+    <desc>Disguised as a truant officer, Bugs attempts to rescue Hansel and Gretel from under the witch's evil clutches.</desc>
+  </programme>
+  <programme start="20261210113000 +0000" stop="20261210114000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Stop! Look! and Hasten!</sub-title>
+    <desc>The Coyote employs a series of devices to try to capture the Road Runner.</desc>
+  </programme>
+  <programme start="20261210114000 +0000" stop="20261210115000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Dr. Jerkyl's Hide</sub-title>
+    <desc>Sylvester Cat gets chased into Dr. Jekyll's lab by a pair of canines.</desc>
+  </programme>
+  <programme start="20261210115000 +0000" stop="20261210120000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Quack Shot</sub-title>
+    <desc>Daffy attempts to prevent Elmer Fudd from hunting on his lake.</desc>
+  </programme>
+  <programme start="20261210120000 +0000" stop="20261210123000 +0000" channel="boomerang-east">
+    <title>Foster's Home for Imaginary Friends</title>
+    <sub-title>Dinner Is Swerved</sub-title>
+    <desc>Mac and Bloo have a difficult time locating the dining room.</desc>
+    <episode-num system="xmltv_ns">5</episode-num>
+  </programme>
+  <programme start="20261210123000 +0000" stop="20261210130000 +0000" channel="boomerang-east">
+    <title>Foster's Home for Imaginary Friends</title>
+    <sub-title>World Wide Wabbit</sub-title>
+    <desc>Mac and Bloo get an embarrassing video of Mr. Herriman.</desc>
+    <episode-num system="xmltv_ns">11</episode-num>
+  </programme>
+  <programme start="20261210130000 +0000" stop="20261210131000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Sheep Ahoy</sub-title>
+    <desc>Ralph the Wolf waits for the brief interlude between watchdogs before making off with a sheep; every attempt by Ralph is thwarted by Sam the Sheepdog.</desc>
+  </programme>
+  <programme start="20261210131000 +0000" stop="20261210132000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Hyde and Hare</sub-title>
+    <desc>Bugs becomes the pet of the friendly Doctor Jekyll but soon finds out about his frightening alter ego.</desc>
+  </programme>
+  <programme start="20261210132000 +0000" stop="20261210133000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>This Is a Life</sub-title>
+    <desc>Elmer Fudd brings Bugs Bunny on a parody of This is Your Life where he and Yosemite Sam try to get revenge on the rabbit; Daffy Duck laments that the show is not about him.</desc>
+  </programme>
+  <programme start="20261210133000 +0000" stop="20261210134000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>All Fowled Up</sub-title>
+    <desc>Foghorn tries to defend the chickens from Henery Hawk, who teams up with Barnyard Dawg.</desc>
+  </programme>
+  <programme start="20261210134000 +0000" stop="20261210135000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Lighthouse Mouse</sub-title>
+    <desc>Hippetty Hopper unplugs the light in the lighthouse and a boat hits the island; the Scotsman makes Sylvester capture the mouse and plug the light back in so other boats can see; Sylvester and the mouse battle back and forth.</desc>
+  </programme>
+  <programme start="20261210135000 +0000" stop="20261210140000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Sandy Claws</sub-title>
+    <desc>While enjoying a day at the beach, Tweety becomes stranded out at sea until Sylvester lends a hand to rescue him.</desc>
+  </programme>
+  <programme start="20261210140000 +0000" stop="20261210141000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Pup on a Picnic</sub-title>
+    <desc>Spike tries to ensure that he and his son have a peaceful picnic.</desc>
+  </programme>
+  <programme start="20261210141000 +0000" stop="20261210142000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Mouse for Sale</sub-title>
+    <desc>Jerry paints Tom white and sells him to a pet shop, only to have Joan buy the mouse and bring him home.</desc>
+  </programme>
+  <programme start="20261210142000 +0000" stop="20261210143000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Tom and Cherie</sub-title>
+    <desc>Jerry teaches Tuffy a lesson on what it means to be a brave Mouseketeer.</desc>
+  </programme>
+  <programme start="20261210143000 +0000" stop="20261210144000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Smarty Cat</sub-title>
+    <desc>Tom and his alley cat pals watch home movies involving Tom outwitting Spike; Jerry decides to let the bulldog know about it.</desc>
+  </programme>
+  <programme start="20261210144000 +0000" stop="20261210145000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Pecos Pest</sub-title>
+    <desc>Jerry's uncle tries to use Tom's whisker as a guitar string.</desc>
+  </programme>
+  <programme start="20261210145000 +0000" stop="20261210150000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>That's My Mommy</sub-title>
+    <desc>Quacker hatches from his egg and the naive newborn duckling immediately assumes that Tom is his mother.</desc>
+  </programme>
+  <programme start="20261210150000 +0000" stop="20261210153000 +0000" channel="boomerang-east">
+    <title>Chowder</title>
+    <sub-title>Big Ball; The Brain Freeze</sub-title>
+    <desc>While catering a sporting event, Truffles and Mung argue over the rules of the game; Chowder is frozen in a block of ice after drinking a frosty drink too quickly.</desc>
+    <episode-num system="xmltv_ns">32</episode-num>
+  </programme>
+  <programme start="20261210153000 +0000" stop="20261210160000 +0000" channel="boomerang-east">
+    <title>Chowder</title>
+    <sub-title>The Snail Car; The Lollistops</sub-title>
+    <desc>Mung wants to get a new car, but Chowder wants to keep the old one; Chowder sabotages his teeth so he can visit the dentist.</desc>
+    <episode-num system="xmltv_ns">33</episode-num>
+  </programme>
+  <programme start="20261210160000 +0000" stop="20261210161000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>The Flying Sorceress</sub-title>
+    <desc>Tom steals a witch's broomstick in order to scare Jerry with it.</desc>
+  </programme>
+  <programme start="20261210161000 +0000" stop="20261210162000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Muscle Beach Tom</sub-title>
+    <desc>Tom brings his date to the beach and disrupts Jerry's relaxation, leading to a feud.</desc>
+  </programme>
+  <programme start="20261210162000 +0000" stop="20261210163000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Down Beat Bear</sub-title>
+    <desc>Tom tries to collect a reward for an escaped dancing bear who shows up at his doorstep.</desc>
+  </programme>
+  <programme start="20261210163000 +0000" stop="20261210164000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Barbecue Brawl</sub-title>
+    <desc>Tom threatens to ruin Spike's plans for a quiet father-son barbecue with Tyke.</desc>
+  </programme>
+  <programme start="20261210164000 +0000" stop="20261210165000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Tops With Pops</sub-title>
+    <desc>Spike the bulldog warns Tom not to wake up his sleeping son Tyke; Tom accidentally grabs Tyke when he is trying to get to Jerry.</desc>
+  </programme>
+  <programme start="20261210165000 +0000" stop="20261210170000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Timid Tabby</sub-title>
+    <desc>Cousin George plans a visit, but unlike Tom, he's very afraid of mice; to ease his fears, Tom nails Jerry's mouse hole shut, but Jerry finds a way around it.</desc>
+  </programme>
+  <programme start="20261210170000 +0000" stop="20261210173000 +0000" channel="boomerang-east">
+    <title>What's New Scooby-Doo?</title>
+    <sub-title>Roller Ghoster Ride!</sub-title>
+    <desc>The gang visits an amusement park that is haunted by the Roller Ghoster, a speed-happy specter that frightens customers away from the fast rides.</desc>
+    <episode-num system="xmltv_ns">7</episode-num>
+  </programme>
+  <programme start="20261210173000 +0000" stop="20261210180000 +0000" channel="boomerang-east">
+    <title>What's New Scooby-Doo?</title>
+    <sub-title>Safari So Goodie!</sub-title>
+    <desc>The gang follows Daphne to Africa in search of disappearing wildlife.</desc>
+    <episode-num system="xmltv_ns">8</episode-num>
+  </programme>
+  <programme start="20261210180000 +0000" stop="20261210183000 +0000" channel="boomerang-east">
+    <title>Codename: Kids Next Door</title>
+    <sub-title>Operation S.P.I.N.A.C.H.; Operation M.E.S.S.A.G.E.</sub-title>
+    <desc>'Operation S.P.I.N.A.C.H.': The Spinach Armada tries to force the Kids Next Door to eat their spinach; 'Operation M.E.S.S.A.G.E.': Number 2 runs into trouble while trying to deliver a message.</desc>
+    <episode-num system="xmltv_ns">70</episode-num>
+  </programme>
+  <programme start="20261210183000 +0000" stop="20261210190000 +0000" channel="boomerang-east">
+    <title>Codename: Kids Next Door</title>
+    <sub-title>Operation B.R.I.D.G.E.; Operation S.I.X.</sub-title>
+    <desc>In 'Operation B.R.I.D.G.E.', Number 5 plans to destroy the bridge that connects the mall to a fashion shop; in 'Operation S.I.X.', Numbers 2 and 3 lead a dangerous mission to distribute cola.</desc>
+    <episode-num system="xmltv_ns">71</episode-num>
+  </programme>
+  <programme start="20261210190000 +0000" stop="20261210193000 +0000" channel="boomerang-east">
+    <title>Scooby-Doo, Where Are You!</title>
+    <sub-title>Bedlam in the Big Top</sub-title>
+    <desc>The gang investigates a mysterious clown at the local circus.</desc>
+    <episode-num system="xmltv_ns">69010</episode-num>
+  </programme>
+  <programme start="20261210193000 +0000" stop="20261210200000 +0000" channel="boomerang-east">
+    <title>Scooby-Doo, Where Are You!</title>
+    <sub-title>A Gaggle of Galloping Ghosts</sub-title>
+    <desc>The gang visits a haunted castle in Transylvania.</desc>
+    <episode-num system="xmltv_ns">69011</episode-num>
+  </programme>
+  <programme start="20261210200000 +0000" stop="20261210201000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Little Boy Boo</sub-title>
+    <desc>Foghorn attempts to woo the widowed Miss Prissy by babysitting her son.</desc>
+  </programme>
+  <programme start="20261210201000 +0000" stop="20261210202000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Devil May Hare</sub-title>
+    <desc>After reading an article about a Tasmanian devil, Bugs runs into the real thing, which wants to eat him.</desc>
+    <episode-num system="xmltv_ns">25935955</episode-num>
+  </programme>
+  <programme start="20261210202000 +0000" stop="20261210203000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Bewitched Bunny</sub-title>
+    <desc>Disguised as a truant officer, Bugs attempts to rescue Hansel and Gretel from under the witch's evil clutches.</desc>
+  </programme>
+  <programme start="20261210203000 +0000" stop="20261210204000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Stop! Look! and Hasten!</sub-title>
+    <desc>The Coyote employs a series of devices to try to capture the Road Runner.</desc>
+  </programme>
+  <programme start="20261210204000 +0000" stop="20261210205000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Dr. Jerkyl's Hide</sub-title>
+    <desc>Sylvester Cat gets chased into Dr. Jekyll's lab by a pair of canines.</desc>
+  </programme>
+  <programme start="20261210205000 +0000" stop="20261210210000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Quack Shot</sub-title>
+    <desc>Daffy attempts to prevent Elmer Fudd from hunting on his lake.</desc>
+  </programme>
+  <programme start="20261210210000 +0000" stop="20261210213000 +0000" channel="boomerang-east">
+    <title>Foster's Home for Imaginary Friends</title>
+    <sub-title>Dinner Is Swerved</sub-title>
+    <desc>Mac and Bloo have a difficult time locating the dining room.</desc>
+    <episode-num system="xmltv_ns">5</episode-num>
+  </programme>
+  <programme start="20261210213000 +0000" stop="20261210220000 +0000" channel="boomerang-east">
+    <title>Foster's Home for Imaginary Friends</title>
+    <sub-title>World Wide Wabbit</sub-title>
+    <desc>Mac and Bloo get an embarrassing video of Mr. Herriman.</desc>
+    <episode-num system="xmltv_ns">11</episode-num>
+  </programme>
+  <programme start="20261210220000 +0000" stop="20261210221000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Sheep Ahoy</sub-title>
+    <desc>Ralph the Wolf waits for the brief interlude between watchdogs before making off with a sheep; every attempt by Ralph is thwarted by Sam the Sheepdog.</desc>
+  </programme>
+  <programme start="20261210221000 +0000" stop="20261210222000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Hyde and Hare</sub-title>
+    <desc>Bugs becomes the pet of the friendly Doctor Jekyll but soon finds out about his frightening alter ego.</desc>
+  </programme>
+  <programme start="20261210222000 +0000" stop="20261210223000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>This Is a Life</sub-title>
+    <desc>Elmer Fudd brings Bugs Bunny on a parody of This is Your Life where he and Yosemite Sam try to get revenge on the rabbit; Daffy Duck laments that the show is not about him.</desc>
+  </programme>
+  <programme start="20261210223000 +0000" stop="20261210224000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>All Fowled Up</sub-title>
+    <desc>Foghorn tries to defend the chickens from Henery Hawk, who teams up with Barnyard Dawg.</desc>
+  </programme>
+  <programme start="20261210224000 +0000" stop="20261210225000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Lighthouse Mouse</sub-title>
+    <desc>Hippetty Hopper unplugs the light in the lighthouse and a boat hits the island; the Scotsman makes Sylvester capture the mouse and plug the light back in so other boats can see; Sylvester and the mouse battle back and forth.</desc>
+  </programme>
+  <programme start="20261210225000 +0000" stop="20261210230000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Sandy Claws</sub-title>
+    <desc>While enjoying a day at the beach, Tweety becomes stranded out at sea until Sylvester lends a hand to rescue him.</desc>
+  </programme>
+  <programme start="20261210230000 +0000" stop="20261210231000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Pup on a Picnic</sub-title>
+    <desc>Spike tries to ensure that he and his son have a peaceful picnic.</desc>
+  </programme>
+  <programme start="20261210231000 +0000" stop="20261210232000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Mouse for Sale</sub-title>
+    <desc>Jerry paints Tom white and sells him to a pet shop, only to have Joan buy the mouse and bring him home.</desc>
+  </programme>
+  <programme start="20261210232000 +0000" stop="20261210233000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Tom and Cherie</sub-title>
+    <desc>Jerry teaches Tuffy a lesson on what it means to be a brave Mouseketeer.</desc>
+  </programme>
+  <programme start="20261210233000 +0000" stop="20261210234000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Smarty Cat</sub-title>
+    <desc>Tom and his alley cat pals watch home movies involving Tom outwitting Spike; Jerry decides to let the bulldog know about it.</desc>
+  </programme>
+  <programme start="20261210234000 +0000" stop="20261210235000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Pecos Pest</sub-title>
+    <desc>Jerry's uncle tries to use Tom's whisker as a guitar string.</desc>
+  </programme>
+  <programme start="20261210235000 +0000" stop="20261211000000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>That's My Mommy</sub-title>
+    <desc>Quacker hatches from his egg and the naive newborn duckling immediately assumes that Tom is his mother.</desc>
+  </programme>
+  <programme start="20261211000000 +0000" stop="20261211003000 +0000" channel="boomerang-east">
+    <title>Chowder</title>
+    <sub-title>Big Ball; The Brain Freeze</sub-title>
+    <desc>While catering a sporting event, Truffles and Mung argue over the rules of the game; Chowder is frozen in a block of ice after drinking a frosty drink too quickly.</desc>
+    <episode-num system="xmltv_ns">32</episode-num>
+  </programme>
+  <programme start="20261211003000 +0000" stop="20261211010000 +0000" channel="boomerang-east">
+    <title>Chowder</title>
+    <sub-title>The Snail Car; The Lollistops</sub-title>
+    <desc>Mung wants to get a new car, but Chowder wants to keep the old one; Chowder sabotages his teeth so he can visit the dentist.</desc>
+    <episode-num system="xmltv_ns">33</episode-num>
+  </programme>
+  <programme start="20261211010000 +0000" stop="20261211011000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>The Flying Sorceress</sub-title>
+    <desc>Tom steals a witch's broomstick in order to scare Jerry with it.</desc>
+  </programme>
+  <programme start="20261211011000 +0000" stop="20261211012000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Muscle Beach Tom</sub-title>
+    <desc>Tom brings his date to the beach and disrupts Jerry's relaxation, leading to a feud.</desc>
+  </programme>
+  <programme start="20261211012000 +0000" stop="20261211013000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Down Beat Bear</sub-title>
+    <desc>Tom tries to collect a reward for an escaped dancing bear who shows up at his doorstep.</desc>
+  </programme>
+  <programme start="20261211013000 +0000" stop="20261211014000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Barbecue Brawl</sub-title>
+    <desc>Tom threatens to ruin Spike's plans for a quiet father-son barbecue with Tyke.</desc>
+  </programme>
+  <programme start="20261211014000 +0000" stop="20261211015000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Tops With Pops</sub-title>
+    <desc>Spike the bulldog warns Tom not to wake up his sleeping son Tyke; Tom accidentally grabs Tyke when he is trying to get to Jerry.</desc>
+  </programme>
+  <programme start="20261211015000 +0000" stop="20261211020000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Timid Tabby</sub-title>
+    <desc>Cousin George plans a visit, but unlike Tom, he's very afraid of mice; to ease his fears, Tom nails Jerry's mouse hole shut, but Jerry finds a way around it.</desc>
+  </programme>
+  <programme start="20261211020000 +0000" stop="20261211023000 +0000" channel="boomerang-east">
+    <title>What's New Scooby-Doo?</title>
+    <sub-title>Roller Ghoster Ride!</sub-title>
+    <desc>The gang visits an amusement park that is haunted by the Roller Ghoster, a speed-happy specter that frightens customers away from the fast rides.</desc>
+    <episode-num system="xmltv_ns">7</episode-num>
+  </programme>
+  <programme start="20261211023000 +0000" stop="20261211030000 +0000" channel="boomerang-east">
+    <title>What's New Scooby-Doo?</title>
+    <sub-title>Safari So Goodie!</sub-title>
+    <desc>The gang follows Daphne to Africa in search of disappearing wildlife.</desc>
+    <episode-num system="xmltv_ns">8</episode-num>
+  </programme>
+  <programme start="20261211030000 +0000" stop="20261211033000 +0000" channel="boomerang-east">
+    <title>Codename: Kids Next Door</title>
+    <sub-title>Operation S.P.I.N.A.C.H.; Operation M.E.S.S.A.G.E.</sub-title>
+    <desc>'Operation S.P.I.N.A.C.H.': The Spinach Armada tries to force the Kids Next Door to eat their spinach; 'Operation M.E.S.S.A.G.E.': Number 2 runs into trouble while trying to deliver a message.</desc>
+    <episode-num system="xmltv_ns">70</episode-num>
+  </programme>
+  <programme start="20261211033000 +0000" stop="20261211040000 +0000" channel="boomerang-east">
+    <title>Codename: Kids Next Door</title>
+    <sub-title>Operation B.R.I.D.G.E.; Operation S.I.X.</sub-title>
+    <desc>In 'Operation B.R.I.D.G.E.', Number 5 plans to destroy the bridge that connects the mall to a fashion shop; in 'Operation S.I.X.', Numbers 2 and 3 lead a dangerous mission to distribute cola.</desc>
+    <episode-num system="xmltv_ns">71</episode-num>
+  </programme>
+  <programme start="20261211040000 +0000" stop="20261211043000 +0000" channel="boomerang-east">
+    <title>Scooby-Doo, Where Are You!</title>
+    <sub-title>Bedlam in the Big Top</sub-title>
+    <desc>The gang investigates a mysterious clown at the local circus.</desc>
+    <episode-num system="xmltv_ns">69010</episode-num>
+  </programme>
+  <programme start="20261211043000 +0000" stop="20261211050000 +0000" channel="boomerang-east">
+    <title>Scooby-Doo, Where Are You!</title>
+    <sub-title>A Gaggle of Galloping Ghosts</sub-title>
+    <desc>The gang visits a haunted castle in Transylvania.</desc>
+    <episode-num system="xmltv_ns">69011</episode-num>
+  </programme>
+  <programme start="20261211050000 +0000" stop="20261211053000 +0000" channel="boomerang-east">
+    <title>The Powerpuff Girls</title>
+    <sub-title>Major Competition; Mr. Mojo's Rising</sub-title>
+    <desc>The girls' crime fighting positions are challenged; Mojo Jojo gains superpowers.</desc>
+    <episode-num system="xmltv_ns">7</episode-num>
+  </programme>
+  <programme start="20261211053000 +0000" stop="20261211054000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Mucho Mouse</sub-title>
+    <desc>Tom, the Olympic, U.S., and World Champion Mouse Catcher, heads to Spain to catch the mouse El Magnifico.</desc>
+  </programme>
+  <programme start="20261211054000 +0000" stop="20261211055000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Tom's Photo Finish</sub-title>
+    <desc>Tom frames the bulldog, Spike, for stealing chicken from the fridge, but Jerry uses photography to prove Spike's innocence.</desc>
+  </programme>
+  <programme start="20261211055000 +0000" stop="20261211060000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Happy Go Ducky</sub-title>
+    <desc>On Easter morning, Tom and Jerry join forces to get a baby duckling called Quacker out of the house.</desc>
+  </programme>
+  <programme start="20261211060000 +0000" stop="20261211061000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Royal Cat Nap</sub-title>
+    <desc>Tom tries to keep Jerry and Tuffy from waking the sleeping king.</desc>
+  </programme>
+  <programme start="20261211061000 +0000" stop="20261211062000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>The Vanishing Duck</sub-title>
+    <desc>Jerry and his singing duckling friend discover the delights of vanishing cream, while Tom suffers because of it.</desc>
+  </programme>
+  <programme start="20261211062000 +0000" stop="20261211063000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Tot Watchers</sub-title>
+    <desc>A babysitter more concerned with the phone leaves Tom and Jerry to watch the baby; Tom and Jerry are forced to protect a precocious baby when it wanders from its home.</desc>
+  </programme>
+  <programme start="20261211063000 +0000" stop="20261211070000 +0000" channel="boomerang-east">
+    <title>Captain Planet and the Planeteers</title>
+    <sub-title>Scorched Earth</sub-title>
+    <desc>Zarm inhabits a dictator and begins a scorched-earth policy against the environmental activists who block his development plans.</desc>
+    <episode-num system="onscreen">CPL121</episode-num>
+  </programme>
+  <programme start="20261211070000 +0000" stop="20261211073000 +0000" channel="boomerang-east">
+    <title>Captain Planet and the Planeteers</title>
+    <sub-title>Hate Canal</sub-title>
+    <desc>The Planeteers head to Venice when Verminous Skumm unleashes infected rats upon the city.</desc>
+  </programme>
+  <programme start="20261211073000 +0000" stop="20261211080000 +0000" channel="boomerang-east">
+    <title>What's New Scooby-Doo?</title>
+    <sub-title>She Sees Sea Monsters by the Sea Shore</sub-title>
+    <desc>A sea monster destroys tourists' boats. Mimi Rogers provides guest voice.</desc>
+    <episode-num system="xmltv_ns">9</episode-num>
+  </programme>
+  <programme start="20261211080000 +0000" stop="20261211083000 +0000" channel="boomerang-east">
+    <title>The Marvelous Misadventures of Flapjack</title>
+    <sub-title>Lookin' for Love in All the Wrong Barrels; Beard Buddies</sub-title>
+    <desc>Flapjack helps K'nuckles find love;Flapjack and K'nuckles enter Peppermint Larry's annual Beard-Off.</desc>
+  </programme>
+  <programme start="20261211083000 +0000" stop="20261211090000 +0000" channel="boomerang-east">
+    <title>The Marvelous Misadventures of Flapjack</title>
+    <sub-title>Mechanical Genie Island; Revenge</sub-title>
+    <desc>A mechanical genie holds Flapjack and K'nuckles hostage; Flapjack tries to make some enemies.</desc>
+    <episode-num system="xmltv_ns">11</episode-num>
+  </programme>
+  <programme start="20261211090000 +0000" stop="20261211093000 +0000" channel="boomerang-east">
+    <title>Ben 10</title>
+    <sub-title>Ben Four Good Buddy</sub-title>
+    <desc>Highway pirates use the Rust bucket in a robbery.</desc>
+    <episode-num system="xmltv_ns">47</episode-num>
+  </programme>
+  <programme start="20261211093000 +0000" stop="20261211100000 +0000" channel="boomerang-east">
+    <title>Ben 10</title>
+    <sub-title>Ready to Rumble</sub-title>
+    <desc>Ben tries to win money to replace Gwen's broken computer.</desc>
+    <episode-num system="xmltv_ns">48</episode-num>
+  </programme>
+  <programme start="20261211100000 +0000" stop="20261211101000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Ready, Set, Zoom</sub-title>
+    <desc>Wile E. Coyote uses glue, weights, rockets, and a female Road Runner costume to catch Road Runner.</desc>
+  </programme>
+  <programme start="20261211101000 +0000" stop="20261211102000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Roman Legion-Hare</sub-title>
+    <desc>Yosemite Sam tries to capture Bugs Bunny so he can be tossed to the lions.</desc>
+  </programme>
+  <programme start="20261211102000 +0000" stop="20261211103000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Guided Muscle</sub-title>
+    <desc>While cooking a tin can, the Coyote spots the Road Runner, but making himself into a giant arrow doesn't catch the bird.</desc>
+  </programme>
+  <programme start="20261211103000 +0000" stop="20261211104000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>One Froggy Evening</sub-title>
+    <desc>A man futilely struggles to make his fortune with a frog that sings and dances.</desc>
+  </programme>
+  <programme start="20261211104000 +0000" stop="20261211105000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Hare Brush</sub-title>
+    <desc>Elmer Fudd, a millionaire with a yacht and mansion, is convinced he is a rabbit; Bugs then gets convinced by his psychiatrist that he is a human; in this role reversal, Bugs goes hunting for Fudd.</desc>
+  </programme>
+  <programme start="20261211105000 +0000" stop="20261211110000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>A Kiddies Kitty</sub-title>
+    <desc>Suzanne wants a real cat to play with; Sylvester runs into her yard after being chased by a bulldog, so she adopts him.</desc>
+  </programme>
+  <programme start="20261211110000 +0000" stop="20261211111000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Pests for Guests</sub-title>
+    <desc>Gophers occupy the new chest in Elmer's bedroom; the animals create a system to store their nuts in the chest; Elmer, frustrated by this discovery, attempts to remove the gophers but is unsuccessful.</desc>
+  </programme>
+  <programme start="20261211111000 +0000" stop="20261211112000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Rabbit Rampage</sub-title>
+    <desc>The hand of an unseen animator alters Bugs Bunny's world.</desc>
+  </programme>
+  <programme start="20261211112000 +0000" stop="20261211113000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Broom-Stick Bunny</sub-title>
+    <desc>Bugs goes trick-or-treating as a witch on Halloween, but when he calls at Witch Hazel's house, she treats him as a threat to her claim of being the ugliest witch of all.</desc>
+  </programme>
+  <programme start="20261211113000 +0000" stop="20261211114000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Half-Fare Hare</sub-title>
+    <desc>Bugs looks like dinner to two starving men on the Chattanooga Choo Choo.</desc>
+  </programme>
+  <programme start="20261211114000 +0000" stop="20261211115000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Raw! Raw! Rooster!</sub-title>
+    <desc>Rhode Island Red, Foghorn's rival and college chum, visits his pal and wreaks havoc at the barnyard.</desc>
+  </programme>
+  <programme start="20261211115000 +0000" stop="20261211120000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Too Hop to Handle</sub-title>
+    <desc>Desiring Sylvester to teach him to catch mice, Sylvester Jr. creates a pipe that summons a kangaroo instead.</desc>
+  </programme>
+  <programme start="20261211120000 +0000" stop="20261211123000 +0000" channel="boomerang-east">
+    <title>Foster's Home for Imaginary Friends</title>
+    <sub-title>Berry Scary</sub-title>
+    <desc>A new imaginary friend becomes infatuated with Bloo.</desc>
+    <episode-num system="xmltv_ns">12</episode-num>
+  </programme>
+  <programme start="20261211123000 +0000" stop="20261211130000 +0000" channel="boomerang-east">
+    <title>Foster's Home for Imaginary Friends</title>
+    <sub-title>Seeing Red; Phone Home</sub-title>
+    <desc>Terrence invents an imaginary friend to attack Bloo; Bloo tries to rescue an imaginary friend.</desc>
+    <episode-num system="xmltv_ns">10</episode-num>
+  </programme>
+  <programme start="20261211130000 +0000" stop="20261211131000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>The Unexpected Pest</sub-title>
+    <desc>Sylvester must catch mice or lose his happy home.</desc>
+  </programme>
+  <programme start="20261211131000 +0000" stop="20261211132000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Stupor Duck</sub-title>
+    <desc>Daffy Duck plays Cluck Trent by day and Stupor Duck by night to fight evil in a Superman parody.</desc>
+  </programme>
+  <programme start="20261211132000 +0000" stop="20261211133000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>The Slap-Hoppy Mouse</sub-title>
+    <desc>Local cat gossip says that Sylvester is no longer a great mouse catcher; to prove them wrong Sylvester takes his son mouse-catching.</desc>
+  </programme>
+  <programme start="20261211133000 +0000" stop="20261211134000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>A Star Is Bored</sub-title>
+    <desc>Daffy Duck demands to be cast in a movie, just as the producer is looking for someone to act as Bugs Bunny's stunt double.</desc>
+  </programme>
+  <programme start="20261211134000 +0000" stop="20261211135000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>To Hare is Human</sub-title>
+    <desc>The Coyote relies on technology to try to capture Bugs Bunny.</desc>
+  </programme>
+  <programme start="20261211135000 +0000" stop="20261211140000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Rabbitson Crusoe</sub-title>
+    <desc>Bugs washes up on the island that Yosemite Sam has been living on for 20 years.</desc>
+  </programme>
+  <programme start="20261211140000 +0000" stop="20261211141000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Puppy Tale</sub-title>
+    <desc>A lost puppy follows Jerry home.</desc>
+  </programme>
+  <programme start="20261211141000 +0000" stop="20261211142000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Switchin' Kitten</sub-title>
+    <desc>A mad scientist's experiments have Tom in a tizzy.</desc>
+  </programme>
+  <programme start="20261211142000 +0000" stop="20261211143000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Down And Outing</sub-title>
+    <desc>Tom wants to go fishing with his master, but Jerry ruins his plans.</desc>
+  </programme>
+  <programme start="20261211143000 +0000" stop="20261211144000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>It's Greek To Me-ow</sub-title>
+    <desc>Tom chases Jerry around during the times of Ancient Greece.</desc>
+  </programme>
+  <programme start="20261211144000 +0000" stop="20261211145000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>High Steaks</sub-title>
+    <desc>Tom and Jerry have their eyes on steak.</desc>
+  </programme>
+  <programme start="20261211145000 +0000" stop="20261211150000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Landing Stripling</sub-title>
+    <desc>Jerry tries to thwart Tom's attempts to catch a bird for his dinner.</desc>
+  </programme>
+  <programme start="20261211150000 +0000" stop="20261211153000 +0000" channel="boomerang-east">
+    <title>Chowder</title>
+    <sub-title>Endive's Dirty Secret; Big Food</sub-title>
+    <desc>Ms. Endive suffers blackmail so that people can gain access to her pool; Chowder tries to prove the existence of Big Food while on a camping trip.</desc>
+    <episode-num system="xmltv_ns">34</episode-num>
+  </programme>
+  <programme start="20261211153000 +0000" stop="20261211160000 +0000" channel="boomerang-east">
+    <title>Chowder</title>
+    <sub-title>Paint the Town; The Blackout</sub-title>
+    <desc>Chowder creates a world on a canvas dimension; Chowder must brave the dark and an army of weirdos to restore power.</desc>
+    <episode-num system="xmltv_ns">35</episode-num>
+  </programme>
+  <programme start="20261211160000 +0000" stop="20261211161000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Tom-ic Energy</sub-title>
+    <desc>A high-speed, energetic Tom chases Jerry throughout the city; Tom chases Jerry through a bunch of different scenarios, never resting.</desc>
+  </programme>
+  <programme start="20261211161000 +0000" stop="20261211162000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Calypso Cat</sub-title>
+    <desc>Tom becomes jealous when his lady cat appears to return Calypso cat's affections.</desc>
+  </programme>
+  <programme start="20261211162000 +0000" stop="20261211163000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Sorry Safari</sub-title>
+    <desc>Tom and Jerry are in Kenya on a hunting safari and don't get along as usual.</desc>
+  </programme>
+  <programme start="20261211163000 +0000" stop="20261211164000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Dicky Moe</sub-title>
+    <desc>Tom believes at first that he is going on a cruise, but the captain of the Kumquat soon puts him to work scrubbing the deck.</desc>
+  </programme>
+  <programme start="20261211164000 +0000" stop="20261211165000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Carmen Get It!</sub-title>
+    <desc>While trying to catch Jerry, Tom keeps running afoul of an angry conductor, who believes Tom's antics are ruining his opera.</desc>
+  </programme>
+  <programme start="20261211165000 +0000" stop="20261211170000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>The Cat Above and the Mouse Below</sub-title>
+    <desc>Tom is a famous opera singer, but his performance interrupts Jerry's sleeping; the mouse does his best to ruin the show for the cat.</desc>
+  </programme>
+  <programme start="20261211170000 +0000" stop="20261211173000 +0000" channel="boomerang-east">
+    <title>What's New Scooby-Doo?</title>
+    <sub-title>Toy Scary Boo</sub-title>
+    <desc>A simple trip to the mall turns into another mystery when toys come to life.</desc>
+    <episode-num system="xmltv_ns">10</episode-num>
+  </programme>
+  <programme start="20261211173000 +0000" stop="20261211180000 +0000" channel="boomerang-east">
+    <title>What's New Scooby-Doo?</title>
+    <sub-title>Lights! Camera! Mayhem!</sub-title>
+    <desc>Scooby and the others pose as stunt doubles to flush out a ghost haunting a Hollywood movie studio.</desc>
+    <episode-num system="xmltv_ns">11</episode-num>
+  </programme>
+  <programme start="20261211180000 +0000" stop="20261211183000 +0000" channel="boomerang-east">
+    <title>Codename: Kids Next Door</title>
+    <sub-title>Operation T.R.I.C.Y.C.L.E.</sub-title>
+    <desc>Five 10-year-old agents use DIY 2x4 gadgets to battle adult and teen tyranny and protect kids' rights.</desc>
+    <episode-num system="xmltv_ns">72</episode-num>
+  </programme>
+  <programme start="20261211183000 +0000" stop="20261211190000 +0000" channel="boomerang-east">
+    <title>Codename: Kids Next Door</title>
+    <sub-title>Operation: C.A.K.E.D.; Kenny and the Chimp: Diseasy Does It; No P in the OOL</sub-title>
+    <desc>The KND try to stop their enemies' birthday party; Kenny and Chimpy are hired to do chores; Mr. Wink and Mr. Fibb extend adult swim time.</desc>
+    <episode-num system="xmltv_ns">1</episode-num>
+  </programme>
+  <programme start="20261211190000 +0000" stop="20261211193000 +0000" channel="boomerang-east">
+    <title>Scooby-Doo, Where Are You!</title>
+    <sub-title>Which Witch Is Which?</sub-title>
+    <desc>A witch and a zombie chase people away from a scary swamp.</desc>
+    <episode-num system="xmltv_ns">69013</episode-num>
+  </programme>
+  <programme start="20261211193000 +0000" stop="20261211200000 +0000" channel="boomerang-east">
+    <title>Scooby-Doo, Where Are You!</title>
+    <sub-title>Go Away Ghost Ship</sub-title>
+    <desc>The gang's boat collides with a freighter manned by Redbeard the pirate and a ghost crew.</desc>
+    <episode-num system="xmltv_ns">69014</episode-num>
+  </programme>
+  <programme start="20261211200000 +0000" stop="20261211201000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Pests for Guests</sub-title>
+    <desc>Gophers occupy the new chest in Elmer's bedroom; the animals create a system to store their nuts in the chest; Elmer, frustrated by this discovery, attempts to remove the gophers but is unsuccessful.</desc>
+  </programme>
+  <programme start="20261211201000 +0000" stop="20261211202000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Rabbit Rampage</sub-title>
+    <desc>The hand of an unseen animator alters Bugs Bunny's world.</desc>
+  </programme>
+  <programme start="20261211202000 +0000" stop="20261211203000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Broom-Stick Bunny</sub-title>
+    <desc>Bugs goes trick-or-treating as a witch on Halloween, but when he calls at Witch Hazel's house, she treats him as a threat to her claim of being the ugliest witch of all.</desc>
+  </programme>
+  <programme start="20261211203000 +0000" stop="20261211204000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Half-Fare Hare</sub-title>
+    <desc>Bugs looks like dinner to two starving men on the Chattanooga Choo Choo.</desc>
+  </programme>
+  <programme start="20261211204000 +0000" stop="20261211205000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Raw! Raw! Rooster!</sub-title>
+    <desc>Rhode Island Red, Foghorn's rival and college chum, visits his pal and wreaks havoc at the barnyard.</desc>
+  </programme>
+  <programme start="20261211205000 +0000" stop="20261211210000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Too Hop to Handle</sub-title>
+    <desc>Desiring Sylvester to teach him to catch mice, Sylvester Jr. creates a pipe that summons a kangaroo instead.</desc>
+  </programme>
+  <programme start="20261211210000 +0000" stop="20261211213000 +0000" channel="boomerang-east">
+    <title>Foster's Home for Imaginary Friends</title>
+    <sub-title>Berry Scary</sub-title>
+    <desc>A new imaginary friend becomes infatuated with Bloo.</desc>
+    <episode-num system="xmltv_ns">12</episode-num>
+  </programme>
+  <programme start="20261211213000 +0000" stop="20261211220000 +0000" channel="boomerang-east">
+    <title>Foster's Home for Imaginary Friends</title>
+    <sub-title>Seeing Red; Phone Home</sub-title>
+    <desc>Terrence invents an imaginary friend to attack Bloo; Bloo tries to rescue an imaginary friend.</desc>
+    <episode-num system="xmltv_ns">10</episode-num>
+  </programme>
+  <programme start="20261211220000 +0000" stop="20261211221000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>The Unexpected Pest</sub-title>
+    <desc>Sylvester must catch mice or lose his happy home.</desc>
+  </programme>
+  <programme start="20261211221000 +0000" stop="20261211222000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Stupor Duck</sub-title>
+    <desc>Daffy Duck plays Cluck Trent by day and Stupor Duck by night to fight evil in a Superman parody.</desc>
+  </programme>
+  <programme start="20261211222000 +0000" stop="20261211223000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>The Slap-Hoppy Mouse</sub-title>
+    <desc>Local cat gossip says that Sylvester is no longer a great mouse catcher; to prove them wrong Sylvester takes his son mouse-catching.</desc>
+  </programme>
+  <programme start="20261211223000 +0000" stop="20261211224000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>A Star Is Bored</sub-title>
+    <desc>Daffy Duck demands to be cast in a movie, just as the producer is looking for someone to act as Bugs Bunny's stunt double.</desc>
+  </programme>
+  <programme start="20261211224000 +0000" stop="20261211225000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>To Hare is Human</sub-title>
+    <desc>The Coyote relies on technology to try to capture Bugs Bunny.</desc>
+  </programme>
+  <programme start="20261211225000 +0000" stop="20261211230000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Rabbitson Crusoe</sub-title>
+    <desc>Bugs washes up on the island that Yosemite Sam has been living on for 20 years.</desc>
+  </programme>
+  <programme start="20261211230000 +0000" stop="20261211231000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Puppy Tale</sub-title>
+    <desc>A lost puppy follows Jerry home.</desc>
+  </programme>
+  <programme start="20261211231000 +0000" stop="20261211232000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Switchin' Kitten</sub-title>
+    <desc>A mad scientist's experiments have Tom in a tizzy.</desc>
+  </programme>
+  <programme start="20261211232000 +0000" stop="20261211233000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Down And Outing</sub-title>
+    <desc>Tom wants to go fishing with his master, but Jerry ruins his plans.</desc>
+  </programme>
+  <programme start="20261211233000 +0000" stop="20261211234000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>It's Greek To Me-ow</sub-title>
+    <desc>Tom chases Jerry around during the times of Ancient Greece.</desc>
+  </programme>
+  <programme start="20261211234000 +0000" stop="20261211235000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>High Steaks</sub-title>
+    <desc>Tom and Jerry have their eyes on steak.</desc>
+  </programme>
+  <programme start="20261211235000 +0000" stop="20261212000000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Landing Stripling</sub-title>
+    <desc>Jerry tries to thwart Tom's attempts to catch a bird for his dinner.</desc>
+  </programme>
+  <programme start="20261212000000 +0000" stop="20261212003000 +0000" channel="boomerang-east">
+    <title>Chowder</title>
+    <sub-title>Endive's Dirty Secret; Big Food</sub-title>
+    <desc>Ms. Endive suffers blackmail so that people can gain access to her pool; Chowder tries to prove the existence of Big Food while on a camping trip.</desc>
+    <episode-num system="xmltv_ns">34</episode-num>
+  </programme>
+  <programme start="20261212003000 +0000" stop="20261212010000 +0000" channel="boomerang-east">
+    <title>Chowder</title>
+    <sub-title>Paint the Town; The Blackout</sub-title>
+    <desc>Chowder creates a world on a canvas dimension; Chowder must brave the dark and an army of weirdos to restore power.</desc>
+    <episode-num system="xmltv_ns">35</episode-num>
+  </programme>
+  <programme start="20261212010000 +0000" stop="20261212011000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Tom-ic Energy</sub-title>
+    <desc>A high-speed, energetic Tom chases Jerry throughout the city; Tom chases Jerry through a bunch of different scenarios, never resting.</desc>
+  </programme>
+  <programme start="20261212011000 +0000" stop="20261212012000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Calypso Cat</sub-title>
+    <desc>Tom becomes jealous when his lady cat appears to return Calypso cat's affections.</desc>
+  </programme>
+  <programme start="20261212012000 +0000" stop="20261212013000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Sorry Safari</sub-title>
+    <desc>Tom and Jerry are in Kenya on a hunting safari and don't get along as usual.</desc>
+  </programme>
+  <programme start="20261212013000 +0000" stop="20261212014000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Dicky Moe</sub-title>
+    <desc>Tom believes at first that he is going on a cruise, but the captain of the Kumquat soon puts him to work scrubbing the deck.</desc>
+  </programme>
+  <programme start="20261212014000 +0000" stop="20261212015000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Carmen Get It!</sub-title>
+    <desc>While trying to catch Jerry, Tom keeps running afoul of an angry conductor, who believes Tom's antics are ruining his opera.</desc>
+  </programme>
+  <programme start="20261212015000 +0000" stop="20261212020000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>The Cat Above and the Mouse Below</sub-title>
+    <desc>Tom is a famous opera singer, but his performance interrupts Jerry's sleeping; the mouse does his best to ruin the show for the cat.</desc>
+  </programme>
+  <programme start="20261212020000 +0000" stop="20261212023000 +0000" channel="boomerang-east">
+    <title>What's New Scooby-Doo?</title>
+    <sub-title>Toy Scary Boo</sub-title>
+    <desc>A simple trip to the mall turns into another mystery when toys come to life.</desc>
+    <episode-num system="xmltv_ns">10</episode-num>
+  </programme>
+  <programme start="20261212023000 +0000" stop="20261212030000 +0000" channel="boomerang-east">
+    <title>What's New Scooby-Doo?</title>
+    <sub-title>Lights! Camera! Mayhem!</sub-title>
+    <desc>Scooby and the others pose as stunt doubles to flush out a ghost haunting a Hollywood movie studio.</desc>
+    <episode-num system="xmltv_ns">11</episode-num>
+  </programme>
+  <programme start="20261212030000 +0000" stop="20261212033000 +0000" channel="boomerang-east">
+    <title>Codename: Kids Next Door</title>
+    <sub-title>Operation T.R.I.C.Y.C.L.E.</sub-title>
+    <desc>Five 10-year-old agents use DIY 2x4 gadgets to battle adult and teen tyranny and protect kids' rights.</desc>
+    <episode-num system="xmltv_ns">72</episode-num>
+  </programme>
+  <programme start="20261212033000 +0000" stop="20261212040000 +0000" channel="boomerang-east">
+    <title>Codename: Kids Next Door</title>
+    <sub-title>Operation: C.A.K.E.D.; Kenny and the Chimp: Diseasy Does It; No P in the OOL</sub-title>
+    <desc>The KND try to stop their enemies' birthday party; Kenny and Chimpy are hired to do chores; Mr. Wink and Mr. Fibb extend adult swim time.</desc>
+    <episode-num system="xmltv_ns">1</episode-num>
+  </programme>
+  <programme start="20261212040000 +0000" stop="20261212043000 +0000" channel="boomerang-east">
+    <title>Scooby-Doo, Where Are You!</title>
+    <sub-title>Which Witch Is Which?</sub-title>
+    <desc>A witch and a zombie chase people away from a scary swamp.</desc>
+    <episode-num system="xmltv_ns">69013</episode-num>
+  </programme>
+  <programme start="20261212043000 +0000" stop="20261212050000 +0000" channel="boomerang-east">
+    <title>Scooby-Doo, Where Are You!</title>
+    <sub-title>Go Away Ghost Ship</sub-title>
+    <desc>The gang's boat collides with a freighter manned by Redbeard the pirate and a ghost crew.</desc>
+    <episode-num system="xmltv_ns">69014</episode-num>
+  </programme>
+  <programme start="20261212050000 +0000" stop="20261212053000 +0000" channel="boomerang-east">
+    <title>The Powerpuff Girls</title>
+    <sub-title>Paste Makes Waste; Ice Sore</sub-title>
+    <desc>A classmate becomes a destructive monster; Blossom has a new superpower.</desc>
+    <episode-num system="xmltv_ns">8</episode-num>
+  </programme>
+  <programme start="20261212053000 +0000" stop="20261212054000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Is There a Doctor in the Mouse?</sub-title>
+    <desc>Jerry brews a mysterious drink that triggers a change in him after he drinks it, making him fast enough to eat the food out of Tom's paw without the cat realizing what is happening to him.</desc>
+  </programme>
+  <programme start="20261212054000 +0000" stop="20261212055000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Penthouse Mouse</sub-title>
+    <desc>A snooty woman hires Tom and Calaboose Cal to rid her apartment of Jerry.</desc>
+  </programme>
+  <programme start="20261212055000 +0000" stop="20261212060000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Much Ado About Mousing</sub-title>
+    <desc>Tom makes more attempts to catch Jerry but is thwarted by Spike.</desc>
+  </programme>
+  <programme start="20261212060000 +0000" stop="20261212061000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>The Unshrinkable Jerry Mouse</sub-title>
+    <desc>A brown and white kitten is delivered to the house and instantly wins Jerry's heart, but Tom takes an instant disliking to it.</desc>
+  </programme>
+  <programme start="20261212061000 +0000" stop="20261212062000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>The Night Before Christmas</sub-title>
+    <desc>Christmas Eve antics prompt Tom to toss Jerry out in the cold.</desc>
+  </programme>
+  <programme start="20261212062000 +0000" stop="20261212063000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>The Bowling Alley Cat</sub-title>
+    <desc>Tom chases Jerry into an empty bowling alley.</desc>
+  </programme>
+  <programme start="20261212063000 +0000" stop="20261212070000 +0000" channel="boomerang-east">
+    <title>Captain Planet and the Planeteers</title>
+    <sub-title>Radiant Amazon</sub-title>
+    <desc>Sly Sludge and Duke Nukem dump toxic waste in the Amazon and imperil Ma-Ti's village; Ma-Ti seeks to avenge the damage done to his home.</desc>
+  </programme>
+  <programme start="20261212070000 +0000" stop="20261212073000 +0000" channel="boomerang-east">
+    <title>Captain Planet and the Planeteers</title>
+    <sub-title>Fare Thee Whale</sub-title>
+    <desc>The Planeteers encounter whalers and try to stop them from harvesting whales under false pretenses.</desc>
+  </programme>
+  <programme start="20261212073000 +0000" stop="20261212080000 +0000" channel="boomerang-east">
+    <title>What's New Scooby-Doo?</title>
+    <sub-title>Pompeii and Circumstance</sub-title>
+    <desc>Fred engages in mortal combat with a gladiator; a volcano erupts.</desc>
+    <episode-num system="xmltv_ns">12</episode-num>
+  </programme>
+  <programme start="20261212080000 +0000" stop="20261212083000 +0000" channel="boomerang-east">
+    <title>The Marvelous Misadventures of Flapjack</title>
+    <sub-title>Lead 'em and Weep; Sea Urchins</sub-title>
+    <desc>Bubbie tells Flapjack not to follow K'nuckles; Flapjack gets in trouble with some tough kids.</desc>
+    <episode-num system="xmltv_ns">13</episode-num>
+  </programme>
+  <programme start="20261212083000 +0000" stop="20261212090000 +0000" channel="boomerang-east">
+    <title>The Marvelous Misadventures of Flapjack</title>
+    <sub-title>The Plant Man (The Rottenest Botanist); Fish Heads</sub-title>
+    <desc>Flapjack must find fresh fruit to cure the scurvy on Stormalong and save K'nuckles' life!; Dr. Barber's experiment gone wrong takes over Stormalong and threatens the citizens.</desc>
+    <episode-num system="xmltv_ns">15</episode-num>
+  </programme>
+  <programme start="20261212090000 +0000" stop="20261212093000 +0000" channel="boomerang-east">
+    <title>Ben 10</title>
+    <sub-title>Ken Ten</sub-title>
+    <desc>In the future, Ben 10K and his son team up to battle Kevin 11.</desc>
+    <episode-num system="xmltv_ns">49</episode-num>
+  </programme>
+  <programme start="20261212093000 +0000" stop="20261212100000 +0000" channel="boomerang-east">
+    <title>Ben 10</title>
+    <sub-title>Goodbye and Good Riddance</sub-title>
+    <desc>Ben must reveal his hero side to his parents and his classmates.</desc>
+    <episode-num system="xmltv_ns">50</episode-num>
+  </programme>
+  <programme start="20261212100000 +0000" stop="20261212101000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Tree Cornered Tweety</sub-title>
+    <desc>Sylvester chases Tweety all the way out of the city and into the countryside, where all manner of obstacles await them.</desc>
+  </programme>
+  <programme start="20261212101000 +0000" stop="20261212102000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Birds Anonymous</sub-title>
+    <desc>Sylvester learns of the consequences of his passion for birds.</desc>
+  </programme>
+  <programme start="20261212102000 +0000" stop="20261212103000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Zoom and Bored</sub-title>
+    <desc>Coyote uses a bottle full of bees, a brick wall, a boulder in a catapult and a harpoon gun to try and catch the Road Runner.</desc>
+  </programme>
+  <programme start="20261212103000 +0000" stop="20261212104000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Bedevilled Rabbit</sub-title>
+    <desc>Bugs Bunny is confused when he awakes to find himself in a carrot patch in the middle of Tasmania, but things go from bad to worse when the Tasmanian Devil himself turns up.</desc>
+  </programme>
+  <programme start="20261212104000 +0000" stop="20261212105000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Go Fly a Kit</sub-title>
+    <desc>Kitten raised by an old eagle grows up learning how to fly; he uses his ability to save another cat.</desc>
+  </programme>
+  <programme start="20261212105000 +0000" stop="20261212110000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>What's Opera, Doc?</sub-title>
+    <desc>Elmer Fudd is hunting Bugs Bunny and chases him into an opera where they act out their characters.</desc>
+  </programme>
+  <programme start="20261212110000 +0000" stop="20261212111000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Hook, Line and Stinker</sub-title>
+    <desc>Wile E. Coyote tries to trap Road Runner with a pan and a mallet, while swinging from a balloon, and by placing bird seed on train tracks.</desc>
+  </programme>
+  <programme start="20261212111000 +0000" stop="20261212112000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Robin Hood Daffy</sub-title>
+    <desc>Daffy as Robin Hood has a hard time convincing Friar Tuck (Porky Pig) of his identity.</desc>
+  </programme>
+  <programme start="20261212112000 +0000" stop="20261212113000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Hare-Way to the Stars</sub-title>
+    <desc>Marvin Martian is about to destroy the Earth.</desc>
+  </programme>
+  <programme start="20261212113000 +0000" stop="20261212114000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Knighty Knight Bugs</sub-title>
+    <desc>Bugs is a hapless court jester who sneaks into the villain's castle while Black Knight Sam is snoozing.</desc>
+  </programme>
+  <programme start="20261212114000 +0000" stop="20261212115000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Weasel While You Work</sub-title>
+    <desc>Foghorn, Barnyard Dawg and the weasel go after each other in a winter wonderland.</desc>
+  </programme>
+  <programme start="20261212115000 +0000" stop="20261212120000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Hareless Wolf</sub-title>
+    <desc>A wolf is ordered by his wife to hunt down dinner, and Bugs Bunny is more than happy to show the forgetful predator all the best techniques for catching rabbits.</desc>
+  </programme>
+  <programme start="20261212120000 +0000" stop="20261212123000 +0000" channel="boomerang-east">
+    <title>Foster's Home for Imaginary Friends</title>
+    <sub-title>Who Let the Dogs In?</sub-title>
+    <desc>Eduardo tries to hide a puppy from Mr. Herriman.</desc>
+    <episode-num system="xmltv_ns">13</episode-num>
+  </programme>
+  <programme start="20261212123000 +0000" stop="20261212130000 +0000" channel="boomerang-east">
+    <title>Foster's Home for Imaginary Friends</title>
+    <sub-title>Adoptcalypse Now</sub-title>
+    <desc>Mac and Bloo try to save their friends from being adopted.</desc>
+    <episode-num system="xmltv_ns">6</episode-num>
+  </programme>
+  <programme start="20261212130000 +0000" stop="20261212131000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Pre-Hysterical Hare</sub-title>
+    <desc>Running from Elmer, Bugs wonders why there is an annual rabbit hunting season; Bugs looks back in time to 10,000 B.C. to see if it existed then.</desc>
+  </programme>
+  <programme start="20261212131000 +0000" stop="20261212132000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Don't Axe Me</sub-title>
+    <desc>Elmer's pet dog attempts to rid their home of Daffy by suggesting they use him as the evening meal.</desc>
+  </programme>
+  <programme start="20261212132000 +0000" stop="20261212133000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>A Pizza Tweety Pie</sub-title>
+    <desc>Granny takes Tweety Pie on a trip to Venice.</desc>
+  </programme>
+  <programme start="20261212133000 +0000" stop="20261212134000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Hip Hip Hurry</sub-title>
+    <desc>The coyote ingests high-speed tonic to catch up with the Road Runner but struggles to control its effects.</desc>
+  </programme>
+  <programme start="20261212134000 +0000" stop="20261212135000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Hyde and Go Tweet</sub-title>
+    <desc>Sylvester chases Tweety as he flies outside the office of Dr. Jekyll; Tweety ends up in the Hyde formula, transforming him into a giant.</desc>
+  </programme>
+  <programme start="20261212135000 +0000" stop="20261212140000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>The Cat's Paw</sub-title>
+    <desc>Sylvester tries to help Junior get a cat's paw badge for hunting birds.</desc>
+  </programme>
+  <programme start="20261212140000 +0000" stop="20261212141000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Fine Feathered Friend</sub-title>
+    <desc>Tom makes a mother hen angry.</desc>
+  </programme>
+  <programme start="20261212141000 +0000" stop="20261212142000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Sufferin' Cats</sub-title>
+    <desc>Tom battles a scruffy cat for possession of Jerry.</desc>
+  </programme>
+  <programme start="20261212142000 +0000" stop="20261212143000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Baby Puss</sub-title>
+    <desc>Jerry makes fun of Tom after he is dressed as a baby by a little girl.</desc>
+  </programme>
+  <programme start="20261212143000 +0000" stop="20261212144000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Cat Fishin'</sub-title>
+    <desc>Tom tries to use Jerry as fishing bait.</desc>
+  </programme>
+  <programme start="20261212144000 +0000" stop="20261212145000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Salt Water Tabby</sub-title>
+    <desc>Tom tries to impress Toodles at the beach by catching Jerry Mouse.</desc>
+  </programme>
+  <programme start="20261212145000 +0000" stop="20261212150000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>The Invisible Mouse</sub-title>
+    <desc>Jerry accidentally becomes invisible when he falls into a pot of invisible ink; he gets back at Tom.</desc>
+  </programme>
+  <programme start="20261212150000 +0000" stop="20261212153000 +0000" channel="boomerang-east">
+    <title>Chowder</title>
+    <sub-title>Gazpacho Moves In; My Big Fat Stinky Wedding</sub-title>
+    <desc>Gazpacho moves in after an argument with his mother; Chowder visits Kimchi's home in the swamp for Kimchi's arranged marriage.</desc>
+    <episode-num system="xmltv_ns">38</episode-num>
+  </programme>
+  <programme start="20261212153000 +0000" stop="20261212160000 +0000" channel="boomerang-east">
+    <title>Chowder</title>
+    <sub-title>The Garden; Sheboodles</sub-title>
+    <desc>Chowder decides to apprentice under Truffles; Miss Endive tries to cook herself a man-dish for a date.</desc>
+    <episode-num system="xmltv_ns">37</episode-num>
+  </programme>
+  <programme start="20261212160000 +0000" stop="20261212161000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Hatch Up Your Troubles</sub-title>
+    <desc>A troublesome little woodpecker believes Jerry to be its mother.</desc>
+  </programme>
+  <programme start="20261212161000 +0000" stop="20261212162000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Heavenly Puss</sub-title>
+    <desc>Tom needs Jerry's help after he is killed by a piano; to get to Heaven, Tom must have Jerry accept and sign his apology.</desc>
+  </programme>
+  <programme start="20261212162000 +0000" stop="20261212163000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Love That Pup</sub-title>
+    <desc>Jerry dodges Tom by staying close to bulldog pup Tyke and his dad.</desc>
+  </programme>
+  <programme start="20261212163000 +0000" stop="20261212164000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>The Cat That Hated People</sub-title>
+    <desc>With his nerves so frazzled by people, a cat decides to take a rocket to the moon.</desc>
+  </programme>
+  <programme start="20261212164000 +0000" stop="20261212165000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>The Counterfeit Cat</sub-title>
+    <desc>A cat wears a dog head to get past Spike and eat the canary he is guarding.</desc>
+  </programme>
+  <programme start="20261212165000 +0000" stop="20261212170000 +0000" channel="boomerang-east">
+    <title>The Tom and Jerry Comedy Show</title>
+    <sub-title>A Connecticut Mouse in King Arthur's Cork</sub-title>
+    <desc>Tom dreams of chasing Jerry in medieval times.</desc>
+  </programme>
+  <programme start="20261212170000 +0000" stop="20261212173000 +0000" channel="boomerang-east">
+    <title>What's New Scooby-Doo?</title>
+    <sub-title>The Unnatural</sub-title>
+    <desc>A disembodied spirit terrorizes baseball games.</desc>
+    <episode-num system="xmltv_ns">13</episode-num>
+  </programme>
+  <programme start="20261212173000 +0000" stop="20261212180000 +0000" channel="boomerang-east">
+    <title>What's New Scooby-Doo?</title>
+    <sub-title>A Scooby-Doo Christmas</sub-title>
+    <desc>The gang arrives in a town terrorized by a headless snowman.</desc>
+  </programme>
+  <programme start="20261212180000 +0000" stop="20261212183000 +0000" channel="boomerang-east">
+    <title>Codename: Kids Next Door</title>
+    <sub-title>Operation: N.O. P.O.W.U.H; Operation: T.E.E.T.H.</sub-title>
+    <desc>The team is left vulnerable when the hamsters go on vacation.</desc>
+    <episode-num system="xmltv_ns">3</episode-num>
+  </programme>
+  <programme start="20261212183000 +0000" stop="20261212190000 +0000" channel="boomerang-east">
+    <title>Codename: Kids Next Door</title>
+    <sub-title>Operation: T.U.R.N.I.P.; Operation: M.I.N.I.G.O.L.F.</sub-title>
+    <desc>The KND battle a monster turnip; Numbuh Two challenges Rupert Puttkin to a mini golf match.</desc>
+    <episode-num system="xmltv_ns">5</episode-num>
+  </programme>
+  <programme start="20261212190000 +0000" stop="20261212193000 +0000" channel="boomerang-east">
+    <title>Scooby-Doo, Where Are You!</title>
+    <sub-title>Hassle in the Castle</sub-title>
+    <desc>A phantom is searching for a hidden pirate treasure.</desc>
+    <episode-num system="xmltv_ns">69003</episode-num>
+  </programme>
+  <programme start="20261212193000 +0000" stop="20261212200000 +0000" channel="boomerang-east">
+    <title>Scooby-Doo, Where Are You!</title>
+    <sub-title>That's Snow Ghost</sub-title>
+    <desc>The kids stumble upon an abominable snow creature while on vacation.</desc>
+    <episode-num system="xmltv_ns">69017</episode-num>
+  </programme>
+  <programme start="20261212200000 +0000" stop="20261212201000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Hook, Line and Stinker</sub-title>
+    <desc>Wile E. Coyote tries to trap Road Runner with a pan and a mallet, while swinging from a balloon, and by placing bird seed on train tracks.</desc>
+  </programme>
+  <programme start="20261212201000 +0000" stop="20261212202000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Robin Hood Daffy</sub-title>
+    <desc>Daffy as Robin Hood has a hard time convincing Friar Tuck (Porky Pig) of his identity.</desc>
+  </programme>
+  <programme start="20261212202000 +0000" stop="20261212203000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Hare-Way to the Stars</sub-title>
+    <desc>Marvin Martian is about to destroy the Earth.</desc>
+  </programme>
+  <programme start="20261212203000 +0000" stop="20261212204000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Knighty Knight Bugs</sub-title>
+    <desc>Bugs is a hapless court jester who sneaks into the villain's castle while Black Knight Sam is snoozing.</desc>
+  </programme>
+  <programme start="20261212204000 +0000" stop="20261212205000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Weasel While You Work</sub-title>
+    <desc>Foghorn, Barnyard Dawg and the weasel go after each other in a winter wonderland.</desc>
+  </programme>
+  <programme start="20261212205000 +0000" stop="20261212210000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Hareless Wolf</sub-title>
+    <desc>A wolf is ordered by his wife to hunt down dinner, and Bugs Bunny is more than happy to show the forgetful predator all the best techniques for catching rabbits.</desc>
+  </programme>
+  <programme start="20261212210000 +0000" stop="20261212213000 +0000" channel="boomerang-east">
+    <title>Foster's Home for Imaginary Friends</title>
+    <sub-title>Who Let the Dogs In?</sub-title>
+    <desc>Eduardo tries to hide a puppy from Mr. Herriman.</desc>
+    <episode-num system="xmltv_ns">13</episode-num>
+  </programme>
+  <programme start="20261212213000 +0000" stop="20261212220000 +0000" channel="boomerang-east">
+    <title>Foster's Home for Imaginary Friends</title>
+    <sub-title>Adoptcalypse Now</sub-title>
+    <desc>Mac and Bloo try to save their friends from being adopted.</desc>
+    <episode-num system="xmltv_ns">6</episode-num>
+  </programme>
+  <programme start="20261212220000 +0000" stop="20261212221000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Pre-Hysterical Hare</sub-title>
+    <desc>Running from Elmer, Bugs wonders why there is an annual rabbit hunting season; Bugs looks back in time to 10,000 B.C. to see if it existed then.</desc>
+  </programme>
+  <programme start="20261212221000 +0000" stop="20261212222000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Don't Axe Me</sub-title>
+    <desc>Elmer's pet dog attempts to rid their home of Daffy by suggesting they use him as the evening meal.</desc>
+  </programme>
+  <programme start="20261212222000 +0000" stop="20261212223000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>A Pizza Tweety Pie</sub-title>
+    <desc>Granny takes Tweety Pie on a trip to Venice.</desc>
+  </programme>
+  <programme start="20261212223000 +0000" stop="20261212224000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Hip Hip Hurry</sub-title>
+    <desc>The coyote ingests high-speed tonic to catch up with the Road Runner but struggles to control its effects.</desc>
+  </programme>
+  <programme start="20261212224000 +0000" stop="20261212225000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Hyde and Go Tweet</sub-title>
+    <desc>Sylvester chases Tweety as he flies outside the office of Dr. Jekyll; Tweety ends up in the Hyde formula, transforming him into a giant.</desc>
+  </programme>
+  <programme start="20261212225000 +0000" stop="20261212230000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>The Cat's Paw</sub-title>
+    <desc>Sylvester tries to help Junior get a cat's paw badge for hunting birds.</desc>
+  </programme>
+  <programme start="20261212230000 +0000" stop="20261212231000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Fine Feathered Friend</sub-title>
+    <desc>Tom makes a mother hen angry.</desc>
+  </programme>
+  <programme start="20261212231000 +0000" stop="20261212232000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Sufferin' Cats</sub-title>
+    <desc>Tom battles a scruffy cat for possession of Jerry.</desc>
+  </programme>
+  <programme start="20261212232000 +0000" stop="20261212233000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Baby Puss</sub-title>
+    <desc>Jerry makes fun of Tom after he is dressed as a baby by a little girl.</desc>
+  </programme>
+  <programme start="20261212233000 +0000" stop="20261212234000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Cat Fishin'</sub-title>
+    <desc>Tom tries to use Jerry as fishing bait.</desc>
+  </programme>
+  <programme start="20261212234000 +0000" stop="20261212235000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Salt Water Tabby</sub-title>
+    <desc>Tom tries to impress Toodles at the beach by catching Jerry Mouse.</desc>
+  </programme>
+  <programme start="20261212235000 +0000" stop="20261213000000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>The Invisible Mouse</sub-title>
+    <desc>Jerry accidentally becomes invisible when he falls into a pot of invisible ink; he gets back at Tom.</desc>
+  </programme>
+  <programme start="20261213000000 +0000" stop="20261213003000 +0000" channel="boomerang-east">
+    <title>Chowder</title>
+    <sub-title>Gazpacho Moves In; My Big Fat Stinky Wedding</sub-title>
+    <desc>Gazpacho moves in after an argument with his mother; Chowder visits Kimchi's home in the swamp for Kimchi's arranged marriage.</desc>
+    <episode-num system="xmltv_ns">38</episode-num>
+  </programme>
+  <programme start="20261213003000 +0000" stop="20261213010000 +0000" channel="boomerang-east">
+    <title>Chowder</title>
+    <sub-title>The Garden; Sheboodles</sub-title>
+    <desc>Chowder decides to apprentice under Truffles; Miss Endive tries to cook herself a man-dish for a date.</desc>
+    <episode-num system="xmltv_ns">37</episode-num>
+  </programme>
+  <programme start="20261213010000 +0000" stop="20261213011000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Hatch Up Your Troubles</sub-title>
+    <desc>A troublesome little woodpecker believes Jerry to be its mother.</desc>
+  </programme>
+  <programme start="20261213011000 +0000" stop="20261213012000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Heavenly Puss</sub-title>
+    <desc>Tom needs Jerry's help after he is killed by a piano; to get to Heaven, Tom must have Jerry accept and sign his apology.</desc>
+  </programme>
+  <programme start="20261213012000 +0000" stop="20261213013000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Love That Pup</sub-title>
+    <desc>Jerry dodges Tom by staying close to bulldog pup Tyke and his dad.</desc>
+  </programme>
+  <programme start="20261213013000 +0000" stop="20261213014000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>The Cat That Hated People</sub-title>
+    <desc>With his nerves so frazzled by people, a cat decides to take a rocket to the moon.</desc>
+  </programme>
+  <programme start="20261213014000 +0000" stop="20261213015000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>The Counterfeit Cat</sub-title>
+    <desc>A cat wears a dog head to get past Spike and eat the canary he is guarding.</desc>
+  </programme>
+  <programme start="20261213015000 +0000" stop="20261213020000 +0000" channel="boomerang-east">
+    <title>The Tom and Jerry Comedy Show</title>
+    <sub-title>A Connecticut Mouse in King Arthur's Cork</sub-title>
+    <desc>Tom dreams of chasing Jerry in medieval times.</desc>
+  </programme>
+  <programme start="20261213020000 +0000" stop="20261213023000 +0000" channel="boomerang-east">
+    <title>What's New Scooby-Doo?</title>
+    <sub-title>The Unnatural</sub-title>
+    <desc>A disembodied spirit terrorizes baseball games.</desc>
+    <episode-num system="xmltv_ns">13</episode-num>
+  </programme>
+  <programme start="20261213023000 +0000" stop="20261213030000 +0000" channel="boomerang-east">
+    <title>What's New Scooby-Doo?</title>
+    <sub-title>A Scooby-Doo Christmas</sub-title>
+    <desc>The gang arrives in a town terrorized by a headless snowman.</desc>
+  </programme>
+  <programme start="20261213030000 +0000" stop="20261213033000 +0000" channel="boomerang-east">
+    <title>Codename: Kids Next Door</title>
+    <sub-title>Operation: N.O. P.O.W.U.H; Operation: T.E.E.T.H.</sub-title>
+    <desc>The team is left vulnerable when the hamsters go on vacation.</desc>
+    <episode-num system="xmltv_ns">3</episode-num>
+  </programme>
+  <programme start="20261213033000 +0000" stop="20261213040000 +0000" channel="boomerang-east">
+    <title>Codename: Kids Next Door</title>
+    <sub-title>Operation: T.U.R.N.I.P.; Operation: M.I.N.I.G.O.L.F.</sub-title>
+    <desc>The KND battle a monster turnip; Numbuh Two challenges Rupert Puttkin to a mini golf match.</desc>
+    <episode-num system="xmltv_ns">5</episode-num>
+  </programme>
+  <programme start="20261213040000 +0000" stop="20261213043000 +0000" channel="boomerang-east">
+    <title>Scooby-Doo, Where Are You!</title>
+    <sub-title>Hassle in the Castle</sub-title>
+    <desc>A phantom is searching for a hidden pirate treasure.</desc>
+    <episode-num system="xmltv_ns">69003</episode-num>
+  </programme>
+  <programme start="20261213043000 +0000" stop="20261213050000 +0000" channel="boomerang-east">
+    <title>Scooby-Doo, Where Are You!</title>
+    <sub-title>That's Snow Ghost</sub-title>
+    <desc>The kids stumble upon an abominable snow creature while on vacation.</desc>
+    <episode-num system="xmltv_ns">69017</episode-num>
+  </programme>
+  <programme start="20261213050000 +0000" stop="20261213053000 +0000" channel="boomerang-east">
+    <title>The Powerpuff Girls</title>
+    <sub-title>Bubblevicious; The Bare Facts</sub-title>
+    <desc>Bubbles wants a tough reputation; the girls relate to saving the mayor.</desc>
+    <episode-num system="xmltv_ns">9</episode-num>
+  </programme>
+  <programme start="20261213053000 +0000" stop="20261213054000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>A-Tom-Inable-Snowman</sub-title>
+    <desc>A kindly St. Bernard takes pity on Tom after he is knocked out while chasing Jerry in the Alps.</desc>
+  </programme>
+  <programme start="20261213054000 +0000" stop="20261213055000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Advance and Be Mechanized</sub-title>
+    <desc>Tom is a space security guard; he uses his cat robot to chase Jerry's mouse robot as it attempts to sneak some cheese out of the Mining Facility.</desc>
+  </programme>
+  <programme start="20261213055000 +0000" stop="20261213060000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Ah, Sweet Mouse-Story of Life</sub-title>
+    <desc>Mice that are identical to Jerry torment Tom.</desc>
+  </programme>
+  <programme start="20261213060000 +0000" stop="20261213061000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Bad Day at Cat Rock</sub-title>
+    <desc>Tom chases Jerry through a construction site; Tom tries to use a seesaw and a large rock to reach Jerry, but fails repeatedly.</desc>
+  </programme>
+  <programme start="20261213061000 +0000" stop="20261213062000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Cannery Rodent</sub-title>
+    <desc>Tom and Jerry get into trouble in a canning factory.</desc>
+  </programme>
+  <programme start="20261213062000 +0000" stop="20261213063000 +0000" channel="boomerang-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Cat and Dupli-Cat</sub-title>
+    <desc>Tom has troubles with another cat.</desc>
+  </programme>
+  <programme start="20261213063000 +0000" stop="20261213070000 +0000" channel="boomerang-east">
+    <title>Captain Planet and the Planeteers</title>
+    <sub-title>Utopia</sub-title>
+    <desc>After watching a few movies, Kwame finds himself in a dystopian world ruled by Verminous Skumm and Dr. Blight where the other Planeteers become destructive hooligans.</desc>
+  </programme>
+  <programme start="20261213070000 +0000" stop="20261213073000 +0000" channel="boomerang-east">
+    <title>Captain Planet and the Planeteers</title>
+    <sub-title>Greenhouse Planet</sub-title>
+    <desc>Dr. Blight becomes the president's scientific adviser, and when the Planeteers try to stop her latest scheme, she sends Kwame and Ma-Ti on a one-way trip to Venus -- with the president along for the ride.</desc>
+    <episode-num system="onscreen">CPL122</episode-num>
+  </programme>
+  <programme start="20261213073000 +0000" stop="20261213080000 +0000" channel="boomerang-east">
+    <title>What's New Scooby-Doo?</title>
+    <sub-title>High-Tech House of the Future</sub-title>
+    <desc>The gang visit a fair of future inventions. While inside the 'House of Tomorrow' exhibition, Daphne vanishes.</desc>
+  </programme>
+  <programme start="20261213080000 +0000" stop="20261213083000 +0000" channel="boomerang-east">
+    <title>The Marvelous Misadventures of Flapjack</title>
+    <sub-title>Love Bugs; Ben Boozled</sub-title>
+    <desc>Flapjack doesn't think he's in love with Sally Syrup, but hearts keep popping up all over!; Flapjack and K'nuckles are tricked into rowing on Ben Boozle's ship; Ben makes Flapjack the boss, but this means he can never leave!</desc>
+    <episode-num system="xmltv_ns">18</episode-num>
+  </programme>
+  <programme start="20261213083000 +0000" stop="20261213090000 +0000" channel="boomerang-east">
+    <title>The Marvelous Misadventures of Flapjack</title>
+    <sub-title>My Guardian Angel Is Killin' Me; Dear Diary</sub-title>
+    <desc>Flapjack needs to protect K'nuckles; Bubbie and K'nuckles read Flapjack's private diary.</desc>
+    <episode-num system="xmltv_ns">16</episode-num>
+  </programme>
+  <programme start="20261213090000 +0000" stop="20261213093000 +0000" channel="boomerang-east">
+    <title>Ben 10</title>
+    <sub-title>Ben 10 vs. the Negative Ten</sub-title>
+    <desc>The Forever King gathers some of Ben's enemies to steal a powerful energy source.</desc>
+    <episode-num system="xmltv_ns">51</episode-num>
+  </programme>
+  <programme start="20261213093000 +0000" stop="20261213100000 +0000" channel="boomerang-east">
+    <title>Ben 10</title>
+    <sub-title>Ben 10 vs. the Negative Ten</sub-title>
+    <desc>Ben, Max and Gwen make a stand against the Forever King and his gang.</desc>
+    <episode-num system="xmltv_ns">52</episode-num>
+  </programme>
+  <programme start="20261213100000 +0000" stop="20261213101000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>A Witch's Tangled Hare</sub-title>
+    <desc>Includes references to various plays by William Shakespeare.</desc>
+  </programme>
+  <programme start="20261213101000 +0000" stop="20261213102000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Hot-Rod and Reel!</sub-title>
+    <desc>Wile E. Coyote takes a lot of falls from cliffs.</desc>
+  </programme>
+  <programme start="20261213102000 +0000" stop="20261213103000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>From Hare to Heir</sub-title>
+    <desc>Yosemite Sam is told he has no money; Bugs Bunny comes to his door, purporting to represent a company that has selected Sam to receive one million dollars, as long as he's a person of mild temperament who can stay calm.</desc>
+  </programme>
+  <programme start="20261213103000 +0000" stop="20261213104000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Mouse and Garden</sub-title>
+    <desc>Sylvester Cat and his orange feline friend, Sam spot a mouse and agree to share the little rodent for breakfast the next morning; during the night each tries to snag the mouse for himself.</desc>
+  </programme>
+  <programme start="20261213104000 +0000" stop="20261213105000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Lighter Than Hare</sub-title>
+    <desc>Yosemite Sam of Outer Space sends three robots to catch Bugs Bunny.</desc>
+  </programme>
+  <programme start="20261213105000 +0000" stop="20261213110000 +0000" channel="boomerang-east">
+    <title>Looney Tunes</title>
+    <sub-title>Rabbit's Feat</sub-title>
+    <desc>Featuring Bugs Bunny and Wile E. Coyote.</desc>
+  </programme>
+</tv>

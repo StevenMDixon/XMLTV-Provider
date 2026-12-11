@@ -1,0 +1,441 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tv>
+  <channel id="as-east">
+    <display-name>As East</display-name>
+    <icon src="https://cdn.tvpassport.com/image/station/240x135/v2/s26769_h15_ab.png"/>
+  </channel>
+  <programme start="20261210210000 +0000" stop="20261210213000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>42-Year-Old Virgin</sub-title>
+    <desc>When Stan reveals that he has never actually killed anyone, Roger and the guys become determined to help him land his first target.</desc>
+    <episode-num system="onscreen">3AJN05</episode-num>
+  </programme>
+  <programme start="20261210213000 +0000" stop="20261210220000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>Frannie 911</sub-title>
+    <desc>Francine comes up with an elaborate plan to reunite Stan and Roger after a big fight; Stan rethinks the way he treats people.</desc>
+    <episode-num system="onscreen">3AJN06</episode-num>
+  </programme>
+  <programme start="20261210220000 +0000" stop="20261210223000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>The Woof of Wall Street</sub-title>
+    <desc>Brian convinces Stewie to teach him how to invest in the stock market; Peter, Quagmire, Cleveland and Joe look after the Drunken Clam while Jerome is away.</desc>
+    <episode-num system="onscreen">FACX12</episode-num>
+  </programme>
+  <programme start="20261210223000 +0000" stop="20261210230000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <desc>A reimagining of the show as a series that's been on the air for 60 years; a look back at the cultural events and issues tackled on the show through the decades.</desc>
+  </programme>
+  <programme start="20261210230000 +0000" stop="20261210233000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Ceci N'Est Pas une King of the Hill</sub-title>
+    <desc>Peggy's design for Strickland Propane is picked up by an art dealer who bills her as an uneducated hillbilly; Dale walks around in a suit of armor.</desc>
+    <episode-num system="onscreen">8ABE03</episode-num>
+  </programme>
+  <programme start="20261210233000 +0000" stop="20261211000000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>That's What She Said</sub-title>
+    <desc>A co-worker's (Ben Stiller) smutty comments rattle Hank; Dale quits smoking but takes up chewing tobacco.</desc>
+    <episode-num system="onscreen">8ABE06</episode-num>
+  </programme>
+  <programme start="20261211000000 +0000" stop="20261211003000 +0000" channel="as-east">
+    <title>Bob's Burgers</title>
+    <sub-title>Nice-Capades</sub-title>
+    <desc>A grumpy mall Santa (Henry Winkler) threatens to put Gene, Tina and Louise on the naughty list, inspiring them to arrange a musical performance in hopes of changing Santa's mind before Christmas.</desc>
+    <episode-num system="onscreen">5ASA18</episode-num>
+  </programme>
+  <programme start="20261211003000 +0000" stop="20261211010000 +0000" channel="as-east">
+    <title>Bob's Burgers</title>
+    <sub-title>Best Burger</sub-title>
+    <desc>When Bob enters a burger contest, he discovers his distinguishing ingredient is missing; the kids try to help their dad.</desc>
+    <episode-num system="onscreen">4ASA12</episode-num>
+  </programme>
+  <programme start="20261211010000 +0000" stop="20261211013000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>42-Year-Old Virgin</sub-title>
+    <desc>When Stan reveals that he has never actually killed anyone, Roger and the guys become determined to help him land his first target.</desc>
+    <episode-num system="onscreen">3AJN05</episode-num>
+  </programme>
+  <programme start="20261211013000 +0000" stop="20261211020000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>Frannie 911</sub-title>
+    <desc>Francine comes up with an elaborate plan to reunite Stan and Roger after a big fight; Stan rethinks the way he treats people.</desc>
+    <episode-num system="onscreen">3AJN06</episode-num>
+  </programme>
+  <programme start="20261211020000 +0000" stop="20261211023000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>The Woof of Wall Street</sub-title>
+    <desc>Brian convinces Stewie to teach him how to invest in the stock market; Peter, Quagmire, Cleveland and Joe look after the Drunken Clam while Jerome is away.</desc>
+    <episode-num system="onscreen">FACX12</episode-num>
+  </programme>
+  <programme start="20261211023000 +0000" stop="20261211030000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <desc>A reimagining of the show as a series that's been on the air for 60 years; a look back at the cultural events and issues tackled on the show through the decades.</desc>
+  </programme>
+  <programme start="20261211030000 +0000" stop="20261211033000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Ceci N'Est Pas une King of the Hill</sub-title>
+    <desc>Peggy's design for Strickland Propane is picked up by an art dealer who bills her as an uneducated hillbilly; Dale walks around in a suit of armor.</desc>
+    <episode-num system="onscreen">8ABE03</episode-num>
+  </programme>
+  <programme start="20261211033000 +0000" stop="20261211040000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>That's What She Said</sub-title>
+    <desc>A co-worker's (Ben Stiller) smutty comments rattle Hank; Dale quits smoking but takes up chewing tobacco.</desc>
+    <episode-num system="onscreen">8ABE06</episode-num>
+  </programme>
+  <programme start="20261211040000 +0000" stop="20261211043000 +0000" channel="as-east">
+    <title>Rick and Morty</title>
+    <sub-title>Pickle Rick</sub-title>
+    <desc>To avoid family therapy with Beth, Morty and Summer, Rick turns himself into a pickle in another one of his experiments; an accident leads Pickle Rick to become stuck in the sewers where he must fight for survival.</desc>
+    <episode-num system="xmltv_ns">303</episode-num>
+  </programme>
+  <programme start="20261211043000 +0000" stop="20261211044500 +0000" channel="as-east">
+    <title>Robot Chicken</title>
+    <sub-title>Dear Consumer</sub-title>
+    <desc>Thor celebrates Christmas in Asgard; Santa adds Walter PPK to the bad boy list.</desc>
+    <episode-num system="xmltv_ns">71</episode-num>
+  </programme>
+  <programme start="20261211044500 +0000" stop="20261211050000 +0000" channel="as-east">
+    <title>Robot Chicken</title>
+    <sub-title>Robot Chicken's DP Christmas Special</sub-title>
+    <desc>The very first Christmas; Kevin McCallister's traps do not work as intended; Batman and Robin consider their Christmas jingle; comparing the speed of Santa Claus and Superman.</desc>
+    <episode-num system="xmltv_ns">86</episode-num>
+  </programme>
+  <programme start="20261211050000 +0000" stop="20261211053000 +0000" channel="as-east">
+    <title>Bob's Burgers</title>
+    <sub-title>Nice-Capades</sub-title>
+    <desc>A grumpy mall Santa (Henry Winkler) threatens to put Gene, Tina and Louise on the naughty list, inspiring them to arrange a musical performance in hopes of changing Santa's mind before Christmas.</desc>
+    <episode-num system="onscreen">5ASA18</episode-num>
+  </programme>
+  <programme start="20261211053000 +0000" stop="20261211060000 +0000" channel="as-east">
+    <title>Bob's Burgers</title>
+    <sub-title>Best Burger</sub-title>
+    <desc>When Bob enters a burger contest, he discovers his distinguishing ingredient is missing; the kids try to help their dad.</desc>
+    <episode-num system="onscreen">4ASA12</episode-num>
+  </programme>
+  <programme start="20261211060000 +0000" stop="20261211063000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>42-Year-Old Virgin</sub-title>
+    <desc>When Stan reveals that he has never actually killed anyone, Roger and the guys become determined to help him land his first target.</desc>
+    <episode-num system="onscreen">3AJN05</episode-num>
+  </programme>
+  <programme start="20261211063000 +0000" stop="20261211070000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>Frannie 911</sub-title>
+    <desc>Francine comes up with an elaborate plan to reunite Stan and Roger after a big fight; Stan rethinks the way he treats people.</desc>
+    <episode-num system="onscreen">3AJN06</episode-num>
+  </programme>
+  <programme start="20261211070000 +0000" stop="20261211073000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>The Woof of Wall Street</sub-title>
+    <desc>Brian convinces Stewie to teach him how to invest in the stock market; Peter, Quagmire, Cleveland and Joe look after the Drunken Clam while Jerome is away.</desc>
+    <episode-num system="onscreen">FACX12</episode-num>
+  </programme>
+  <programme start="20261211073000 +0000" stop="20261211080000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <desc>A reimagining of the show as a series that's been on the air for 60 years; a look back at the cultural events and issues tackled on the show through the decades.</desc>
+  </programme>
+  <programme start="20261211080000 +0000" stop="20261211083000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Ceci N'Est Pas une King of the Hill</sub-title>
+    <desc>Peggy's design for Strickland Propane is picked up by an art dealer who bills her as an uneducated hillbilly; Dale walks around in a suit of armor.</desc>
+    <episode-num system="onscreen">8ABE03</episode-num>
+  </programme>
+  <programme start="20261211083000 +0000" stop="20261211090000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>That's What She Said</sub-title>
+    <desc>A co-worker's (Ben Stiller) smutty comments rattle Hank; Dale quits smoking but takes up chewing tobacco.</desc>
+    <episode-num system="onscreen">8ABE06</episode-num>
+  </programme>
+  <programme start="20261211090000 +0000" stop="20261211093000 +0000" channel="as-east">
+    <title>Bob and Margaret</title>
+    <sub-title>Mastermind</sub-title>
+    <desc>Bob and Margaret are in a car accident with a local mobster, which lands him in jail.</desc>
+  </programme>
+  <programme start="20261211093000 +0000" stop="20261211100000 +0000" channel="as-east">
+    <title>Bob and Margaret</title>
+    <sub-title>Gone to Seed</sub-title>
+    <desc>Bob visits the local sperm bank and Margaret discovers that his donation will benefit a co-worker.</desc>
+  </programme>
+  <programme start="20261211100000 +0000" stop="20261211210000 +0000" channel="as-east">
+    <title>Off Air</title>
+    <sub-title>Off Air</sub-title>
+    <desc>Off Air</desc>
+  </programme>
+  <programme start="20261211210000 +0000" stop="20261211213000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>Surro-Gate</sub-title>
+    <desc>Stan is livid when Francine decides to be a surrogate for her gay neighbors; Steve and Roger become recluses when they think that Klaus is out to get them.</desc>
+    <episode-num system="onscreen">3AJN07</episode-num>
+  </programme>
+  <programme start="20261211213000 +0000" stop="20261211220000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>Tearjerker</sub-title>
+    <desc>In a spy-movie spoof, Stan must stop a diabolical film producer who abducts celebrities and makes movies that can kill.</desc>
+    <episode-num system="onscreen">3AJN08</episode-num>
+  </programme>
+  <programme start="20261211220000 +0000" stop="20261211223000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>Switch the Flip</sub-title>
+    <desc>To help get Brian's life in order, Stewie and Brian swap bodies using a machine that Stewie invents; chaos quickly ensues around Quahog when Stewie's machine goes haywire.</desc>
+    <episode-num system="onscreen">FACX14</episode-num>
+  </programme>
+  <programme start="20261211223000 +0000" stop="20261211230000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>HTTPete</sub-title>
+    <desc>To help promote the brewery to millennials, Peter adopts the millennial lifestyle; his methods soon attract the attention of a high-powered Silicon Valley executive.</desc>
+    <episode-num system="onscreen">FACX15</episode-num>
+  </programme>
+  <programme start="20261211230000 +0000" stop="20261211233000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>My Hair Lady</sub-title>
+    <desc>Bill becomes a lady's man while working with Luanne at a trendy beauty salon. Guest voice Christina Applegate.</desc>
+    <episode-num system="onscreen">8ABE09</episode-num>
+  </programme>
+  <programme start="20261211233000 +0000" stop="20261212000000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Phish and Wildlife</sub-title>
+    <desc>Hank teaches Bobby and a camp of hippies how to live off the land; Dale and Boomhauer leave camp for hamburgers.</desc>
+    <episode-num system="onscreen">8ABE10</episode-num>
+  </programme>
+  <programme start="20261212000000 +0000" stop="20261212003000 +0000" channel="as-east">
+    <title>Bob's Burgers</title>
+    <sub-title>The Last Gingerbread House on the Left</sub-title>
+    <desc>Bob unexpectedly gets involved in an intense gingerbread house-building competition with Mr. Fischoeder's friends; Linda and Teddy take the kids caroling.</desc>
+    <episode-num system="onscreen">6ASA18</episode-num>
+  </programme>
+  <programme start="20261212003000 +0000" stop="20261212010000 +0000" channel="as-east">
+    <title>Bob's Burgers</title>
+    <sub-title>Tina Tailor Soldier Spy</sub-title>
+    <desc>Tina goes undercover in her old Thundergirls troop to find who is giving away cookie secrets; Linda dyes her hair.</desc>
+    <episode-num system="onscreen">4ASA15</episode-num>
+  </programme>
+  <programme start="20261212010000 +0000" stop="20261212013000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>Surro-Gate</sub-title>
+    <desc>Stan is livid when Francine decides to be a surrogate for her gay neighbors; Steve and Roger become recluses when they think that Klaus is out to get them.</desc>
+    <episode-num system="onscreen">3AJN07</episode-num>
+  </programme>
+  <programme start="20261212013000 +0000" stop="20261212020000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>Tearjerker</sub-title>
+    <desc>In a spy-movie spoof, Stan must stop a diabolical film producer who abducts celebrities and makes movies that can kill.</desc>
+    <episode-num system="onscreen">3AJN08</episode-num>
+  </programme>
+  <programme start="20261212020000 +0000" stop="20261212023000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>Switch the Flip</sub-title>
+    <desc>To help get Brian's life in order, Stewie and Brian swap bodies using a machine that Stewie invents; chaos quickly ensues around Quahog when Stewie's machine goes haywire.</desc>
+    <episode-num system="onscreen">FACX14</episode-num>
+  </programme>
+  <programme start="20261212023000 +0000" stop="20261212030000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>HTTPete</sub-title>
+    <desc>To help promote the brewery to millennials, Peter adopts the millennial lifestyle; his methods soon attract the attention of a high-powered Silicon Valley executive.</desc>
+    <episode-num system="onscreen">FACX15</episode-num>
+  </programme>
+  <programme start="20261212030000 +0000" stop="20261212033000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>My Hair Lady</sub-title>
+    <desc>Bill becomes a lady's man while working with Luanne at a trendy beauty salon. Guest voice Christina Applegate.</desc>
+    <episode-num system="onscreen">8ABE09</episode-num>
+  </programme>
+  <programme start="20261212033000 +0000" stop="20261212040000 +0000" channel="as-east">
+    <title>President Curtis</title>
+    <sub-title>Synths</sub-title>
+    <desc>With Christmas spirit at an all-time low across the country, Curtis attempts to find a fix by deploying a group of synthetic beings, custom-designed to spread cheer.</desc>
+  </programme>
+  <programme start="20261212040000 +0000" stop="20261212043000 +0000" channel="as-east">
+    <title>Rick and Morty</title>
+    <sub-title>Anatomy Park</sub-title>
+    <desc>On a special Christmas episode, Rick and Morty try to save the life of a homeless man. Meanwhile, Jerry's parents visit and the family bonds.</desc>
+    <episode-num system="xmltv_ns">3</episode-num>
+  </programme>
+  <programme start="20261212043000 +0000" stop="20261212050000 +0000" channel="as-east">
+    <title>Rick and Morty</title>
+    <sub-title>Rattlestar Ricklactica</sub-title>
+    <desc>Things in space include snakes and sharp stuff.</desc>
+    <episode-num system="xmltv_ns">405</episode-num>
+  </programme>
+  <programme start="20261212050000 +0000" stop="20261212053000 +0000" channel="as-east">
+    <title>Rick and Morty</title>
+    <sub-title>Ricktional Mortpoon's Rickmas Mortcation</sub-title>
+    <desc>What starts as a merry Christmas in the Smith household takes an ugly turn when Morty uncovers a betrayal, thanks to a gift from a galaxy far, far away.</desc>
+    <episode-num system="xmltv_ns">608</episode-num>
+  </programme>
+  <programme start="20261212053000 +0000" stop="20261212060000 +0000" channel="as-east">
+    <title>Rick and Morty</title>
+    <sub-title>Ricks Days, Seven Nights</sub-title>
+    <desc>You try being Rick all the time, broh!</desc>
+  </programme>
+  <programme start="20261212060000 +0000" stop="20261212063000 +0000" channel="as-east">
+    <title>Rick and Morty</title>
+    <sub-title>The Last Temptation of Jerry</sub-title>
+    <desc>The Smiths learn the true meaning of Easter.</desc>
+  </programme>
+  <programme start="20261212063000 +0000" stop="20261212070000 +0000" channel="as-east">
+    <title>Rick and Morty</title>
+    <sub-title>Mort: Ragnarick</sub-title>
+    <desc>Heaven is for real, bro.</desc>
+  </programme>
+  <programme start="20261212070000 +0000" stop="20261212073000 +0000" channel="as-east">
+    <title>Rick and Morty</title>
+    <sub-title>A Rick in King Mortur's Mort</sub-title>
+    <desc>If Rick says not to do something, people shouldn't do it; Morty receives a gift from a random stranger on the street.</desc>
+    <episode-num system="xmltv_ns">606</episode-num>
+  </programme>
+  <programme start="20261212073000 +0000" stop="20261212080000 +0000" channel="as-east">
+    <title>Rick and Morty</title>
+    <sub-title>Full Meta Jackrick</sub-title>
+    <desc>A brain teaser.</desc>
+    <episode-num system="xmltv_ns">607</episode-num>
+  </programme>
+  <programme start="20261212080000 +0000" stop="20261212083000 +0000" channel="as-east">
+    <title>Rick and Morty</title>
+    <sub-title>Never Ricking Morty</sub-title>
+    <desc>Choo Choo, bro. Catch this train bro.</desc>
+    <episode-num system="xmltv_ns">407</episode-num>
+  </programme>
+  <programme start="20261212083000 +0000" stop="20261212090000 +0000" channel="as-east">
+    <title>Rick and Morty</title>
+    <sub-title>Rest and Ricklaxation</sub-title>
+    <desc>Rick and Morty need a break in this one, bro. Times are getting tough.</desc>
+    <episode-num system="xmltv_ns">306</episode-num>
+  </programme>
+  <programme start="20261212090000 +0000" stop="20261212093000 +0000" channel="as-east">
+    <title>Rick and Morty</title>
+    <sub-title>Get Schwifty</sub-title>
+    <desc>Rick and Morty don gotta step up and save things in this one broh. A new religion starts up too broh.</desc>
+    <episode-num system="xmltv_ns">205</episode-num>
+  </programme>
+  <programme start="20261212093000 +0000" stop="20261212100000 +0000" channel="as-east">
+    <title>President Curtis</title>
+    <sub-title>Synths</sub-title>
+    <desc>With Christmas spirit at an all-time low across the country, Curtis attempts to find a fix by deploying a group of synthetic beings, custom-designed to spread cheer.</desc>
+  </programme>
+  <programme start="20261212100000 +0000" stop="20261212210000 +0000" channel="as-east">
+    <title>Off Air</title>
+    <sub-title>Off Air</sub-title>
+    <desc>Off Air</desc>
+  </programme>
+  <programme start="20261212210000 +0000" stop="20261212213000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Cheer Factor</sub-title>
+    <desc>Peggy overcomes obstinate coach Jo Rita (Peri Gilpin) to lead the cheerleading squad and fulfill her dream.</desc>
+    <episode-num system="onscreen">8ABE07</episode-num>
+  </programme>
+  <programme start="20261212213000 +0000" stop="20261212220000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Dale Be Not Proud</sub-title>
+    <desc>Hank's hero, NHRA driver John Force, needs an organ transplant, and Dale is the only one who can save him.</desc>
+    <episode-num system="onscreen">8ABE11</episode-num>
+  </programme>
+  <programme start="20261212220000 +0000" stop="20261212223000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Après Hank, le Deluge</sub-title>
+    <desc>Hank must save Arlen during a flood; Bill enjoys newfound confidence when he becomes an emergency leader.</desc>
+    <episode-num system="onscreen">8ABE08</episode-num>
+  </programme>
+  <programme start="20261212223000 +0000" stop="20261212230000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>Santa, Schmanta</sub-title>
+    <desc>Snot teaches Roger about Hanukkah, prompting Roger to convert to Judaism and to try to make Hanukkah more popular than Christmas by stealing Santa Claus' power.</desc>
+    <episode-num system="xmltv_ns">1208</episode-num>
+  </programme>
+  <programme start="20261212230000 +0000" stop="20261212233000 +0000" channel="as-east">
+    <title>Bob's Burgers</title>
+    <sub-title>The Bleakening</sub-title>
+    <desc>Linda begins questioning guests after her prized ornaments have been stolen.</desc>
+    <episode-num system="onscreen">7ASA16</episode-num>
+  </programme>
+  <programme start="20261212233000 +0000" stop="20261213000000 +0000" channel="as-east">
+    <title>Bob's Burgers</title>
+    <sub-title>The Bleakening</sub-title>
+    <desc>Linda begins questioning guests at her party after her prized ornaments are stolen; the kids suspect the anti-Santa.</desc>
+    <episode-num system="onscreen">7ASA17</episode-num>
+  </programme>
+  <programme start="20261213000000 +0000" stop="20261213003000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>Road to the North Pole</sub-title>
+    <desc>After getting the brush-off from Santa at the mall, Brian and Stewie travel to the North Pole to teach Santa a lesson.</desc>
+    <episode-num system="onscreen">8ACX08</episode-num>
+  </programme>
+  <programme start="20261213003000 +0000" stop="20261213010000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>Road to the North Pole</sub-title>
+    <desc>After getting the brush-off from Santa at the mall, Brian and Stewie travel to the North Pole to teach Santa a lesson.</desc>
+    <episode-num system="onscreen">8ACX09</episode-num>
+  </programme>
+  <programme start="20261213010000 +0000" stop="20261213013000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>The Unkindest Cut</sub-title>
+    <desc>Quagmire loses his most treasured body part and must learn to live without it; Stewie and Brian search for Mort after learning there is a reward for turning him into the police for his involvement in a drug scam.</desc>
+    <episode-num system="onscreen">FACX16</episode-num>
+  </programme>
+  <programme start="20261213013000 +0000" stop="20261213020000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Cheer Factor</sub-title>
+    <desc>Peggy overcomes obstinate coach Jo Rita (Peri Gilpin) to lead the cheerleading squad and fulfill her dream.</desc>
+    <episode-num system="onscreen">8ABE07</episode-num>
+  </programme>
+  <programme start="20261213020000 +0000" stop="20261213023000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Dale Be Not Proud</sub-title>
+    <desc>Hank's hero, NHRA driver John Force, needs an organ transplant, and Dale is the only one who can save him.</desc>
+    <episode-num system="onscreen">8ABE11</episode-num>
+  </programme>
+  <programme start="20261213023000 +0000" stop="20261213030000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Après Hank, le Deluge</sub-title>
+    <desc>Hank must save Arlen during a flood; Bill enjoys newfound confidence when he becomes an emergency leader.</desc>
+    <episode-num system="onscreen">8ABE08</episode-num>
+  </programme>
+  <programme start="20261213030000 +0000" stop="20261213044500 +0000" channel="as-east">
+    <title>Movie</title>
+    <sub-title>Batman: Knightfall Part 1</sub-title>
+    <desc>After destroying Arkham Asylum and freeing the criminals, Bane takes control of Gotham City. Racing against time to capture his enemies, Batman faces extreme physical and mental exhaustion as he prepares for the final confrontation.</desc>
+  </programme>
+  <programme start="20261213044500 +0000" stop="20261213050000 +0000" channel="as-east">
+    <title>PSI Cops!</title>
+    <sub-title>Shape Shifter</sub-title>
+    <desc>Getting to know colleagues is hard, especially when one might be a demon in disguise.</desc>
+  </programme>
+  <programme start="20261213050000 +0000" stop="20261213053000 +0000" channel="as-east">
+    <title>Kite Man: Hell Yeah!</title>
+    <sub-title>Hell Yeah</sub-title>
+    <desc>Mila and Morphle find a treasure map, but before they can get the treasure, the map gets stolen.</desc>
+  </programme>
+  <programme start="20261213053000 +0000" stop="20261213060000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>Santa, Schmanta</sub-title>
+    <desc>Snot teaches Roger about Hanukkah, prompting Roger to convert to Judaism and to try to make Hanukkah more popular than Christmas by stealing Santa Claus' power.</desc>
+    <episode-num system="xmltv_ns">1208</episode-num>
+  </programme>
+  <programme start="20261213060000 +0000" stop="20261213063000 +0000" channel="as-east">
+    <title>President Curtis</title>
+    <sub-title>David</sub-title>
+    <desc>After butting heads with his own Party, Curtis visits Camp David to undergo a true test of his Presidential prowess.</desc>
+  </programme>
+  <programme start="20261213063000 +0000" stop="20261213070000 +0000" channel="as-east">
+    <title>Rick and Morty</title>
+    <sub-title>Vindicators 3: The Return of Worldender</sub-title>
+    <desc>This one is real good bro. It has action and heroes.</desc>
+    <episode-num system="xmltv_ns">304</episode-num>
+  </programme>
+  <programme start="20261213070000 +0000" stop="20261213084500 +0000" channel="as-east">
+    <title>Movie</title>
+    <sub-title>Batman: Knightfall Part 1</sub-title>
+    <desc>After destroying Arkham Asylum and freeing the criminals, Bane takes control of Gotham City. Racing against time to capture his enemies, Batman faces extreme physical and mental exhaustion as he prepares for the final confrontation.</desc>
+  </programme>
+  <programme start="20261213084500 +0000" stop="20261213090000 +0000" channel="as-east">
+    <title>PSI Cops!</title>
+    <sub-title>Shape Shifter</sub-title>
+    <desc>Getting to know colleagues is hard, especially when one might be a demon in disguise.</desc>
+  </programme>
+  <programme start="20261213090000 +0000" stop="20261213104500 +0000" channel="as-east">
+    <title>Movie</title>
+    <sub-title>Batman: Knightfall Part 1</sub-title>
+    <desc>After destroying Arkham Asylum and freeing the criminals, Bane takes control of Gotham City. Racing against time to capture his enemies, Batman faces extreme physical and mental exhaustion as he prepares for the final confrontation.</desc>
+  </programme>
+</tv>

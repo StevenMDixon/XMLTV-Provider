@@ -1,0 +1,729 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tv>
+  <channel id="disney-east">
+    <display-name>Disney East</display-name>
+    <icon src="https://cdn.tvpassport.com/image/station/240x135/v2/s10171_h15_ae.png"/>
+  </channel>
+  <programme start="20261210110000 +0000" stop="20261210113000 +0000" channel="disney-east">
+    <title>Bluey</title>
+    <sub-title>Shops; The Pool; Blue Mountains</sub-title>
+    <desc>Bluey plays a game of </desc>
+  </programme>
+  <programme start="20261210113000 +0000" stop="20261210120000 +0000" channel="disney-east">
+    <title>Mickey Mouse Clubhouse+</title>
+    <sub-title>Say Cheese</sub-title>
+    <desc>Mickey and pals travel to all their favorite places and take pictures for his friendship photo wall; Duffy gets a photo, too!</desc>
+  </programme>
+  <programme start="20261210120000 +0000" stop="20261210123000 +0000" channel="disney-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>Pecking Prankster Pigeons; Green Thumb</sub-title>
+    <desc>Green Goblin uses a remote to control the city's pigeons and invents a wicked weather machine to wreak havoc on the city.</desc>
+    <episode-num system="xmltv_ns">108</episode-num>
+  </programme>
+  <programme start="20261210123000 +0000" stop="20261210130000 +0000" channel="disney-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>Spidey to the Power of Three; Panther Patience</sub-title>
+    <desc>Spidey reminds Spin and Ghost-Spider to work as a team to track Rhino; Spidey learns about patience when he and Black Panther must take down Doc Ock.</desc>
+    <episode-num system="xmltv_ns">101</episode-num>
+  </programme>
+  <programme start="20261210130000 +0000" stop="20261210133000 +0000" channel="disney-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>The New Villian in Town; Spidey Cat</sub-title>
+    <desc>After Doc Ock hurts CAL's feelings, Team Spidey steps in to help; Gobby steals Miles and Spidey's powers and accidentally puts them in Bootsie.</desc>
+    <episode-num system="xmltv_ns">218</episode-num>
+  </programme>
+  <programme start="20261210133000 +0000" stop="20261210140000 +0000" channel="disney-east">
+    <title>Bluey</title>
+    <sub-title>Turtle Boy; Onesies; Tradies</sub-title>
+    <desc>Bingo finds a toy turtle at the playground and wants to take him home; Mom's sister Brandy comes over for a visit; Bluey and Bingo hide under the house and spy on two mysterious tradies working in the backyard.</desc>
+  </programme>
+  <programme start="20261210140000 +0000" stop="20261210142500 +0000" channel="disney-east">
+    <title>Bluey</title>
+    <sub-title>Sleepytime; Daddy Dropoff; Favorite Thing</sub-title>
+    <desc>The Heelers take turns remembering their favorite thing from the day; it's Dad's turn to give the kids breakfast and drop them off at school; Bingo promises to wake up in her own bed.</desc>
+  </programme>
+  <programme start="20261210142500 +0000" stop="20261210150000 +0000" channel="disney-east">
+    <title>Sofia the First: Royal Magic</title>
+    <sub-title>Welcome to Charmswell</sub-title>
+    <desc>It's Sofia's first day of royal magic school, and she teams up with new friends to win a race and gets a magical visit from Rapunzel.</desc>
+    <episode-num system="xmltv_ns">101</episode-num>
+  </programme>
+  <programme start="20261210150000 +0000" stop="20261210153000 +0000" channel="disney-east">
+    <title>Mickey Mouse Clubhouse+</title>
+    <sub-title>Puppy Pluto</sub-title>
+    <desc>Professor Von Drake's Itty Bitty Baby Ray turns him and Pluto into babies; Mickey and pals use Mouseketools to reverse the shrink ray.</desc>
+  </programme>
+  <programme start="20261210153000 +0000" stop="20261210160000 +0000" channel="disney-east">
+    <title>Bluey</title>
+    <sub-title>The Sleepover; Hide and Seek; Camping</sub-title>
+    <desc>Bluey and Bingo plan to stay up late at a sleepover; Bluey needs to focus during a game of hide-and-seek; Bluey makes a new friend while camping.</desc>
+    <episode-num system="xmltv_ns">113</episode-num>
+  </programme>
+  <programme start="20261210160000 +0000" stop="20261210163000 +0000" channel="disney-east">
+    <title>SuperKitties</title>
+    <sub-title>Diamond Duckie; Mystery Monster</sub-title>
+    <desc>The Kitties and Willa stop Mr. Puppypaws from stealing a special duckie diamond hidden in the Wild Jungle; the SuperKitties and Willa help Zsa-Zsa, who says she saw a monster.</desc>
+    <episode-num system="xmltv_ns">308</episode-num>
+  </programme>
+  <programme start="20261210163000 +0000" stop="20261210170000 +0000" channel="disney-east">
+    <title>Bluey</title>
+    <sub-title>Bedroom; Perfect; Obstacle Course</sub-title>
+    <desc>Bluey gets her own room; Bluey wants her Father's Day card to be perfect; Mum sets up a backyard obstacle course just for fun.</desc>
+  </programme>
+  <programme start="20261210170000 +0000" stop="20261210173000 +0000" channel="disney-east">
+    <title>Sofia the First: Royal Magic</title>
+    <sub-title>When Clover Met Pepper / A Wand-erful Day</sub-title>
+    <desc>Clover meets Pepper when he visits Sofia's castle, and Clover worries Sofia has a new best pet friend. James accidentally breaks Sofia's wand and replaces it with a trick wand.</desc>
+  </programme>
+  <programme start="20261210173000 +0000" stop="20261210180000 +0000" channel="disney-east">
+    <title>Disney Jr. Ariel - The Little Mermaid</title>
+    <sub-title>Enchanted Dolphin Cove</sub-title>
+    <desc>Ariel and friends go on an adventure with Delfino to visit his family at Dolphin Cove; once they arrive, Ariel must help her new dolphin friends with a tricky problem.</desc>
+  </programme>
+  <programme start="20261210180000 +0000" stop="20261210183000 +0000" channel="disney-east">
+    <title>Bluey</title>
+    <sub-title>The Weekend; BBQ; Fruitbat</sub-title>
+    <desc>Bingo gets upset when Dad is too distracted to notice a walking leaf; Bluey dreams about being a nocturnal fruit bat; Bingo makes a salad.</desc>
+  </programme>
+  <programme start="20261210183000 +0000" stop="20261210190000 +0000" channel="disney-east">
+    <title>Bluey</title>
+    <sub-title>Phones; Pavlova; Rain</sub-title>
+    <desc>Bluey and Bingo play restaurant with Grandad; the kids play Café, so Bingo can eat Pavlova; Bluey tracks mud into the house.</desc>
+  </programme>
+  <programme start="20261210190000 +0000" stop="20261210193000 +0000" channel="disney-east">
+    <title>Bluey</title>
+    <sub-title>The Show; Tickle Crabs; Escape</sub-title>
+    <desc>Bingo and Bluey put on a Mother's Day show; The kids play Tickle Crabs with Dad; Bluey and Bingo get dropped off at Nana's.</desc>
+  </programme>
+  <programme start="20261210193000 +0000" stop="20261210200000 +0000" channel="disney-east">
+    <title>Bluey</title>
+    <sub-title>Bus; Mum School; Piggyback</sub-title>
+    <desc>The Heelers play a game of Bus; Mum and Bluey play Mum School, where Mum teaches Bluey how to corral her rowdy kids; Bingo decides she's too tired to walk and needs a piggyback.</desc>
+  </programme>
+  <programme start="20261210200000 +0000" stop="20261210203000 +0000" channel="disney-east">
+    <title>Kiff</title>
+    <sub-title>Lights Out; Dinner at Barry's</sub-title>
+    <desc>Kiff and Barry accidentally cause a town-wide blackout by upsetting a Lighthouse Keeper. Kiff has dinner at the Buns' and has to hide that she hates the food.</desc>
+  </programme>
+  <programme start="20261210203000 +0000" stop="20261210210000 +0000" channel="disney-east">
+    <title>Phineas and Ferb</title>
+    <sub-title>A Chip to the Vet; More Than an Intern</sub-title>
+    <desc>The boys bring Perry to the vet for a checkup and build a pet wash while they wait; Carl tries to help Perry stop Doof while working three other part-time jobs.</desc>
+  </programme>
+  <programme start="20261210210000 +0000" stop="20261210213000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <sub-title>Country Side; Junk Mountain</sub-title>
+    <desc>While Cricket shows Remy the fun of country life, Tilly seeks new sleeping arrangements; Cricket tries to win back his old country friend, Hector.</desc>
+    <episode-num system="xmltv_ns">311</episode-num>
+  </programme>
+  <programme start="20261210213000 +0000" stop="20261210220000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <sub-title>Farmer Remy; Homeward Hound</sub-title>
+    <desc>Remy attempts to find his country grit while Cricket takes tractor-driving lessons; Phoenix journeys back to Big City to retrieve Saxon while Gramma and Gloria go to a club.</desc>
+    <episode-num system="xmltv_ns">312</episode-num>
+  </programme>
+  <programme start="20261210220000 +0000" stop="20261210223000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <sub-title>Pie Hard; Rat Tail</sub-title>
+    <desc>Brooke Dillman guest stars as diner owner Patti; Nancy tries to get Cricket to cut his new rat tail without admitting that she hates it.</desc>
+    <episode-num system="xmltv_ns">313</episode-num>
+  </programme>
+  <programme start="20261210223000 +0000" stop="20261210230000 +0000" channel="disney-east">
+    <title>Bluey</title>
+    <sub-title>Musical Statues; Stories; Puppets</sub-title>
+    <desc>Mum gets everyone to play musical statues.</desc>
+  </programme>
+  <programme start="20261210230000 +0000" stop="20261210233000 +0000" channel="disney-east">
+    <title>Bluey</title>
+    <sub-title>Exercise; Stickbird; Relax</sub-title>
+    <desc>The slice-of-life adventures of an Australian Blue Heeler Cattle Dog puppy.</desc>
+  </programme>
+  <programme start="20261210233000 +0000" stop="20261211000000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <desc>The mischievous Cricket Green and his family pick up their lives in the country to start anew in the big city.</desc>
+  </programme>
+  <programme start="20261211000000 +0000" stop="20261211003000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <sub-title>Pizza Deliverance; Horse Girl</sub-title>
+    <desc>A pizza delivery girl from Big City has to flee from a crazed country family; when Bill gets a horse for the day, Tilly must hide how much she secretly hates horses.</desc>
+    <episode-num system="xmltv_ns">315</episode-num>
+  </programme>
+  <programme start="20261211003000 +0000" stop="20261211010000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <sub-title>Pen Pals; Study Abroad</sub-title>
+    <desc>Tilly and Andromeda exchange letters that reveal their outlooks on the world; Remy enlists the Greens to help him lie to his parents about his week in the country.</desc>
+    <episode-num system="xmltv_ns">316</episode-num>
+  </programme>
+  <programme start="20261211010000 +0000" stop="20261211013000 +0000" channel="disney-east">
+    <title>Phineas and Ferb</title>
+    <sub-title>Elevator Irritator; Master of Fate</sub-title>
+    <desc>Candace and the boys are stuck in an elevator next to Doof and Agent P; the kids are visited by the Master of Fate while Agent P has his OWCA performance review.</desc>
+  </programme>
+  <programme start="20261211013000 +0000" stop="20261211020000 +0000" channel="disney-east">
+    <title>Phineas and Ferb</title>
+    <sub-title>Vendpocalypse: The Musical</sub-title>
+    <desc>Doof starts the vendpocalypse; Doof saves Norm.</desc>
+  </programme>
+  <programme start="20261211020000 +0000" stop="20261211023000 +0000" channel="disney-east">
+    <title>Phineas and Ferb</title>
+    <sub-title>Submarine Sandwich Submarine; License to Bust</sub-title>
+    <desc>The kids build a giant submarine sandwich submarine while Doof steals food; Candace tries to bust the boys while taking her driving test; Doof causes chaos in traffic.</desc>
+  </programme>
+  <programme start="20261211023000 +0000" stop="20261211030000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <sub-title>Honey Heist; Dog Mayor</sub-title>
+    <desc>The kids plan a heist to steal honey from Bill's beehive; Cricket and Remy run a campaign to get Phoenix, the dog, elected as mayor.</desc>
+    <episode-num system="xmltv_ns">317</episode-num>
+  </programme>
+  <programme start="20261211030000 +0000" stop="20261211033000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <sub-title>Chill Bill; Bunny</sub-title>
+    <desc>Cricket discovers lake life brings out Bill's fun-loving side; when rabbits threaten to destroy Bill's crops, Nancy enlists their country friends to save the harvest.</desc>
+    <episode-num system="xmltv_ns">318</episode-num>
+  </programme>
+  <programme start="20261211033000 +0000" stop="20261211040000 +0000" channel="disney-east">
+    <title>Kiff</title>
+    <sub-title>Mall Leader; Ghost Wolf's Art</sub-title>
+    <desc>Kiff leads a group to the mall to get a free pretzel, but leadership comes with responsibilities; Kiff and Barry try to learn more about the mysterious Ghost Wolf.</desc>
+    <episode-num system="xmltv_ns">115</episode-num>
+  </programme>
+  <programme start="20261211040000 +0000" stop="20261211043000 +0000" channel="disney-east">
+    <title>Miraculous: Tales of Ladybug and Cat Noir</title>
+    <sub-title>El Toro de Piedra</sub-title>
+    <desc>While Ivan faces a difficult family situation, Marinette finds a letter addressed to Adrien...from his father.</desc>
+  </programme>
+  <programme start="20261211043000 +0000" stop="20261211050000 +0000" channel="disney-east">
+    <title>Miraculous: Tales of Ladybug and Cat Noir</title>
+    <sub-title>Vampigami</sub-title>
+    <desc>A beloved horror musical celebrates its 50th anniversary; despite her fear of scary shows, Marinette attends with Adrien; Nelson uses Prem to create tension between Rose and Juleka.</desc>
+  </programme>
+  <programme start="20261211050000 +0000" stop="20261211053000 +0000" channel="disney-east">
+    <title>Bluey</title>
+    <sub-title>Shops; The Pool; Blue Mountains</sub-title>
+    <desc>Bluey plays a game of </desc>
+  </programme>
+  <programme start="20261211053000 +0000" stop="20261211060000 +0000" channel="disney-east">
+    <title>Bluey</title>
+    <sub-title>Wagon Ride; Taxi; The Beach</sub-title>
+    <desc>Bluey is upset when Dad keeps stopping on their walk; Bluey is Dad's only hope to make it to the airport; Bluey takes a solo adventure on the beach.</desc>
+  </programme>
+  <programme start="20261211060000 +0000" stop="20261211063000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <sub-title>Present Tense; Hurt Bike</sub-title>
+    <desc>Cricket struggles to get the best birthday present for his best bud, Remy; due to a close call with a dirt bike, Cricket fearfully decides to live his life in shelter.</desc>
+    <episode-num system="xmltv_ns">219</episode-num>
+  </programme>
+  <programme start="20261211063000 +0000" stop="20261211070000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <sub-title>Quiet Please; Chipwrecked</sub-title>
+    <desc>At the library, the Greens try to find a book, but a scary librarian threatens them into being quiet; Chip decides if he is really the failure Cricket says he is.</desc>
+    <episode-num system="xmltv_ns">220</episode-num>
+  </programme>
+  <programme start="20261211070000 +0000" stop="20261211073000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <sub-title>Chipocalypse Now Part 1; Chipocalypse Now Part 2</sub-title>
+    <desc>Chip Whistler tears down the buildings around the Green's house to build a Wholesome Foods store.</desc>
+    <episode-num system="xmltv_ns">221</episode-num>
+  </programme>
+  <programme start="20261211073000 +0000" stop="20261211080000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <sub-title>'Rent Control; Pool's Gold</sub-title>
+    <desc>When Gloria's parents visit, she ropes the Greens into escalating lies about her success; Cricket goes on a quest to find the best pool in Big City.</desc>
+    <episode-num system="xmltv_ns">222</episode-num>
+  </programme>
+  <programme start="20261211080000 +0000" stop="20261211083000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <sub-title>Big Resolution; Winter Greens</sub-title>
+    <desc>On New Year's Eve, Cricket insists on helping Gloria complete her resolution of approaching her crush, Kevin; Cricket and Remy challenge Vasquez to a snowball fight; Tilly creates a snowperson.</desc>
+    <episode-num system="xmltv_ns">223</episode-num>
+  </programme>
+  <programme start="20261211083000 +0000" stop="20261211090000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <sub-title>Mages and Mazes; Okay Karaoke</sub-title>
+    <desc>When the kids play a role-playing game at Remy's, his rules lead to conflict; when the Greens go out for karaoke, Tilly struggles to decide what genre of music will best express her true self.</desc>
+    <episode-num system="xmltv_ns">224</episode-num>
+  </programme>
+  <programme start="20261211090000 +0000" stop="20261211093000 +0000" channel="disney-east">
+    <title>Kiff</title>
+    <sub-title>OTDR; Good Morning Table Town School</sub-title>
+    <desc>The Chatterleys get ready; Kiff and the crew run the morning announcements at school, and it gets out of control.</desc>
+  </programme>
+  <programme start="20261211093000 +0000" stop="20261211100000 +0000" channel="disney-east">
+    <title>Kiff</title>
+    <sub-title>Mystery Spell; Wiz Ed</sub-title>
+    <desc>Kiff and the crew learn magic, but end up in over their heads; Helen casts a spell on Kiff and Barry and won't tell them what it is.</desc>
+  </programme>
+  <programme start="20261211100000 +0000" stop="20261211103000 +0000" channel="disney-east">
+    <title>Bluey</title>
+    <sub-title>Wagon Ride; Taxi; The Beach</sub-title>
+    <desc>Bluey is upset when Dad keeps stopping on their walk; Bluey is Dad's only hope to make it to the airport; Bluey takes a solo adventure on the beach.</desc>
+  </programme>
+  <programme start="20261211103000 +0000" stop="20261211110000 +0000" channel="disney-east">
+    <title>Bluey</title>
+    <sub-title>Army; Fancy Restaurant; Stumpfest</sub-title>
+    <desc>Jack and Rusty play Army at school; the girls set up a fancy restaurant for Mum and Dad; Bluey, Bingo and Muffin strike a deal with the dads.</desc>
+  </programme>
+  <programme start="20261211110000 +0000" stop="20261211113000 +0000" channel="disney-east">
+    <title>Bluey</title>
+    <sub-title>Pizza Girls; Tina; Whale Watching</sub-title>
+    <desc>Bluey and Bingo make mud pizzas; Bluey and Bingo's giant, invisible friend, Tina; Bluey promises her customer Bingo the best tour ever.</desc>
+  </programme>
+  <programme start="20261211113000 +0000" stop="20261211120000 +0000" channel="disney-east">
+    <title>Mickey Mouse Clubhouse+</title>
+    <sub-title>Mickey's Movie Night</sub-title>
+    <desc>Mickey and pals help Pete at his movie theater.</desc>
+    <episode-num system="xmltv_ns">119</episode-num>
+  </programme>
+  <programme start="20261211120000 +0000" stop="20261211123000 +0000" channel="disney-east">
+    <title>Mickey and the Very Many Christmases</title>
+    <desc>Mickey makes a wish that every day could be Christmas, but winds up having second thoughts when his wish actually comes true.</desc>
+  </programme>
+  <programme start="20261211123000 +0000" stop="20261211130000 +0000" channel="disney-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>A Very Spidey Christmas; Gobby on Ice</sub-title>
+    <desc>Doc Ock threatens Christmas when he plans to steal everyone's presents; the Spidey team puts their fun on hold when Green Goblin creates a giant snow monster.</desc>
+    <episode-num system="xmltv_ns">112</episode-num>
+  </programme>
+  <programme start="20261211130000 +0000" stop="20261211133000 +0000" channel="disney-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>Antarctic Adventure; Let It Snowball, Let It Snowball, Let It Snowball</sub-title>
+    <desc>Team Spidey must stop Doc Ock from melting ice while looking for treasure in Antarctica; when Zola claims the snowy park as his, Miles and his dad work together to take it back.</desc>
+    <episode-num system="xmltv_ns">304</episode-num>
+  </programme>
+  <programme start="20261211133000 +0000" stop="20261211140000 +0000" channel="disney-east">
+    <title>Bluey</title>
+    <sub-title>Show and Tell; Wild Girls; The Decider</sub-title>
+    <desc>Bluey wants to know why Dad's always bossing her around; Coco wants to play Wild Girls with Indy, but Chloe wants her to play another game; Lucky's Dad, Lucky and Chucky have come over to the Heelers' house to watch a rugby final together.</desc>
+  </programme>
+  <programme start="20261211140000 +0000" stop="20261211142500 +0000" channel="disney-east">
+    <title>Bluey</title>
+    <sub-title>Keepy Uppy; Magic Xylophone; Shadowlands</sub-title>
+    <desc>Bluey, Bingo and Mum enjoy a game of Keepy-Uppy around the house; Bluey and Bingo squabble over their magic xylophone; Coco keeps taking shortcuts while playing Shadowlands.</desc>
+  </programme>
+  <programme start="20261211142500 +0000" stop="20261211150000 +0000" channel="disney-east">
+    <title>Sofia the First: Royal Magic</title>
+    <sub-title>A Royal Family Picnic; The Royal Playdate</sub-title>
+    <desc>While on a family picnic, Amber wants to prove she's just as amazing as Sofia; when Layla meets Sofia's siblings, Amber and James, she goes to great lengths to impress them.</desc>
+  </programme>
+  <programme start="20261211150000 +0000" stop="20261211153000 +0000" channel="disney-east">
+    <title>Mickey Mouse Clubhouse+</title>
+    <sub-title>The Twelve Pies of Christmas</sub-title>
+    <desc>Mickey and pals must travel through the snow to attend Minnie's Twelve Pies of Christmas Eve party.</desc>
+  </programme>
+  <programme start="20261211153000 +0000" stop="20261211161000 +0000" channel="disney-east">
+    <title>Bluey</title>
+    <sub-title>Family Meeting; Barky Boats; Smoochy Kiss</sub-title>
+    <desc>Dad is accused of fluffing in Bluey's face; Bluey and Mackenzie play with two older friends; Bluey and Bingo want Dad all to themselves.</desc>
+  </programme>
+  <programme start="20261211161000 +0000" stop="20261211170000 +0000" channel="disney-east">
+    <title>Mickey and Minnie Wish Upon a Christmas</title>
+    <desc>After a series of mishaps, Mickey, Minnie and the gang are separated all over the world and must try to get back to Hot Dog Hills by Christmas Eve; the Wishing Star could be the secret to bringing everybody home in time to celebrate together.</desc>
+  </programme>
+  <programme start="20261211170000 +0000" stop="20261211173000 +0000" channel="disney-east">
+    <title>Sofia the First: Royal Magic</title>
+    <sub-title>Holiday at Charmswell</sub-title>
+    <desc>Sofia and Aurora work together when the evil Maleficent comes to Charmswell during the festive holiday of Wassailia.</desc>
+  </programme>
+  <programme start="20261211173000 +0000" stop="20261211180000 +0000" channel="disney-east">
+    <title>Disney Jr. Ariel - The Little Mermaid</title>
+    <sub-title>A Gift as Good as Gold; Ursula Uh-Oh</sub-title>
+    <desc>When Akiko and Axyl visit Atlantica, Ariel wants to make them a welcome gift; when a magic spell turns Ursula into Bad Ursula, Ariel saves the day.</desc>
+    <episode-num system="xmltv_ns">228</episode-num>
+  </programme>
+  <programme start="20261211180000 +0000" stop="20261211183000 +0000" channel="disney-east">
+    <title>Bluey</title>
+    <sub-title>Backpackers; The Adventure; Copycat</sub-title>
+    <desc>Bluey and Bingo are worn as Mum and Dad's backpacks; Bluey and Chloe embark on a quest to save the kingdom; while playing copycat, Bluey finds a hurt budgie.</desc>
+    <episode-num system="xmltv_ns">112</episode-num>
+  </programme>
+  <programme start="20261211183000 +0000" stop="20261211190000 +0000" channel="disney-east">
+    <title>Bluey</title>
+    <sub-title>Trampoline; The Dump; Zoo</sub-title>
+    <desc>Dad plays trampoline games with Bluey and Bingo; Dad plans on throwing out Bluey's old drawings; Bingo causes chaos at Bluey's backyard zoo.</desc>
+  </programme>
+  <programme start="20261211190000 +0000" stop="20261211193000 +0000" channel="disney-east">
+    <title>Bluey</title>
+    <sub-title>Verandah Santa / Double Babysitter / Christmas Swim</sub-title>
+    <desc>Bluey gets a new teddy for Christmas and introduces him to the whole family; the family plays too rough with him and now Bluey wants to go home.</desc>
+  </programme>
+  <programme start="20261211193000 +0000" stop="20261211200000 +0000" channel="disney-east">
+    <title>Bluey</title>
+    <sub-title>See Saw; Movies; Grandad</sub-title>
+    <desc>Dad plants himself on one end of the seesaw; it is Bluey's first trip to the cinema; Bluey and Bingo go on an adventure with Grandad.</desc>
+  </programme>
+  <programme start="20261211200000 +0000" stop="20261211203000 +0000" channel="disney-east">
+    <title>Kiff</title>
+    <sub-title>Taily; Cocina Island</sub-title>
+    <desc>Kiff runs for class president against a surprise candidate, Mr. RiPeppa. The Chatterleys take Barry on their island vacation, but he seems to have a dark secret.</desc>
+  </programme>
+  <programme start="20261211203000 +0000" stop="20261211210000 +0000" channel="disney-east">
+    <title>Phineas and Ferb</title>
+    <sub-title>The Aurora Perry-Alis; Lord of the Firesides</sub-title>
+    <desc>The Flynn-Fletchers take a cruise; Doof steals shrunken goods; Isabella struggles to lead the Fireside Girls on her own, while Doof renews his evil business license.</desc>
+  </programme>
+  <programme start="20261211210000 +0000" stop="20261211213000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <sub-title>Long Goodbye</sub-title>
+    <desc>When the Greens return Gramma and Remy to Big City, they are determined to delay their goodbyes for as long as possible.</desc>
+    <episode-num system="xmltv_ns">319</episode-num>
+  </programme>
+  <programme start="20261211213000 +0000" stop="20261211220000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <sub-title>Virtually Christmas</sub-title>
+    <desc>When Cricket gets snowed in at the Remingtons' on Christmas Eve, he attempts to recreate his family's Christmas Eve traditions in a virtual reality video game.</desc>
+    <episode-num system="xmltv_ns">320</episode-num>
+  </programme>
+  <programme start="20261211220000 +0000" stop="20261211223000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <sub-title>Truck Stopped; Jingled</sub-title>
+    <desc>Tilly and Cricket wrestle with decision-making at a truck stop between Big City and the country; Tilly rises through the ranks as a Big City jingle writer.</desc>
+    <episode-num system="xmltv_ns">401</episode-num>
+  </programme>
+  <programme start="20261211223000 +0000" stop="20261211230000 +0000" channel="disney-east">
+    <title>Bluey</title>
+    <sub-title>Show and Tell; Wild Girls; The Decider</sub-title>
+    <desc>Bluey wants to know why Dad's always bossing her around; Coco wants to play Wild Girls with Indy, but Chloe wants her to play another game; Lucky's Dad, Lucky and Chucky have come over to the Heelers' house to watch a rugby final together.</desc>
+  </programme>
+  <programme start="20261211230000 +0000" stop="20261211233000 +0000" channel="disney-east">
+    <title>Bluey</title>
+    <sub-title>TV Shop; Dragon; Slide</sub-title>
+    <desc>At the pharmacy, Bluey and Bingo have fun playing with the CCTV screens.</desc>
+  </programme>
+  <programme start="20261211233000 +0000" stop="20261212000000 +0000" channel="disney-east">
+    <title>Bluey Minisodes</title>
+    <sub-title>Tattoo Shop</sub-title>
+    <desc>At the tattoo shop, dad wants to get skulls and snakes because he wants to look tough; when it's time to reveal, it's not quite what dad expects.</desc>
+  </programme>
+  <programme start="20261212000000 +0000" stop="20261212020500 +0000" channel="disney-east">
+    <title>Movie</title>
+    <sub-title>Home Alone 2: Lost in New York</sub-title>
+    <desc>Once again left behind by his family, the boy hero (Macaulay Culkin) lands in Manhattan and battles two burglars (Joe Pesci, Daniel Stern) he faced before.</desc>
+  </programme>
+  <programme start="20261212020500 +0000" stop="20261212023500 +0000" channel="disney-east">
+    <title>Mickey's Home Alone</title>
+    <desc>Mickey's Christmas plans change when Minnie gifts Ice Palace tickets; left behind in the rush, Mickey and Pluto defend their home from a raccoon and weasel eyeing their holiday feast, while Minnie races back to reunite with them.</desc>
+  </programme>
+  <programme start="20261212023500 +0000" stop="20261212033500 +0000" channel="disney-east">
+    <title>Dasher</title>
+    <desc>A brave young doe named Dasher escapes a traveling circus, helps Santa's sleigh and eventually joins his team of reindeer.</desc>
+  </programme>
+  <programme start="20261212033500 +0000" stop="20261212040000 +0000" channel="disney-east">
+    <title>Shortsmas with Big City Greens</title>
+    <desc>While Bill and Remy work on a huge Christmas light display, Cricket and Tilly share some of their favorite holiday shorts.</desc>
+  </programme>
+  <programme start="20261212040000 +0000" stop="20261212043000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <sub-title>Forever Christmas; Skate Expectations</sub-title>
+    <desc>Cricket and Tilly sell Gramma's knitted gifts to experience Christmas again... and again; Gloria tries to best her cousin Emily and winds up skating in an embarrassing ice show.</desc>
+  </programme>
+  <programme start="20261212043000 +0000" stop="20261212050000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <sub-title>Virtually Christmas</sub-title>
+    <desc>When Cricket gets snowed in at the Remingtons' on Christmas Eve, he attempts to recreate his family's Christmas Eve traditions in a virtual reality video game.</desc>
+    <episode-num system="xmltv_ns">320</episode-num>
+  </programme>
+  <programme start="20261212050000 +0000" stop="20261212053000 +0000" channel="disney-east">
+    <title>Bluey</title>
+    <sub-title>Flat Pack; Queens; Train</sub-title>
+    <desc>Bluey and Bingo construct a mini-civilization; Mum is crowned Queen with the girls as her butlers; Bluey and Bingo commute on the Dad-Train.</desc>
+  </programme>
+  <programme start="20261212053000 +0000" stop="20261212060000 +0000" channel="disney-east">
+    <title>Bluey</title>
+    <sub-title>Army; Fancy Restaurant; Stumpfest</sub-title>
+    <desc>Jack and Rusty play Army at school; the girls set up a fancy restaurant for Mum and Dad; Bluey, Bingo and Muffin strike a deal with the dads.</desc>
+  </programme>
+  <programme start="20261212060000 +0000" stop="20261212063000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <sub-title>Fast Foodie; Spaghetti Theory</sub-title>
+    <desc>Cricket tries to prove to Bill he can eat fast food for every meal; Tilly and Cricket debate whether the lives of people in Big City are connected.</desc>
+    <episode-num system="xmltv_ns">227</episode-num>
+  </programme>
+  <programme start="20261212063000 +0000" stop="20261212070000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <sub-title>Ding Dongers; Animation Abomination</sub-title>
+    <desc>Remy uses Cricket's antics to gain views and likes on a new video-sharing app; Gloria gives Tilly and Cricket a tour of the animation studio where she's interning.</desc>
+    <episode-num system="xmltv_ns">228</episode-num>
+  </programme>
+  <programme start="20261212070000 +0000" stop="20261212073000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <sub-title>The Van; Bat Girl</sub-title>
+    <desc>Gramma and Cricket fume over an unsightly van parked in front of their house; Nancy joins Cricket and Tilly's Little League team to get back at their unsportsmanlike rivals.</desc>
+    <episode-num system="xmltv_ns">229</episode-num>
+  </programme>
+  <programme start="20261212073000 +0000" stop="20261212080000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <sub-title>Cousin Jilly; Gloria's Cafe</sub-title>
+    <desc>Tilly revives Cousin Jilly, an alter-ego she created to entertain Cricket when they were younger; Gloria opens a secret café in the former Big Coffee space without permission.</desc>
+    <episode-num system="xmltv_ns">230</episode-num>
+  </programme>
+  <programme start="20261212080000 +0000" stop="20261212083000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <sub-title>Boss Life; Papaganda</sub-title>
+    <desc>Bill forces his family to embrace a live, laugh, love philosophy; Gloria tries to maintain her café's perfect rating.</desc>
+    <episode-num system="xmltv_ns">302</episode-num>
+  </programme>
+  <programme start="20261212083000 +0000" stop="20261212090000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <sub-title>Little Buddy; Zen Garden</sub-title>
+    <desc>Cricket mentors a wild child; Tilly develops a cult following; Nancy tries to prove herself on the farm; Bill struggles to relax at a fancy spa with Gramma.</desc>
+    <episode-num system="xmltv_ns">303</episode-num>
+  </programme>
+  <programme start="20261212090000 +0000" stop="20261212093000 +0000" channel="disney-east">
+    <title>Kiff</title>
+    <sub-title>Trash Clumpers; Wiff &amp;amp; Larry</sub-title>
+    <desc>Kiff and Barry pick up trash in the park but can't decide what is trash; Trevor works out his frustrations by writing libelous stories about Kiff and Barry.</desc>
+  </programme>
+  <programme start="20261212093000 +0000" stop="20261212100000 +0000" channel="disney-east">
+    <title>Kiff</title>
+    <sub-title>Helping People Feels Good; Dinner With Darryn</sub-title>
+    <desc>Kiff's good deed goes unnoticed while Reggie's receives lots of attention; Kiff and Barry enjoy a kids-only dinner with their shy classmate Darryn.</desc>
+  </programme>
+  <programme start="20261212100000 +0000" stop="20261212103000 +0000" channel="disney-east">
+    <title>Bluey</title>
+    <sub-title>Dirt; Cricket; Driving</sub-title>
+    <desc>Judo wants to play in the dirt with Bluey and Bingo; during a cricket game, the dads struggle to bowl Rusty out; Bluey and Mum race against the clock to buy milk for a grumpy guest.</desc>
+  </programme>
+  <programme start="20261212103000 +0000" stop="20261212110000 +0000" channel="disney-east">
+    <title>Bluey</title>
+    <sub-title>The Show; Tickle Crabs; Escape</sub-title>
+    <desc>Bingo and Bluey put on a Mother's Day show; The kids play Tickle Crabs with Dad; Bluey and Bingo get dropped off at Nana's.</desc>
+  </programme>
+  <programme start="20261212110000 +0000" stop="20261212113000 +0000" channel="disney-east">
+    <title>Mickey Mouse Clubhouse+</title>
+    <sub-title>Minnie's Tune Train</sub-title>
+    <desc>Professor Von Drake gifts a calliope car for the Clubhouse Choo-Choo train; Minnie performs a song; she and Mickey help friends finish chores to join in.</desc>
+  </programme>
+  <programme start="20261212113000 +0000" stop="20261212120000 +0000" channel="disney-east">
+    <title>Sofia the First: Royal Magic</title>
+    <sub-title>Krone-kaos / Væddeløbsdagen</sub-title>
+    <desc>Sofia defends Charmswell Academy from the wicked sorceress, Zandrya, with help from Rapunzel. Camila learns to be there for her friends during the school's flying derby race.</desc>
+  </programme>
+  <programme start="20261212120000 +0000" stop="20261212123000 +0000" channel="disney-east">
+    <title>SuperKitties</title>
+    <sub-title>Kittydale Christmas Tree; Skating Buddies</sub-title>
+    <desc>The Kitties save Kittydale's stolen Christmas tree from the Glamsters!; the SuperKitties stop Cat Burglar from stealing the medals from a big ice-skating contest.</desc>
+  </programme>
+  <programme start="20261212123000 +0000" stop="20261212130500 +0000" channel="disney-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>A Snow Day for Aunt May; Hanukkah Heist</sub-title>
+    <desc>Team Spidey wants to give Aunt May a snow day for Christmas, but first must help Santa Claus; the Thing and Spidey help Aunt Petunia rescue her stolen latkes on Hanukkah.</desc>
+  </programme>
+  <programme start="20261212130500 +0000" stop="20261212133000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <sub-title>Trivia Night; Big Trouble</sub-title>
+    <desc>Cricket wants to prove to his family that he is not dumb during trivia night at the café; Tilly gets punished for the first time and decides to break bad.</desc>
+    <episode-num system="xmltv_ns">306</episode-num>
+  </programme>
+  <programme start="20261212133000 +0000" stop="20261212140000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <sub-title>DependaBill; The Delivernator</sub-title>
+    <desc>Bill goes out of his way to get on a neighbor's good side; Cricket must prove himself worthy to avoid losing his delivery job to a robot.</desc>
+    <episode-num system="xmltv_ns">307</episode-num>
+  </programme>
+  <programme start="20261212140000 +0000" stop="20261212143000 +0000" channel="disney-east">
+    <title>Phineas and Ferb</title>
+    <sub-title>Vendpocalypse: The Musical</sub-title>
+    <desc>Doof starts the vendpocalypse; Doof saves Norm.</desc>
+  </programme>
+  <programme start="20261212143000 +0000" stop="20261212150000 +0000" channel="disney-east">
+    <title>Phineas and Ferb</title>
+    <sub-title>Doofenclaus and the Curse of the Pirate Santa</sub-title>
+    <desc>Doof steals Santa's Christmas spirit and becomes a festive version of himself; Santa loses his memories and thinks he's a pirate, so the kids work to get him back to normal.</desc>
+  </programme>
+  <programme start="20261212150000 +0000" stop="20261212164500 +0000" channel="disney-east">
+    <title>Movie</title>
+    <sub-title>Elemental</sub-title>
+    <desc>In a city where fire, water, land and air residents live together, a fiery young woman and a go-with-the-flow guy discover something elemental: how much they actually have in common.</desc>
+  </programme>
+  <programme start="20261212164500 +0000" stop="20261212171500 +0000" channel="disney-east">
+    <title>Prep &amp;amp; Landing</title>
+    <desc>An elite unit of elves, Prep &amp;amp; Landing, ensures that homes around the world are properly prepared to be visited by Santa Claus each Christmas Eve.</desc>
+  </programme>
+  <programme start="20261212171500 +0000" stop="20261212174000 +0000" channel="disney-east">
+    <title>Bluey</title>
+    <sub-title>Verandah Santa / Double Babysitter / Christmas Swim</sub-title>
+    <desc>Bluey gets a new teddy for Christmas and introduces him to the whole family; the family plays too rough with him and now Bluey wants to go home.</desc>
+  </programme>
+  <programme start="20261212174000 +0000" stop="20261212180500 +0000" channel="disney-east">
+    <title>Bluey</title>
+    <sub-title>See Saw; Movies; Grandad</sub-title>
+    <desc>Dad plants himself on one end of the seesaw; it is Bluey's first trip to the cinema; Bluey and Bingo go on an adventure with Grandad.</desc>
+  </programme>
+  <programme start="20261212180500 +0000" stop="20261212183000 +0000" channel="disney-east">
+    <title>Bluey</title>
+    <sub-title>Library; Swim School; Bin Night</sub-title>
+    <desc>Muffin plays the game of library her way; Mum, Dad and Bingo must pass swim school; Bluey, Bingo and Dad always take out the bins.</desc>
+  </programme>
+  <programme start="20261212183000 +0000" stop="20261212190000 +0000" channel="disney-east">
+    <title>Bluey</title>
+    <sub-title>Ice Cream / Bad Mood / Double Babysitter</sub-title>
+    <desc>Bluey and Bingo want a lick of each other's ice cream; Bingo is playing Bad Mood with Dad; two babysitters turn up to look after Bluey and Bingo.</desc>
+  </programme>
+  <programme start="20261212190000 +0000" stop="20261212193000 +0000" channel="disney-east">
+    <title>Bluey</title>
+    <sub-title>The Quiet Game / Postman / Cafe</sub-title>
+    <desc>Bluey and Bingo play The Quiet Game; when Mum and Dad have a disagreement, Bluey makes Dad write a love letter to Mum; in the park, Bluey meets a new playmate, Winnie.</desc>
+  </programme>
+  <programme start="20261212193000 +0000" stop="20261212200000 +0000" channel="disney-east">
+    <title>Bluey</title>
+    <sub-title>Muffin Cone; Circus; Road Trip</sub-title>
+    <desc>The Heelers go on a road trip! Mum bans the girls from saying the word 'dunny.' Bluey wants to help Dad make Bingo's birthday cake.</desc>
+  </programme>
+  <programme start="20261212200000 +0000" stop="20261212203000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <sub-title>Friend Con; Flimflammed</sub-title>
+    <desc>Chip Whistler and Bill hit it off and become friends at Farm Con; Cricket stumbles into having 100 dollars and immediately buys into a pyramid scheme.</desc>
+    <episode-num system="xmltv_ns">214</episode-num>
+  </programme>
+  <programme start="20261212203000 +0000" stop="20261212210000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <sub-title>Greens' Acres; Dolled Up</sub-title>
+    <desc>Young Bill does whatever it takes to help keep the family farm in business; Tilly and Nancy enjoy Saxon's birthday at a fancy doll store.</desc>
+    <episode-num system="xmltv_ns">215</episode-num>
+  </programme>
+  <programme start="20261212210000 +0000" stop="20261212213000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <sub-title>Gabriella's Fella; Cheap Show</sub-title>
+    <desc>When Cricket's crush returns, Remy takes the opportunity to help Cricket get to know her; the family wants to visit a street fair, but Bill wants to stay home to save money.</desc>
+    <episode-num system="xmltv_ns">216</episode-num>
+  </programme>
+  <programme start="20261212213000 +0000" stop="20261212220000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <sub-title>Green Mirror; Cricket's Tickets</sub-title>
+    <desc>When the Greens visit Big Tech, Tilly discovers a chance to improve her family; Cricket wins tickets to a show and must decide who to bring.</desc>
+    <episode-num system="xmltv_ns">217</episode-num>
+  </programme>
+  <programme start="20261212220000 +0000" stop="20261212223000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <sub-title>Times Circle; Super Gramma</sub-title>
+    <desc>Tilly and Remy put on a play; Cricket meets his favorite heroes; when Gramma temporarily loses her eyesight, Cricket and Tilly try to help her.</desc>
+    <episode-num system="xmltv_ns">218</episode-num>
+  </programme>
+  <programme start="20261212223000 +0000" stop="20261212230000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <sub-title>Present Tense; Hurt Bike</sub-title>
+    <desc>Cricket struggles to get the best birthday present for his best bud, Remy; due to a close call with a dirt bike, Cricket fearfully decides to live his life in shelter.</desc>
+    <episode-num system="xmltv_ns">219</episode-num>
+  </programme>
+  <programme start="20261212230000 +0000" stop="20261212233000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <sub-title>Quiet Please; Chipwrecked</sub-title>
+    <desc>At the library, the Greens try to find a book, but a scary librarian threatens them into being quiet; Chip decides if he is really the failure Cricket says he is.</desc>
+    <episode-num system="xmltv_ns">220</episode-num>
+  </programme>
+  <programme start="20261212233000 +0000" stop="20261213000000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <desc>The mischievous Cricket Green and his family pick up their lives in the country to start anew in the big city.</desc>
+  </programme>
+  <programme start="20261213000000 +0000" stop="20261213015000 +0000" channel="disney-east">
+    <title>Movie</title>
+    <sub-title>Coco: Sing-Along</sub-title>
+    <desc>Accompanied by a charming trickster, a young musician embarks on an extraordinary journey through the colorful Land of the Dead to unlock the real story behind his family's history.</desc>
+  </programme>
+  <programme start="20261213015000 +0000" stop="20261213022000 +0000" channel="disney-east">
+    <title>Kiff</title>
+    <sub-title>The Tower on Trevor; Friends on Line</sub-title>
+    <desc>Trevor becomes the foundation of the newest Table Town School craze, but at what cost? Kiff, Barry and Terri go to the Table Town Mall, but get caught up in a long line.</desc>
+  </programme>
+  <programme start="20261213022000 +0000" stop="20261213022500 +0000" channel="disney-east">
+    <title>Locker Diaries: Phineas and Ferb</title>
+    <sub-title>Candace Gets Busted</sub-title>
+    <desc>Follow the Flynn-Fletcher gang between major events, letting characters like Phineas, Ferb, Isabella, and Baljeet interact through their school lockers.</desc>
+  </programme>
+  <programme start="20261213022500 +0000" stop="20261213025500 +0000" channel="disney-east">
+    <title>Kiff</title>
+    <sub-title>Martin Waxed the Floors!; Juice Break</sub-title>
+    <desc>Kiff and friends invent a game that becomes a professional sport; Kiff and Secretary Prince break Principal Secretary's juice machine and must find him a new one.</desc>
+  </programme>
+  <programme start="20261213025500 +0000" stop="20261213030000 +0000" channel="disney-east">
+    <title>Locker Diaries: Phineas and Ferb</title>
+    <sub-title>Surprise!</sub-title>
+    <desc>When Buford goes on a scaring-spree at school by hiding inside his friends' lockers, he finds himself in a perilous situation.</desc>
+  </programme>
+  <programme start="20261213030000 +0000" stop="20261213033000 +0000" channel="disney-east">
+    <title>Phineas and Ferb</title>
+    <sub-title>The Nightmare-Inator; Doof in Retrograde</sub-title>
+    <desc>Doof's dream-project-inator misfires and projects people's dreams for all to see; Doof becomes the center of his own solar system while Irving tries to impress Phineas and Ferb.</desc>
+  </programme>
+  <programme start="20261213033000 +0000" stop="20261213040000 +0000" channel="disney-east">
+    <title>Phineas and Ferb</title>
+    <sub-title>Bend It Like Doof; Dooflicated</sub-title>
+    <desc>OWCA and LOVEMUFFIN face off in a soccer match while the boys help Buford with his aim; people around Danville turn evil after being hit by Doof's latest inator.</desc>
+  </programme>
+  <programme start="20261213040000 +0000" stop="20261213043000 +0000" channel="disney-east">
+    <title>Miraculous: Tales of Ladybug and Cat Noir</title>
+    <sub-title>Revelator</sub-title>
+    <desc>Marinette and Adrien are the most famous couple in Paris; they catch the attention of an unscrupulous influencer who will do anything to generate buzz.</desc>
+  </programme>
+  <programme start="20261213043000 +0000" stop="20261213050000 +0000" channel="disney-east">
+    <title>Miraculous: Tales of Ladybug and Cat Noir</title>
+    <sub-title>Wreckless Driver</sub-title>
+    <desc>Marinette wishes she could come up with a magic solution to help a phobic friend, but not all problems can be fixed with a Miraculous Ladybug!</desc>
+  </programme>
+  <programme start="20261213050000 +0000" stop="20261213053000 +0000" channel="disney-east">
+    <title>Bluey</title>
+    <sub-title>The Show; Tickle Crabs; Escape</sub-title>
+    <desc>Bingo and Bluey put on a Mother's Day show; The kids play Tickle Crabs with Dad; Bluey and Bingo get dropped off at Nana's.</desc>
+  </programme>
+  <programme start="20261213053000 +0000" stop="20261213060000 +0000" channel="disney-east">
+    <title>Bluey</title>
+    <sub-title>Bus; Mum School; Piggyback</sub-title>
+    <desc>The Heelers play a game of Bus; Mum and Bluey play Mum School, where Mum teaches Bluey how to corral her rowdy kids; Bingo decides she's too tired to walk and needs a piggyback.</desc>
+  </programme>
+  <programme start="20261213060000 +0000" stop="20261213063000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <sub-title>Trivia Night; Big Trouble</sub-title>
+    <desc>Cricket wants to prove to his family that he is not dumb during trivia night at the café; Tilly gets punished for the first time and decides to break bad.</desc>
+    <episode-num system="xmltv_ns">306</episode-num>
+  </programme>
+  <programme start="20261213063000 +0000" stop="20261213070000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <sub-title>DependaBill; The Delivernator</sub-title>
+    <desc>Bill goes out of his way to get on a neighbor's good side; Cricket must prove himself worthy to avoid losing his delivery job to a robot.</desc>
+    <episode-num system="xmltv_ns">307</episode-num>
+  </programme>
+  <programme start="20261213070000 +0000" stop="20261213073000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <sub-title>Listen Up!; Big Picture</sub-title>
+    <desc>Cricket loses his hearing and keeps it a secret from Bill; the Greens go to a hipster drive-in movie, where Gloria proves her life is fun by taking the perfect SnapAGram photo.</desc>
+    <episode-num system="xmltv_ns">308</episode-num>
+  </programme>
+  <programme start="20261213073000 +0000" stop="20261213080000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <sub-title>Rembo; Dirt Jar</sub-title>
+    <desc>Remy determines to become a martial arts warrior after freezing in the face of danger; Cricket's missing dirt jar prompts the story of when the Greens left their country farm.</desc>
+    <episode-num system="xmltv_ns">309</episode-num>
+  </programme>
+  <programme start="20261213080000 +0000" stop="20261213083000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <sub-title>Country Side; Junk Mountain</sub-title>
+    <desc>While Cricket shows Remy the fun of country life, Tilly seeks new sleeping arrangements; Cricket tries to win back his old country friend, Hector.</desc>
+    <episode-num system="xmltv_ns">311</episode-num>
+  </programme>
+  <programme start="20261213083000 +0000" stop="20261213090000 +0000" channel="disney-east">
+    <title>Big City Greens</title>
+    <sub-title>Farmer Remy; Homeward Hound</sub-title>
+    <desc>Remy attempts to find his country grit while Cricket takes tractor-driving lessons; Phoenix journeys back to Big City to retrieve Saxon while Gramma and Gloria go to a club.</desc>
+    <episode-num system="xmltv_ns">312</episode-num>
+  </programme>
+  <programme start="20261213090000 +0000" stop="20261213093000 +0000" channel="disney-east">
+    <title>Kiff</title>
+    <sub-title>Spoiled Again; Much Ado About Muffin</sub-title>
+    <desc>Kiff attempts to avoid spoilers while she finishes a popular book series; Kiff and Barry help Helen with her new, healthy muffin business.</desc>
+  </programme>
+  <programme start="20261213093000 +0000" stop="20261213100000 +0000" channel="disney-east">
+    <title>Kiff</title>
+    <sub-title>Arrested Dehelenment; Here Comes The Wedding Episode</sub-title>
+    <desc>Kiff and Barry try to help Helen when she loses her magic; the Chatterleys get roped into planning a wedding for their annoying neighbor, The Pone.</desc>
+  </programme>
+  <programme start="20261213100000 +0000" stop="20261213103000 +0000" channel="disney-east">
+    <title>Bluey</title>
+    <sub-title>Verandah Santa / Double Babysitter / Christmas Swim</sub-title>
+    <desc>Bluey gets a new teddy for Christmas and introduces him to the whole family; the family plays too rough with him and now Bluey wants to go home.</desc>
+  </programme>
+  <programme start="20261213103000 +0000" stop="20261213110000 +0000" channel="disney-east">
+    <title>Bluey</title>
+    <sub-title>Show and Tell; Wild Girls; The Decider</sub-title>
+    <desc>Bluey wants to know why Dad's always bossing her around; Coco wants to play Wild Girls with Indy, but Chloe wants her to play another game; Lucky's Dad, Lucky and Chucky have come over to the Heelers' house to watch a rugby final together.</desc>
+  </programme>
+</tv>

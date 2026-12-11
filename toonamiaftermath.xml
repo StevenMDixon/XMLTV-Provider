@@ -1,0 +1,1739 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tv>
+  <channel id="toonamiaftermath">
+    <display-name>Toonami Aftermath</display-name>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/y0aF3SA.png"/>
+  </channel>
+  <programme start="20261210104821 +0000" stop="20261210111109 +0000" channel="toonamiaftermath">
+    <title>Dragon Ball Z</title>
+    <desc>Goku's Time is Up</desc>
+    <episode-num system="xmltv_ns">234</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
+  </programme>
+  <programme start="20261210111109 +0000" stop="20261210113358 +0000" channel="toonamiaftermath">
+    <title>Dragon Ball Z</title>
+    <desc>Return to Other World</desc>
+    <episode-num system="xmltv_ns">235</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
+  </programme>
+  <programme start="20261210113358 +0000" stop="20261210120029 +0000" channel="toonamiaftermath">
+    <title>Mobile Fighter G Gundam</title>
+    <desc>Dangerous Trap! Neros Gundam Strikes Back</desc>
+    <episode-num system="xmltv_ns">32</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/WCckIMt.gif"/>
+  </programme>
+  <programme start="20261210120029 +0000" stop="20261210121156 +0000" channel="toonamiaftermath">
+    <title>Dragon Ball Z: Abridged</title>
+    <desc>A Lovely bunch of Dragonballs</desc>
+    <episode-num system="xmltv_ns">16</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/qrtOjE4.gif"/>
+  </programme>
+  <programme start="20261210121156 +0000" stop="20261210122354 +0000" channel="toonamiaftermath">
+    <title>Dragon Ball Z: Abridged</title>
+    <desc>It's A Mad, Mad, Mad, Mad Saiyan</desc>
+    <episode-num system="xmltv_ns">17</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/qrtOjE4.gif"/>
+  </programme>
+  <programme start="20261210122354 +0000" stop="20261210123356 +0000" channel="toonamiaftermath">
+    <title>Dragon Ball Z: Abridged</title>
+    <desc>Arrival of Fear!! Salute, Ginyu Special Squadron!!</desc>
+    <episode-num system="xmltv_ns">18</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/qrtOjE4.gif"/>
+  </programme>
+  <programme start="20261210123356 +0000" stop="20261210124547 +0000" channel="toonamiaftermath">
+    <title>Dragon Ball Z: Abridged</title>
+    <desc>Namekimania 2011</desc>
+    <episode-num system="xmltv_ns">19</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/qrtOjE4.gif"/>
+  </programme>
+  <programme start="20261210124547 +0000" stop="20261210125653 +0000" channel="toonamiaftermath">
+    <title>Dragon Ball Z: Abridged</title>
+    <desc>Stop! Celebrate and Witness, Goku's Back From 100X Fitness!</desc>
+    <episode-num system="xmltv_ns">20</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/qrtOjE4.gif"/>
+  </programme>
+  <programme start="20261210125653 +0000" stop="20261210132145 +0000" channel="toonamiaftermath">
+    <title>The Powerpuff Girls</title>
+    <desc>Something's a Ms. / Slumbering with the Enemy</desc>
+    <episode-num system="xmltv_ns">26</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/8ULe6pE.gif"/>
+  </programme>
+  <programme start="20261210132145 +0000" stop="20261210133301 +0000" channel="toonamiaftermath">
+    <title>Ed Edd n' Eddy</title>
+    <desc>Rent-a-Ed</desc>
+    <episode-num system="xmltv_ns">45</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/igzgfih.gif"/>
+  </programme>
+  <programme start="20261210133301 +0000" stop="20261210133949 +0000" channel="toonamiaftermath">
+    <title>Cow and Chicken</title>
+    <desc>The Karate Chick</desc>
+    <episode-num system="xmltv_ns">43</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/0QYl7ZQ.gif"/>
+  </programme>
+  <programme start="20261210133949 +0000" stop="20261210134658 +0000" channel="toonamiaftermath">
+    <title>I Am Weasel</title>
+    <desc>I.M.N. Love</desc>
+    <episode-num system="xmltv_ns">61</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/b0n28MI.gif"/>
+  </programme>
+  <programme start="20261210134658 +0000" stop="20261210140130 +0000" channel="toonamiaftermath">
+    <title>Dexter's Laboratory</title>
+    <desc>Dyno-Might</desc>
+    <episode-num system="xmltv_ns">139</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/hMP6ON2.gif"/>
+  </programme>
+  <programme start="20261210140130 +0000" stop="20261210142555 +0000" channel="toonamiaftermath">
+    <title>Dragon Ball</title>
+    <desc>Counting Controversy!</desc>
+    <episode-num system="xmltv_ns">91</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/cQBxAVU.gif"/>
+  </programme>
+  <programme start="20261210142555 +0000" stop="20261210144943 +0000" channel="toonamiaftermath">
+    <title>Sailor Moon</title>
+    <desc>An Animated Mess</desc>
+    <episode-num system="xmltv_ns">17</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/TnI0NkT.gif"/>
+  </programme>
+  <programme start="20261210144943 +0000" stop="20261210151302 +0000" channel="toonamiaftermath">
+    <title>Dragon Ball Z</title>
+    <desc>Out From the Broken Sword</desc>
+    <episode-num system="xmltv_ns">236</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
+  </programme>
+  <programme start="20261210151302 +0000" stop="20261210153622 +0000" channel="toonamiaftermath">
+    <title>Dragon Ball Z</title>
+    <desc>Gotenks is Born</desc>
+    <episode-num system="xmltv_ns">237</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
+  </programme>
+  <programme start="20261210153622 +0000" stop="20261210160045 +0000" channel="toonamiaftermath">
+    <title>Gundam Wing</title>
+    <desc>The Eternal Flame of the Shooting Stars</desc>
+    <episode-num system="xmltv_ns">26</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/XWp96IJ.gif"/>
+  </programme>
+  <programme start="20261210160045 +0000" stop="20261210161213 +0000" channel="toonamiaftermath">
+    <title>Space Ghost Coast to Coast</title>
+    <desc>No description available.</desc>
+    <episode-num system="xmltv_ns">47</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/7oi7Qxf.gif"/>
+  </programme>
+  <programme start="20261210161213 +0000" stop="20261210163539 +0000" channel="toonamiaftermath">
+    <title>Home Movies</title>
+    <desc>The Art of the Sucker Punch</desc>
+    <episode-num system="xmltv_ns">3</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/VDMuEdj.gif"/>
+  </programme>
+  <programme start="20261210163539 +0000" stop="20261210164824 +0000" channel="toonamiaftermath">
+    <title>Brak Show</title>
+    <desc>Time Machine</desc>
+    <episode-num system="xmltv_ns">3</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/uGF2Olk.gif"/>
+  </programme>
+  <programme start="20261210164824 +0000" stop="20261210170030 +0000" channel="toonamiaftermath">
+    <title>Harvey Birdman, Attorney at Law</title>
+    <desc>Deadomutt, Part 1</desc>
+    <episode-num system="xmltv_ns">7</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/Ong5s2M.gif"/>
+  </programme>
+  <programme start="20261210170030 +0000" stop="20261210172138 +0000" channel="toonamiaftermath">
+    <title>X-Men</title>
+    <desc>X-Ternally Yours</desc>
+    <episode-num system="xmltv_ns">19</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/ZSZ0x1m.gif"/>
+  </programme>
+  <programme start="20261210172138 +0000" stop="20261210174659 +0000" channel="toonamiaftermath">
+    <title>Mega Man</title>
+    <desc>Mega Dreams</desc>
+    <episode-num system="xmltv_ns">16</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/vhvmTlP.gif"/>
+  </programme>
+  <programme start="20261210174659 +0000" stop="20261210180927 +0000" channel="toonamiaftermath">
+    <title>Men in Black: The Series</title>
+    <desc>The Out to Pasture Syndrome</desc>
+    <episode-num system="xmltv_ns">34</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/M2q5NRC.gif"/>
+  </programme>
+  <programme start="20261210180927 +0000" stop="20261210183416 +0000" channel="toonamiaftermath">
+    <title>Street Fighter II: V</title>
+    <desc>The Beautiful Assassin</desc>
+    <episode-num system="xmltv_ns">18</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/mQiuwRJ.gif"/>
+  </programme>
+  <programme start="20261210183416 +0000" stop="20261210185530 +0000" channel="toonamiaftermath">
+    <title>Spider-Man</title>
+    <desc>The Spot</desc>
+    <episode-num system="xmltv_ns">39</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/hprZiwl.gif"/>
+  </programme>
+  <programme start="20261210185530 +0000" stop="20261210191858 +0000" channel="toonamiaftermath">
+    <title>Silverhawks</title>
+    <desc>Gold Shield</desc>
+    <episode-num system="xmltv_ns">11</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/dpR9jOG.gif"/>
+  </programme>
+  <programme start="20261210191858 +0000" stop="20261210194336 +0000" channel="toonamiaftermath">
+    <title>Ronin Warriors</title>
+    <desc>Armor of Life</desc>
+    <episode-num system="xmltv_ns">14</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/NYqBWaN.gif"/>
+  </programme>
+  <programme start="20261210194336 +0000" stop="20261210200902 +0000" channel="toonamiaftermath">
+    <title>Mobile Suit Zeta Gundam</title>
+    <desc>Activation of Gryps</desc>
+    <episode-num system="xmltv_ns">40</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/Tqe7v2I.gif"/>
+  </programme>
+  <programme start="20261210200902 +0000" stop="20261210203347 +0000" channel="toonamiaftermath">
+    <title>Voltron: Defender of the Universe</title>
+    <desc>Bridge Over The River Chozzerai</desc>
+    <episode-num system="xmltv_ns">16</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/VUAvKNX.gif"/>
+  </programme>
+  <programme start="20261210203347 +0000" stop="20261210210000 +0000" channel="toonamiaftermath">
+    <title>Beast Wars</title>
+    <desc>Other Visits (Part 1)</desc>
+    <episode-num system="xmltv_ns">30</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/1fov0VP.gif"/>
+  </programme>
+  <programme start="20261210210000 +0000" stop="20261210213019 +0000" channel="toonamiaftermath">
+    <title>Pokemon</title>
+    <desc>Make Room for Gloom</desc>
+    <episode-num system="xmltv_ns">68</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/VfdN6pP.gif"/>
+  </programme>
+  <programme start="20261210213019 +0000" stop="20261210220130 +0000" channel="toonamiaftermath">
+    <title>Batman: The Animated Series</title>
+    <desc>Fire from Olympus</desc>
+    <episode-num system="xmltv_ns">54</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/nygJi6C.gif"/>
+  </programme>
+  <programme start="20261210220130 +0000" stop="20261210222540 +0000" channel="toonamiaftermath">
+    <title>Dragon Ball</title>
+    <desc>Goku Enters the Ring</desc>
+    <episode-num system="xmltv_ns">92</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/cQBxAVU.gif"/>
+  </programme>
+  <programme start="20261210222540 +0000" stop="20261210224914 +0000" channel="toonamiaftermath">
+    <title>Sailor Moon</title>
+    <desc>Worth a Princess's Ransom</desc>
+    <episode-num system="xmltv_ns">18</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/TnI0NkT.gif"/>
+  </programme>
+  <programme start="20261210224914 +0000" stop="20261210231232 +0000" channel="toonamiaftermath">
+    <title>Dragon Ball Z</title>
+    <desc>Unlikely Friendship</desc>
+    <episode-num system="xmltv_ns">238</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
+  </programme>
+  <programme start="20261210231232 +0000" stop="20261210233600 +0000" channel="toonamiaftermath">
+    <title>Dragon Ball Z</title>
+    <desc>I Kill No More</desc>
+    <episode-num system="xmltv_ns">239</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
+  </programme>
+  <programme start="20261210233600 +0000" stop="20261211000100 +0000" channel="toonamiaftermath">
+    <title>Mobile Fighter G Gundam</title>
+    <desc>Emissary of Darkness! Chapman Rises Again</desc>
+    <episode-num system="xmltv_ns">33</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/WCckIMt.gif"/>
+  </programme>
+  <programme start="20261211000100 +0000" stop="20261211002409 +0000" channel="toonamiaftermath">
+    <title>Justice League Comfort and Joy</title>
+    <desc>No description available.</desc>
+  </programme>
+  <programme start="20261211002409 +0000" stop="20261211003352 +0000" channel="toonamiaftermath">
+    <title>Space Ghost Christmas</title>
+    <desc>No description available.</desc>
+  </programme>
+  <programme start="20261211003352 +0000" stop="20261211004446 +0000" channel="toonamiaftermath">
+    <title>DBZ Abridged Christmas Tree of Might 1</title>
+    <desc>No description available.</desc>
+  </programme>
+  <programme start="20261211004446 +0000" stop="20261211005239 +0000" channel="toonamiaftermath">
+    <title>DBZ Abridged Christmas Tree of Might 2</title>
+    <desc>No description available.</desc>
+  </programme>
+  <programme start="20261211005239 +0000" stop="20261211011542 +0000" channel="toonamiaftermath">
+    <title>Courage the Cowardly Dog</title>
+    <desc>Courage the Fly / Katz Kandy</desc>
+    <episode-num system="xmltv_ns">19</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/KD0PG3P.gif"/>
+  </programme>
+  <programme start="20261211011542 +0000" stop="20261211012720 +0000" channel="toonamiaftermath">
+    <title>Ed Edd n' Eddy</title>
+    <desc>Shoo Ed</desc>
+    <episode-num system="xmltv_ns">46</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/igzgfih.gif"/>
+  </programme>
+  <programme start="20261211012720 +0000" stop="20261211013522 +0000" channel="toonamiaftermath">
+    <title>2 Stupid Dogs</title>
+    <desc>Home is Where Your Head Is</desc>
+    <episode-num system="xmltv_ns">3</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/wQWDVZi.gif"/>
+  </programme>
+  <programme start="20261211013522 +0000" stop="20261211014255 +0000" channel="toonamiaftermath">
+    <title>Johnny Bravo</title>
+    <desc>The Colour Of Mustard</desc>
+    <episode-num system="xmltv_ns">148</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/duW3ILx.gif"/>
+  </programme>
+  <programme start="20261211014255 +0000" stop="20261211015101 +0000" channel="toonamiaftermath">
+    <title>What A Cartoon! Show</title>
+    <desc>The Powerpuff Girls: Crime 101</desc>
+    <episode-num system="xmltv_ns">14</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/Vfe6dDZ.gif"/>
+  </programme>
+  <programme start="20261211015101 +0000" stop="20261211020130 +0000" channel="toonamiaftermath">
+    <title>Cow and Chicken</title>
+    <desc>Yard Sale</desc>
+    <episode-num system="xmltv_ns">44</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/0QYl7ZQ.gif"/>
+  </programme>
+  <programme start="20261211020130 +0000" stop="20261211022554 +0000" channel="toonamiaftermath">
+    <title>Dragon Ball</title>
+    <desc>Tien Shinhan vs. Jackie Chun</desc>
+    <episode-num system="xmltv_ns">93</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/cQBxAVU.gif"/>
+  </programme>
+  <programme start="20261211022554 +0000" stop="20261211024943 +0000" channel="toonamiaftermath">
+    <title>Sailor Moon</title>
+    <desc>Molly's Folly</desc>
+    <episode-num system="xmltv_ns">19</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/TnI0NkT.gif"/>
+  </programme>
+  <programme start="20261211024943 +0000" stop="20261211031301 +0000" channel="toonamiaftermath">
+    <title>Dragon Ball Z</title>
+    <desc>The Evil of Men</desc>
+    <episode-num system="xmltv_ns">240</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
+  </programme>
+  <programme start="20261211031301 +0000" stop="20261211033624 +0000" channel="toonamiaftermath">
+    <title>Dragon Ball Z</title>
+    <desc>Buu Against Buu</desc>
+    <episode-num system="xmltv_ns">241</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
+  </programme>
+  <programme start="20261211033624 +0000" stop="20261211040101 +0000" channel="toonamiaftermath">
+    <title>Gundam Wing</title>
+    <desc>The Locus of Victory and Defeat (Recap)</desc>
+    <episode-num system="xmltv_ns">27</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/XWp96IJ.gif"/>
+  </programme>
+  <programme start="20261211040101 +0000" stop="20261211041343 +0000" channel="toonamiaftermath">
+    <title>Space Ghost Coast to Coast</title>
+    <desc>No description available.</desc>
+    <episode-num system="xmltv_ns">48</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/7oi7Qxf.gif"/>
+  </programme>
+  <programme start="20261211041343 +0000" stop="20261211043724 +0000" channel="toonamiaftermath">
+    <title>Home Movies</title>
+    <desc>Brendon Gets Rabies</desc>
+    <episode-num system="xmltv_ns">4</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/VDMuEdj.gif"/>
+  </programme>
+  <programme start="20261211043724 +0000" stop="20261211050130 +0000" channel="toonamiaftermath">
+    <title>Cartoon Planet</title>
+    <desc>Deadly Blasts of Hot Air</desc>
+    <episode-num system="xmltv_ns">18</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/I5Lgh6a.gif"/>
+  </programme>
+  <programme start="20261211050130 +0000" stop="20261211052616 +0000" channel="toonamiaftermath">
+    <title>Trigun</title>
+    <desc>Truth of Mistake</desc>
+    <episode-num system="xmltv_ns">2</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/5Gde0JD.gif"/>
+  </programme>
+  <programme start="20261211052616 +0000" stop="20261211055059 +0000" channel="toonamiaftermath">
+    <title>Yu Yu Hakusho: Ghost Files</title>
+    <desc>Kuwabara's Spirit Sword</desc>
+    <episode-num system="xmltv_ns">10</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/zLgdAie.gif"/>
+  </programme>
+  <programme start="20261211055059 +0000" stop="20261211061246 +0000" channel="toonamiaftermath">
+    <title>Rurouni Kenshin</title>
+    <desc>The Appearance of Kurogasa: Visitor from the Shadows</desc>
+    <episode-num system="xmltv_ns">6</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/litCtMD.gif"/>
+  </programme>
+  <programme start="20261211061246 +0000" stop="20261211063645 +0000" channel="toonamiaftermath">
+    <title>Lupin the 3rd</title>
+    <desc>Kooky Kabuki - Part Two</desc>
+    <episode-num system="xmltv_ns">56</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/ttnXgu9.gif"/>
+  </programme>
+  <programme start="20261211063645 +0000" stop="20261211070000 +0000" channel="toonamiaftermath">
+    <title>Ranma 1/2</title>
+    <desc>The Last Days of Happosai...?</desc>
+    <episode-num system="xmltv_ns">57</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/GZNzBTy.gif"/>
+  </programme>
+  <programme start="20261211070000 +0000" stop="20261211072653 +0000" channel="toonamiaftermath">
+    <title>Record of Lodoss War</title>
+    <desc>The Scepter of Domination</desc>
+    <episode-num system="xmltv_ns">9</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/HjHAFp6.gif"/>
+  </programme>
+  <programme start="20261211072653 +0000" stop="20261211074056 +0000" channel="toonamiaftermath">
+    <title>12 oz Mouse</title>
+    <desc>Pre-Reckoning</desc>
+    <episode-num system="xmltv_ns">18</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/VxDpdPC.gif"/>
+  </programme>
+  <programme start="20261211074056 +0000" stop="20261211081005 +0000" channel="toonamiaftermath">
+    <title>FLCL</title>
+    <desc>Brittle Bullet</desc>
+    <episode-num system="xmltv_ns">5</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/cSD1zqo.gif"/>
+  </programme>
+  <programme start="20261211081005 +0000" stop="20261211083735 +0000" channel="toonamiaftermath">
+    <title>Shin Chan</title>
+    <desc>Condescending Spanish for Heiresses</desc>
+    <episode-num system="xmltv_ns">25</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/XWL4wlj.gif"/>
+  </programme>
+  <programme start="20261211083735 +0000" stop="20261211090000 +0000" channel="toonamiaftermath">
+    <title>The Slayers</title>
+    <desc>KNOCK OUT! The Saillune Family Feud!</desc>
+    <episode-num system="xmltv_ns">11</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/izHAHny.gif"/>
+  </programme>
+  <programme start="20261211090000 +0000" stop="20261211093019 +0000" channel="toonamiaftermath">
+    <title>Pokemon</title>
+    <desc>Make Room for Gloom</desc>
+    <episode-num system="xmltv_ns">68</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/VfdN6pP.gif"/>
+  </programme>
+  <programme start="20261211093019 +0000" stop="20261211100130 +0000" channel="toonamiaftermath">
+    <title>Batman: The Animated Series</title>
+    <desc>Fire from Olympus</desc>
+    <episode-num system="xmltv_ns">54</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/nygJi6C.gif"/>
+  </programme>
+  <programme start="20261211100130 +0000" stop="20261211102540 +0000" channel="toonamiaftermath">
+    <title>Dragon Ball</title>
+    <desc>Goku Enters the Ring</desc>
+    <episode-num system="xmltv_ns">92</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/cQBxAVU.gif"/>
+  </programme>
+  <programme start="20261211102540 +0000" stop="20261211104914 +0000" channel="toonamiaftermath">
+    <title>Sailor Moon</title>
+    <desc>Worth a Princess's Ransom</desc>
+    <episode-num system="xmltv_ns">18</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/TnI0NkT.gif"/>
+  </programme>
+  <programme start="20261211104914 +0000" stop="20261211104914 +0000" channel="toonamiaftermath">
+    <title>Dragon Ball Z</title>
+    <desc>Unlikely Friendship</desc>
+    <episode-num system="xmltv_ns">238</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
+  </programme>
+  <programme start="20261211104914 +0000" stop="20261211111232 +0000" channel="toonamiaftermath">
+    <title>Dragon Ball Z</title>
+    <desc>Unlikely Friendship</desc>
+    <episode-num system="xmltv_ns">238</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
+  </programme>
+  <programme start="20261211111232 +0000" stop="20261211111232 +0000" channel="toonamiaftermath">
+    <title>Dragon Ball Z</title>
+    <desc>I Kill No More</desc>
+    <episode-num system="xmltv_ns">239</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
+  </programme>
+  <programme start="20261211111232 +0000" stop="20261211113600 +0000" channel="toonamiaftermath">
+    <title>Dragon Ball Z</title>
+    <desc>I Kill No More</desc>
+    <episode-num system="xmltv_ns">239</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
+  </programme>
+  <programme start="20261211113600 +0000" stop="20261211113600 +0000" channel="toonamiaftermath">
+    <title>Mobile Fighter G Gundam</title>
+    <desc>Emissary of Darkness! Chapman Rises Again</desc>
+    <episode-num system="xmltv_ns">33</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/WCckIMt.gif"/>
+  </programme>
+  <programme start="20261211113600 +0000" stop="20261211120100 +0000" channel="toonamiaftermath">
+    <title>Mobile Fighter G Gundam</title>
+    <desc>Emissary of Darkness! Chapman Rises Again</desc>
+    <episode-num system="xmltv_ns">33</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/WCckIMt.gif"/>
+  </programme>
+  <programme start="20261211120100 +0000" stop="20261211120100 +0000" channel="toonamiaftermath">
+    <title>Justice League Comfort and Joy</title>
+    <desc>No description available.</desc>
+  </programme>
+  <programme start="20261211120100 +0000" stop="20261211122409 +0000" channel="toonamiaftermath">
+    <title>Justice League Comfort and Joy</title>
+    <desc>No description available.</desc>
+  </programme>
+  <programme start="20261211122409 +0000" stop="20261211122409 +0000" channel="toonamiaftermath">
+    <title>Space Ghost Christmas</title>
+    <desc>No description available.</desc>
+  </programme>
+  <programme start="20261211122409 +0000" stop="20261211123352 +0000" channel="toonamiaftermath">
+    <title>Space Ghost Christmas</title>
+    <desc>No description available.</desc>
+  </programme>
+  <programme start="20261211123352 +0000" stop="20261211123352 +0000" channel="toonamiaftermath">
+    <title>DBZ Abridged Christmas Tree of Might 1</title>
+    <desc>No description available.</desc>
+  </programme>
+  <programme start="20261211123352 +0000" stop="20261211124446 +0000" channel="toonamiaftermath">
+    <title>DBZ Abridged Christmas Tree of Might 1</title>
+    <desc>No description available.</desc>
+  </programme>
+  <programme start="20261211124446 +0000" stop="20261211124446 +0000" channel="toonamiaftermath">
+    <title>DBZ Abridged Christmas Tree of Might 2</title>
+    <desc>No description available.</desc>
+  </programme>
+  <programme start="20261211124446 +0000" stop="20261211125239 +0000" channel="toonamiaftermath">
+    <title>DBZ Abridged Christmas Tree of Might 2</title>
+    <desc>No description available.</desc>
+  </programme>
+  <programme start="20261211125239 +0000" stop="20261211125239 +0000" channel="toonamiaftermath">
+    <title>Courage the Cowardly Dog</title>
+    <desc>Courage the Fly / Katz Kandy</desc>
+    <episode-num system="xmltv_ns">19</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/KD0PG3P.gif"/>
+  </programme>
+  <programme start="20261211125239 +0000" stop="20261211131542 +0000" channel="toonamiaftermath">
+    <title>Courage the Cowardly Dog</title>
+    <desc>Courage the Fly / Katz Kandy</desc>
+    <episode-num system="xmltv_ns">19</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/KD0PG3P.gif"/>
+  </programme>
+  <programme start="20261211131542 +0000" stop="20261211131542 +0000" channel="toonamiaftermath">
+    <title>Ed Edd n' Eddy</title>
+    <desc>Shoo Ed</desc>
+    <episode-num system="xmltv_ns">46</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/igzgfih.gif"/>
+  </programme>
+  <programme start="20261211131542 +0000" stop="20261211132720 +0000" channel="toonamiaftermath">
+    <title>Ed Edd n' Eddy</title>
+    <desc>Shoo Ed</desc>
+    <episode-num system="xmltv_ns">46</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/igzgfih.gif"/>
+  </programme>
+  <programme start="20261211132720 +0000" stop="20261211132720 +0000" channel="toonamiaftermath">
+    <title>2 Stupid Dogs</title>
+    <desc>Home is Where Your Head Is</desc>
+    <episode-num system="xmltv_ns">3</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/wQWDVZi.gif"/>
+  </programme>
+  <programme start="20261211132720 +0000" stop="20261211133522 +0000" channel="toonamiaftermath">
+    <title>2 Stupid Dogs</title>
+    <desc>Home is Where Your Head Is</desc>
+    <episode-num system="xmltv_ns">3</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/wQWDVZi.gif"/>
+  </programme>
+  <programme start="20261211133522 +0000" stop="20261211133522 +0000" channel="toonamiaftermath">
+    <title>Johnny Bravo</title>
+    <desc>The Colour Of Mustard</desc>
+    <episode-num system="xmltv_ns">148</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/duW3ILx.gif"/>
+  </programme>
+  <programme start="20261211133522 +0000" stop="20261211134255 +0000" channel="toonamiaftermath">
+    <title>Johnny Bravo</title>
+    <desc>The Colour Of Mustard</desc>
+    <episode-num system="xmltv_ns">148</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/duW3ILx.gif"/>
+  </programme>
+  <programme start="20261211134255 +0000" stop="20261211134255 +0000" channel="toonamiaftermath">
+    <title>What A Cartoon! Show</title>
+    <desc>The Powerpuff Girls: Crime 101</desc>
+    <episode-num system="xmltv_ns">14</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/Vfe6dDZ.gif"/>
+  </programme>
+  <programme start="20261211134255 +0000" stop="20261211135101 +0000" channel="toonamiaftermath">
+    <title>What A Cartoon! Show</title>
+    <desc>The Powerpuff Girls: Crime 101</desc>
+    <episode-num system="xmltv_ns">14</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/Vfe6dDZ.gif"/>
+  </programme>
+  <programme start="20261211135101 +0000" stop="20261211135101 +0000" channel="toonamiaftermath">
+    <title>Cow and Chicken</title>
+    <desc>Yard Sale</desc>
+    <episode-num system="xmltv_ns">44</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/0QYl7ZQ.gif"/>
+  </programme>
+  <programme start="20261211135101 +0000" stop="20261211140130 +0000" channel="toonamiaftermath">
+    <title>Cow and Chicken</title>
+    <desc>Yard Sale</desc>
+    <episode-num system="xmltv_ns">44</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/0QYl7ZQ.gif"/>
+  </programme>
+  <programme start="20261211140130 +0000" stop="20261211140130 +0000" channel="toonamiaftermath">
+    <title>Dragon Ball</title>
+    <desc>Tien Shinhan vs. Jackie Chun</desc>
+    <episode-num system="xmltv_ns">93</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/cQBxAVU.gif"/>
+  </programme>
+  <programme start="20261211140130 +0000" stop="20261211142554 +0000" channel="toonamiaftermath">
+    <title>Dragon Ball</title>
+    <desc>Tien Shinhan vs. Jackie Chun</desc>
+    <episode-num system="xmltv_ns">93</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/cQBxAVU.gif"/>
+  </programme>
+  <programme start="20261211142554 +0000" stop="20261211142554 +0000" channel="toonamiaftermath">
+    <title>Sailor Moon</title>
+    <desc>Molly's Folly</desc>
+    <episode-num system="xmltv_ns">19</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/TnI0NkT.gif"/>
+  </programme>
+  <programme start="20261211142554 +0000" stop="20261211144943 +0000" channel="toonamiaftermath">
+    <title>Sailor Moon</title>
+    <desc>Molly's Folly</desc>
+    <episode-num system="xmltv_ns">19</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/TnI0NkT.gif"/>
+  </programme>
+  <programme start="20261211144943 +0000" stop="20261211144943 +0000" channel="toonamiaftermath">
+    <title>Dragon Ball Z</title>
+    <desc>The Evil of Men</desc>
+    <episode-num system="xmltv_ns">240</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
+  </programme>
+  <programme start="20261211144943 +0000" stop="20261211151301 +0000" channel="toonamiaftermath">
+    <title>Dragon Ball Z</title>
+    <desc>The Evil of Men</desc>
+    <episode-num system="xmltv_ns">240</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
+  </programme>
+  <programme start="20261211151301 +0000" stop="20261211151301 +0000" channel="toonamiaftermath">
+    <title>Dragon Ball Z</title>
+    <desc>Buu Against Buu</desc>
+    <episode-num system="xmltv_ns">241</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
+  </programme>
+  <programme start="20261211151301 +0000" stop="20261211153624 +0000" channel="toonamiaftermath">
+    <title>Dragon Ball Z</title>
+    <desc>Buu Against Buu</desc>
+    <episode-num system="xmltv_ns">241</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
+  </programme>
+  <programme start="20261211153624 +0000" stop="20261211153624 +0000" channel="toonamiaftermath">
+    <title>Gundam Wing</title>
+    <desc>The Locus of Victory and Defeat (Recap)</desc>
+    <episode-num system="xmltv_ns">27</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/XWp96IJ.gif"/>
+  </programme>
+  <programme start="20261211153624 +0000" stop="20261211160101 +0000" channel="toonamiaftermath">
+    <title>Gundam Wing</title>
+    <desc>The Locus of Victory and Defeat (Recap)</desc>
+    <episode-num system="xmltv_ns">27</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/XWp96IJ.gif"/>
+  </programme>
+  <programme start="20261211160101 +0000" stop="20261211160101 +0000" channel="toonamiaftermath">
+    <title>Space Ghost Coast to Coast</title>
+    <desc>No description available.</desc>
+    <episode-num system="xmltv_ns">48</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/7oi7Qxf.gif"/>
+  </programme>
+  <programme start="20261211160101 +0000" stop="20261211161343 +0000" channel="toonamiaftermath">
+    <title>Space Ghost Coast to Coast</title>
+    <desc>No description available.</desc>
+    <episode-num system="xmltv_ns">48</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/7oi7Qxf.gif"/>
+  </programme>
+  <programme start="20261211161343 +0000" stop="20261211161343 +0000" channel="toonamiaftermath">
+    <title>Home Movies</title>
+    <desc>Brendon Gets Rabies</desc>
+    <episode-num system="xmltv_ns">4</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/VDMuEdj.gif"/>
+  </programme>
+  <programme start="20261211161343 +0000" stop="20261211163724 +0000" channel="toonamiaftermath">
+    <title>Home Movies</title>
+    <desc>Brendon Gets Rabies</desc>
+    <episode-num system="xmltv_ns">4</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/VDMuEdj.gif"/>
+  </programme>
+  <programme start="20261211163724 +0000" stop="20261211163724 +0000" channel="toonamiaftermath">
+    <title>Cartoon Planet</title>
+    <desc>Deadly Blasts of Hot Air</desc>
+    <episode-num system="xmltv_ns">18</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/I5Lgh6a.gif"/>
+  </programme>
+  <programme start="20261211163724 +0000" stop="20261211170030 +0000" channel="toonamiaftermath">
+    <title>Cartoon Planet</title>
+    <desc>Deadly Blasts of Hot Air</desc>
+    <episode-num system="xmltv_ns">18</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/I5Lgh6a.gif"/>
+  </programme>
+  <programme start="20261211170030 +0000" stop="20261211170030 +0000" channel="toonamiaftermath">
+    <title>X-Men</title>
+    <desc>Time Fugitives (Part 1)</desc>
+    <episode-num system="xmltv_ns">20</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/ZSZ0x1m.gif"/>
+  </programme>
+  <programme start="20261211170030 +0000" stop="20261211172137 +0000" channel="toonamiaftermath">
+    <title>X-Men</title>
+    <desc>Time Fugitives (Part 1)</desc>
+    <episode-num system="xmltv_ns">20</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/ZSZ0x1m.gif"/>
+  </programme>
+  <programme start="20261211172137 +0000" stop="20261211172137 +0000" channel="toonamiaftermath">
+    <title>Mega Man</title>
+    <desc>Robo-Spider</desc>
+    <episode-num system="xmltv_ns">17</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/vhvmTlP.gif"/>
+  </programme>
+  <programme start="20261211172137 +0000" stop="20261211174636 +0000" channel="toonamiaftermath">
+    <title>Mega Man</title>
+    <desc>Robo-Spider</desc>
+    <episode-num system="xmltv_ns">17</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/vhvmTlP.gif"/>
+  </programme>
+  <programme start="20261211174636 +0000" stop="20261211174636 +0000" channel="toonamiaftermath">
+    <title>Men in Black: The Series</title>
+    <desc>The Sardines and Ice Cream Syndrome</desc>
+    <episode-num system="xmltv_ns">35</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/M2q5NRC.gif"/>
+  </programme>
+  <programme start="20261211174636 +0000" stop="20261211180851 +0000" channel="toonamiaftermath">
+    <title>Men in Black: The Series</title>
+    <desc>The Sardines and Ice Cream Syndrome</desc>
+    <episode-num system="xmltv_ns">35</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/M2q5NRC.gif"/>
+  </programme>
+  <programme start="20261211180851 +0000" stop="20261211180851 +0000" channel="toonamiaftermath">
+    <title>Street Fighter II: V</title>
+    <desc>Special Orders to Iron Men</desc>
+    <episode-num system="xmltv_ns">19</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/mQiuwRJ.gif"/>
+  </programme>
+  <programme start="20261211180851 +0000" stop="20261211183338 +0000" channel="toonamiaftermath">
+    <title>Street Fighter II: V</title>
+    <desc>Special Orders to Iron Men</desc>
+    <episode-num system="xmltv_ns">19</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/mQiuwRJ.gif"/>
+  </programme>
+  <programme start="20261211183338 +0000" stop="20261211183338 +0000" channel="toonamiaftermath">
+    <title>Spider-Man</title>
+    <desc>Goblin War!</desc>
+    <episode-num system="xmltv_ns">40</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/hprZiwl.gif"/>
+  </programme>
+  <programme start="20261211183338 +0000" stop="20261211185600 +0000" channel="toonamiaftermath">
+    <title>Spider-Man</title>
+    <desc>Goblin War!</desc>
+    <episode-num system="xmltv_ns">40</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/hprZiwl.gif"/>
+  </programme>
+  <programme start="20261211185600 +0000" stop="20261211185600 +0000" channel="toonamiaftermath">
+    <title>Thundercats</title>
+    <desc>Queen of 8 Legs</desc>
+    <episode-num system="xmltv_ns">34</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/7TOnnN5.gif"/>
+  </programme>
+  <programme start="20261211185600 +0000" stop="20261211191950 +0000" channel="toonamiaftermath">
+    <title>Thundercats</title>
+    <desc>Queen of 8 Legs</desc>
+    <episode-num system="xmltv_ns">34</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/7TOnnN5.gif"/>
+  </programme>
+  <programme start="20261211191950 +0000" stop="20261211191950 +0000" channel="toonamiaftermath">
+    <title>Ronin Warriors</title>
+    <desc>The Ancient's Battle</desc>
+    <episode-num system="xmltv_ns">15</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/NYqBWaN.gif"/>
+  </programme>
+  <programme start="20261211191950 +0000" stop="20261211194428 +0000" channel="toonamiaftermath">
+    <title>Ronin Warriors</title>
+    <desc>The Ancient's Battle</desc>
+    <episode-num system="xmltv_ns">15</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/NYqBWaN.gif"/>
+  </programme>
+  <programme start="20261211194428 +0000" stop="20261211194428 +0000" channel="toonamiaftermath">
+    <title>Mobile Suit Zeta Gundam</title>
+    <desc>Awakening</desc>
+    <episode-num system="xmltv_ns">41</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/Tqe7v2I.gif"/>
+  </programme>
+  <programme start="20261211194428 +0000" stop="20261211200943 +0000" channel="toonamiaftermath">
+    <title>Mobile Suit Zeta Gundam</title>
+    <desc>Awakening</desc>
+    <episode-num system="xmltv_ns">41</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/Tqe7v2I.gif"/>
+  </programme>
+  <programme start="20261211200943 +0000" stop="20261211203429 +0000" channel="toonamiaftermath">
+    <title>Voltron: Defender of the Universe</title>
+    <desc>My Brother Is A Robeast</desc>
+    <episode-num system="xmltv_ns">17</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/VUAvKNX.gif"/>
+  </programme>
+  <programme start="20261211203429 +0000" stop="20261211210000 +0000" channel="toonamiaftermath">
+    <title>Beast Wars</title>
+    <desc>Other Visits (Part 2)</desc>
+    <episode-num system="xmltv_ns">31</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/1fov0VP.gif"/>
+  </programme>
+  <programme start="20261211210000 +0000" stop="20261211212919 +0000" channel="toonamiaftermath">
+    <title>Pokemon</title>
+    <desc>Lights, Camera, Quack-tion!</desc>
+    <episode-num system="xmltv_ns">69</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/VfdN6pP.gif"/>
+  </programme>
+  <programme start="20261211212919 +0000" stop="20261211220130 +0000" channel="toonamiaftermath">
+    <title>Teen Titans</title>
+    <desc>The Beast Within</desc>
+    <episode-num system="xmltv_ns">35</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/Csz1Dr1.gif"/>
+  </programme>
+  <programme start="20261211220130 +0000" stop="20261211222540 +0000" channel="toonamiaftermath">
+    <title>Dragon Ball</title>
+    <desc>Stepping Down</desc>
+    <episode-num system="xmltv_ns">94</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/cQBxAVU.gif"/>
+  </programme>
+  <programme start="20261211222540 +0000" stop="20261211224927 +0000" channel="toonamiaftermath">
+    <title>Sailor Moon</title>
+    <desc>A Friend in Wolf's Clothing</desc>
+    <episode-num system="xmltv_ns">20</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/TnI0NkT.gif"/>
+  </programme>
+  <programme start="20261211224927 +0000" stop="20261211231240 +0000" channel="toonamiaftermath">
+    <title>Dragon Ball Z</title>
+    <desc>Empty Planet</desc>
+    <episode-num system="xmltv_ns">242</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
+  </programme>
+  <programme start="20261211231240 +0000" stop="20261211233601 +0000" channel="toonamiaftermath">
+    <title>Dragon Ball Z</title>
+    <desc>Time Struggle</desc>
+    <episode-num system="xmltv_ns">243</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
+  </programme>
+  <programme start="20261211233601 +0000" stop="20261212000100 +0000" channel="toonamiaftermath">
+    <title>Mobile Fighter G Gundam</title>
+    <desc>Stand Up Domon! Raging Tag Team Match</desc>
+    <episode-num system="xmltv_ns">34</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/WCckIMt.gif"/>
+  </programme>
+  <programme start="20261212000100 +0000" stop="20261212005257 +0000" channel="toonamiaftermath">
+    <title>Fusion Reborn</title>
+    <desc>No description available.</desc>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/kMbHcnN.gif"/>
+  </programme>
+  <programme start="20261212005257 +0000" stop="20261212011658 +0000" channel="toonamiaftermath">
+    <title>The Powerpuff Girls</title>
+    <desc>Fallen Arches / The Mane Event</desc>
+    <episode-num system="xmltv_ns">27</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/8ULe6pE.gif"/>
+  </programme>
+  <programme start="20261212011658 +0000" stop="20261212012755 +0000" channel="toonamiaftermath">
+    <title>Ed Edd n' Eddy</title>
+    <desc>Ed in a Half Shell</desc>
+    <episode-num system="xmltv_ns">47</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/igzgfih.gif"/>
+  </programme>
+  <programme start="20261212012755 +0000" stop="20261212013428 +0000" channel="toonamiaftermath">
+    <title>I Am Weasel</title>
+    <desc>I.R.'s First Bike</desc>
+    <episode-num system="xmltv_ns">62</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/b0n28MI.gif"/>
+  </programme>
+  <programme start="20261212013428 +0000" stop="20261212014600 +0000" channel="toonamiaftermath">
+    <title>Dexter's Laboratory</title>
+    <desc>LABretto</desc>
+    <episode-num system="xmltv_ns">140</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/hMP6ON2.gif"/>
+  </programme>
+  <programme start="20261212014600 +0000" stop="20261212015306 +0000" channel="toonamiaftermath">
+    <title>2 Stupid Dogs</title>
+    <desc>Cornflakes</desc>
+    <episode-num system="xmltv_ns">4</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/wQWDVZi.gif"/>
+  </programme>
+  <programme start="20261212015306 +0000" stop="20261212020130 +0000" channel="toonamiaftermath">
+    <title>Johnny Bravo</title>
+    <desc>Third Dork From the Sun</desc>
+    <episode-num system="xmltv_ns">149</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/duW3ILx.gif"/>
+  </programme>
+  <programme start="20261212020130 +0000" stop="20261212022554 +0000" channel="toonamiaftermath">
+    <title>Dragon Ball</title>
+    <desc>Goku vs. Krillin</desc>
+    <episode-num system="xmltv_ns">95</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/cQBxAVU.gif"/>
+  </programme>
+  <programme start="20261212022554 +0000" stop="20261212024940 +0000" channel="toonamiaftermath">
+    <title>Sailor Moon</title>
+    <desc>Jupiter Comes Thundering In</desc>
+    <episode-num system="xmltv_ns">21</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/TnI0NkT.gif"/>
+  </programme>
+  <programme start="20261212024940 +0000" stop="20261212031258 +0000" channel="toonamiaftermath">
+    <title>Dragon Ball Z</title>
+    <desc>Super Moves of Gotenks</desc>
+    <episode-num system="xmltv_ns">244</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
+  </programme>
+  <programme start="20261212031258 +0000" stop="20261212033624 +0000" channel="toonamiaftermath">
+    <title>Dragon Ball Z</title>
+    <desc>Trapped in Forever</desc>
+    <episode-num system="xmltv_ns">245</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/4qfad4o.gif"/>
+  </programme>
+  <programme start="20261212033624 +0000" stop="20261212040045 +0000" channel="toonamiaftermath">
+    <title>Gundam Wing</title>
+    <desc>Passing Destinies (Recap)</desc>
+    <episode-num system="xmltv_ns">28</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/XWp96IJ.gif"/>
+  </programme>
+  <programme start="20261212040045 +0000" stop="20261212041256 +0000" channel="toonamiaftermath">
+    <title>Space Ghost Coast to Coast</title>
+    <desc>No description available.</desc>
+    <episode-num system="xmltv_ns">49</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/7oi7Qxf.gif"/>
+  </programme>
+  <programme start="20261212041256 +0000" stop="20261212043553 +0000" channel="toonamiaftermath">
+    <title>Home Movies</title>
+    <desc>Yoko (aka We'll Always Have Tuesday)</desc>
+    <episode-num system="xmltv_ns">5</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/VDMuEdj.gif"/>
+  </programme>
+  <programme start="20261212043553 +0000" stop="20261212044829 +0000" channel="toonamiaftermath">
+    <title>Brak Show</title>
+    <desc>War Next Door</desc>
+    <episode-num system="xmltv_ns">4</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/uGF2Olk.gif"/>
+  </programme>
+  <programme start="20261212044829 +0000" stop="20261212050130 +0000" channel="toonamiaftermath">
+    <title>Harvey Birdman, Attorney at Law</title>
+    <desc>Deadomutt, Part 2</desc>
+    <episode-num system="xmltv_ns">8</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/Ong5s2M.gif"/>
+  </programme>
+  <programme start="20261212050130 +0000" stop="20261212052607 +0000" channel="toonamiaftermath">
+    <title>Trigun</title>
+    <desc>Peace Maker</desc>
+    <episode-num system="xmltv_ns">3</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/5Gde0JD.gif"/>
+  </programme>
+  <programme start="20261212052607 +0000" stop="20261212055105 +0000" channel="toonamiaftermath">
+    <title>Yu Yu Hakusho: Ghost Files</title>
+    <desc>Hard Fights for Yusuke</desc>
+    <episode-num system="xmltv_ns">11</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/zLgdAie.gif"/>
+  </programme>
+  <programme start="20261212055105 +0000" stop="20261212061250 +0000" channel="toonamiaftermath">
+    <title>Rurouni Kenshin</title>
+    <desc>Deathmatch under the Moon! Protect the One You Love</desc>
+    <episode-num system="xmltv_ns">7</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/litCtMD.gif"/>
+  </programme>
+  <programme start="20261212061250 +0000" stop="20261212063646 +0000" channel="toonamiaftermath">
+    <title>Lupin the 3rd</title>
+    <desc>Alter-Ego Maniac</desc>
+    <episode-num system="xmltv_ns">57</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/ttnXgu9.gif"/>
+  </programme>
+  <programme start="20261212063646 +0000" stop="20261212070000 +0000" channel="toonamiaftermath">
+    <title>Ranma 1/2</title>
+    <desc>Two, Too Violent Girls: Ling-Ling &amp;amp; Lung-Lung</desc>
+    <episode-num system="xmltv_ns">58</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/GZNzBTy.gif"/>
+  </programme>
+  <programme start="20261212070000 +0000" stop="20261212072819 +0000" channel="toonamiaftermath">
+    <title>Record of Lodoss War</title>
+    <desc>The Demon Dragon of Fire Dragon Mountain</desc>
+    <episode-num system="xmltv_ns">10</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/HjHAFp6.gif"/>
+  </programme>
+  <programme start="20261212072819 +0000" stop="20261212074307 +0000" channel="toonamiaftermath">
+    <title>Sealab 2021</title>
+    <desc>Little Orphan Angry</desc>
+    <episode-num system="xmltv_ns">7</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/AnkyrnS.gif"/>
+  </programme>
+  <programme start="20261212074307 +0000" stop="20261212082200 +0000" channel="toonamiaftermath">
+    <title>FLCL</title>
+    <desc>FLCLimax</desc>
+    <episode-num system="xmltv_ns">6</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/cSD1zqo.gif"/>
+  </programme>
+  <programme start="20261212082200 +0000" stop="20261212083736 +0000" channel="toonamiaftermath">
+    <title>Cromartie High School</title>
+    <desc>Suda!! Cromartie Girls Highschool</desc>
+    <episode-num system="xmltv_ns">26</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/4BYylmk.gif"/>
+  </programme>
+  <programme start="20261212083736 +0000" stop="20261212090000 +0000" channel="toonamiaftermath">
+    <title>The Slayers</title>
+    <desc>LOVELY! Amelia's Magic Training!</desc>
+    <episode-num system="xmltv_ns">12</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/izHAHny.gif"/>
+  </programme>
+  <programme start="20261212090000 +0000" stop="20261212092916 +0000" channel="toonamiaftermath">
+    <title/>
+    <desc>No description available.</desc>
+  </programme>
+  <programme start="20261212092916 +0000" stop="20261212094417 +0000" channel="toonamiaftermath">
+    <title/>
+    <desc>No description available.</desc>
+  </programme>
+  <programme start="20261212094417 +0000" stop="20261212095754 +0000" channel="toonamiaftermath">
+    <title/>
+    <desc>No description available.</desc>
+  </programme>
+  <programme start="20261212095754 +0000" stop="20261212100953 +0000" channel="toonamiaftermath">
+    <title/>
+    <desc>No description available.</desc>
+  </programme>
+  <programme start="20261212100953 +0000" stop="20261212102148 +0000" channel="toonamiaftermath">
+    <title/>
+    <desc>No description available.</desc>
+  </programme>
+  <programme start="20261212102148 +0000" stop="20261212103331 +0000" channel="toonamiaftermath">
+    <title/>
+    <desc>No description available.</desc>
+  </programme>
+  <programme start="20261212103331 +0000" stop="20261212104427 +0000" channel="toonamiaftermath">
+    <title/>
+    <desc>No description available.</desc>
+  </programme>
+  <programme start="20261212104427 +0000" stop="20261212105350 +0000" channel="toonamiaftermath">
+    <title/>
+    <desc>No description available.</desc>
+  </programme>
+  <programme start="20261212105350 +0000" stop="20261212110000 +0000" channel="toonamiaftermath">
+    <title/>
+    <desc>No description available.</desc>
+  </programme>
+  <programme start="20261212110000 +0000" stop="20261212110000 +0000" channel="toonamiaftermath">
+    <title>Spider-Man</title>
+    <desc>Rhino</desc>
+    <episode-num system="xmltv_ns">91</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/rtVhGpO.gif"/>
+  </programme>
+  <programme start="20261212110000 +0000" stop="20261212111216 +0000" channel="toonamiaftermath">
+    <title>Spider-Man</title>
+    <desc>Rhino</desc>
+    <episode-num system="xmltv_ns">91</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/rtVhGpO.gif"/>
+  </programme>
+  <programme start="20261212111216 +0000" stop="20261212111216 +0000" channel="toonamiaftermath">
+    <title>Spider-Man</title>
+    <desc>The Madness of Mysterio</desc>
+    <episode-num system="xmltv_ns">92</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/rtVhGpO.gif"/>
+  </programme>
+  <programme start="20261212111216 +0000" stop="20261212112443 +0000" channel="toonamiaftermath">
+    <title>Spider-Man</title>
+    <desc>The Madness of Mysterio</desc>
+    <episode-num system="xmltv_ns">92</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/rtVhGpO.gif"/>
+  </programme>
+  <programme start="20261212112443 +0000" stop="20261212112443 +0000" channel="toonamiaftermath">
+    <title>Spider-Man</title>
+    <desc>Revolt in the Fifth Dimension Part 1</desc>
+    <episode-num system="xmltv_ns">93</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/rtVhGpO.gif"/>
+  </programme>
+  <programme start="20261212112443 +0000" stop="20261212113716 +0000" channel="toonamiaftermath">
+    <title>Spider-Man</title>
+    <desc>Revolt in the Fifth Dimension Part 1</desc>
+    <episode-num system="xmltv_ns">93</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/rtVhGpO.gif"/>
+  </programme>
+  <programme start="20261212113716 +0000" stop="20261212113716 +0000" channel="toonamiaftermath">
+    <title>Spider-Man</title>
+    <desc>Revolt in the Fifth Dimension Part 2</desc>
+    <episode-num system="xmltv_ns">94</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/rtVhGpO.gif"/>
+  </programme>
+  <programme start="20261212113716 +0000" stop="20261212114942 +0000" channel="toonamiaftermath">
+    <title>Spider-Man</title>
+    <desc>Revolt in the Fifth Dimension Part 2</desc>
+    <episode-num system="xmltv_ns">94</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/rtVhGpO.gif"/>
+  </programme>
+  <programme start="20261212114942 +0000" stop="20261212114942 +0000" channel="toonamiaftermath">
+    <title>Hulk</title>
+    <desc>The Ringmaster, Captive of the Circus, The Grand Finale</desc>
+    <episode-num system="xmltv_ns">10</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/4V4izFA.gif"/>
+  </programme>
+  <programme start="20261212114942 +0000" stop="20261212120904 +0000" channel="toonamiaftermath">
+    <title>Hulk</title>
+    <desc>The Ringmaster, Captive of the Circus, The Grand Finale</desc>
+    <episode-num system="xmltv_ns">10</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/4V4izFA.gif"/>
+  </programme>
+  <programme start="20261212120904 +0000" stop="20261212120904 +0000" channel="toonamiaftermath">
+    <title>Captain America</title>
+    <desc>Doorway to Doom, When the Commissar Commands, Duel Or Die</desc>
+    <episode-num system="xmltv_ns">10</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/rz9XhcO.gif"/>
+  </programme>
+  <programme start="20261212120904 +0000" stop="20261212122811 +0000" channel="toonamiaftermath">
+    <title>Captain America</title>
+    <desc>Doorway to Doom, When the Commissar Commands, Duel Or Die</desc>
+    <episode-num system="xmltv_ns">10</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/rz9XhcO.gif"/>
+  </programme>
+  <programme start="20261212122811 +0000" stop="20261212122811 +0000" channel="toonamiaftermath">
+    <title>Birdman</title>
+    <desc>The Menace of Dr. Millennium</desc>
+    <episode-num system="xmltv_ns">1</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/cAylbtL.gif"/>
+  </programme>
+  <programme start="20261212122811 +0000" stop="20261212123616 +0000" channel="toonamiaftermath">
+    <title>Birdman</title>
+    <desc>The Menace of Dr. Millennium</desc>
+    <episode-num system="xmltv_ns">1</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/cAylbtL.gif"/>
+  </programme>
+  <programme start="20261212123616 +0000" stop="20261212123616 +0000" channel="toonamiaftermath">
+    <title>Birdman</title>
+    <desc>X The Eliminator</desc>
+    <episode-num system="xmltv_ns">2</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/cAylbtL.gif"/>
+  </programme>
+  <programme start="20261212123616 +0000" stop="20261212124530 +0000" channel="toonamiaftermath">
+    <title>Birdman</title>
+    <desc>X The Eliminator</desc>
+    <episode-num system="xmltv_ns">2</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/cAylbtL.gif"/>
+  </programme>
+  <programme start="20261212124530 +0000" stop="20261212124530 +0000" channel="toonamiaftermath">
+    <title>Space Ghost</title>
+    <desc>The Cyclopeds</desc>
+    <episode-num system="xmltv_ns">17</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/TKjCB1Z.gif"/>
+  </programme>
+  <programme start="20261212124530 +0000" stop="20261212125340 +0000" channel="toonamiaftermath">
+    <title>Space Ghost</title>
+    <desc>The Cyclopeds</desc>
+    <episode-num system="xmltv_ns">17</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/TKjCB1Z.gif"/>
+  </programme>
+  <programme start="20261212125340 +0000" stop="20261212125340 +0000" channel="toonamiaftermath">
+    <title>Space Ghost</title>
+    <desc>Space Sargasso</desc>
+    <episode-num system="xmltv_ns">18</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/TKjCB1Z.gif"/>
+  </programme>
+  <programme start="20261212125340 +0000" stop="20261212130000 +0000" channel="toonamiaftermath">
+    <title>Space Ghost</title>
+    <desc>Space Sargasso</desc>
+    <episode-num system="xmltv_ns">18</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/TKjCB1Z.gif"/>
+  </programme>
+  <programme start="20261212130000 +0000" stop="20261212130000 +0000" channel="toonamiaftermath">
+    <title>Earthworm Jim</title>
+    <desc>Sidekicked</desc>
+    <episode-num system="xmltv_ns">1</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/sQB7OBu.gif"/>
+  </programme>
+  <programme start="20261212130000 +0000" stop="20261212132516 +0000" channel="toonamiaftermath">
+    <title>Earthworm Jim</title>
+    <desc>Sidekicked</desc>
+    <episode-num system="xmltv_ns">1</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/sQB7OBu.gif"/>
+  </programme>
+  <programme start="20261212132516 +0000" stop="20261212132516 +0000" channel="toonamiaftermath">
+    <title>Static Shock</title>
+    <desc>Now You See Him...</desc>
+    <episode-num system="xmltv_ns">47</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/riIBi2T.gif"/>
+  </programme>
+  <programme start="20261212132516 +0000" stop="20261212135018 +0000" channel="toonamiaftermath">
+    <title>Static Shock</title>
+    <desc>Now You See Him...</desc>
+    <episode-num system="xmltv_ns">47</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/riIBi2T.gif"/>
+  </programme>
+  <programme start="20261212135018 +0000" stop="20261212135018 +0000" channel="toonamiaftermath">
+    <title>Animaniacs</title>
+    <desc>Gold Rush / A Gift of Gold / Dot's Quiet Time.</desc>
+    <episode-num system="xmltv_ns">55</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/Iahwehb.gif"/>
+  </programme>
+  <programme start="20261212135018 +0000" stop="20261212141536 +0000" channel="toonamiaftermath">
+    <title>Animaniacs</title>
+    <desc>Gold Rush / A Gift of Gold / Dot's Quiet Time.</desc>
+    <episode-num system="xmltv_ns">55</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/Iahwehb.gif"/>
+  </programme>
+  <programme start="20261212141536 +0000" stop="20261212141536 +0000" channel="toonamiaftermath">
+    <title>The Tick</title>
+    <desc>The Tick vs. Mr. Mental</desc>
+    <episode-num system="xmltv_ns">4</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/6LCtAKv.gif"/>
+  </programme>
+  <programme start="20261212141536 +0000" stop="20261212143844 +0000" channel="toonamiaftermath">
+    <title>The Tick</title>
+    <desc>The Tick vs. Mr. Mental</desc>
+    <episode-num system="xmltv_ns">4</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/6LCtAKv.gif"/>
+  </programme>
+  <programme start="20261212143844 +0000" stop="20261212143844 +0000" channel="toonamiaftermath">
+    <title>Freakazoid</title>
+    <desc>Foamy The Freakadog/Office Visit/An Ode To Leonard Nimoy/Emergency Broadcast System/Conversational Norwegian</desc>
+    <episode-num system="xmltv_ns">5</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/qaSxxx8.gif"/>
+  </programme>
+  <programme start="20261212143844 +0000" stop="20261212150045 +0000" channel="toonamiaftermath">
+    <title>Freakazoid</title>
+    <desc>Foamy The Freakadog/Office Visit/An Ode To Leonard Nimoy/Emergency Broadcast System/Conversational Norwegian</desc>
+    <episode-num system="xmltv_ns">5</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/qaSxxx8.gif"/>
+  </programme>
+  <programme start="20261212150045 +0000" stop="20261212150045 +0000" channel="toonamiaftermath">
+    <title>Digimon</title>
+    <desc>Enter Flamedramon</desc>
+    <episode-num system="xmltv_ns">55</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/rM5a4vc.gif"/>
+  </programme>
+  <programme start="20261212150045 +0000" stop="20261212152442 +0000" channel="toonamiaftermath">
+    <title>Digimon</title>
+    <desc>Enter Flamedramon</desc>
+    <episode-num system="xmltv_ns">55</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/rM5a4vc.gif"/>
+  </programme>
+  <programme start="20261212152442 +0000" stop="20261212152442 +0000" channel="toonamiaftermath">
+    <title>Monster Rancher</title>
+    <desc>The Courageous Seven</desc>
+    <episode-num system="xmltv_ns">7</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/8Q2xfrx.gif"/>
+  </programme>
+  <programme start="20261212152442 +0000" stop="20261212154932 +0000" channel="toonamiaftermath">
+    <title>Monster Rancher</title>
+    <desc>The Courageous Seven</desc>
+    <episode-num system="xmltv_ns">7</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/8Q2xfrx.gif"/>
+  </programme>
+  <programme start="20261212154932 +0000" stop="20261212154932 +0000" channel="toonamiaftermath">
+    <title>Yu-Gi-Oh!</title>
+    <desc>Freeze Play (Part 1)</desc>
+    <episode-num system="xmltv_ns">102</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/F5wIvS0.gif"/>
+  </programme>
+  <programme start="20261212154932 +0000" stop="20261212161334 +0000" channel="toonamiaftermath">
+    <title>Yu-Gi-Oh!</title>
+    <desc>Freeze Play (Part 1)</desc>
+    <episode-num system="xmltv_ns">102</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/F5wIvS0.gif"/>
+  </programme>
+  <programme start="20261212161334 +0000" stop="20261212161334 +0000" channel="toonamiaftermath">
+    <title>Roughnecks: Starship Troopers Chronicles</title>
+    <desc>Ice-Olation</desc>
+    <episode-num system="xmltv_ns">21</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/aRS8xZQ.gif"/>
+  </programme>
+  <programme start="20261212161334 +0000" stop="20261212163829 +0000" channel="toonamiaftermath">
+    <title>Roughnecks: Starship Troopers Chronicles</title>
+    <desc>Ice-Olation</desc>
+    <episode-num system="xmltv_ns">21</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/aRS8xZQ.gif"/>
+  </programme>
+  <programme start="20261212163829 +0000" stop="20261212163829 +0000" channel="toonamiaftermath">
+    <title>Beast Machines</title>
+    <desc>Endgame, Part. I: The Downward Spiral</desc>
+    <episode-num system="xmltv_ns">24</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/9E7F997.gif"/>
+  </programme>
+  <programme start="20261212163829 +0000" stop="20261212170128 +0000" channel="toonamiaftermath">
+    <title>Beast Machines</title>
+    <desc>Endgame, Part. I: The Downward Spiral</desc>
+    <episode-num system="xmltv_ns">24</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/9E7F997.gif"/>
+  </programme>
+  <programme start="20261212170128 +0000" stop="20261212170128 +0000" channel="toonamiaftermath">
+    <title>The Real Adventures of Jonny Quest</title>
+    <desc>The Spectre of the Pine Barrens</desc>
+    <episode-num system="xmltv_ns">12</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/XOp3nEP.gif"/>
+  </programme>
+  <programme start="20261212170128 +0000" stop="20261212172334 +0000" channel="toonamiaftermath">
+    <title>The Real Adventures of Jonny Quest</title>
+    <desc>The Spectre of the Pine Barrens</desc>
+    <episode-num system="xmltv_ns">12</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/XOp3nEP.gif"/>
+  </programme>
+  <programme start="20261212172334 +0000" stop="20261212172334 +0000" channel="toonamiaftermath">
+    <title>The Real Adventures of Jonny Quest</title>
+    <desc>In the Darkness of the Moon</desc>
+    <episode-num system="xmltv_ns">13</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/XOp3nEP.gif"/>
+  </programme>
+  <programme start="20261212172334 +0000" stop="20261212174524 +0000" channel="toonamiaftermath">
+    <title>The Real Adventures of Jonny Quest</title>
+    <desc>In the Darkness of the Moon</desc>
+    <episode-num system="xmltv_ns">13</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/XOp3nEP.gif"/>
+  </programme>
+  <programme start="20261212174524 +0000" stop="20261212174524 +0000" channel="toonamiaftermath">
+    <title>Jonny Quest</title>
+    <desc>The Invisible Monster</desc>
+    <episode-num system="xmltv_ns">20</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/1LkPW7k.gif"/>
+  </programme>
+  <programme start="20261212174524 +0000" stop="20261212181154 +0000" channel="toonamiaftermath">
+    <title>Jonny Quest</title>
+    <desc>The Invisible Monster</desc>
+    <episode-num system="xmltv_ns">20</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/1LkPW7k.gif"/>
+  </programme>
+  <programme start="20261212181154 +0000" stop="20261212181154 +0000" channel="toonamiaftermath">
+    <title>Scooby Doo, Where Are You!</title>
+    <desc>Scooby-Doo and A Mummy, Too</desc>
+    <episode-num system="xmltv_ns">12</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/i1ZedHL.gif"/>
+  </programme>
+  <programme start="20261212181154 +0000" stop="20261212183530 +0000" channel="toonamiaftermath">
+    <title>Scooby Doo, Where Are You!</title>
+    <desc>Scooby-Doo and A Mummy, Too</desc>
+    <episode-num system="xmltv_ns">12</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/i1ZedHL.gif"/>
+  </programme>
+  <programme start="20261212183530 +0000" stop="20261212183530 +0000" channel="toonamiaftermath">
+    <title>Scooby Doo, Where Are You!</title>
+    <desc>Which Witch is Which?</desc>
+    <episode-num system="xmltv_ns">13</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/i1ZedHL.gif"/>
+  </programme>
+  <programme start="20261212183530 +0000" stop="20261212190030 +0000" channel="toonamiaftermath">
+    <title>Scooby Doo, Where Are You!</title>
+    <desc>Which Witch is Which?</desc>
+    <episode-num system="xmltv_ns">13</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/i1ZedHL.gif"/>
+  </programme>
+  <programme start="20261212190030 +0000" stop="20261212190030 +0000" channel="toonamiaftermath">
+    <title>Superman</title>
+    <desc>Feeding Time</desc>
+    <episode-num system="xmltv_ns">6</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/hUYhp5I.gif"/>
+  </programme>
+  <programme start="20261212190030 +0000" stop="20261212192420 +0000" channel="toonamiaftermath">
+    <title>Superman</title>
+    <desc>Feeding Time</desc>
+    <episode-num system="xmltv_ns">6</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/hUYhp5I.gif"/>
+  </programme>
+  <programme start="20261212192420 +0000" stop="20261212192420 +0000" channel="toonamiaftermath">
+    <title>Batman: The Animated Series</title>
+    <desc>I Am the Night</desc>
+    <episode-num system="xmltv_ns">55</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/nygJi6C.gif"/>
+  </programme>
+  <programme start="20261212192420 +0000" stop="20261212194912 +0000" channel="toonamiaftermath">
+    <title>Batman: The Animated Series</title>
+    <desc>I Am the Night</desc>
+    <episode-num system="xmltv_ns">55</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/nygJi6C.gif"/>
+  </programme>
+  <programme start="20261212194912 +0000" stop="20261212201208 +0000" channel="toonamiaftermath">
+    <title>Batman Beyond</title>
+    <desc>Plague</desc>
+    <episode-num system="xmltv_ns">34</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/4bXZkXc.gif"/>
+  </programme>
+  <programme start="20261212201208 +0000" stop="20261212203707 +0000" channel="toonamiaftermath">
+    <title>Justice League</title>
+    <desc>Maid of Honor: Part 2</desc>
+    <episode-num system="xmltv_ns">34</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/IAoWUJN.gif"/>
+  </programme>
+  <programme start="20261212203707 +0000" stop="20261212210000 +0000" channel="toonamiaftermath">
+    <title>Justice League</title>
+    <desc>Hearts and Minds: Part 1</desc>
+    <episode-num system="xmltv_ns">35</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/IAoWUJN.gif"/>
+  </programme>
+  <programme start="20261212210000 +0000" stop="20261212212720 +0000" channel="toonamiaftermath">
+    <title>GaoGaiGar</title>
+    <desc>Tomorrow</desc>
+    <episode-num system="xmltv_ns">12</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/5rCBrb9.gif"/>
+  </programme>
+  <programme start="20261212212720 +0000" stop="20261212215333 +0000" channel="toonamiaftermath">
+    <title>Big O</title>
+    <desc>Roger the Wanderer</desc>
+    <episode-num system="xmltv_ns">14</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/0JJXLwO.gif"/>
+  </programme>
+  <programme start="20261212215333 +0000" stop="20261212222041 +0000" channel="toonamiaftermath">
+    <title>Gasaraki</title>
+    <desc>Unravel</desc>
+    <episode-num system="xmltv_ns">12</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/XjydrYg.gif"/>
+  </programme>
+  <programme start="20261212222041 +0000" stop="20261212225039 +0000" channel="toonamiaftermath">
+    <title>Mobile Suit Gundam 0080: War in the Pocket</title>
+    <desc>Over the River and Through the Woods</desc>
+    <episode-num system="xmltv_ns">4</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/1wd7Qjr.gif"/>
+  </programme>
+  <programme start="20261212225039 +0000" stop="20261212231800 +0000" channel="toonamiaftermath">
+    <title>Mobile Suit Gundam 0080: War in the Pocket</title>
+    <desc>Say it Ain't So, Bernie!</desc>
+    <episode-num system="xmltv_ns">5</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/1wd7Qjr.gif"/>
+  </programme>
+  <programme start="20261212231800 +0000" stop="20261212234006 +0000" channel="toonamiaftermath">
+    <title>Celebrity Deathmatch</title>
+    <desc>In The Memory Of Stacey Cornbred</desc>
+    <episode-num system="xmltv_ns">29</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/asKW14D.gif"/>
+  </programme>
+  <programme start="20261212234006 +0000" stop="20261213000743 +0000" channel="toonamiaftermath">
+    <title>Initial D</title>
+    <desc>Project D</desc>
+    <episode-num system="xmltv_ns">42</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/WzNYM0K.gif"/>
+  </programme>
+  <programme start="20261213000743 +0000" stop="20261213003535 +0000" channel="toonamiaftermath">
+    <title>Initial D</title>
+    <desc>Full Throttle! Downhill Battle</desc>
+    <episode-num system="xmltv_ns">43</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/WzNYM0K.gif"/>
+  </programme>
+  <programme start="20261213003535 +0000" stop="20261213010004 +0000" channel="toonamiaftermath">
+    <title>Fighting Spirit</title>
+    <desc>The Rookie King</desc>
+    <episode-num system="xmltv_ns">34</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/q17pj8O.gif"/>
+  </programme>
+  <programme start="20261213010004 +0000" stop="20261213012435 +0000" channel="toonamiaftermath">
+    <title>Fighting Spirit</title>
+    <desc>The Counting Journey</desc>
+    <episode-num system="xmltv_ns">35</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/q17pj8O.gif"/>
+  </programme>
+  <programme start="20261213012435 +0000" stop="20261213014921 +0000" channel="toonamiaftermath">
+    <title>Powerpuff Girls Z</title>
+    <desc>Mojo's Revenge / Climbing the Walls</desc>
+    <episode-num system="xmltv_ns">5</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/8hApzOA.gif"/>
+  </programme>
+  <programme start="20261213014921 +0000" stop="20261213021405 +0000" channel="toonamiaftermath">
+    <title>Powerpuff Girls Z</title>
+    <desc>Fuzzy Lumpkins / Princess Morbucks</desc>
+    <episode-num system="xmltv_ns">6</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/8hApzOA.gif"/>
+  </programme>
+  <programme start="20261213021405 +0000" stop="20261213024115 +0000" channel="toonamiaftermath">
+    <title>Ghost in the Shell: Stand Alone Complex</title>
+    <desc>SA: Embraced by a Disguised Net - CAPTIVATED</desc>
+    <episode-num system="xmltv_ns">19</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/19QluZh.gif"/>
+  </programme>
+  <programme start="20261213024115 +0000" stop="20261213030838 +0000" channel="toonamiaftermath">
+    <title>Ghost in the Shell: Stand Alone Complex</title>
+    <desc>C: Vanished Medication - RE-VIEW</desc>
+    <episode-num system="xmltv_ns">20</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/19QluZh.gif"/>
+  </programme>
+  <programme start="20261213030838 +0000" stop="20261213033558 +0000" channel="toonamiaftermath">
+    <title>Cowboy Bebop</title>
+    <desc>Gateway Shuffle</desc>
+    <episode-num system="xmltv_ns">4</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/CJXo161.gif"/>
+  </programme>
+  <programme start="20261213033558 +0000" stop="20261213040100 +0000" channel="toonamiaftermath">
+    <title>Cowboy Bebop</title>
+    <desc>Ballad of Fallen Angels</desc>
+    <episode-num system="xmltv_ns">5</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/CJXo161.gif"/>
+  </programme>
+  <programme start="20261213040100 +0000" stop="20261213050610 +0000" channel="toonamiaftermath">
+    <title>Interstella 5555</title>
+    <desc>No description available.</desc>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/interstella-5555.gif"/>
+  </programme>
+  <programme start="20261213050610 +0000" stop="20261213072431 +0000" channel="toonamiaftermath">
+    <title>Rifftrax - Star Wars I</title>
+    <desc>No description available.</desc>
+  </programme>
+  <programme start="20261213072431 +0000" stop="20261213074928 +0000" channel="toonamiaftermath">
+    <title>Rifftrax - Nestor the Long Eared Donkey</title>
+    <desc>No description available.</desc>
+  </programme>
+  <programme start="20261213074928 +0000" stop="20261213092200 +0000" channel="toonamiaftermath">
+    <title>MST3K - S08E17 - Horror of Party Beach</title>
+    <desc>No description available.</desc>
+  </programme>
+  <programme start="20261213092200 +0000" stop="20261213095116 +0000" channel="toonamiaftermath">
+    <title/>
+    <desc>No description available.</desc>
+  </programme>
+  <programme start="20261213095116 +0000" stop="20261213100617 +0000" channel="toonamiaftermath">
+    <title/>
+    <desc>No description available.</desc>
+  </programme>
+  <programme start="20261213100617 +0000" stop="20261213101954 +0000" channel="toonamiaftermath">
+    <title/>
+    <desc>No description available.</desc>
+  </programme>
+  <programme start="20261213101954 +0000" stop="20261213103153 +0000" channel="toonamiaftermath">
+    <title/>
+    <desc>No description available.</desc>
+  </programme>
+  <programme start="20261213103153 +0000" stop="20261213104348 +0000" channel="toonamiaftermath">
+    <title/>
+    <desc>No description available.</desc>
+  </programme>
+  <programme start="20261213104348 +0000" stop="20261213105531 +0000" channel="toonamiaftermath">
+    <title/>
+    <desc>No description available.</desc>
+  </programme>
+  <programme start="20261213105531 +0000" stop="20261213110000 +0000" channel="toonamiaftermath">
+    <title/>
+    <desc>No description available.</desc>
+  </programme>
+  <programme start="20261213110000 +0000" stop="20261213110627 +0000" channel="toonamiaftermath">
+    <title>Spider-Man</title>
+    <desc>Specialists and Slaves Part 1</desc>
+    <episode-num system="xmltv_ns">95</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/rtVhGpO.gif"/>
+  </programme>
+  <programme start="20261213110627 +0000" stop="20261213111220 +0000" channel="toonamiaftermath">
+    <title/>
+    <desc>No description available.</desc>
+  </programme>
+  <programme start="20261213111220 +0000" stop="20261213111550 +0000" channel="toonamiaftermath">
+    <title>Spider-Man</title>
+    <desc>Specialists and Slaves Part 2</desc>
+    <episode-num system="xmltv_ns">96</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/rtVhGpO.gif"/>
+  </programme>
+  <programme start="20261213111550 +0000" stop="20261213112352 +0000" channel="toonamiaftermath">
+    <title/>
+    <desc>No description available.</desc>
+  </programme>
+  <programme start="20261213112352 +0000" stop="20261213113621 +0000" channel="toonamiaftermath">
+    <title>Spider-Man</title>
+    <desc>Down to Earth Part 1</desc>
+    <episode-num system="xmltv_ns">97</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/rtVhGpO.gif"/>
+  </programme>
+  <programme start="20261213113621 +0000" stop="20261213114829 +0000" channel="toonamiaftermath">
+    <title>Spider-Man</title>
+    <desc>Down to Earth Part 2</desc>
+    <episode-num system="xmltv_ns">98</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/rtVhGpO.gif"/>
+  </programme>
+  <programme start="20261213114829 +0000" stop="20261213120652 +0000" channel="toonamiaftermath">
+    <title>The Mighty Thor</title>
+    <desc>Chained Evil; Sandu, Master of the Supernatural; Enchanted Hammer</desc>
+    <episode-num system="xmltv_ns">2</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/vARmo88.gif"/>
+  </programme>
+  <programme start="20261213120652 +0000" stop="20261213122846 +0000" channel="toonamiaftermath">
+    <title>Fantastic Four</title>
+    <desc>Rama-Tut</desc>
+    <episode-num system="xmltv_ns">18</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/Stqcavd.gif"/>
+  </programme>
+  <programme start="20261213122846 +0000" stop="20261213123638 +0000" channel="toonamiaftermath">
+    <title>Birdman</title>
+    <desc>The Ruthless Ringmaster</desc>
+    <episode-num system="xmltv_ns">3</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/cAylbtL.gif"/>
+  </programme>
+  <programme start="20261213123638 +0000" stop="20261213124534 +0000" channel="toonamiaftermath">
+    <title>Birdman</title>
+    <desc>Morto the Marauder</desc>
+    <episode-num system="xmltv_ns">4</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/cAylbtL.gif"/>
+  </programme>
+  <programme start="20261213124534 +0000" stop="20261213125340 +0000" channel="toonamiaftermath">
+    <title>Space Ghost</title>
+    <desc>The Iceman</desc>
+    <episode-num system="xmltv_ns">19</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/TKjCB1Z.gif"/>
+  </programme>
+  <programme start="20261213125340 +0000" stop="20261213130000 +0000" channel="toonamiaftermath">
+    <title>Space Ghost</title>
+    <desc>The Time Machine</desc>
+    <episode-num system="xmltv_ns">20</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/TKjCB1Z.gif"/>
+  </programme>
+  <programme start="20261213130000 +0000" stop="20261213132505 +0000" channel="toonamiaftermath">
+    <title>Earthworm Jim</title>
+    <desc>The Book of Doom</desc>
+    <episode-num system="xmltv_ns">2</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/sQB7OBu.gif"/>
+  </programme>
+  <programme start="20261213132505 +0000" stop="20261213134942 +0000" channel="toonamiaftermath">
+    <title>Static Shock</title>
+    <desc>Where the Rubber Meets the Road</desc>
+    <episode-num system="xmltv_ns">48</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/riIBi2T.gif"/>
+  </programme>
+  <programme start="20261213134942 +0000" stop="20261213141512 +0000" channel="toonamiaftermath">
+    <title>Animaniacs</title>
+    <desc>Schnitzelbank / The Helpinki Formula / Les Boutons et le Ballon (Buttons and the Balloon) / Kung Boo</desc>
+    <episode-num system="xmltv_ns">56</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/Iahwehb.gif"/>
+  </programme>
+  <programme start="20261213141512 +0000" stop="20261213143805 +0000" channel="toonamiaftermath">
+    <title>The Tick</title>
+    <desc>The Tick vs. the Breadmaster</desc>
+    <episode-num system="xmltv_ns">5</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/6LCtAKv.gif"/>
+  </programme>
+  <programme start="20261213143805 +0000" stop="20261213150045 +0000" channel="toonamiaftermath">
+    <title>Freakazoid</title>
+    <desc>The Chip (Part 1)</desc>
+    <episode-num system="xmltv_ns">6</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/qaSxxx8.gif"/>
+  </programme>
+  <programme start="20261213150045 +0000" stop="20261213152440 +0000" channel="toonamiaftermath">
+    <title>Digimon</title>
+    <desc>The Digiteam Complete</desc>
+    <episode-num system="xmltv_ns">56</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/rM5a4vc.gif"/>
+  </programme>
+  <programme start="20261213152440 +0000" stop="20261213154932 +0000" channel="toonamiaftermath">
+    <title>Monster Rancher</title>
+    <desc>After the Rain</desc>
+    <episode-num system="xmltv_ns">8</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/8Q2xfrx.gif"/>
+  </programme>
+  <programme start="20261213154932 +0000" stop="20261213161352 +0000" channel="toonamiaftermath">
+    <title>Yu-Gi-Oh!</title>
+    <desc>Freeze Play (Part 2)</desc>
+    <episode-num system="xmltv_ns">103</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/F5wIvS0.gif"/>
+  </programme>
+  <programme start="20261213161352 +0000" stop="20261213163829 +0000" channel="toonamiaftermath">
+    <title>Roughnecks: Starship Troopers Chronicles</title>
+    <desc>Mixed Signals</desc>
+    <episode-num system="xmltv_ns">22</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/aRS8xZQ.gif"/>
+  </programme>
+  <programme start="20261213163829 +0000" stop="20261213170128 +0000" channel="toonamiaftermath">
+    <title>Beast Machines</title>
+    <desc>Endgame, Part. II: When Legends Fall</desc>
+    <episode-num system="xmltv_ns">25</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/9E7F997.gif"/>
+  </programme>
+  <programme start="20261213170128 +0000" stop="20261213172330 +0000" channel="toonamiaftermath">
+    <title>The Real Adventures of Jonny Quest</title>
+    <desc>Expedition to Khumbu</desc>
+    <episode-num system="xmltv_ns">14</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/XOp3nEP.gif"/>
+  </programme>
+  <programme start="20261213172330 +0000" stop="20261213174520 +0000" channel="toonamiaftermath">
+    <title>The Real Adventures of Jonny Quest</title>
+    <desc>Ice Will Burn</desc>
+    <episode-num system="xmltv_ns">15</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/XOp3nEP.gif"/>
+  </programme>
+  <programme start="20261213174520 +0000" stop="20261213181156 +0000" channel="toonamiaftermath">
+    <title>Jonny Quest</title>
+    <desc>The Devil's Tower</desc>
+    <episode-num system="xmltv_ns">21</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/1LkPW7k.gif"/>
+  </programme>
+  <programme start="20261213181156 +0000" stop="20261213183530 +0000" channel="toonamiaftermath">
+    <title>Scooby Doo, Where Are You!</title>
+    <desc>Go Away Ghost Ship</desc>
+    <episode-num system="xmltv_ns">14</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/i1ZedHL.gif"/>
+  </programme>
+  <programme start="20261213183530 +0000" stop="20261213190030 +0000" channel="toonamiaftermath">
+    <title>Scooby Doo, Where Are You!</title>
+    <desc>Spooky Space Kook</desc>
+    <episode-num system="xmltv_ns">15</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/i1ZedHL.gif"/>
+  </programme>
+  <programme start="20261213190030 +0000" stop="20261213192430 +0000" channel="toonamiaftermath">
+    <title>Superman</title>
+    <desc>The Way of All Flesh</desc>
+    <episode-num system="xmltv_ns">7</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/hUYhp5I.gif"/>
+  </programme>
+  <programme start="20261213192430 +0000" stop="20261213194924 +0000" channel="toonamiaftermath">
+    <title>Batman: The Animated Series</title>
+    <desc>Off Balance</desc>
+    <episode-num system="xmltv_ns">56</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/nygJi6C.gif"/>
+  </programme>
+  <programme start="20261213194924 +0000" stop="20261213201224 +0000" channel="toonamiaftermath">
+    <title>Batman Beyond</title>
+    <desc>April Moon</desc>
+    <episode-num system="xmltv_ns">35</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/4bXZkXc.gif"/>
+  </programme>
+  <programme start="20261213201224 +0000" stop="20261213203818 +0000" channel="toonamiaftermath">
+    <title>Justice League</title>
+    <desc>Hearts and Minds: Part 2</desc>
+    <episode-num system="xmltv_ns">36</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/IAoWUJN.gif"/>
+  </programme>
+  <programme start="20261213203818 +0000" stop="20261213210000 +0000" channel="toonamiaftermath">
+    <title>Justice League</title>
+    <desc>A Better World: Part 1</desc>
+    <episode-num system="xmltv_ns">37</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/IAoWUJN.gif"/>
+  </programme>
+  <programme start="20261213210000 +0000" stop="20261213212706 +0000" channel="toonamiaftermath">
+    <title>GaoGaiGar</title>
+    <desc>Cain's Legacy</desc>
+    <episode-num system="xmltv_ns">13</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/5rCBrb9.gif"/>
+  </programme>
+  <programme start="20261213212706 +0000" stop="20261213215327 +0000" channel="toonamiaftermath">
+    <title>Big O</title>
+    <desc>Negotiations with the Dead</desc>
+    <episode-num system="xmltv_ns">15</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/0JJXLwO.gif"/>
+  </programme>
+  <programme start="20261213215327 +0000" stop="20261213222043 +0000" channel="toonamiaftermath">
+    <title>Gasaraki</title>
+    <desc>Disembark</desc>
+    <episode-num system="xmltv_ns">13</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/XjydrYg.gif"/>
+  </programme>
+  <programme start="20261213222043 +0000" stop="20261213225104 +0000" channel="toonamiaftermath">
+    <title>Mobile Suit Gundam 0080: War in the Pocket</title>
+    <desc>War in the Pocket</desc>
+    <episode-num system="xmltv_ns">6</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/1wd7Qjr.gif"/>
+  </programme>
+  <programme start="20261213225104 +0000" stop="20261213231800 +0000" channel="toonamiaftermath">
+    <title>Mobile Suit Gundam 0083: Stardust Memory</title>
+    <desc>Gundamjack</desc>
+    <episode-num system="xmltv_ns">1</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/6Gm5ykC.gif"/>
+  </programme>
+  <programme start="20261213231800 +0000" stop="20261213233904 +0000" channel="toonamiaftermath">
+    <title>Celebrity Deathmatch</title>
+    <desc>From the Streets of New York (Clip Show)</desc>
+    <episode-num system="xmltv_ns">30</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/asKW14D.gif"/>
+  </programme>
+  <programme start="20261213233904 +0000" stop="20261214000706 +0000" channel="toonamiaftermath">
+    <title>Initial D</title>
+    <desc>The Strongest Man of the Todo School</desc>
+    <episode-num system="xmltv_ns">44</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/WzNYM0K.gif"/>
+  </programme>
+  <programme start="20261214000706 +0000" stop="20261214003515 +0000" channel="toonamiaftermath">
+    <title>Initial D</title>
+    <desc>Two Pieces of Advice</desc>
+    <episode-num system="xmltv_ns">45</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/WzNYM0K.gif"/>
+  </programme>
+  <programme start="20261214003515 +0000" stop="20261214010004 +0000" channel="toonamiaftermath">
+    <title>Fighting Spirit</title>
+    <desc>The Champ and I</desc>
+    <episode-num system="xmltv_ns">36</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/q17pj8O.gif"/>
+  </programme>
+  <programme start="20261214010004 +0000" stop="20261214012435 +0000" channel="toonamiaftermath">
+    <title>Fighting Spirit</title>
+    <desc>A Thing to Strive For</desc>
+    <episode-num system="xmltv_ns">37</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/q17pj8O.gif"/>
+  </programme>
+  <programme start="20261214012435 +0000" stop="20261214013635 +0000" channel="toonamiaftermath">
+    <title>Powerpuff Girls Z</title>
+    <desc>Mayor for a Day / The Infamous Amoeba Boys</desc>
+    <episode-num system="xmltv_ns">7</episode-num>
+    <icon src="https://www.toonamiaftermath.com/assets/imgur/8hApzOA.gif"/>
+  </programme>
+</tv>
