@@ -1,0 +1,872 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tv>
+  <channel id="disney-junior-east">
+    <display-name>Disney Junior East</display-name>
+    <icon src="https://cdn.tvpassport.com/image/station/240x135/v2/s74885_h15_ac.png"/>
+  </channel>
+  <programme start="20261218110000 +0000" stop="20261218113000 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse+</title>
+    <sub-title>The Big Acorn Hunt</sub-title>
+    <desc>Since Dale caught the sniffles on the big acorn hunt day, Mickey and Pals help Chip gather acorns with Professor Von Drake's Nifty Nutty Acorn Collector.</desc>
+  </programme>
+  <programme start="20261218113000 +0000" stop="20261218120000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Bedroom; Perfect; Obstacle Course</sub-title>
+    <desc>Bluey gets her own room; Bluey wants her Father's Day card to be perfect; Mum sets up a backyard obstacle course just for fun.</desc>
+  </programme>
+  <programme start="20261218120000 +0000" stop="20261218123500 +0000" channel="disney-junior-east">
+    <title>SuperKitties</title>
+    <sub-title>Boat Ride Ruckus; Favorite Fishy Cake</sub-title>
+    <desc>Sparks faces his fear of getting his face wet to stop ZsaZsa from ruining the Paddlepaws Express boat ride; Lab Rat steals Fishy Cake for Otto's birthday, trapping Bitsy.</desc>
+    <episode-num system="xmltv_ns">212</episode-num>
+  </programme>
+  <programme start="20261218123500 +0000" stop="20261218130000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Exercise; Stickbird; Relax</sub-title>
+    <desc>The slice-of-life adventures of an Australian Blue Heeler Cattle Dog puppy.</desc>
+  </programme>
+  <programme start="20261218130000 +0000" stop="20261218133000 +0000" channel="disney-junior-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>Zola's Royal Robot Revolt; A Watery Webs Rescue</sub-title>
+    <desc>Zola declares himself King of Robots and hypnotizes HERBIE and the Spider bots to be his minions; Spidey and Ghosty must save Captain Web-Beard from the belly of a sea monster.</desc>
+    <episode-num system="xmltv_ns">512</episode-num>
+  </programme>
+  <programme start="20261218133000 +0000" stop="20261218140000 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse+</title>
+    <sub-title>Mickey's Movie Night</sub-title>
+    <desc>Mickey and pals help Pete at his movie theater.</desc>
+    <episode-num system="xmltv_ns">119</episode-num>
+  </programme>
+  <programme start="20261218140000 +0000" stop="20261218142500 +0000" channel="disney-junior-east">
+    <title>Mickey and the Roadster Racers</title>
+    <sub-title>Happy Hot Diggity Dog Holiday!; Happy Holiday Helpers!</sub-title>
+    <desc>During the Hot Dog Hills Ornament Palooza, Chip and Dale race to win the Golden Star Tree Topper; the Happy Helpers rely on their friends to help prepare for the office Christmas party.</desc>
+    <episode-num system="xmltv_ns">126</episode-num>
+  </programme>
+  <programme start="20261218142500 +0000" stop="20261218145000 +0000" channel="disney-junior-east">
+    <title>Pupstruction</title>
+    <sub-title>Pupstruction Saves Christmas; Pups On Ice</sub-title>
+    <desc>Santa Paws crashes his sleigh on Christmas Eve and needs help building new toys and delivering them; when it snows in Petsburg, the snow and ice make the ground slippery.</desc>
+    <episode-num system="xmltv_ns">119</episode-num>
+  </programme>
+  <programme start="20261218145000 +0000" stop="20261218154000 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse</title>
+    <sub-title>Minnie's Winter Bow Show!</sub-title>
+    <desc>While preparing for her show, Minnie is charged with watching her nieces; they end up on an adventure in the North Pole; thankfully, Snow Fairy Clarabelle helps send them back home in time for the Bow Show.</desc>
+    <episode-num system="xmltv_ns">520</episode-num>
+  </programme>
+  <programme start="20261218154000 +0000" stop="20261218160500 +0000" channel="disney-junior-east">
+    <title>Iron Man and His Awesome Friends</title>
+    <sub-title>An Iron Friends Christmas; Cold as Ice</sub-title>
+    <desc>When Ultron steals all the presents, the Iron Friends must save Christmas; Ana and Tony head to the Winter Festival, but Absorbing Man freezes the whole event.</desc>
+  </programme>
+  <programme start="20261218160500 +0000" stop="20261218162500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Phones; Pavlova; Rain</sub-title>
+    <desc>Bluey and Bingo play restaurant with Grandad; the kids play Café, so Bingo can eat Pavlova; Bluey tracks mud into the house.</desc>
+  </programme>
+  <programme start="20261218162500 +0000" stop="20261218164500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Rug Island; Hairdressers; Sticky Gecko</sub-title>
+    <desc>Dad washes up on the beach of a desert island; hairdressers Bluey and Bingo discover that their customer has nits; Bluey and Bingo wait for a rubber gecko to fall from the ceiling.</desc>
+  </programme>
+  <programme start="20261218164500 +0000" stop="20261218171000 +0000" channel="disney-junior-east">
+    <title>Sofia the First: Royal Magic</title>
+    <sub-title>Den fortryllede sø / Drille-Trixie</sub-title>
+    <desc>Zane accidentally loses Layla's treasured notebook in the Charmswell lake; Camila lets a friendly troll borrow her wand, and the troll runs away with it.</desc>
+  </programme>
+  <programme start="20261218171000 +0000" stop="20261218173500 +0000" channel="disney-junior-east">
+    <title>Magicampers</title>
+    <sub-title>Truffaloves; The Donkeycorn Prince</sub-title>
+    <desc>Darly gets to lead a Camp Quest in the forest; Loomis gets a big role in Fifi's play.</desc>
+  </programme>
+  <programme start="20261218173500 +0000" stop="20261218180000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Trampoline; The Dump; Zoo</sub-title>
+    <desc>Dad plays trampoline games with Bluey and Bingo; Dad plans on throwing out Bluey's old drawings; Bingo causes chaos at Bluey's backyard zoo.</desc>
+  </programme>
+  <programme start="20261218180000 +0000" stop="20261218182500 +0000" channel="disney-junior-east">
+    <title>SuperKitties</title>
+    <sub-title>Clamshell Coaster; Zsa-Zsa Spa Spa</sub-title>
+    <desc>When Lab Rat steals the Clamshell Coaster for Otto's family, the SuperKitties must get it back; the Kitties help the jungle animals when Zsa-Zsa blocks a waterfall to make a spa.</desc>
+    <episode-num system="xmltv_ns">312</episode-num>
+  </programme>
+  <programme start="20261218182500 +0000" stop="20261218185000 +0000" channel="disney-junior-east">
+    <title>SuperKitties</title>
+    <sub-title>Voice With No Choice; Brother Battle</sub-title>
+    <desc>The SuperKitties stop Zsa-Zsa from turning animals' voices into musical instruments; Sparks and Buddy accidentally hurt each other's feelings.</desc>
+    <episode-num system="xmltv_ns">118</episode-num>
+  </programme>
+  <programme start="20261218185000 +0000" stop="20261218191500 +0000" channel="disney-junior-east">
+    <title>SuperKitties</title>
+    <sub-title>Tricky Treat Trickster; Jungle Junk Pile</sub-title>
+    <desc>Lab Rat tricks Wiggles, the robot pig, into taking things and it's up to the SuperKitties to stop them; Cat Burglar and Cousin Sassy make a mess in the jungle.</desc>
+  </programme>
+  <programme start="20261218191500 +0000" stop="20261218194000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>The Quiet Game / Postman / Cafe</sub-title>
+    <desc>Bluey and Bingo play The Quiet Game; when Mum and Dad have a disagreement, Bluey makes Dad write a love letter to Mum; in the park, Bluey meets a new playmate, Winnie.</desc>
+  </programme>
+  <programme start="20261218194000 +0000" stop="20261218200500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>The Weekend; BBQ; Fruitbat</sub-title>
+    <desc>Bingo gets upset when Dad is too distracted to notice a walking leaf; Bluey dreams about being a nocturnal fruit bat; Bingo makes a salad.</desc>
+  </programme>
+  <programme start="20261218200500 +0000" stop="20261218203000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Wagon Ride; Taxi; The Beach</sub-title>
+    <desc>Bluey is upset when Dad keeps stopping on their walk; Bluey is Dad's only hope to make it to the airport; Bluey takes a solo adventure on the beach.</desc>
+  </programme>
+  <programme start="20261218203000 +0000" stop="20261218205500 +0000" channel="disney-junior-east">
+    <title>Disney Jr. Ariel - The Little Mermaid</title>
+    <sub-title>Flounder's Boo Boo; The Marvelous Mahi-Mahi Brothers</sub-title>
+    <desc>When Flounder gets a boo boo on his fin, he does everything he can to avoid getting checked; Ariel learns about a traveling group of performers that Triton loved as a child.</desc>
+    <episode-num system="xmltv_ns">206</episode-num>
+  </programme>
+  <programme start="20261218205500 +0000" stop="20261218212000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Show and Tell; Wild Girls; The Decider</sub-title>
+    <desc>Bluey wants to know why Dad's always bossing her around; Coco wants to play Wild Girls with Indy, but Chloe wants her to play another game; Lucky's Dad, Lucky and Chucky have come over to the Heelers' house to watch a rugby final together.</desc>
+  </programme>
+  <programme start="20261218212000 +0000" stop="20261218215500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Family Meeting; Barky Boats; Smoochy Kiss</sub-title>
+    <desc>Dad is accused of fluffing in Bluey's face; Bluey and Mackenzie play with two older friends; Bluey and Bingo want Dad all to themselves.</desc>
+  </programme>
+  <programme start="20261218215500 +0000" stop="20261218222000 +0000" channel="disney-junior-east">
+    <title>Robogobo</title>
+    <sub-title>Frost-ival of Lights; Hoppy Holidays</sub-title>
+    <desc>Dax and Allie light the way; RoboGobo saves Christmas.</desc>
+  </programme>
+  <programme start="20261218222000 +0000" stop="20261218222500 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Hot Diggity-Dog Tales</title>
+    <sub-title>The Lights Before Christmas!</sub-title>
+    <desc>'Tis the season for Christmas rivalry when Mickey and Pete get into a holiday decorations battle of lights.</desc>
+    <episode-num system="xmltv_ns">106</episode-num>
+  </programme>
+  <programme start="20261218222500 +0000" stop="20261218231500 +0000" channel="disney-junior-east">
+    <title>Bluey Compilations</title>
+    <sub-title>Bluey's Christmas Bundle</sub-title>
+    <desc>Festive fun with Bluey and her family, a collection of fun and heartwarming episodes.</desc>
+  </programme>
+  <programme start="20261218231500 +0000" stop="20261218234500 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Funhouse</title>
+    <sub-title>Nochebuena at the Funhouse; Hanukkah at Hilda's</sub-title>
+    <desc>On Christmas Eve, Panchito and José teach Goofy and the gang about Nochebuena and all its traditions; the gang gets caught in a snowstorm and learns how Hilda celebrates Hanukkah.</desc>
+  </programme>
+  <programme start="20261218234500 +0000" stop="20261219003000 +0000" channel="disney-junior-east">
+    <title>Dasher</title>
+    <desc>A brave young doe named Dasher escapes a traveling circus, helps Santa's sleigh and eventually joins his team of reindeer.</desc>
+  </programme>
+  <programme start="20261219003000 +0000" stop="20261219005500 +0000" channel="disney-junior-east">
+    <title>SuperKitties</title>
+    <sub-title>Merry Mousemas</sub-title>
+    <desc>When Cat Burglar steals Christmas gifts from all over Kittydale, the SuperKitties must recover the stolen presents and Bitsy's kitty castle.</desc>
+    <episode-num system="xmltv_ns">109</episode-num>
+  </programme>
+  <programme start="20261219005500 +0000" stop="20261219012000 +0000" channel="disney-junior-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>A Very Symbie Christmas; Squirrel Girl's Arctic Ad</sub-title>
+    <desc>When Symbie steals Santa Claus's sleigh, Team Spidey must help get it back; Team Spidey, Squirrel Girl and Tippy-Toe come to the aid of the Arctic animals.</desc>
+  </programme>
+  <programme start="20261219012000 +0000" stop="20261219015000 +0000" channel="disney-junior-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>Zola's Royal Robot Revolt; A Watery Webs Rescue</sub-title>
+    <desc>Zola declares himself King of Robots and hypnotizes HERBIE and the Spider bots to be his minions; Spidey and Ghosty must save Captain Web-Beard from the belly of a sea monster.</desc>
+    <episode-num system="xmltv_ns">512</episode-num>
+  </programme>
+  <programme start="20261219015000 +0000" stop="20261219021500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Bedroom; Perfect; Obstacle Course</sub-title>
+    <desc>Bluey gets her own room; Bluey wants her Father's Day card to be perfect; Mum sets up a backyard obstacle course just for fun.</desc>
+  </programme>
+  <programme start="20261219021500 +0000" stop="20261219024000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Phones; Pavlova; Rain</sub-title>
+    <desc>Bluey and Bingo play restaurant with Grandad; the kids play Café, so Bingo can eat Pavlova; Bluey tracks mud into the house.</desc>
+  </programme>
+  <programme start="20261219024000 +0000" stop="20261219030500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Rug Island; Hairdressers; Sticky Gecko</sub-title>
+    <desc>Dad washes up on the beach of a desert island; hairdressers Bluey and Bingo discover that their customer has nits; Bluey and Bingo wait for a rubber gecko to fall from the ceiling.</desc>
+  </programme>
+  <programme start="20261219030500 +0000" stop="20261219032500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Trampoline; The Dump; Zoo</sub-title>
+    <desc>Dad plays trampoline games with Bluey and Bingo; Dad plans on throwing out Bluey's old drawings; Bingo causes chaos at Bluey's backyard zoo.</desc>
+  </programme>
+  <programme start="20261219032500 +0000" stop="20261219035000 +0000" channel="disney-junior-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>Pirate Plunder Blunder; Bad Bot</sub-title>
+    <desc>Team Spidey must save Aunt May when Green Goblin's device makes people think they're pirates; Doc Ock creates a bad bot version of TRACE-E to trick Team Spidey.</desc>
+    <episode-num system="xmltv_ns">214</episode-num>
+  </programme>
+  <programme start="20261219035000 +0000" stop="20261219041500 +0000" channel="disney-junior-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>The Greedy Goose; Playpen Pandemonium</sub-title>
+    <desc>Team Spidey swings to the rescue when Green Goblin steals the community feast; Ant-Man and Spidey have a big problem when they are shrunk down in the community center's backyard.</desc>
+    <episode-num system="xmltv_ns">414</episode-num>
+  </programme>
+  <programme start="20261219041500 +0000" stop="20261219044000 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Funhouse</title>
+    <sub-title>Bunny Nopes; The Kitten in the Castle</sub-title>
+    <desc>The gang goes snowboarding and beginner Daisy thinks she's ready for the difficult slopes; the gang loses track of mayor Franken-Pete's new kitten.</desc>
+  </programme>
+  <programme start="20261219044000 +0000" stop="20261219050500 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Funhouse</title>
+    <sub-title>One More Thing?; On a Dark and Stormy Night</sub-title>
+    <desc>In Razzle Dazzle Dunes, Kyung Won wants more than the one souvenir his mom told him he could buy; in Halloweenville, Goofy's pals comfort him when he's afraid of a storm.</desc>
+  </programme>
+  <programme start="20261219050500 +0000" stop="20261219053000 +0000" channel="disney-junior-east">
+    <title>BeddyByes</title>
+    <sub-title>Seeds; Hug</sub-title>
+    <desc>MeMo and BaBa discover a dandelion and marvel at how a seed can become a beautiful flower; MeMo and BaBa discover that sometimes all you need is a hug to make things better.</desc>
+    <episode-num system="xmltv_ns">101</episode-num>
+  </programme>
+  <programme start="20261219053000 +0000" stop="20261219055500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>The Quiet Game / Postman / Cafe</sub-title>
+    <desc>Bluey and Bingo play The Quiet Game; when Mum and Dad have a disagreement, Bluey makes Dad write a love letter to Mum; in the park, Bluey meets a new playmate, Winnie.</desc>
+  </programme>
+  <programme start="20261219055500 +0000" stop="20261219062000 +0000" channel="disney-junior-east">
+    <title>PJ Masks</title>
+    <sub-title>Romeo's Melody; PJ Robot Takes Control</sub-title>
+    <desc>The PJ Masks don special sound-muffling helmets after Romeo writes a song that turns listeners into his servants; PJ Robot tries to turn Romeo's flying factory into a flying party.</desc>
+    <episode-num system="xmltv_ns">322</episode-num>
+  </programme>
+  <programme start="20261219062000 +0000" stop="20261219064500 +0000" channel="disney-junior-east">
+    <title>PJ Masks</title>
+    <sub-title>PJ Sky Pirates; The Disappearing Ninja</sub-title>
+    <desc>When Night Ninja steals equipment from Pirate Day at school, Catboy jeopardizes the PJ Masks rescue mission; PJ Masks investigate Night Ninja when the ninjalinos keep disappearing.</desc>
+    <episode-num system="xmltv_ns">323</episode-num>
+  </programme>
+  <programme start="20261219064500 +0000" stop="20261219071000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>The Weekend; BBQ; Fruitbat</sub-title>
+    <desc>Bingo gets upset when Dad is too distracted to notice a walking leaf; Bluey dreams about being a nocturnal fruit bat; Bingo makes a salad.</desc>
+  </programme>
+  <programme start="20261219071000 +0000" stop="20261219073500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Wagon Ride; Taxi; The Beach</sub-title>
+    <desc>Bluey is upset when Dad keeps stopping on their walk; Bluey is Dad's only hope to make it to the airport; Bluey takes a solo adventure on the beach.</desc>
+  </programme>
+  <programme start="20261219073500 +0000" stop="20261219080000 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse</title>
+    <sub-title>Aye, Aye, Captain Mickey</sub-title>
+    <desc>Mickey loses his lucky coin; Professor Von Drake offers his submarine to help retrieve the coin from the bottom of the lake.</desc>
+    <episode-num system="xmltv_ns">313</episode-num>
+  </programme>
+  <programme start="20261219080000 +0000" stop="20261219082500 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse</title>
+    <sub-title>Mickey's Show and Tell</sub-title>
+    <desc>Martian Mickey visits and brings his pet shapes along; he loses them amongst earth shapes and the gang helps him find his pets.</desc>
+    <episode-num system="xmltv_ns">316</episode-num>
+  </programme>
+  <programme start="20261219082500 +0000" stop="20261219085000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Show and Tell; Wild Girls; The Decider</sub-title>
+    <desc>Bluey wants to know why Dad's always bossing her around; Coco wants to play Wild Girls with Indy, but Chloe wants her to play another game; Lucky's Dad, Lucky and Chucky have come over to the Heelers' house to watch a rugby final together.</desc>
+  </programme>
+  <programme start="20261219085000 +0000" stop="20261219091500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Verandah Santa / Double Babysitter / Christmas Swim</sub-title>
+    <desc>Bluey gets a new teddy for Christmas and introduces him to the whole family; the family plays too rough with him and now Bluey wants to go home.</desc>
+  </programme>
+  <programme start="20261219091500 +0000" stop="20261219094000 +0000" channel="disney-junior-east">
+    <title>Mickey and the Roadster Racers</title>
+    <sub-title>The Roadsterettes!; Oh Happy Day!</sub-title>
+    <desc>Famous race car driver Pippa Powers visits Hot Dog Hills for a reunion with her old car club, The Roadsterettes; the Happy Helpers must show Mr. McSnorter how to relax on vacation.</desc>
+    <episode-num system="xmltv_ns">209</episode-num>
+  </programme>
+  <programme start="20261219094000 +0000" stop="20261219100500 +0000" channel="disney-junior-east">
+    <title>Mickey and the Roadster Racers</title>
+    <sub-title>Ready, Get Pet... Go Pluto!; Figaro's New Friend!</sub-title>
+    <desc>Famous racer Danni Sue and her dog Dallas enter Hot Dog Hills' first Pets and Pistons Race; the Happy Helpers look after Pluto, and Figaro gets jealous.</desc>
+    <episode-num system="xmltv_ns">120</episode-num>
+  </programme>
+  <programme start="20261219100500 +0000" stop="20261219103000 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse</title>
+    <sub-title>Minnie's Birthday</sub-title>
+    <desc>Mickey tries to throw a surprise party for Minnie.</desc>
+    <episode-num system="xmltv_ns">110</episode-num>
+  </programme>
+  <programme start="20261219103000 +0000" stop="20261219110000 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse+</title>
+    <sub-title>Mickey and Pluto Go Camping</sub-title>
+    <desc>Mickey camps with Pluto at Friendship Lake but misses his pals; they miss him too, and surprise him by showing up for a fun reunion at the campsite.</desc>
+  </programme>
+  <programme start="20261219110000 +0000" stop="20261219112500 +0000" channel="disney-junior-east">
+    <title>Pupstruction</title>
+    <sub-title>Sleighstruction Ho-Ho-Ho; The Great Gingerbread Build</sub-title>
+    <desc>Pupstruction builds Santa Paws a bigger sleigh to make all his Christmas deliveries to the kids of Petsburg; Pupstruction builds a life-size gingerbread house for Santa Paws.</desc>
+  </programme>
+  <programme start="20261219112500 +0000" stop="20261219115000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Horsey Ride; Hotel; Bike</sub-title>
+    <desc>The kids stage a horsey wedding; Bluey, Bingo and Dad play a game of Hotel; Bluey struggles to ride her bike and won't give up.</desc>
+  </programme>
+  <programme start="20261219115000 +0000" stop="20261219121500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Ghost Basket; Escape; Surprise</sub-title>
+    <desc>Dad pretends to sell the Grannies' house to Mum; Mum and Dad drop the girls off at Nana's so they can have some time to themselves; Bluey and Bingo want Dad to play two different games.</desc>
+  </programme>
+  <programme start="20261219121500 +0000" stop="20261219124000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Faceytalk; Ragdoll; Fairytale</sub-title>
+    <desc>Bluey and Bingo love to video chat; Dad agrees to buy ice cream; Dad tells a real-life fairy tale.</desc>
+  </programme>
+  <programme start="20261219124000 +0000" stop="20261219130000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Teasing; Shaun; Daddy Robot</sub-title>
+    <desc>The girls convince Mum that Dad is a Big Teaser; Bluey struggles to train her new pet; Daddy Robot helps Bluey and Bingo tidy the playroom.</desc>
+    <episode-num system="xmltv_ns">118</episode-num>
+  </programme>
+  <programme start="20261219130000 +0000" stop="20261219141000 +0000" channel="disney-junior-east">
+    <title>Movie</title>
+    <sub-title>Beauty and the Beast: The Enchanted Christmas</sub-title>
+    <desc>A pipe organ hatches an evil plan as Belle attempts to fill the Beast's gloomy castle with holiday cheer.</desc>
+  </programme>
+  <programme start="20261219141000 +0000" stop="20261219143500 +0000" channel="disney-junior-east">
+    <title>Movie</title>
+    <sub-title>Olaf's Frozen Adventure</sub-title>
+    <desc>When the kingdom of Arendelle empties out for the holiday season, Anna and Elsa realize that they have no family traditions of their own. So Olaf sets out on a merry mission to bring home the very best traditions and save Christmas.</desc>
+  </programme>
+  <programme start="20261219143500 +0000" stop="20261219152500 +0000" channel="disney-junior-east">
+    <title>Bluey Compilations</title>
+    <sub-title>Bluey's Christmas Bundle</sub-title>
+    <desc>Festive fun with Bluey and her family, a collection of fun and heartwarming episodes.</desc>
+  </programme>
+  <programme start="20261219152500 +0000" stop="20261219155000 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse</title>
+    <sub-title>Mickey Saves Santa</sub-title>
+    <desc>Mickey and friends must rescue Santa when his sleigh breaks down.</desc>
+    <episode-num system="xmltv_ns">121</episode-num>
+  </programme>
+  <programme start="20261219155000 +0000" stop="20261219160000 +0000" channel="disney-junior-east">
+    <title>Gracie's Corner</title>
+    <sub-title>Holiday Songs</sub-title>
+    <desc>Vibrant, music-driven compilations that encourage kids to sing, dance and learn.</desc>
+  </programme>
+  <programme start="20261219160000 +0000" stop="20261219162500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Housework; Sheepdog; Explorers</sub-title>
+    <desc>Mum and Dad need to finish their housework; Dad, Bluey and Bingo play Sheepdog; Jack pretends to be a sailor on his way home.</desc>
+  </programme>
+  <programme start="20261219162500 +0000" stop="20261219171000 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse</title>
+    <sub-title>Choo Choo Express</sub-title>
+    <desc>Mickey, Minnie, Donald and others help professor Von Drake deliver snow to the clubhouse; </desc>
+    <episode-num system="xmltv_ns">336</episode-num>
+  </programme>
+  <programme start="20261219171000 +0000" stop="20261219173500 +0000" channel="disney-junior-east">
+    <title>Mickey and the Roadster Racers</title>
+    <sub-title>Snow-Go With the Flow; Happy Helpers on Ice!</sub-title>
+    <desc>Minnie's plans for a trip to the Swiss Alps are interrupted by the Kai family's first experience with snow; Hilda asks the Happy Helpers for help putting on an ice show.</desc>
+    <episode-num system="xmltv_ns">216</episode-num>
+  </programme>
+  <programme start="20261219173500 +0000" stop="20261219180000 +0000" channel="disney-junior-east">
+    <title>Mickey and the Roadster Racers</title>
+    <sub-title>Happy Hot Diggity Dog Holiday!; Happy Holiday Helpers!</sub-title>
+    <desc>During the Hot Dog Hills Ornament Palooza, Chip and Dale race to win the Golden Star Tree Topper; the Happy Helpers rely on their friends to help prepare for the office Christmas party.</desc>
+    <episode-num system="xmltv_ns">126</episode-num>
+  </programme>
+  <programme start="20261219180000 +0000" stop="20261219182500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Dirt; Cricket; Driving</sub-title>
+    <desc>Judo wants to play in the dirt with Bluey and Bingo; during a cricket game, the dads struggle to bowl Rusty out; Bluey and Mum race against the clock to buy milk for a grumpy guest.</desc>
+  </programme>
+  <programme start="20261219182500 +0000" stop="20261219185000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Army; Fancy Restaurant; Stumpfest</sub-title>
+    <desc>Jack and Rusty play Army at school; the girls set up a fancy restaurant for Mum and Dad; Bluey, Bingo and Muffin strike a deal with the dads.</desc>
+  </programme>
+  <programme start="20261219185000 +0000" stop="20261219191000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>See Saw; Movies; Grandad</sub-title>
+    <desc>Dad plants himself on one end of the seesaw; it is Bluey's first trip to the cinema; Bluey and Bingo go on an adventure with Grandad.</desc>
+  </programme>
+  <programme start="20261219191000 +0000" stop="20261219193500 +0000" channel="disney-junior-east">
+    <title>SuperKitties</title>
+    <sub-title>Runaway Sleigh/Hanukkah Rescue</sub-title>
+    <desc>When Mr. Puppypaws steals Santa's sleigh, the SuperKitties must save Christmas; the team learns to celebrate Hanukkah by lighting a menorah with loved ones.</desc>
+  </programme>
+  <programme start="20261219193500 +0000" stop="20261219200000 +0000" channel="disney-junior-east">
+    <title>SuperKitties</title>
+    <sub-title>Kittydale Christmas Tree; Skating Buddies</sub-title>
+    <desc>The Kitties save Kittydale's stolen Christmas tree from the Glamsters!; the SuperKitties stop Cat Burglar from stealing the medals from a big ice-skating contest.</desc>
+  </programme>
+  <programme start="20261219200000 +0000" stop="20261219202500 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Funhouse</title>
+    <sub-title>Minnie's Snow Ball! / The Snow Princess</sub-title>
+    <desc>Minnie's picnic gets rained out, so she moves the picnic to Fairy Square; the gang journeys to Winter Mountain in hopes of meeting the Snow Princess.</desc>
+    <episode-num system="xmltv_ns">220</episode-num>
+  </programme>
+  <programme start="20261219202500 +0000" stop="20261219205000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Pirates; Chickenrat; Neighbours</sub-title>
+    <desc>Bluey and Bingo play pirates on the hammock swing; Bingo's favorite toy goes missing; Bluey needs advice on dealing with noisy neighbors.</desc>
+    <episode-num system="xmltv_ns">116</episode-num>
+  </programme>
+  <programme start="20261219205000 +0000" stop="20261219211500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Flat Pack; Queens; Train</sub-title>
+    <desc>Bluey and Bingo construct a mini-civilization; Mum is crowned Queen with the girls as her butlers; Bluey and Bingo commute on the Dad-Train.</desc>
+  </programme>
+  <programme start="20261219211500 +0000" stop="20261219214000 +0000" channel="disney-junior-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>The Candlelight Christmas Walk; The Santa Trap</sub-title>
+    <desc>Hydro-Man, Green Goblin, and Rhino team up to try to ruin the Christmas Candlelight Walk tradition; Trapster's holiday trap catches Santa and Team Spidey on Christmas Eve.</desc>
+  </programme>
+  <programme start="20261219214000 +0000" stop="20261219220500 +0000" channel="disney-junior-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>A Snow Day for Aunt May; Hanukkah Heist</sub-title>
+    <desc>Team Spidey wants to give Aunt May a snow day for Christmas, but first must help Santa Claus; the Thing and Spidey help Aunt Petunia rescue her stolen latkes on Hanukkah.</desc>
+  </programme>
+  <programme start="20261219220500 +0000" stop="20261219223000 +0000" channel="disney-junior-east">
+    <title>Iron Man and His Awesome Friends</title>
+    <sub-title>A Very Iron Christmas; Hanukkah with the Iron Friends</sub-title>
+    <desc>Tony, Riri and Amadeus host a Christmas festival at the IQ, but Loki causes mischief; Ultron steals cooking oil meant for a Hanukkah feast.</desc>
+  </programme>
+  <programme start="20261219223000 +0000" stop="20261219230000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Turtle Boy; Onesies; Tradies</sub-title>
+    <desc>Bingo finds a toy turtle at the playground and wants to take him home; Mom's sister Brandy comes over for a visit; Bluey and Bingo hide under the house and spy on two mysterious tradies working in the backyard.</desc>
+  </programme>
+  <programme start="20261219230000 +0000" stop="20261220001500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Verandah Santa / Double Babysitter / Christmas Swim</sub-title>
+    <desc>Bluey gets a new teddy for Christmas and introduces him to the whole family; the family plays too rough with him and now Bluey wants to go home.</desc>
+  </programme>
+  <programme start="20261220001500 +0000" stop="20261220004000 +0000" channel="disney-junior-east">
+    <title>Mickey and the Very Many Christmases</title>
+    <desc>Mickey makes a wish that every day could be Christmas, but winds up having second thoughts when his wish actually comes true.</desc>
+  </programme>
+  <programme start="20261220004000 +0000" stop="20261220010500 +0000" channel="disney-junior-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>A Very Spidey Christmas; Gobby on Ice</sub-title>
+    <desc>Doc Ock threatens Christmas when he plans to steal everyone's presents; the Spidey team puts their fun on hold when Green Goblin creates a giant snow monster.</desc>
+    <episode-num system="xmltv_ns">112</episode-num>
+  </programme>
+  <programme start="20261220010500 +0000" stop="20261220013000 +0000" channel="disney-junior-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>A Very Symbie Christmas; Squirrel Girl's Arctic Ad</sub-title>
+    <desc>When Symbie steals Santa Claus's sleigh, Team Spidey must help get it back; Team Spidey, Squirrel Girl and Tippy-Toe come to the aid of the Arctic animals.</desc>
+  </programme>
+  <programme start="20261220013000 +0000" stop="20261220015500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Horsey Ride; Hotel; Bike</sub-title>
+    <desc>The kids stage a horsey wedding; Bluey, Bingo and Dad play a game of Hotel; Bluey struggles to ride her bike and won't give up.</desc>
+  </programme>
+  <programme start="20261220015500 +0000" stop="20261220022000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Ghost Basket; Escape; Surprise</sub-title>
+    <desc>Dad pretends to sell the Grannies' house to Mum; Mum and Dad drop the girls off at Nana's so they can have some time to themselves; Bluey and Bingo want Dad to play two different games.</desc>
+  </programme>
+  <programme start="20261220022000 +0000" stop="20261220024000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Faceytalk; Ragdoll; Fairytale</sub-title>
+    <desc>Bluey and Bingo love to video chat; Dad agrees to buy ice cream; Dad tells a real-life fairy tale.</desc>
+  </programme>
+  <programme start="20261220024000 +0000" stop="20261220030000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Teasing; Shaun; Daddy Robot</sub-title>
+    <desc>The girls convince Mum that Dad is a Big Teaser; Bluey struggles to train her new pet; Daddy Robot helps Bluey and Bingo tidy the playroom.</desc>
+    <episode-num system="xmltv_ns">118</episode-num>
+  </programme>
+  <programme start="20261220030000 +0000" stop="20261220032500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Keepy Uppy; Magic Xylophone; Shadowlands</sub-title>
+    <desc>Bluey, Bingo and Mum enjoy a game of Keepy-Uppy around the house; Bluey and Bingo squabble over their magic xylophone; Coco keeps taking shortcuts while playing Shadowlands.</desc>
+  </programme>
+  <programme start="20261220032500 +0000" stop="20261220035000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Housework; Sheepdog; Explorers</sub-title>
+    <desc>Mum and Dad need to finish their housework; Dad, Bluey and Bingo play Sheepdog; Jack pretends to be a sailor on his way home.</desc>
+  </programme>
+  <programme start="20261220035000 +0000" stop="20261220041500 +0000" channel="disney-junior-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>Now You See Me, Now You Don't; Meet Squirrel Girl</sub-title>
+    <desc>Team Spidey stops invisible Rhino from doing sneaky crimes across town; Team Spidey teams up with hero Squirrel Girl to stop Green Goblin's Naughty Nutty Ray.</desc>
+    <episode-num system="xmltv_ns">308</episode-num>
+  </programme>
+  <programme start="20261220041500 +0000" stop="20261220044000 +0000" channel="disney-junior-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>Tiny Car Caper; Toothy Fairy Tricks</sub-title>
+    <desc>Zola shrinks the city's cars and Detective Stacy; Rhino mistakes Wasp for the Tooth Fairy.</desc>
+    <episode-num system="xmltv_ns">310</episode-num>
+  </programme>
+  <programme start="20261220044000 +0000" stop="20261220050500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Dirt; Cricket; Driving</sub-title>
+    <desc>Judo wants to play in the dirt with Bluey and Bingo; during a cricket game, the dads struggle to bowl Rusty out; Bluey and Mum race against the clock to buy milk for a grumpy guest.</desc>
+  </programme>
+  <programme start="20261220050500 +0000" stop="20261220053000 +0000" channel="disney-junior-east">
+    <title>BeddyByes</title>
+    <sub-title>Wheels; Hiccup</sub-title>
+    <desc>MeMo and BaBa have fun discovering wheels and the joy of motion; BaBa has the hiccups; MeMo helps them disappear before BeddyByes time.</desc>
+    <episode-num system="xmltv_ns">107</episode-num>
+  </programme>
+  <programme start="20261220053000 +0000" stop="20261220055500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Army; Fancy Restaurant; Stumpfest</sub-title>
+    <desc>Jack and Rusty play Army at school; the girls set up a fancy restaurant for Mum and Dad; Bluey, Bingo and Muffin strike a deal with the dads.</desc>
+  </programme>
+  <programme start="20261220055500 +0000" stop="20261220062000 +0000" channel="disney-junior-east">
+    <title>PJ Masks</title>
+    <sub-title>Gekko Everywhere; Gekko Takes Charge</sub-title>
+    <desc>Gekko finds a crystal that gives him powers, but it turns out the powers are too strong; while Gekko tries to stop the Ninjalinos on his own, Night Ninja tries to take over HQ.</desc>
+    <episode-num system="xmltv_ns">324</episode-num>
+  </programme>
+  <programme start="20261220062000 +0000" stop="20261220064500 +0000" channel="disney-junior-east">
+    <title>PJ Masks</title>
+    <sub-title>Big Sister Motsuki; PJ Party Crasher</sub-title>
+    <desc>Motsuki steals Romeo's Baby Beam and turns the PJ Masks into bad-behaved babies; Luna Girl takes her girlfriends to the moon when she's not invited to a Pajama Party.</desc>
+    <episode-num system="xmltv_ns">325</episode-num>
+  </programme>
+  <programme start="20261220064500 +0000" stop="20261220071000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>See Saw; Movies; Grandad</sub-title>
+    <desc>Dad plants himself on one end of the seesaw; it is Bluey's first trip to the cinema; Bluey and Bingo go on an adventure with Grandad.</desc>
+  </programme>
+  <programme start="20261220071000 +0000" stop="20261220073500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Pirates; Chickenrat; Neighbours</sub-title>
+    <desc>Bluey and Bingo play pirates on the hammock swing; Bingo's favorite toy goes missing; Bluey needs advice on dealing with noisy neighbors.</desc>
+    <episode-num system="xmltv_ns">116</episode-num>
+  </programme>
+  <programme start="20261220073500 +0000" stop="20261220080000 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse</title>
+    <sub-title>Daisy's Pet Project</sub-title>
+    <desc>Pet parade at the clubhouse.</desc>
+    <episode-num system="xmltv_ns">208</episode-num>
+  </programme>
+  <programme start="20261220080000 +0000" stop="20261220082500 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse</title>
+    <sub-title>Daisy's Grasshopper</sub-title>
+    <desc>Mickey and pals help Daisy find her new friend Wilbur the grasshopper.</desc>
+    <episode-num system="xmltv_ns">302</episode-num>
+  </programme>
+  <programme start="20261220082500 +0000" stop="20261220085000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Flat Pack; Queens; Train</sub-title>
+    <desc>Bluey and Bingo construct a mini-civilization; Mum is crowned Queen with the girls as her butlers; Bluey and Bingo commute on the Dad-Train.</desc>
+  </programme>
+  <programme start="20261220085000 +0000" stop="20261220091500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Turtle Boy; Onesies; Tradies</sub-title>
+    <desc>Bingo finds a toy turtle at the playground and wants to take him home; Mom's sister Brandy comes over for a visit; Bluey and Bingo hide under the house and spy on two mysterious tradies working in the backyard.</desc>
+  </programme>
+  <programme start="20261220091500 +0000" stop="20261220094000 +0000" channel="disney-junior-east">
+    <title>Mickey and the Roadster Racers</title>
+    <sub-title>Ski Trippin'!; My Fair Pete</sub-title>
+    <desc>On a winter ski trip with her friends, Daisy remembers that she doesn't know how to ski; Pete worries that he won't be able to impress his mother when she comes for a visit.</desc>
+    <episode-num system="xmltv_ns">206</episode-num>
+  </programme>
+  <programme start="20261220094000 +0000" stop="20261220100500 +0000" channel="disney-junior-east">
+    <title>Mickey and the Roadster Racers</title>
+    <sub-title>Snow-Go With the Flow; Happy Helpers on Ice!</sub-title>
+    <desc>Minnie's plans for a trip to the Swiss Alps are interrupted by the Kai family's first experience with snow; Hilda asks the Happy Helpers for help putting on an ice show.</desc>
+    <episode-num system="xmltv_ns">216</episode-num>
+  </programme>
+  <programme start="20261220100500 +0000" stop="20261220103000 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse</title>
+    <sub-title>Pluto's Puppy-Sitting Adventure</sub-title>
+    <desc>Clarabelle Cow asks Mickey and Pluto to baby-sit her new puppy.</desc>
+    <episode-num system="xmltv_ns">118</episode-num>
+  </programme>
+  <programme start="20261220103000 +0000" stop="20261220110000 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse+</title>
+    <sub-title>Donald's Clubhouse Sleepover</sub-title>
+    <desc>Donald hosts a sleepover at his new Clubhouse but can't fall asleep; Mickey and friends help him get a good night's rest.</desc>
+  </programme>
+  <programme start="20261220110000 +0000" stop="20261220112500 +0000" channel="disney-junior-east">
+    <title>Pupstruction</title>
+    <sub-title>A Very Merry Christmas Tree; Mountain Dogs</sub-title>
+    <desc>When Pupstruction is asked to build a giant Christmas tree, Bobby sees his chance to finally get on Santa's </desc>
+  </programme>
+  <programme start="20261220112500 +0000" stop="20261220115000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Bus; Mum School; Piggyback</sub-title>
+    <desc>The Heelers play a game of Bus; Mum and Bluey play Mum School, where Mum teaches Bluey how to corral her rowdy kids; Bingo decides she's too tired to walk and needs a piggyback.</desc>
+  </programme>
+  <programme start="20261220115000 +0000" stop="20261220121500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Fairies; Work; Bumpy and the Wise Old Wolfhound</sub-title>
+    <desc>Invisible mischievous fairies infest the house; Bluey, Bingo and Dad play </desc>
+  </programme>
+  <programme start="20261220121500 +0000" stop="20261220124000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Pizza Girls; Tina; Whale Watching</sub-title>
+    <desc>Bluey and Bingo make mud pizzas; Bluey and Bingo's giant, invisible friend, Tina; Bluey promises her customer Bingo the best tour ever.</desc>
+  </programme>
+  <programme start="20261220124000 +0000" stop="20261220130000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Helicopter; Octopus; Baby Race</sub-title>
+    <desc>Bluey and her friends play a game of helicopter with a tree stump; Chloe tries to teach her dad to improvise and play Bluey's game of Octopus at home; Mum reminisces about Bluey and Judo as babies, where it was a race to see who would walk first.</desc>
+    <episode-num system="xmltv_ns">216</episode-num>
+  </programme>
+  <programme start="20261220130000 +0000" stop="20261220140000 +0000" channel="disney-junior-east">
+    <title>Movie</title>
+    <sub-title>Mickey's Twice Upon a Christmas</sub-title>
+    <desc>Mickey Mouse (Wayne Allwine), Donald Duck (Tony Anselmo), Goofy (Bill Farmer) and friends take part in a series of holiday adventures.</desc>
+  </programme>
+  <programme start="20261220140000 +0000" stop="20261220143000 +0000" channel="disney-junior-east">
+    <title>Mickey Saves Christmas</title>
+    <desc>When Pluto causes Santa to lose all the presents on his sleigh, the friends travel to the North Pole on a quest to save Christmas and find the true meaning of the holiday; extended cut.</desc>
+  </programme>
+  <programme start="20261220143000 +0000" stop="20261220150000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Chest; Omelette; Pass the Parcel</sub-title>
+    <desc>Dad tries to teach Bluey how to play chess, but Mom thinks she is still too young; Bingo helps Mom make an omelette for Dad's birthday; Lucky's Dad is outraged that modern Pass the Parcel has a present in every layer.</desc>
+  </programme>
+  <programme start="20261220150000 +0000" stop="20261220153000 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse</title>
+    <sub-title>Pluto to the Rescue</sub-title>
+    <desc>Donald and Goofy makes snow sculptures on the top of Mistletoe Mountain.</desc>
+    <episode-num system="xmltv_ns">234</episode-num>
+  </programme>
+  <programme start="20261220153000 +0000" stop="20261220160000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Early Baby; Hospital; Daddy Putdown</sub-title>
+    <desc>Rusty interrupts Bluey's game at playgroup; Doctor Bluey operates on a cat in Dad's tummy; Bluey misses Mum when she goes out for the night.</desc>
+    <episode-num system="xmltv_ns">117</episode-num>
+  </programme>
+  <programme start="20261220160000 +0000" stop="20261220162500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Squash; Charades; Bingo</sub-title>
+    <desc>Bluey and Bingo help Uncle Stripe and Bandit play squash and spend the day with Nana; Bingo has to learn to play alone.</desc>
+  </programme>
+  <programme start="20261220162500 +0000" stop="20261220171000 +0000" channel="disney-junior-east">
+    <title>Dasher</title>
+    <desc>A brave young doe named Dasher escapes a traveling circus, helps Santa's sleigh and eventually joins his team of reindeer.</desc>
+  </programme>
+  <programme start="20261220171000 +0000" stop="20261220175500 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse</title>
+    <sub-title>Minnie's Winter Bow Show!</sub-title>
+    <desc>While preparing for her show, Minnie is charged with watching her nieces; they end up on an adventure in the North Pole; thankfully, Snow Fairy Clarabelle helps send them back home in time for the Bow Show.</desc>
+    <episode-num system="xmltv_ns">520</episode-num>
+  </programme>
+  <programme start="20261220175500 +0000" stop="20261220180000 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Hot Diggity-Dog Tales</title>
+    <sub-title>The Lights Before Christmas!</sub-title>
+    <desc>'Tis the season for Christmas rivalry when Mickey and Pete get into a holiday decorations battle of lights.</desc>
+    <episode-num system="xmltv_ns">106</episode-num>
+  </programme>
+  <programme start="20261220180000 +0000" stop="20261220182500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Verandah Santa / Double Babysitter / Christmas Swim</sub-title>
+    <desc>Bluey gets a new teddy for Christmas and introduces him to the whole family; the family plays too rough with him and now Bluey wants to go home.</desc>
+  </programme>
+  <programme start="20261220182500 +0000" stop="20261220185000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Grannies; Yoga Ball; Calypso</sub-title>
+    <desc>Bluey and Bingo call Nana to ask one major question; Bingo finds her big girl bark; teacher Calypso has her hands full in the classroom.</desc>
+  </programme>
+  <programme start="20261220185000 +0000" stop="20261220191000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>TV Shop; Dragon; Slide</sub-title>
+    <desc>At the pharmacy, Bluey and Bingo have fun playing with the CCTV screens.</desc>
+  </programme>
+  <programme start="20261220191000 +0000" stop="20261220193500 +0000" channel="disney-junior-east">
+    <title>SuperKitties</title>
+    <sub-title>Merry Mousemas</sub-title>
+    <desc>When Cat Burglar steals Christmas gifts from all over Kittydale, the SuperKitties must recover the stolen presents and Bitsy's kitty castle.</desc>
+    <episode-num system="xmltv_ns">109</episode-num>
+  </programme>
+  <programme start="20261220193500 +0000" stop="20261220200000 +0000" channel="disney-junior-east">
+    <title>SuperKitties</title>
+    <sub-title>Blueberry Bonanza; Snow Day</sub-title>
+    <desc>Zsa-Zsa steals all the blueberries at the blueberry festival for her special cream; it's Bitsy's first snow day, and the team must stop Lab Rat from zapping away all the snow.</desc>
+  </programme>
+  <programme start="20261220200000 +0000" stop="20261220202500 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Funhouse</title>
+    <sub-title>Santa's Crash Landing</sub-title>
+    <desc>When Santa crash lands in Funhouse Forest, Mickey, Minnie and the gang help him deliver presents to Majestica, Halloweenville and Winter Mountain.</desc>
+    <episode-num system="xmltv_ns">223</episode-num>
+  </programme>
+  <programme start="20261220202500 +0000" stop="20261220205000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Backpackers; The Adventure; Copycat</sub-title>
+    <desc>Bluey and Bingo are worn as Mum and Dad's backpacks; Bluey and Chloe embark on a quest to save the kingdom; while playing copycat, Bluey finds a hurt budgie.</desc>
+    <episode-num system="xmltv_ns">112</episode-num>
+  </programme>
+  <programme start="20261220205000 +0000" stop="20261220211500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Ice Cream / Bad Mood / Double Babysitter</sub-title>
+    <desc>Bluey and Bingo want a lick of each other's ice cream; Bingo is playing Bad Mood with Dad; two babysitters turn up to look after Bluey and Bingo.</desc>
+  </programme>
+  <programme start="20261220211500 +0000" stop="20261220214000 +0000" channel="disney-junior-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>A Very Symbie Christmas; Squirrel Girl's Arctic Ad</sub-title>
+    <desc>When Symbie steals Santa Claus's sleigh, Team Spidey must help get it back; Team Spidey, Squirrel Girl and Tippy-Toe come to the aid of the Arctic animals.</desc>
+  </programme>
+  <programme start="20261220214000 +0000" stop="20261220220500 +0000" channel="disney-junior-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>Halted Holiday; Merry Spidey Christmas</sub-title>
+    <desc>All roads to the city are blocked, keeping families from being together on Thanksgiving; Team Spidey uses their Glow Webs to save Christmas after baddies try to ruin it.</desc>
+    <episode-num system="xmltv_ns">208</episode-num>
+  </programme>
+  <programme start="20261220220500 +0000" stop="20261220223000 +0000" channel="disney-junior-east">
+    <title>Iron Man and His Awesome Friends</title>
+    <sub-title>An Iron Friends Christmas; Cold as Ice</sub-title>
+    <desc>When Ultron steals all the presents, the Iron Friends must save Christmas; Ana and Tony head to the Winter Festival, but Absorbing Man freezes the whole event.</desc>
+  </programme>
+  <programme start="20261220223000 +0000" stop="20261220230000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Dunny / Duck Cake / Handstand</sub-title>
+    <desc>Mum bans the girls from saying the word 'dunny'; Bluey wants to help Dad make Bingo's birthday cake; Bingo is desperate to show off her handstand skills.</desc>
+    <episode-num system="xmltv_ns">215</episode-num>
+  </programme>
+  <programme start="20261220230000 +0000" stop="20261220232500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>The Show; Tickle Crabs; Escape</sub-title>
+    <desc>Bingo and Bluey put on a Mother's Day show; The kids play Tickle Crabs with Dad; Bluey and Bingo get dropped off at Nana's.</desc>
+  </programme>
+  <programme start="20261220232500 +0000" stop="20261220235000 +0000" channel="disney-junior-east">
+    <title>Sofia the First: Royal Magic</title>
+    <sub-title>Holiday at Charmswell</sub-title>
+    <desc>Sofia and Aurora work together when the evil Maleficent comes to Charmswell during the festive holiday of Wassailia.</desc>
+  </programme>
+  <programme start="20261220235000 +0000" stop="20261221001500 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse+</title>
+    <sub-title>The Twelve Pies of Christmas</sub-title>
+    <desc>Mickey and pals must travel through the snow to attend Minnie's Twelve Pies of Christmas Eve party.</desc>
+  </programme>
+  <programme start="20261221001500 +0000" stop="20261221004000 +0000" channel="disney-junior-east">
+    <title>Mickey's Home Alone</title>
+    <desc>Mickey's Christmas plans change when Minnie gifts Ice Palace tickets; left behind in the rush, Mickey and Pluto defend their home from a raccoon and weasel eyeing their holiday feast, while Minnie races back to reunite with them.</desc>
+  </programme>
+  <programme start="20261221004000 +0000" stop="20261221010500 +0000" channel="disney-junior-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>Antarctic Adventure; Let It Snowball, Let It Snowball, Let It Snowball</sub-title>
+    <desc>Team Spidey must stop Doc Ock from melting ice while looking for treasure in Antarctica; when Zola claims the snowy park as his, Miles and his dad work together to take it back.</desc>
+    <episode-num system="xmltv_ns">304</episode-num>
+  </programme>
+  <programme start="20261221010500 +0000" stop="20261221013500 +0000" channel="disney-junior-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>The Candlelight Christmas Walk; The Santa Trap</sub-title>
+    <desc>Hydro-Man, Green Goblin, and Rhino team up to try to ruin the Christmas Candlelight Walk tradition; Trapster's holiday trap catches Santa and Team Spidey on Christmas Eve.</desc>
+  </programme>
+  <programme start="20261221013500 +0000" stop="20261221022000 +0000" channel="disney-junior-east">
+    <title>Bluey Compilations</title>
+    <sub-title>Bluey's Christmas Bundle</sub-title>
+    <desc>Festive fun with Bluey and her family, a collection of fun and heartwarming episodes.</desc>
+  </programme>
+  <programme start="20261221022000 +0000" stop="20261221024000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Fairies; Work; Bumpy and the Wise Old Wolfhound</sub-title>
+    <desc>Invisible mischievous fairies infest the house; Bluey, Bingo and Dad play </desc>
+  </programme>
+  <programme start="20261221024000 +0000" stop="20261221030000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Pizza Girls; Tina; Whale Watching</sub-title>
+    <desc>Bluey and Bingo make mud pizzas; Bluey and Bingo's giant, invisible friend, Tina; Bluey promises her customer Bingo the best tour ever.</desc>
+  </programme>
+  <programme start="20261221030000 +0000" stop="20261221032500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Helicopter; Octopus; Baby Race</sub-title>
+    <desc>Bluey and her friends play a game of helicopter with a tree stump; Chloe tries to teach her dad to improvise and play Bluey's game of Octopus at home; Mum reminisces about Bluey and Judo as babies, where it was a race to see who would walk first.</desc>
+    <episode-num system="xmltv_ns">216</episode-num>
+  </programme>
+  <programme start="20261221032500 +0000" stop="20261221035000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Chest; Omelette; Pass the Parcel</sub-title>
+    <desc>Dad tries to teach Bluey how to play chess, but Mom thinks she is still too young; Bingo helps Mom make an omelette for Dad's birthday; Lucky's Dad is outraged that modern Pass the Parcel has a present in every layer.</desc>
+  </programme>
+  <programme start="20261221035000 +0000" stop="20261221041500 +0000" channel="disney-junior-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>An Egg-Cellent Adventure; The Hangout Headache</sub-title>
+    <desc>When Black Cat steals a sparkly egg from the zoo, Team Spidey must save it before it hatches; Spidey's offer to let Hulk hang out in WEB-Quarters quickly turns into a disaster.</desc>
+    <episode-num system="xmltv_ns">209</episode-num>
+  </programme>
+  <programme start="20261221041500 +0000" stop="20261221044000 +0000" channel="disney-junior-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>Hide &amp;amp; Seek; Whale of a Time</sub-title>
+    <desc>Team Spidey and The Thing must stop Gobby from using invisibility to cause trouble in the city; Team Spidey must stop Doc Ock's mechanical whale from disrupting the real whales.</desc>
+    <episode-num system="xmltv_ns">226</episode-num>
+  </programme>
+  <programme start="20261221044000 +0000" stop="20261221050500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Early Baby; Hospital; Daddy Putdown</sub-title>
+    <desc>Rusty interrupts Bluey's game at playgroup; Doctor Bluey operates on a cat in Dad's tummy; Bluey misses Mum when she goes out for the night.</desc>
+    <episode-num system="xmltv_ns">117</episode-num>
+  </programme>
+  <programme start="20261221050500 +0000" stop="20261221053000 +0000" channel="disney-junior-east">
+    <title>BeddyByes</title>
+    <sub-title>Tutu; Good to Share</sub-title>
+    <desc>MeMo and BaBa play dress up; MeMo finds a way that they can both play with a pretty tutu; BaBa enjoys sharing with friends and BaBa's friends enjoy sharing back.</desc>
+  </programme>
+  <programme start="20261221053000 +0000" stop="20261221055500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Squash; Charades; Bingo</sub-title>
+    <desc>Bluey and Bingo help Uncle Stripe and Bandit play squash and spend the day with Nana; Bingo has to learn to play alone.</desc>
+  </programme>
+  <programme start="20261221055500 +0000" stop="20261221062000 +0000" channel="disney-junior-east">
+    <title>PJ Masks</title>
+    <sub-title>PJ Masks Save Christmas</sub-title>
+    <desc>When Romeo decides to ruin Christmas for everyone after discovering he's on the naughty list, the PJ Masks partner with Santa Claus to save Christmas.</desc>
+    <episode-num system="xmltv_ns">321</episode-num>
+  </programme>
+  <programme start="20261221062000 +0000" stop="20261221064500 +0000" channel="disney-junior-east">
+    <title>PJ Masks</title>
+    <sub-title>Master of the Moat; PJ Robot vs. Romeo</sub-title>
+    <desc>Romeo captures a special crystal and becomes Master of the Sky; PJ Robot and Romeo must work together when the Flying Factory is damaged.</desc>
+    <episode-num system="xmltv_ns">326</episode-num>
+  </programme>
+  <programme start="20261221064500 +0000" stop="20261221071000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Grannies; Yoga Ball; Calypso</sub-title>
+    <desc>Bluey and Bingo call Nana to ask one major question; Bingo finds her big girl bark; teacher Calypso has her hands full in the classroom.</desc>
+  </programme>
+  <programme start="20261221071000 +0000" stop="20261221073500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>TV Shop; Dragon; Slide</sub-title>
+    <desc>At the pharmacy, Bluey and Bingo have fun playing with the CCTV screens.</desc>
+  </programme>
+  <programme start="20261221073500 +0000" stop="20261221080000 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse</title>
+    <sub-title>Pluto to the Rescue</sub-title>
+    <desc>Donald and Goofy makes snow sculptures on the top of Mistletoe Mountain.</desc>
+    <episode-num system="xmltv_ns">234</episode-num>
+  </programme>
+  <programme start="20261221080000 +0000" stop="20261221082500 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse</title>
+    <sub-title>Donald of the Desert</sub-title>
+    <desc>Donald discovers a genie in a lamp.</desc>
+    <episode-num system="xmltv_ns">306</episode-num>
+  </programme>
+  <programme start="20261221082500 +0000" stop="20261221085000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Backpackers; The Adventure; Copycat</sub-title>
+    <desc>Bluey and Bingo are worn as Mum and Dad's backpacks; Bluey and Chloe embark on a quest to save the kingdom; while playing copycat, Bluey finds a hurt budgie.</desc>
+    <episode-num system="xmltv_ns">112</episode-num>
+  </programme>
+  <programme start="20261221085000 +0000" stop="20261221091500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Ice Cream / Bad Mood / Double Babysitter</sub-title>
+    <desc>Bluey and Bingo want a lick of each other's ice cream; Bingo is playing Bad Mood with Dad; two babysitters turn up to look after Bluey and Bingo.</desc>
+  </programme>
+  <programme start="20261221091500 +0000" stop="20261221094000 +0000" channel="disney-junior-east">
+    <title>Mickey and the Roadster Racers</title>
+    <sub-title>Mickey's Wild Tire!; Sittin' Kitty</sub-title>
+    <desc>Mickey tries to surprise racing champion Jiminy Johnson; Minnie and Daisy search all over Hot Dog Hills for a cat.</desc>
+    <episode-num system="xmltv_ns">101</episode-num>
+  </programme>
+  <programme start="20261221094000 +0000" stop="20261221100500 +0000" channel="disney-junior-east">
+    <title>Mickey and the Roadster Racers</title>
+    <sub-title>Goof Luck Charm; Teed Off!</sub-title>
+    <desc>When Goofy credits his recent good luck to his rubber duck, Daisy decides borrow it; The Happy Helpers are hired to be caddies for a big golf tournament.</desc>
+    <episode-num system="xmltv_ns">113</episode-num>
+  </programme>
+  <programme start="20261221100500 +0000" stop="20261221103000 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse</title>
+    <sub-title>Goofy's Gone</sub-title>
+    <desc>Detective Minnie, secret spy Daisy and captain Clarabelle form a search team when Goofy goes missing at the park.</desc>
+    <episode-num system="xmltv_ns">324</episode-num>
+  </programme>
+  <programme start="20261221103000 +0000" stop="20261221110000 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse+</title>
+    <sub-title>The Candy Cottage</sub-title>
+    <desc>Mickey, Minnie and Donald pick blueberries in Fairy Tale Forest; Donald takes a bite out of Wizard Pete's candy cottage; the pals gather candy to fix it.</desc>
+  </programme>
+</tv>

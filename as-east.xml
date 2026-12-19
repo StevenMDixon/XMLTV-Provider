@@ -1,0 +1,481 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tv>
+  <channel id="as-east">
+    <display-name>As East</display-name>
+    <icon src="https://cdn.tvpassport.com/image/station/240x135/v2/s26769_h15_ab.png"/>
+  </channel>
+  <programme start="20261218210000 +0000" stop="20261218213000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>For Whom the Sleigh Bell Tolls</sub-title>
+    <desc>Despite Francine's warning, Stan gives Steve a gun for Christmas; Steve accidentally shoots Santa Claus.</desc>
+    <episode-num system="onscreen">5AJN22</episode-num>
+  </programme>
+  <programme start="20261218213000 +0000" stop="20261218220000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>Spring Breakup</sub-title>
+    <desc>While Francine is away visiting her parents, Roger has a party at the house; Steve tries to lose his virginity to Carmen Electra.</desc>
+    <episode-num system="onscreen">3AJN17</episode-num>
+  </programme>
+  <programme start="20261218220000 +0000" stop="20261218223000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>Road to the North Pole</sub-title>
+    <desc>After getting the brush-off from Santa at the mall, Brian and Stewie travel to the North Pole to teach Santa a lesson.</desc>
+    <episode-num system="onscreen">8ACX08</episode-num>
+  </programme>
+  <programme start="20261218223000 +0000" stop="20261218230000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>Road to the North Pole</sub-title>
+    <desc>After getting the brush-off from Santa at the mall, Brian and Stewie travel to the North Pole to teach Santa a lesson.</desc>
+    <episode-num system="onscreen">8ACX09</episode-num>
+  </programme>
+  <programme start="20261218230000 +0000" stop="20261218233000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Livin' on Reds, Vitamin C and Propane</sub-title>
+    <desc>When Hank and Bobby hit the road in an 18-wheeler, the guys stow away in the back; Peggy and Luanne write a Christmas carol to make money.</desc>
+    <episode-num system="onscreen">8ABE05</episode-num>
+  </programme>
+  <programme start="20261218233000 +0000" stop="20261219000000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Yard, She Blows</sub-title>
+    <desc>Hank's wish is granted when Bobby accidentally shoots a garden gnome Peggy installed in the front yard.</desc>
+    <episode-num system="onscreen">8ABE19</episode-num>
+  </programme>
+  <programme start="20261219000000 +0000" stop="20261219003000 +0000" channel="as-east">
+    <title>Bob's Burgers</title>
+    <sub-title>Christmas in the Car</sub-title>
+    <desc>The Belchers spend Christmas Eve running from a candy cane-shaped truck; Teddy gets stuck in the Santa trap.</desc>
+    <episode-num system="onscreen">3ASA17</episode-num>
+  </programme>
+  <programme start="20261219003000 +0000" stop="20261219010000 +0000" channel="as-east">
+    <title>Bob's Burgers</title>
+    <sub-title>Father of the Bob</sub-title>
+    <desc>At Bob's father's Christmas party, he and Bob rehash an old argument; the kids compete to get the best gift for Bob.</desc>
+    <episode-num system="onscreen">4ASA18</episode-num>
+  </programme>
+  <programme start="20261219010000 +0000" stop="20261219013000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>For Whom the Sleigh Bell Tolls</sub-title>
+    <desc>Despite Francine's warning, Stan gives Steve a gun for Christmas; Steve accidentally shoots Santa Claus.</desc>
+    <episode-num system="onscreen">5AJN22</episode-num>
+  </programme>
+  <programme start="20261219013000 +0000" stop="20261219020000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>Spring Breakup</sub-title>
+    <desc>While Francine is away visiting her parents, Roger has a party at the house; Steve tries to lose his virginity to Carmen Electra.</desc>
+    <episode-num system="onscreen">3AJN17</episode-num>
+  </programme>
+  <programme start="20261219020000 +0000" stop="20261219023000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>Road to the North Pole</sub-title>
+    <desc>After getting the brush-off from Santa at the mall, Brian and Stewie travel to the North Pole to teach Santa a lesson.</desc>
+    <episode-num system="onscreen">8ACX08</episode-num>
+  </programme>
+  <programme start="20261219023000 +0000" stop="20261219030000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>Road to the North Pole</sub-title>
+    <desc>After getting the brush-off from Santa at the mall, Brian and Stewie travel to the North Pole to teach Santa a lesson.</desc>
+    <episode-num system="onscreen">8ACX09</episode-num>
+  </programme>
+  <programme start="20261219030000 +0000" stop="20261219033000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Livin' on Reds, Vitamin C and Propane</sub-title>
+    <desc>When Hank and Bobby hit the road in an 18-wheeler, the guys stow away in the back; Peggy and Luanne write a Christmas carol to make money.</desc>
+    <episode-num system="onscreen">8ABE05</episode-num>
+  </programme>
+  <programme start="20261219033000 +0000" stop="20261219040000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Yard, She Blows</sub-title>
+    <desc>Hank's wish is granted when Bobby accidentally shoots a garden gnome Peggy installed in the front yard.</desc>
+    <episode-num system="onscreen">8ABE19</episode-num>
+  </programme>
+  <programme start="20261219040000 +0000" stop="20261219043000 +0000" channel="as-east">
+    <title>Rick and Morty</title>
+    <sub-title>Ricktional Mortpoon's Rickmas Mortcation</sub-title>
+    <desc>What starts as a merry Christmas in the Smith household takes an ugly turn when Morty uncovers a betrayal, thanks to a gift from a galaxy far, far away.</desc>
+    <episode-num system="xmltv_ns">608</episode-num>
+  </programme>
+  <programme start="20261219043000 +0000" stop="20261219044500 +0000" channel="as-east">
+    <title>Robot Chicken</title>
+    <sub-title>Freshly Baked: The Robot Chicken Santa Claus Pot Cookie Freakout Special: Special Edition</sub-title>
+    <desc>Santa experiences a memorable Christmas; the elves dream of the simple toys of holidays past; Krampus puts in a good word for the coal industry; St. Nick meets his idol.</desc>
+  </programme>
+  <programme start="20261219044500 +0000" stop="20261219050000 +0000" channel="as-east">
+    <title>Robot Chicken</title>
+    <sub-title>Born Again Virgin Christmas Special</sub-title>
+    <desc>The origins of Heat Miser and Cold Miser; Ebenezer Scrooge learns the true meaning of Christmas.</desc>
+  </programme>
+  <programme start="20261219050000 +0000" stop="20261219053000 +0000" channel="as-east">
+    <title>Bob's Burgers</title>
+    <sub-title>Christmas in the Car</sub-title>
+    <desc>The Belchers spend Christmas Eve running from a candy cane-shaped truck; Teddy gets stuck in the Santa trap.</desc>
+    <episode-num system="onscreen">3ASA17</episode-num>
+  </programme>
+  <programme start="20261219053000 +0000" stop="20261219060000 +0000" channel="as-east">
+    <title>Bob's Burgers</title>
+    <sub-title>Father of the Bob</sub-title>
+    <desc>At Bob's father's Christmas party, he and Bob rehash an old argument; the kids compete to get the best gift for Bob.</desc>
+    <episode-num system="onscreen">4ASA18</episode-num>
+  </programme>
+  <programme start="20261219060000 +0000" stop="20261219063000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>For Whom the Sleigh Bell Tolls</sub-title>
+    <desc>Despite Francine's warning, Stan gives Steve a gun for Christmas; Steve accidentally shoots Santa Claus.</desc>
+    <episode-num system="onscreen">5AJN22</episode-num>
+  </programme>
+  <programme start="20261219063000 +0000" stop="20261219070000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>Spring Breakup</sub-title>
+    <desc>While Francine is away visiting her parents, Roger has a party at the house; Steve tries to lose his virginity to Carmen Electra.</desc>
+    <episode-num system="onscreen">3AJN17</episode-num>
+  </programme>
+  <programme start="20261219070000 +0000" stop="20261219073000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>Road to the North Pole</sub-title>
+    <desc>After getting the brush-off from Santa at the mall, Brian and Stewie travel to the North Pole to teach Santa a lesson.</desc>
+    <episode-num system="onscreen">8ACX08</episode-num>
+  </programme>
+  <programme start="20261219073000 +0000" stop="20261219080000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>Road to the North Pole</sub-title>
+    <desc>After getting the brush-off from Santa at the mall, Brian and Stewie travel to the North Pole to teach Santa a lesson.</desc>
+    <episode-num system="onscreen">8ACX09</episode-num>
+  </programme>
+  <programme start="20261219080000 +0000" stop="20261219083000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Livin' on Reds, Vitamin C and Propane</sub-title>
+    <desc>When Hank and Bobby hit the road in an 18-wheeler, the guys stow away in the back; Peggy and Luanne write a Christmas carol to make money.</desc>
+    <episode-num system="onscreen">8ABE05</episode-num>
+  </programme>
+  <programme start="20261219083000 +0000" stop="20261219090000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Yard, She Blows</sub-title>
+    <desc>Hank's wish is granted when Bobby accidentally shoots a garden gnome Peggy installed in the front yard.</desc>
+    <episode-num system="onscreen">8ABE19</episode-num>
+  </programme>
+  <programme start="20261219090000 +0000" stop="20261219093000 +0000" channel="as-east">
+    <title>Bob and Margaret</title>
+    <sub-title>Love's Labors Lost</sub-title>
+    <desc>Bob's assistant quits, and the situation gets worse when Margaret tries to help.</desc>
+  </programme>
+  <programme start="20261219093000 +0000" stop="20261219100000 +0000" channel="as-east">
+    <title>Bob and Margaret</title>
+    <sub-title>A Very Fishy Christmas</sub-title>
+    <desc>Bob and Margaret experience their first Canadian Christmas.</desc>
+    <episode-num system="xmltv_ns">50</episode-num>
+  </programme>
+  <programme start="20261219100000 +0000" stop="20261219210000 +0000" channel="as-east">
+    <title>Off Air</title>
+    <sub-title>Off Air</sub-title>
+    <desc>Off Air</desc>
+  </programme>
+  <programme start="20261219210000 +0000" stop="20261219213000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Dale to the Chief</sub-title>
+    <desc>Dale becomes pro-U.S. after he loses belief in conspiracies; Hank battles through a mountain of red tape to get his driver's license fixed.</desc>
+    <episode-num system="onscreen">9ABE02</episode-num>
+  </programme>
+  <programme start="20261219213000 +0000" stop="20261219220000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>The Petriot Act</sub-title>
+    <desc>The Hills agree to care for a soldier's pet, but Hank's dream of playing fetch while serving his country are dashed when the pet turns out to be a cat.</desc>
+    <episode-num system="onscreen">9ABE06</episode-num>
+  </programme>
+  <programme start="20261219220000 +0000" stop="20261219223000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Enrique-cilable Differences</sub-title>
+    <desc>Hank becomes very uncomfortable when Enrique, a co-worker having trouble at home, forces himself into Hank's personal life.</desc>
+    <episode-num system="onscreen">9ABE12</episode-num>
+  </programme>
+  <programme start="20261219223000 +0000" stop="20261219230000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>Season's Beatings</sub-title>
+    <desc>Father Donovan (Martin Mull) casts Stan and Roger in a Christmas play at the mall; Jeff and Hayley adopt a kid who turns out to be possessed.</desc>
+    <episode-num system="onscreen">6AJN21</episode-num>
+  </programme>
+  <programme start="20261219230000 +0000" stop="20261219233000 +0000" channel="as-east">
+    <title>Bob's Burgers</title>
+    <sub-title>Nice-Capades</sub-title>
+    <desc>A grumpy mall Santa (Henry Winkler) threatens to put Gene, Tina and Louise on the naughty list, inspiring them to arrange a musical performance in hopes of changing Santa's mind before Christmas.</desc>
+    <episode-num system="onscreen">5ASA18</episode-num>
+  </programme>
+  <programme start="20261219233000 +0000" stop="20261220000000 +0000" channel="as-east">
+    <title>Bob's Burgers</title>
+    <sub-title>The Last Gingerbread House on the Left</sub-title>
+    <desc>Bob unexpectedly gets involved in an intense gingerbread house-building competition with Mr. Fischoeder's friends; Linda and Teddy take the kids caroling.</desc>
+    <episode-num system="onscreen">6ASA18</episode-num>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220003000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>Christmas Is Coming</sub-title>
+    <desc>Meg has a response after she takes Stewie to the mall to meet Santa; Brian must help Stewie process the experience.</desc>
+    <episode-num system="xmltv_ns">1706</episode-num>
+  </programme>
+  <programme start="20261220003000 +0000" stop="20261220010000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>The First No L</sub-title>
+    <desc>When the family fails to help Lois with the Christmas shopping, she walks out on the family and the Griffins try to save Christmas on their own.</desc>
+    <episode-num system="xmltv_ns">1806</episode-num>
+  </programme>
+  <programme start="20261220010000 +0000" stop="20261220013000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>Christmas Crime</sub-title>
+    <desc>When Mayor West's nativity scene is ruined, Brian is seen as the prime suspect.</desc>
+    <episode-num system="xmltv_ns">1907</episode-num>
+  </programme>
+  <programme start="20261220013000 +0000" stop="20261220020000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Dale to the Chief</sub-title>
+    <desc>Dale becomes pro-U.S. after he loses belief in conspiracies; Hank battles through a mountain of red tape to get his driver's license fixed.</desc>
+    <episode-num system="onscreen">9ABE02</episode-num>
+  </programme>
+  <programme start="20261220020000 +0000" stop="20261220023000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>The Petriot Act</sub-title>
+    <desc>The Hills agree to care for a soldier's pet, but Hank's dream of playing fetch while serving his country are dashed when the pet turns out to be a cat.</desc>
+    <episode-num system="onscreen">9ABE06</episode-num>
+  </programme>
+  <programme start="20261220023000 +0000" stop="20261220030000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Enrique-cilable Differences</sub-title>
+    <desc>Hank becomes very uncomfortable when Enrique, a co-worker having trouble at home, forces himself into Hank's personal life.</desc>
+    <episode-num system="onscreen">9ABE12</episode-num>
+  </programme>
+  <programme start="20261220030000 +0000" stop="20261220044500 +0000" channel="as-east">
+    <title>Movie</title>
+    <sub-title>Aztec Batman: Clash of Empires</sub-title>
+    <desc>A young Aztec boy escapes to Tenochtitlan after his father is murdered by Spanish conquistadors. There, he trains in the temple of the bat god Tzinacan, and develops weaponry to avenge his father's death.</desc>
+  </programme>
+  <programme start="20261220044500 +0000" stop="20261220050000 +0000" channel="as-east">
+    <title>PSI Cops!</title>
+    <sub-title>Undead Soldier</sub-title>
+    <desc>Kydd and Felixx allow a reanimated corpse to terrorize a military base until they are paid properly.</desc>
+  </programme>
+  <programme start="20261220050000 +0000" stop="20261220053000 +0000" channel="as-east">
+    <title>Kite Man: Hell Yeah!</title>
+    <sub-title>Kiteman</sub-title>
+    <desc>Beast Mode, Lex Luthor and Bane square off at the Sexiest Villain Alive Awards; while Golden Glider tries to find a way to turn her boyfriend back into Kite Man, Queen of Fables and Moe Dubelz go on an unconventional double date.</desc>
+  </programme>
+  <programme start="20261220053000 +0000" stop="20261220060000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>Season's Beatings</sub-title>
+    <desc>Father Donovan (Martin Mull) casts Stan and Roger in a Christmas play at the mall; Jeff and Hayley adopt a kid who turns out to be possessed.</desc>
+    <episode-num system="onscreen">6AJN21</episode-num>
+  </programme>
+  <programme start="20261220060000 +0000" stop="20261220063000 +0000" channel="as-east">
+    <title>President Curtis</title>
+    <sub-title>Hollow</sub-title>
+    <desc>When America faces a national energy crisis, Curtis and his team venture deep into Hollow Earth to find a solution.</desc>
+  </programme>
+  <programme start="20261220063000 +0000" stop="20261220070000 +0000" channel="as-east">
+    <title>Rick and Morty</title>
+    <sub-title>Anatomy Park</sub-title>
+    <desc>On a special Christmas episode, Rick and Morty try to save the life of a homeless man. Meanwhile, Jerry's parents visit and the family bonds.</desc>
+    <episode-num system="xmltv_ns">3</episode-num>
+  </programme>
+  <programme start="20261220070000 +0000" stop="20261220084500 +0000" channel="as-east">
+    <title>Movie</title>
+    <sub-title>Aztec Batman: Clash of Empires</sub-title>
+    <desc>A young Aztec boy escapes to Tenochtitlan after his father is murdered by Spanish conquistadors. There, he trains in the temple of the bat god Tzinacan, and develops weaponry to avenge his father's death.</desc>
+  </programme>
+  <programme start="20261220084500 +0000" stop="20261220090000 +0000" channel="as-east">
+    <title>PSI Cops!</title>
+    <sub-title>Undead Soldier</sub-title>
+    <desc>Kydd and Felixx allow a reanimated corpse to terrorize a military base until they are paid properly.</desc>
+  </programme>
+  <programme start="20261220090000 +0000" stop="20261220104500 +0000" channel="as-east">
+    <title>Movie</title>
+    <sub-title>Aztec Batman: Clash of Empires</sub-title>
+    <desc>A young Aztec boy escapes to Tenochtitlan after his father is murdered by Spanish conquistadors. There, he trains in the temple of the bat god Tzinacan, and develops weaponry to avenge his father's death.</desc>
+  </programme>
+  <programme start="20261220100000 +0000" stop="20261220210000 +0000" channel="as-east">
+    <title>Off Air</title>
+    <sub-title>Off Air</sub-title>
+    <desc>Off Air</desc>
+  </programme>
+  <programme start="20261220210000 +0000" stop="20261220213000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Mutual of OmAbwah</sub-title>
+    <desc>Hank and Bobby declare a state of emergency to protect the house from disasters after Hank forgets to mail the insurance payment.</desc>
+    <episode-num system="onscreen">9ABE03</episode-num>
+  </programme>
+  <programme start="20261220213000 +0000" stop="20261220220000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Care-Takin' Care of Business</sub-title>
+    <desc>The football team forfeits a big game due to poor field maintenance, but Hank resolves to keep the booster club from replacing the field keeper.</desc>
+    <episode-num system="onscreen">9ABE01</episode-num>
+  </programme>
+  <programme start="20261220220000 +0000" stop="20261220223000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Arlen City Bomber</sub-title>
+    <desc>Luanne takes a second job as a member of a roller-derby team to get out of credit-card debt.</desc>
+    <episode-num system="onscreen">9ABE07</episode-num>
+  </programme>
+  <programme start="20261220223000 +0000" stop="20261220230000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>Minstrel Krampus</sub-title>
+    <desc>When Steve begins acting like a spoiled brat, Stan takes him to see Grandpa Jack (Daran Norris), who shares a story about a demon (Danny Glover) who would punish naughty children on Christmas; Hayley lands a job at the airport.</desc>
+    <episode-num system="onscreen">7AJN19</episode-num>
+  </programme>
+  <programme start="20261220230000 +0000" stop="20261220233000 +0000" channel="as-east">
+    <title>Bob's Burgers</title>
+    <sub-title>The Bleakening</sub-title>
+    <desc>Linda begins questioning guests after her prized ornaments have been stolen.</desc>
+    <episode-num system="onscreen">7ASA16</episode-num>
+  </programme>
+  <programme start="20261220233000 +0000" stop="20261221000000 +0000" channel="as-east">
+    <title>Bob's Burgers</title>
+    <sub-title>The Bleakening</sub-title>
+    <desc>Linda begins questioning guests at her party after her prized ornaments are stolen; the kids suspect the anti-Santa.</desc>
+    <episode-num system="onscreen">7ASA17</episode-num>
+  </programme>
+  <programme start="20261221000000 +0000" stop="20261221003000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>The Return of The King (Of Queens)</sub-title>
+    <desc>Lois decides to sell the family's TV to help pay for Christmas presents; Kevin James gets upset over losing Peter as a viewer.</desc>
+    <episode-num system="xmltv_ns">2107</episode-num>
+  </programme>
+  <programme start="20261221003000 +0000" stop="20261221010000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>Road to the North Pole</sub-title>
+    <desc>After getting the brush-off from Santa at the mall, Brian and Stewie travel to the North Pole to teach Santa a lesson.</desc>
+    <episode-num system="onscreen">8ACX08</episode-num>
+  </programme>
+  <programme start="20261221010000 +0000" stop="20261221013000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>Road to the North Pole</sub-title>
+    <desc>After getting the brush-off from Santa at the mall, Brian and Stewie travel to the North Pole to teach Santa a lesson.</desc>
+    <episode-num system="onscreen">8ACX09</episode-num>
+  </programme>
+  <programme start="20261221013000 +0000" stop="20261221020000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Mutual of OmAbwah</sub-title>
+    <desc>Hank and Bobby declare a state of emergency to protect the house from disasters after Hank forgets to mail the insurance payment.</desc>
+    <episode-num system="onscreen">9ABE03</episode-num>
+  </programme>
+  <programme start="20261221020000 +0000" stop="20261221023000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Care-Takin' Care of Business</sub-title>
+    <desc>The football team forfeits a big game due to poor field maintenance, but Hank resolves to keep the booster club from replacing the field keeper.</desc>
+    <episode-num system="onscreen">9ABE01</episode-num>
+  </programme>
+  <programme start="20261221023000 +0000" stop="20261221030000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Arlen City Bomber</sub-title>
+    <desc>Luanne takes a second job as a member of a roller-derby team to get out of credit-card debt.</desc>
+    <episode-num system="onscreen">9ABE07</episode-num>
+  </programme>
+  <programme start="20261221030000 +0000" stop="20261221033000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>Minstrel Krampus</sub-title>
+    <desc>When Steve begins acting like a spoiled brat, Stan takes him to see Grandpa Jack (Daran Norris), who shares a story about a demon (Danny Glover) who would punish naughty children on Christmas; Hayley lands a job at the airport.</desc>
+    <episode-num system="onscreen">7AJN19</episode-num>
+  </programme>
+  <programme start="20261221033000 +0000" stop="20261221040000 +0000" channel="as-east">
+    <title>Rick and Morty</title>
+    <sub-title>Rattlestar Ricklactica</sub-title>
+    <desc>Things in space include snakes and sharp stuff.</desc>
+    <episode-num system="xmltv_ns">405</episode-num>
+  </programme>
+  <programme start="20261221040000 +0000" stop="20261221041500 +0000" channel="as-east">
+    <title>Robot Chicken</title>
+    <sub-title>Easter Basket</sub-title>
+    <desc>Fred and Barney fight over a box of Fruity Pebbles; </desc>
+    <episode-num system="xmltv_ns">22</episode-num>
+  </programme>
+  <programme start="20261221041500 +0000" stop="20261221043000 +0000" channel="as-east">
+    <title>Robot Chicken</title>
+    <sub-title>Drippy Pony</sub-title>
+    <desc>Secret life of the Penguin; My Stalker; Orlando Bloom helps fellow plane crash victims; detective Cork; Jesus and the Argonauts; the Micronauts; the U.S. government declares war on Christmas.</desc>
+    <episode-num system="xmltv_ns">34</episode-num>
+  </programme>
+  <programme start="20261221043000 +0000" stop="20261221050000 +0000" channel="as-east">
+    <title>President Curtis</title>
+    <sub-title>Ghosts</sub-title>
+    <desc>When Banks contracts malware, O'Doyle enters her computer brain to find a fix; Curtis gives the ghost of President Lincoln a gift that empowers him to settle his unfinished business.</desc>
+  </programme>
+  <programme start="20261221050000 +0000" stop="20261221051500 +0000" channel="as-east">
+    <title>The Terrors of Jordan Mendoza</title>
+    <sub-title>Had This Crazy Dream</sub-title>
+    <desc>Judge sentenced me to death cause I took a bank hostage?; don't think I know how to use a gun; these guys really wanna tell me about their wives.</desc>
+  </programme>
+  <programme start="20261221051500 +0000" stop="20261221053000 +0000" channel="as-east">
+    <title>Three Busy Debras</title>
+    <sub-title>A Very Debra Christmas</sub-title>
+    <desc>Debra, Debra and Debra make a big mess on the way to brunch and must clean up the evidence before it's too late.</desc>
+    <episode-num system="xmltv_ns">101</episode-num>
+  </programme>
+  <programme start="20261221053000 +0000" stop="20261221060000 +0000" channel="as-east">
+    <title>Rick and Morty</title>
+    <sub-title>Rattlestar Ricklactica</sub-title>
+    <desc>Things in space include snakes and sharp stuff.</desc>
+    <episode-num system="xmltv_ns">405</episode-num>
+  </programme>
+  <programme start="20261221060000 +0000" stop="20261221061500 +0000" channel="as-east">
+    <title>Robot Chicken</title>
+    <sub-title>Easter Basket</sub-title>
+    <desc>Fred and Barney fight over a box of Fruity Pebbles; </desc>
+    <episode-num system="xmltv_ns">22</episode-num>
+  </programme>
+  <programme start="20261221061500 +0000" stop="20261221063000 +0000" channel="as-east">
+    <title>Robot Chicken</title>
+    <sub-title>Drippy Pony</sub-title>
+    <desc>Secret life of the Penguin; My Stalker; Orlando Bloom helps fellow plane crash victims; detective Cork; Jesus and the Argonauts; the Micronauts; the U.S. government declares war on Christmas.</desc>
+    <episode-num system="xmltv_ns">34</episode-num>
+  </programme>
+  <programme start="20261221063000 +0000" stop="20261221070000 +0000" channel="as-east">
+    <title>President Curtis</title>
+    <sub-title>Ghosts</sub-title>
+    <desc>When Banks contracts malware, O'Doyle enters her computer brain to find a fix; Curtis gives the ghost of President Lincoln a gift that empowers him to settle his unfinished business.</desc>
+  </programme>
+  <programme start="20261221070000 +0000" stop="20261221071500 +0000" channel="as-east">
+    <title>The Terrors of Jordan Mendoza</title>
+    <sub-title>Had This Crazy Dream</sub-title>
+    <desc>Judge sentenced me to death cause I took a bank hostage?; don't think I know how to use a gun; these guys really wanna tell me about their wives.</desc>
+  </programme>
+  <programme start="20261221071500 +0000" stop="20261221073000 +0000" channel="as-east">
+    <title>Three Busy Debras</title>
+    <sub-title>A Very Debra Christmas</sub-title>
+    <desc>Debra, Debra and Debra make a big mess on the way to brunch and must clean up the evidence before it's too late.</desc>
+    <episode-num system="xmltv_ns">101</episode-num>
+  </programme>
+  <programme start="20261221073000 +0000" stop="20261221080000 +0000" channel="as-east">
+    <title>Aqua Teen Hunger Force</title>
+    <sub-title>Star-Studded Christmas Spectacular</sub-title>
+    <desc>Shake and Meatwad show scenes from a project they're working on.</desc>
+    <episode-num system="xmltv_ns">58</episode-num>
+  </programme>
+  <programme start="20261221080000 +0000" stop="20261221081500 +0000" channel="as-east">
+    <title>Aqua Teen Hunger Force</title>
+    <sub-title>Mail Order Bride</sub-title>
+    <desc>Shake and Carl buy a Russian mail-order bride together.</desc>
+    <episode-num system="xmltv_ns">17</episode-num>
+  </programme>
+  <programme start="20261221081500 +0000" stop="20261221083000 +0000" channel="as-east">
+    <title>Aqua Teen Hunger Force</title>
+    <sub-title>Cybernetic Ghost of Christmas Past From the Future</sub-title>
+    <desc>A robot fills Carl's house and pool with blood.</desc>
+    <episode-num system="xmltv_ns">18</episode-num>
+  </programme>
+  <programme start="20261221083000 +0000" stop="20261221084500 +0000" channel="as-east">
+    <title>Aqua Teen Hunger Force</title>
+    <sub-title>T-Shirt of the Dead</sub-title>
+    <desc>An ancient Egyptian T-shirt gives Meatwad powers.</desc>
+    <episode-num system="xmltv_ns">53</episode-num>
+  </programme>
+  <programme start="20261221084500 +0000" stop="20261221090000 +0000" channel="as-east">
+    <title>Aqua Teen Hunger Force</title>
+    <sub-title>A PE Christmas</sub-title>
+    <desc>The Aqua Teens planning on releasing a Christmas album.</desc>
+    <episode-num system="xmltv_ns">94</episode-num>
+  </programme>
+  <programme start="20261221090000 +0000" stop="20261221093000 +0000" channel="as-east">
+    <title>Joe Pera Helps You Find the Perfect Christmas Tree</title>
+    <desc>Pera provides the necessary information needed to choose the perfect tree for your household.</desc>
+  </programme>
+  <programme start="20261221093000 +0000" stop="20261221100000 +0000" channel="as-east">
+    <title>Rick and Morty</title>
+    <sub-title>Rattlestar Ricklactica</sub-title>
+    <desc>Things in space include snakes and sharp stuff.</desc>
+    <episode-num system="xmltv_ns">405</episode-num>
+  </programme>
+</tv>

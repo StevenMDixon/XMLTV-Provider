@@ -1,0 +1,818 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tv>
+  <channel id="disney-xd">
+    <display-name>Disney Xd</display-name>
+    <icon src="https://cdn.tvpassport.com/image/station/240x135/v2/s18279_h15_aa.png"/>
+  </channel>
+  <programme start="20261218110000 +0000" stop="20261218113000 +0000" channel="disney-xd">
+    <title>The Avengers: Earth's Mightiest Heroes!</title>
+    <sub-title>Hulk Versus the World</sub-title>
+    <desc>Bruce Banner heads to Vegas to track down an escapee from a Super-Villain prison and is forced to transform into the Incredible Hulk.</desc>
+    <episode-num system="xmltv_ns">103</episode-num>
+  </programme>
+  <programme start="20261218113000 +0000" stop="20261218120000 +0000" channel="disney-xd">
+    <title>The Avengers: Earth's Mightiest Heroes!</title>
+    <sub-title>Meet Captain America</sub-title>
+    <desc>Captain America and Bucky join forces with Jack Fury and his Howling Commandos for a final confrontation with the Red Skull and his HYDRA forces.</desc>
+    <episode-num system="xmltv_ns">104</episode-num>
+  </programme>
+  <programme start="20261218120000 +0000" stop="20261218123000 +0000" channel="disney-xd">
+    <title>The Avengers: Earth's Mightiest Heroes!</title>
+    <sub-title>The Man in the Ant Hill</sub-title>
+    <desc>Three short stories featuring Ant-Man and Wasp!</desc>
+    <episode-num system="xmltv_ns">105</episode-num>
+  </programme>
+  <programme start="20261218123000 +0000" stop="20261218130000 +0000" channel="disney-xd">
+    <title>The Avengers: Earth's Mightiest Heroes!</title>
+    <sub-title>Breakout, Part One</sub-title>
+    <desc>The Super Villain Prisons open wide, simultaneously releasing every single villain in a breakout like the world has never seen.</desc>
+    <episode-num system="xmltv_ns">106</episode-num>
+  </programme>
+  <programme start="20261218130000 +0000" stop="20261218133000 +0000" channel="disney-xd">
+    <title>The Avengers: Earth's Mightiest Heroes!</title>
+    <sub-title>Breakout, Part Two</sub-title>
+    <desc>The Super Villain breakout has begun, and it's everything our heroes can do to stay alive.</desc>
+    <episode-num system="xmltv_ns">107</episode-num>
+  </programme>
+  <programme start="20261218133000 +0000" stop="20261218140000 +0000" channel="disney-xd">
+    <title>The Avengers: Earth's Mightiest Heroes!</title>
+    <sub-title>Some Assembly Required</sub-title>
+    <desc>The Avengers have assembled, but calling themselves a team is different from being one, especially when you've got the Hulk as a member.</desc>
+    <episode-num system="xmltv_ns">108</episode-num>
+  </programme>
+  <programme start="20261218140000 +0000" stop="20261218143000 +0000" channel="disney-xd">
+    <title>The Avengers: Earth's Mightiest Heroes!</title>
+    <sub-title>Living Legend</sub-title>
+    <desc>The Avengers stumble across Captain America.</desc>
+    <episode-num system="xmltv_ns">109</episode-num>
+  </programme>
+  <programme start="20261218143000 +0000" stop="20261218150000 +0000" channel="disney-xd">
+    <title>The Avengers: Earth's Mightiest Heroes!</title>
+    <sub-title>Panther's Quest</sub-title>
+    <desc>The Avengers help take back the throne.</desc>
+    <episode-num system="xmltv_ns">111</episode-num>
+  </programme>
+  <programme start="20261218150000 +0000" stop="20261218153000 +0000" channel="disney-xd">
+    <title>The Avengers: Earth's Mightiest Heroes!</title>
+    <sub-title>Gamma World, Part One</sub-title>
+    <desc>A dome of gamma energy envelops the Cube, turning everyone inside of it into a gamma monster.</desc>
+    <episode-num system="xmltv_ns">112</episode-num>
+  </programme>
+  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="disney-xd">
+    <title>The Avengers: Earth's Mightiest Heroes!</title>
+    <sub-title>Gamma World, Part Two</sub-title>
+    <desc>The Leader's master plan has been unleashed, and half of North America has been turned into Gamma Monsters.</desc>
+    <episode-num system="xmltv_ns">113</episode-num>
+  </programme>
+  <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="disney-xd">
+    <title>The Avengers: Earth's Mightiest Heroes!</title>
+    <sub-title>Masters of Evil</sub-title>
+    <desc>The mansion is in a state of siege; Hawkeye and Black Panther try to save their teammates.</desc>
+    <episode-num system="xmltv_ns">114</episode-num>
+  </programme>
+  <programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="disney-xd">
+    <title>The Avengers: Earth's Mightiest Heroes!</title>
+    <sub-title>459</sub-title>
+    <desc>A Kree Sentry arrives, heralding Earth's entry into an interstellar war between two alien empires.</desc>
+    <episode-num system="xmltv_ns">115</episode-num>
+  </programme>
+  <programme start="20261218170000 +0000" stop="20261218173000 +0000" channel="disney-xd">
+    <title>The Avengers: Earth's Mightiest Heroes!</title>
+    <sub-title>The Man Who Stole Tomorrow</sub-title>
+    <desc>Kang the Conqueror has arrived in the 21st century with two goals... destroy Captain America and take over the world.</desc>
+    <episode-num system="xmltv_ns">116</episode-num>
+  </programme>
+  <programme start="20261218173000 +0000" stop="20261218180000 +0000" channel="disney-xd">
+    <title>The Avengers: Earth's Mightiest Heroes!</title>
+    <sub-title>Come the Conqueror</sub-title>
+    <desc>A fleet of ships from the future unleash war on the planet; Iron Man searches for Kang; Captain America takes charge of the Avengers.</desc>
+    <episode-num system="xmltv_ns">117</episode-num>
+  </programme>
+  <programme start="20261218180000 +0000" stop="20261218183000 +0000" channel="disney-xd">
+    <title>The Avengers: Earth's Mightiest Heroes!</title>
+    <sub-title>The Kang Dynasty</sub-title>
+    <desc>The Avengers launch an attack against Kang the Conqueror.</desc>
+    <episode-num system="xmltv_ns">118</episode-num>
+  </programme>
+  <programme start="20261218183000 +0000" stop="20261218190000 +0000" channel="disney-xd">
+    <title>The Avengers: Earth's Mightiest Heroes!</title>
+    <sub-title>Widow's Sting</sub-title>
+    <desc>Hawkeye's still out to take down the Black Widow.</desc>
+    <episode-num system="xmltv_ns">119</episode-num>
+  </programme>
+  <programme start="20261218190000 +0000" stop="20261218193000 +0000" channel="disney-xd">
+    <title>The Avengers: Earth's Mightiest Heroes!</title>
+    <sub-title>The Casket of Ancient Winters</sub-title>
+    <desc>The planet goes into a deep freeze; Iron Man and Thor must put aside their differences to battle Malekith the Accursed.</desc>
+    <episode-num system="xmltv_ns">120</episode-num>
+  </programme>
+  <programme start="20261218193000 +0000" stop="20261218200000 +0000" channel="disney-xd">
+    <title>The Avengers: Earth's Mightiest Heroes!</title>
+    <sub-title>Hail, Hydra!</sub-title>
+    <desc>Hydra and A.I.M. wage war against each another on the streets of New York, and only the Black Widow knows why; the Avengers have just been grounded by S.H.I.E.L.D., now under the control of Maria Hill.</desc>
+    <episode-num system="xmltv_ns">121</episode-num>
+  </programme>
+  <programme start="20261218200000 +0000" stop="20261218203000 +0000" channel="disney-xd">
+    <title>The Avengers: Earth's Mightiest Heroes!</title>
+    <sub-title>Ultron-5</sub-title>
+    <desc>Ant-Man wants to find a better way to bring peace and order to the world without using violence.</desc>
+    <episode-num system="xmltv_ns">122</episode-num>
+  </programme>
+  <programme start="20261218203000 +0000" stop="20261218210000 +0000" channel="disney-xd">
+    <title>The Avengers: Earth's Mightiest Heroes!</title>
+    <sub-title>The Ultron Imperative</sub-title>
+    <desc>As the team struggles with a loss, they don't realize that Ultron has transcended his body and infiltrated the world's computer systems.</desc>
+    <episode-num system="xmltv_ns">123</episode-num>
+  </programme>
+  <programme start="20261218210000 +0000" stop="20261218213000 +0000" channel="disney-xd">
+    <title>The Avengers: Earth's Mightiest Heroes!</title>
+    <sub-title>This Hostage Earth</sub-title>
+    <desc>As Thor and Iron Man work to find a way for Thor to return to Asgard, the Enchantress makes her move.</desc>
+    <episode-num system="xmltv_ns">124</episode-num>
+  </programme>
+  <programme start="20261218213000 +0000" stop="20261218220000 +0000" channel="disney-xd">
+    <title>The Avengers: Earth's Mightiest Heroes!</title>
+    <sub-title>The Fall of Asgard</sub-title>
+    <desc>The Avengers struggle to survive in the nine realms of Asgard.</desc>
+    <episode-num system="xmltv_ns">125</episode-num>
+  </programme>
+  <programme start="20261218220000 +0000" stop="20261218223000 +0000" channel="disney-xd">
+    <title>The Avengers: Earth's Mightiest Heroes!</title>
+    <sub-title>A Day Unlike Any Other</sub-title>
+    <desc>Eight realms have fallen, and only Midgard remains. The Avengers are nothing against his power. Loki has won.</desc>
+    <episode-num system="xmltv_ns">126</episode-num>
+  </programme>
+  <programme start="20261218223000 +0000" stop="20261218230000 +0000" channel="disney-xd">
+    <title>The Avengers: Earth's Mightiest Heroes!</title>
+    <sub-title>The Private War of Doctor Doom</sub-title>
+    <desc>The Avengers and the Fantastic Four try to save New York from Doctor Doom's attack.</desc>
+    <episode-num system="xmltv_ns">201</episode-num>
+  </programme>
+  <programme start="20261218230000 +0000" stop="20261218233000 +0000" channel="disney-xd">
+    <title>The Avengers: Earth's Mightiest Heroes!</title>
+    <sub-title>Alone Against A.I.M.</sub-title>
+    <desc>Tony Stark faces an A.I.M. creation, Technovore, without his armor.</desc>
+    <episode-num system="xmltv_ns">202</episode-num>
+  </programme>
+  <programme start="20261218233000 +0000" stop="20261219000000 +0000" channel="disney-xd">
+    <title>The Avengers: Earth's Mightiest Heroes!</title>
+    <sub-title>Acts of Vengeance</sub-title>
+    <desc>The Avengers become caught in the middle of a battle between the Enchantress and the Masters of Evil.</desc>
+    <episode-num system="xmltv_ns">203</episode-num>
+  </programme>
+  <programme start="20261219000000 +0000" stop="20261219003000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>Cuffs Will Keep Us Together</sub-title>
+    <desc>In an effort to end their fighting, Oliver handcuffs Lilly and Miley together.</desc>
+    <episode-num system="xmltv_ns">201</episode-num>
+  </programme>
+  <programme start="20261219003000 +0000" stop="20261219010000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>You Are So Sue-able to Me</sub-title>
+    <desc>Lilly undergoes a makeover to impress a boy; Jackson wins tickets to a Lakers game.</desc>
+    <episode-num system="xmltv_ns">202</episode-num>
+  </programme>
+  <programme start="20261219010000 +0000" stop="20261219013000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>Get Down Study-udy-udy</sub-title>
+    <desc>Robby threatens to cancel Hannah's European tour unless Miley's grades improve.</desc>
+    <episode-num system="xmltv_ns">204</episode-num>
+  </programme>
+  <programme start="20261219013000 +0000" stop="20261219020000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>I Am Hannah Hear Me Croak</sub-title>
+    <desc>As she prepares to undergo throat surgery, Miley fears she will never be able to sing again.</desc>
+    <episode-num system="xmltv_ns">206</episode-num>
+  </programme>
+  <programme start="20261219020000 +0000" stop="20261219023000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>You Gotta Not Fight for Your Right to Party</sub-title>
+    <desc>Miley and Jackson attempt to sneak out when Robby grounds them on a night when they both have big plans.</desc>
+    <episode-num system="xmltv_ns">207</episode-num>
+  </programme>
+  <programme start="20261219023000 +0000" stop="20261219030000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>My Best Friend's Boyfriend</sub-title>
+    <desc>Miley becomes an amateur detective when she discovers that her best friend Lily's boyfriend is a two-timing Romeo. She's determined to catch him out.</desc>
+    <episode-num system="xmltv_ns">209</episode-num>
+  </programme>
+  <programme start="20261219030000 +0000" stop="20261219033000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>Take This Job and Love It</sub-title>
+    <desc>While accompanying Hannah on a date, Roxy takes her job as bodyguard a little too seriously.</desc>
+    <episode-num system="xmltv_ns">210</episode-num>
+  </programme>
+  <programme start="20261219033000 +0000" stop="20261219040000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>Achy Jakey Heart</sub-title>
+    <desc>Jake returns home to Malibu, and is eager to re-kindle his relationship with Miley. However, he soon learns that in this case absence hasn't necessarily made the heart grow fonder.</desc>
+    <episode-num system="xmltv_ns">211</episode-num>
+  </programme>
+  <programme start="20261219040000 +0000" stop="20261219043000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>Achy Jakey Heart</sub-title>
+    <desc>Miley and Jake are officially a couple. Jake adjusts his lifestyle to make the relationship work. Meanwhile, Rico tries to steal Jackson's and Oliver's cheese jerky recipe.</desc>
+    <episode-num system="xmltv_ns">212</episode-num>
+  </programme>
+  <programme start="20261219043000 +0000" stop="20261219050000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>Sleepwalk This Way</sub-title>
+    <desc>Miley starts sleepwalking and telling the truth to everyone, which gets her into hot water with the sternest teacher in school.</desc>
+    <episode-num system="xmltv_ns">213</episode-num>
+  </programme>
+  <programme start="20261219050000 +0000" stop="20261219053000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>When You Wish You Were the Star</sub-title>
+    <desc>When Miley's wish to be Hannah all the time comes true, she finds that, despite a superstar lifestyle, she misses her normal life.</desc>
+    <episode-num system="xmltv_ns">205</episode-num>
+  </programme>
+  <programme start="20261219053000 +0000" stop="20261219060000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>I Want You to Want Me ... To Go to Florida</sub-title>
+    <desc>An injured Robby is unable to travel and opts to cancel Hannah's out-of-state charity performance.</desc>
+    <episode-num system="xmltv_ns">208</episode-num>
+  </programme>
+  <programme start="20261219060000 +0000" stop="20261219063000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>Everybody Was Best Friend Fighting</sub-title>
+    <desc>Hannah has an extra ticket to a celebrity tennis match; Lilly and Oliver both want to go with her.</desc>
+    <episode-num system="xmltv_ns">215</episode-num>
+  </programme>
+  <programme start="20261219063000 +0000" stop="20261219070000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>Me &amp;amp; Mr. Jonas &amp;amp; Mr. Jonas &amp;amp; Mr. Jonas</sub-title>
+    <desc>Miley is jealous when her father spends time with the Jonas Brothers; Jackson takes aim at the world pogo stick record.</desc>
+    <episode-num system="xmltv_ns">217</episode-num>
+  </programme>
+  <programme start="20261219070000 +0000" stop="20261219073000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>Don't Stop Till You Get the Phone</sub-title>
+    <desc>Miley enlists Lily to sell an unflattering photo of Hannah to a tabloid in order to buy a new and expensive phone.</desc>
+    <episode-num system="xmltv_ns">222</episode-num>
+  </programme>
+  <programme start="20261219073000 +0000" stop="20261219080000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>That's What Friends Are For?</sub-title>
+    <desc>Jake tells Miley he wants to keep their relationship platonic. She reluctantly agrees, then is angry to find out the co-star in his latest film is her arch enemy.</desc>
+    <episode-num system="xmltv_ns">224</episode-num>
+  </programme>
+  <programme start="20261219080000 +0000" stop="20261219083000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>Lilly's Mom Has Got It Goin' On</sub-title>
+    <desc>When Robby dates Lilly's mom (Heather Locklear), Miley and Lilly consider the prospect of becoming sisters.</desc>
+    <episode-num system="xmltv_ns">216</episode-num>
+  </programme>
+  <programme start="20261219083000 +0000" stop="20261219090000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>I Will Always Loathe You</sub-title>
+    <desc>Aunt Dolly (Dolly Parton) and Mamaw (Vicki Lawrence) visit; Miley wins the Female Artist of the Year Award.</desc>
+    <episode-num system="xmltv_ns">218</episode-num>
+  </programme>
+  <programme start="20261219090000 +0000" stop="20261219093000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>Bye Bye Ball</sub-title>
+    <desc>Miley accidentally ruins Jackson's prized possession, a baseball autographed by Joey Vitolo (Joey Fatone).</desc>
+    <episode-num system="xmltv_ns">220</episode-num>
+  </programme>
+  <programme start="20261219093000 +0000" stop="20261219100000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>(We're So Sorry) Uncle Earl</sub-title>
+    <desc>Miley's would-be rock star uncle visits, and she must choose between family and a gig that an important critic is due to attend.</desc>
+    <episode-num system="xmltv_ns">226</episode-num>
+  </programme>
+  <programme start="20261219100000 +0000" stop="20261219103000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>The Way We Almost Weren't</sub-title>
+    <desc>Miley is on tour but wants to rush home to see Maroon Five. Dad persuades her to stop at the diner where he met her mom, and lightning causes her to dream about the meeting.</desc>
+    <episode-num system="xmltv_ns">219</episode-num>
+  </programme>
+  <programme start="20261219103000 +0000" stop="20261219110000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>You Didn't Say It's Your Birthday</sub-title>
+    <desc>Miley and Jackson have forgotten their father's 40th birthday, so they plan a surprise birthday party and try to pretend they haven't forgotten after all.</desc>
+    <episode-num system="xmltv_ns">225</episode-num>
+  </programme>
+  <programme start="20261219110000 +0000" stop="20261219113000 +0000" channel="disney-xd">
+    <title>Chibiverse</title>
+    <sub-title>Grown Ups Island; Opposites Attack; Stans 11</sub-title>
+    <desc>A new island is created; Marcy unleashes a magic potion; Grunkle Stan puts together a heist.</desc>
+  </programme>
+  <programme start="20261219113000 +0000" stop="20261219120000 +0000" channel="disney-xd">
+    <title>Bakugan</title>
+    <sub-title>Tyrannosaurus Flex; No Take Backsies</sub-title>
+    <desc>Everyone thinks the Bakugans are done falling to Earth, but then Griffin and Dan see a Baku-Ball fall straight towards their neighborhood.</desc>
+  </programme>
+  <programme start="20261219120000 +0000" stop="20261219123000 +0000" channel="disney-xd">
+    <title>Yu-Gi-Oh! GO RUSH!!</title>
+    <sub-title>Face Off With Phazer</sub-title>
+    <desc>Phazer's scary secret is revealed to all!</desc>
+  </programme>
+  <programme start="20261219123000 +0000" stop="20261219130000 +0000" channel="disney-xd">
+    <title>Beyblade X</title>
+    <sub-title>Annihilation</sub-title>
+    <desc>With the victory duel now over, life in X City has returned to normal; Team Persona is now back to being a trio once again; a Challenge Battle where Kamen X defeats challengers one after another; the 100th challenger to appear is formidable.</desc>
+  </programme>
+  <programme start="20261219130000 +0000" stop="20261219133000 +0000" channel="disney-xd">
+    <title>Pokémon the Series: Indigo League</title>
+    <sub-title>Wake Up, Snorlax!</sub-title>
+    <desc>The group searches for a town and finds one; due to the water supply being blocked by a Snorlax, the town has no food; they try many tricks to wake up the Snorlax, but it does not work.</desc>
+    <episode-num system="xmltv_ns">138</episode-num>
+  </programme>
+  <programme start="20261219133000 +0000" stop="20261219140000 +0000" channel="disney-xd">
+    <title>Dragon Striker</title>
+    <sub-title>Awakening, The</sub-title>
+    <desc>Key hopes to get a glimpse of a Gorotama game.</desc>
+  </programme>
+  <programme start="20261219140000 +0000" stop="20261219143000 +0000" channel="disney-xd">
+    <title>Dragon Striker</title>
+    <sub-title>Welcome to Kal Asterock - Part 1</sub-title>
+    <desc>Key arrives at Kal Asterock expecting to walk in his mother's footsteps as the Dragon Striker.</desc>
+  </programme>
+  <programme start="20261219143000 +0000" stop="20261219150000 +0000" channel="disney-xd">
+    <title>Dragon Striker</title>
+    <sub-title>Welcome to Kal Asterock - Part 2</sub-title>
+    <desc>The Banner Trials are approaching and time is running out for Key to learn how to use his tama.</desc>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219153000 +0000" channel="disney-xd">
+    <title>Dragon Striker</title>
+    <sub-title>Fifth Banner, The</sub-title>
+    <desc>Ssyelle searches for a way to compete in the Tournament with Key and Milo.</desc>
+  </programme>
+  <programme start="20261219153000 +0000" stop="20261219160000 +0000" channel="disney-xd">
+    <title>Dragon Striker</title>
+    <sub-title>The Armorer of Mestras</sub-title>
+    <desc>The Knights spend the day in Mestras getting their armor fixed before their season begins.</desc>
+  </programme>
+  <programme start="20261219160000 +0000" stop="20261219163000 +0000" channel="disney-xd">
+    <title>Dragon Striker</title>
+    <sub-title>Out of Their League</sub-title>
+    <desc>Playing in the Tournament is going to be much harder than The Knights ever imagined.</desc>
+  </programme>
+  <programme start="20261219163000 +0000" stop="20261219170000 +0000" channel="disney-xd">
+    <title>Dragon Striker</title>
+    <sub-title>The Sum of its Parts</sub-title>
+    <desc>The team's unity is in jeopardy in the run-up to their first official game against The Shadows.</desc>
+  </programme>
+  <programme start="20261219170000 +0000" stop="20261219173000 +0000" channel="disney-xd">
+    <title>Dragon Striker</title>
+    <sub-title>Dragon Fever</sub-title>
+    <desc>Key struggles to control his tama when the Shadows accuse the Knights of stealing Pregrina's diadem.</desc>
+  </programme>
+  <programme start="20261219173000 +0000" stop="20261219180000 +0000" channel="disney-xd">
+    <title>Dragon Striker</title>
+    <sub-title>Dragon Within, The</sub-title>
+    <desc>Key is given an ultimatum: to master his destructive tama or be expelled from Kal Asterock.</desc>
+  </programme>
+  <programme start="20261219180000 +0000" stop="20261219183000 +0000" channel="disney-xd">
+    <title>Dragon Striker</title>
+    <sub-title>Leech, The</sub-title>
+    <desc>After the mysterious attack on Falco, the evidence is stacking up against one of the Knights.</desc>
+  </programme>
+  <programme start="20261219183000 +0000" stop="20261219190000 +0000" channel="disney-xd">
+    <title>Dragon Striker</title>
+    <sub-title>Revelations</sub-title>
+    <desc>Key cannot wait to finally show off his new signature move in a heated face-off against The Bards.</desc>
+  </programme>
+  <programme start="20261219190000 +0000" stop="20261219193000 +0000" channel="disney-xd">
+    <title>Dragon Striker</title>
+    <sub-title>Awakening, The</sub-title>
+    <desc>Key hopes to get a glimpse of a Gorotama game.</desc>
+  </programme>
+  <programme start="20261219193000 +0000" stop="20261219200000 +0000" channel="disney-xd">
+    <title>Dragon Striker</title>
+    <sub-title>Welcome to Kal Asterock - Part 1</sub-title>
+    <desc>Key arrives at Kal Asterock expecting to walk in his mother's footsteps as the Dragon Striker.</desc>
+  </programme>
+  <programme start="20261219200000 +0000" stop="20261219203000 +0000" channel="disney-xd">
+    <title>Dragon Striker</title>
+    <sub-title>Welcome to Kal Asterock - Part 2</sub-title>
+    <desc>The Banner Trials are approaching and time is running out for Key to learn how to use his tama.</desc>
+  </programme>
+  <programme start="20261219203000 +0000" stop="20261219210000 +0000" channel="disney-xd">
+    <title>Dragon Striker</title>
+    <sub-title>Fifth Banner, The</sub-title>
+    <desc>Ssyelle searches for a way to compete in the Tournament with Key and Milo.</desc>
+  </programme>
+  <programme start="20261219210000 +0000" stop="20261219213000 +0000" channel="disney-xd">
+    <title>Dragon Striker</title>
+    <sub-title>The Armorer of Mestras</sub-title>
+    <desc>The Knights spend the day in Mestras getting their armor fixed before their season begins.</desc>
+  </programme>
+  <programme start="20261219213000 +0000" stop="20261219220000 +0000" channel="disney-xd">
+    <title>Dragon Striker</title>
+    <sub-title>Out of Their League</sub-title>
+    <desc>Playing in the Tournament is going to be much harder than The Knights ever imagined.</desc>
+  </programme>
+  <programme start="20261219220000 +0000" stop="20261219223000 +0000" channel="disney-xd">
+    <title>Dragon Striker</title>
+    <sub-title>The Sum of its Parts</sub-title>
+    <desc>The team's unity is in jeopardy in the run-up to their first official game against The Shadows.</desc>
+  </programme>
+  <programme start="20261219223000 +0000" stop="20261219230000 +0000" channel="disney-xd">
+    <title>Dragon Striker</title>
+    <sub-title>Dragon Fever</sub-title>
+    <desc>Key struggles to control his tama when the Shadows accuse the Knights of stealing Pregrina's diadem.</desc>
+  </programme>
+  <programme start="20261219230000 +0000" stop="20261219233000 +0000" channel="disney-xd">
+    <title>Dragon Striker</title>
+    <sub-title>Dragon Within, The</sub-title>
+    <desc>Key is given an ultimatum: to master his destructive tama or be expelled from Kal Asterock.</desc>
+  </programme>
+  <programme start="20261219233000 +0000" stop="20261220000000 +0000" channel="disney-xd">
+    <title>Dragon Striker</title>
+    <sub-title>Leech, The</sub-title>
+    <desc>After the mysterious attack on Falco, the evidence is stacking up against one of the Knights.</desc>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220003000 +0000" channel="disney-xd">
+    <title>Ice Age: A Mammoth Christmas</title>
+    <desc>When Manny convinces Sid that he is on the naughty list, Sid, Crash, Eddie and Peaches head to the North Pole to explain themselves to Santa Claus.</desc>
+  </programme>
+  <programme start="20261220003000 +0000" stop="20261220010000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Royal Pain</sub-title>
+    <desc>Kim must protect a spoiled prince from an ancient prophecy.</desc>
+    <episode-num system="xmltv_ns">107</episode-num>
+  </programme>
+  <programme start="20261220010000 +0000" stop="20261220013000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Coach Possible</sub-title>
+    <desc>Kim is competitive as the coach of Jim and Tim's soccer team.</desc>
+    <episode-num system="xmltv_ns">117</episode-num>
+  </programme>
+  <programme start="20261220013000 +0000" stop="20261220020000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Pain King vs. Cleopatra</sub-title>
+    <desc>A series of museum robberies links to Ron's wrestling heroes.</desc>
+    <episode-num system="xmltv_ns">118</episode-num>
+  </programme>
+  <programme start="20261220020000 +0000" stop="20261220023000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Monkey Fist Strikes</sub-title>
+    <desc>Ron battles his fear of monkeys when he meets Lord Monkey Fist and an army of ninjas.</desc>
+    <episode-num system="xmltv_ns">103</episode-num>
+  </programme>
+  <programme start="20261220023000 +0000" stop="20261220030000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>October 31st</sub-title>
+    <desc>Kim's little white lie takes on a physical form.</desc>
+    <episode-num system="xmltv_ns">121</episode-num>
+  </programme>
+  <programme start="20261220030000 +0000" stop="20261220033000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>All the News</sub-title>
+    <desc>Kim accidentally reveals that a popular TV star's stunt show is fake.</desc>
+    <episode-num system="xmltv_ns">110</episode-num>
+  </programme>
+  <programme start="20261220033000 +0000" stop="20261220040000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Kimitation Nation</sub-title>
+    <desc>Drakken creates an army of Kim clones.</desc>
+    <episode-num system="xmltv_ns">119</episode-num>
+  </programme>
+  <programme start="20261220040000 +0000" stop="20261220043000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>The Twin Factor</sub-title>
+    <desc>Kim must take her terrible twin brothers on a mission.</desc>
+    <episode-num system="xmltv_ns">108</episode-num>
+  </programme>
+  <programme start="20261220043000 +0000" stop="20261220050000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Animal Attraction</sub-title>
+    <desc>Kim takes a quiz to find her perfect mate; Señor Senior Sr. is out for revenge.</desc>
+    <episode-num system="xmltv_ns">109</episode-num>
+  </programme>
+  <programme start="20261220050000 +0000" stop="20261220053000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Monkey Ninjas in Space</sub-title>
+    <desc>Lord Monkey Fist attempts to kidnap a super-intelligent monkey astronaut.</desc>
+    <episode-num system="xmltv_ns">114</episode-num>
+  </programme>
+  <programme start="20261220053000 +0000" stop="20261220060000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Ron the Man</sub-title>
+    <desc>Evil technology turns Ron into a muscle-bound hulk.</desc>
+    <episode-num system="xmltv_ns">120</episode-num>
+  </programme>
+  <programme start="20261220060000 +0000" stop="20261220063000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Low Budget</sub-title>
+    <desc>Kim battles Frugal Lucre, the world's cheapest villain.</desc>
+    <episode-num system="xmltv_ns">115</episode-num>
+  </programme>
+  <programme start="20261220063000 +0000" stop="20261220070000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Naked Genius</sub-title>
+    <desc>A brain ray strikes Rufus, making him superintelligent.</desc>
+    <episode-num system="xmltv_ns">206</episode-num>
+  </programme>
+  <programme start="20261220070000 +0000" stop="20261220073000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Grudge Match</sub-title>
+    <desc>Kim and Ron go undercover to solve the disappearance of a robot from her dad's lab.</desc>
+    <episode-num system="xmltv_ns">203</episode-num>
+  </programme>
+  <programme start="20261220073000 +0000" stop="20261220080000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Two to Tutor</sub-title>
+    <desc>Kim is tutored in cooking; Junior is tutored in villainy.</desc>
+    <episode-num system="xmltv_ns">205</episode-num>
+  </programme>
+  <programme start="20261220080000 +0000" stop="20261220083000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>The Ron Factor</sub-title>
+    <desc>The Global Justice Network credits Ron for Kim's successes; Gemini tries to capture Ron.</desc>
+    <episode-num system="xmltv_ns">201</episode-num>
+  </programme>
+  <programme start="20261220083000 +0000" stop="20261220090000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Car Trouble</sub-title>
+    <desc>Kim has trouble passing her driving test; Drakken kidnaps Dr. Freeman.</desc>
+    <episode-num system="xmltv_ns">213</episode-num>
+  </programme>
+  <programme start="20261220090000 +0000" stop="20261220093000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Rufus in Show; Adventures in Rufus-Sitting</sub-title>
+    <desc>Kim and Ron infiltrate a dog show in search for a stolen diamond.</desc>
+    <episode-num system="xmltv_ns">207</episode-num>
+  </programme>
+  <programme start="20261220093000 +0000" stop="20261220100000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Job Unfair</sub-title>
+    <desc>Kim and Ron's school sponsors a mentoring program; Drakken and Shego steal a weather machine, with which to attack Canada.</desc>
+    <episode-num system="xmltv_ns">211</episode-num>
+  </programme>
+  <programme start="20261220100000 +0000" stop="20261220103000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>The Golden Years</sub-title>
+    <desc>Kim must escape her Nana in order to defeat Drakken's evil plan.</desc>
+    <episode-num system="xmltv_ns">210</episode-num>
+  </programme>
+  <programme start="20261220103000 +0000" stop="20261220110000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Virtu-Ron</sub-title>
+    <desc>Ron is sucked into a cybergame; the gang battles Wraithmaster with the help of Tunnel Lord.</desc>
+    <episode-num system="xmltv_ns">204</episode-num>
+  </programme>
+  <programme start="20261220110000 +0000" stop="20261220113000 +0000" channel="disney-xd">
+    <title>Bakugan</title>
+    <sub-title>Bunch of Misfits; Brawl or Nothing</sub-title>
+    <desc>Drago and Dan seem to be up to something; Mia's friends are surprised to find out that she's been hiding her brawling identity from her parents.</desc>
+  </programme>
+  <programme start="20261220113000 +0000" stop="20261220120000 +0000" channel="disney-xd">
+    <title>Yu-Gi-Oh! GO RUSH!!</title>
+    <sub-title>Home Away From Home</sub-title>
+    <desc>Yuhi, Yuamu and Yuga arrive in Goha City where they learn about the past, present and future of Rush Duels!</desc>
+  </programme>
+  <programme start="20261220120000 +0000" stop="20261220123000 +0000" channel="disney-xd">
+    <title>Beyblade X</title>
+    <sub-title>Another X</sub-title>
+    <desc>Xenon City will face annihilation if the Cross family is not defeated.</desc>
+  </programme>
+  <programme start="20261220123000 +0000" stop="20261220130000 +0000" channel="disney-xd">
+    <title>Chibiverse</title>
+    <sub-title>Mabel's Dream Date; Grandparent Napped; Space Race</sub-title>
+    <desc>Gyro Gearloose builds Mabel his dream date; Tater teams up with Perry the Platypus; Hailey explores the new pepperoni moon.</desc>
+  </programme>
+  <programme start="20261220130000 +0000" stop="20261220133000 +0000" channel="disney-xd">
+    <title>Pokémon the Series: Indigo League</title>
+    <sub-title>Showdown at Dark City</sub-title>
+    <desc>Ash and his friends arrive in Dark City, which appears to be a ghost town; the gang finds the reason behind the town's disrepair.</desc>
+    <episode-num system="xmltv_ns">139</episode-num>
+  </programme>
+  <programme start="20261220133000 +0000" stop="20261220140000 +0000" channel="disney-xd">
+    <title>Dragon Striker</title>
+    <sub-title>Welcome to Kal Asterock - Part 1</sub-title>
+    <desc>Key arrives at Kal Asterock expecting to walk in his mother's footsteps as the Dragon Striker.</desc>
+  </programme>
+  <programme start="20261220140000 +0000" stop="20261220143000 +0000" channel="disney-xd">
+    <title>Beyblade X</title>
+    <sub-title>Super-Champion Challenger Chooser Match</sub-title>
+    <desc>Frustrated after his battle against Lantz, Robin concentrates on training; when he tries to ask Tenka about a winning strategy, she snaps at him; a decider match is set to determine the challenger to Team Zodiac!</desc>
+  </programme>
+  <programme start="20261220143000 +0000" stop="20261220150000 +0000" channel="disney-xd">
+    <title>Beyblade X</title>
+    <sub-title>Unknown</sub-title>
+    <desc>Blader X and Ryu Isshin face off.</desc>
+  </programme>
+  <programme start="20261220150000 +0000" stop="20261220153000 +0000" channel="disney-xd">
+    <title>Beyblade X</title>
+    <sub-title>Foxes Enchant, Tanukis Bewitch</sub-title>
+    <desc>After hinting at some knowledge of how Team Persona reached 100 white stars, Yoko demands a third round of the Super Pinnacle Challenger Chooser; Multi accepts; Yoko might have an objectively higher skill, but Multi's got a crafty scheme!</desc>
+  </programme>
+  <programme start="20261220153000 +0000" stop="20261220160000 +0000" channel="disney-xd">
+    <title>Beyblade X</title>
+    <sub-title>Shiroboshi, Back Then</sub-title>
+    <desc>A young Tenka trains with her fellow students and looks up to Omega, an older woman.</desc>
+  </programme>
+  <programme start="20261220160000 +0000" stop="20261220163000 +0000" channel="disney-xd">
+    <title>Beyblade X</title>
+    <sub-title>Star Battle Grand Final</sub-title>
+    <desc>The day of the Star Battle grand final is here; but Blader X is accused of having his Courage Dran illegally modded and is banned from participating; but Team Persona has a plan!</desc>
+  </programme>
+  <programme start="20261220163000 +0000" stop="20261220170000 +0000" channel="disney-xd">
+    <title>Beyblade X</title>
+    <sub-title>Never Defeated</sub-title>
+    <desc>The second set of the Star Battle grand final is the fated showdown between Robin Kazami and Lantz Roji!</desc>
+  </programme>
+  <programme start="20261220170000 +0000" stop="20261220173000 +0000" channel="disney-xd">
+    <title>Beyblade X</title>
+    <sub-title>Supernova</sub-title>
+    <desc>Before their battle, Tenka suggests that Jaxon should go up against Omega; however, her team know how she really feels, and with their support, Tenka agrees to challenge Omega.</desc>
+  </programme>
+  <programme start="20261220173000 +0000" stop="20261220180000 +0000" channel="disney-xd">
+    <title>Beyblade X</title>
+    <sub-title>Star Devourer</sub-title>
+    <desc>Tenka lost to Omega; who will face off against the Team Zodiac leader now? The audience holds their breath and watches as an unexpected individual takes to the stage!</desc>
+  </programme>
+  <programme start="20261220180000 +0000" stop="20261220183000 +0000" channel="disney-xd">
+    <title>Beyblade X</title>
+    <sub-title>Annihilation</sub-title>
+    <desc>With the victory duel now over, life in X City has returned to normal; Team Persona is now back to being a trio once again; a Challenge Battle where Kamen X defeats challengers one after another; the 100th challenger to appear is formidable.</desc>
+  </programme>
+  <programme start="20261220183000 +0000" stop="20261220190000 +0000" channel="disney-xd">
+    <title>Beyblade X</title>
+    <sub-title>Another X</sub-title>
+    <desc>Xenon City will face annihilation if the Cross family is not defeated.</desc>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220193000 +0000" channel="disney-xd">
+    <title>Beyblade X</title>
+    <sub-title>Bey of the Future</sub-title>
+    <desc>Jaxon is in a heated match against Eight Cross; Eight's Bey, Mirage Clock, is designed with future technology and is said to be able to stop time.</desc>
+  </programme>
+  <programme start="20261220193000 +0000" stop="20261220200000 +0000" channel="disney-xd">
+    <title>Beyblade X</title>
+    <sub-title>Wolf and Sun</sub-title>
+    <desc>Three and Four Cross challenge Ginro to a battle; the Cross twins use the Bey Umbra Sol which changes shape like the sun during an eclipse.</desc>
+  </programme>
+  <programme start="20261220200000 +0000" stop="20261220203000 +0000" channel="disney-xd">
+    <title>Beyblade X</title>
+    <sub-title>Challenge from the Future</sub-title>
+    <desc>While the Pro Bladers of Xenon City are gearing up for a showdown with the Cross family, Team Persona receive a message.</desc>
+  </programme>
+  <programme start="20261220203000 +0000" stop="20261220210000 +0000" channel="disney-xd">
+    <title>Beyblade X</title>
+    <sub-title>As the Super-Champions</sub-title>
+    <desc>As the mutual revenge match against the Cross family looms nearer, Team Persona train with their new Bey in hand.</desc>
+  </programme>
+  <programme start="20261220210000 +0000" stop="20261220213000 +0000" channel="disney-xd">
+    <title>Beyblade X</title>
+    <sub-title>Tarnished Phoenix</sub-title>
+    <desc>Blaze Fujiwara listens to Karla describe her battle with the Cross family and learns about Zero Cross' theories on destruction and the future.</desc>
+  </programme>
+  <programme start="20261220213000 +0000" stop="20261220220000 +0000" channel="disney-xd">
+    <title>Beyblade X</title>
+    <sub-title>Savior of Xenon City</sub-title>
+    <desc>Packun livestreams himself sneaking into True X; in the basement, he meets Five Cross and battles him with his new Copy Bey.</desc>
+  </programme>
+  <programme start="20261220220000 +0000" stop="20261220223000 +0000" channel="disney-xd">
+    <title>Beyblade X</title>
+    <sub-title>The End of the Demon Dragon</sub-title>
+    <desc>Khrome wakes from a nightmare only to be knocked unconscious by Byte; Khrome awakens in the True X Tower, where One Kurosu demands his help to achieve the fastest Xtreme Dash in history using a revolutionary new futuristic Bey.</desc>
+  </programme>
+  <programme start="20261220223000 +0000" stop="20261220230000 +0000" channel="disney-xd">
+    <title>Beyblade X</title>
+    <sub-title>Counterattack Beacon</sub-title>
+    <desc>Sigrid and Ciel visit Persona, hoping to ask Multi for help customizing the Bey entrusted to Sigrid by Ginro.</desc>
+  </programme>
+  <programme start="20261220230000 +0000" stop="20261220233000 +0000" channel="disney-xd">
+    <title>Beyblade X</title>
+    <sub-title>Pro Bladers</sub-title>
+    <desc>Blading fans watch the fierce showdown between Pro Bladers and the Cross family.</desc>
+  </programme>
+  <programme start="20261220233000 +0000" stop="20261221000000 +0000" channel="disney-xd">
+    <title>Beyblade X</title>
+    <sub-title>Crafter vs. Crafter</sub-title>
+    <desc>Five Cross shows up at Komaba Sushi to demand a battle with Jaxon.</desc>
+  </programme>
+  <programme start="20261221000000 +0000" stop="20261221003000 +0000" channel="disney-xd">
+    <title>Movie</title>
+    <sub-title>Olaf's Frozen Adventure</sub-title>
+    <desc>When the kingdom of Arendelle empties out for the holiday season, Anna and Elsa realize that they have no family traditions of their own. So Olaf sets out on a merry mission to bring home the very best traditions and save Christmas.</desc>
+  </programme>
+  <programme start="20261221003000 +0000" stop="20261221010000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>Ask Zack</sub-title>
+    <desc>Zack becomes the anonymous writer of the school newspaper's advice column.</desc>
+    <episode-num system="xmltv_ns">224</episode-num>
+  </programme>
+  <programme start="20261221010000 +0000" stop="20261221013000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>That's So Suite Life of Hannah Montana</sub-title>
+    <desc>While stranded at the Tipton, Raven Baxter (Raven-Symoné) has a vision that Cody is in danger; Hannah Montana (Miley Cyrus) arrives at the hotel.</desc>
+    <episode-num system="xmltv_ns">218</episode-num>
+  </programme>
+  <programme start="20261221013000 +0000" stop="20261221020000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>What the Hey</sub-title>
+    <desc>Zack and Bob try to convince Cody to skip school and go to the mall.</desc>
+    <episode-num system="xmltv_ns">217</episode-num>
+  </programme>
+  <programme start="20261221020000 +0000" stop="20261221023000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>A Midsummer's Nightmare</sub-title>
+    <desc>Zack and Cody are horrified when Carey is appointed assistant director of the school play.</desc>
+    <episode-num system="xmltv_ns">211</episode-num>
+  </programme>
+  <programme start="20261221023000 +0000" stop="20261221030000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>Volley Dad</sub-title>
+    <desc>Zack and Cody's father is in town, and all three must deal with Mom dating a new boyfriend.</desc>
+    <episode-num system="xmltv_ns">227</episode-num>
+  </programme>
+  <programme start="20261221030000 +0000" stop="20261221033000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>Loosely Ballroom</sub-title>
+    <desc>Mr. Moseby organizes a ballroom dancing competition to help raise money for a party.</desc>
+    <episode-num system="xmltv_ns">225</episode-num>
+  </programme>
+  <programme start="20261221033000 +0000" stop="20261221040000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>Scary Movie</sub-title>
+    <desc>Zack has nightmares after seeing a scary movie; London meets a boy she really likes.</desc>
+    <episode-num system="xmltv_ns">228</episode-num>
+  </programme>
+  <programme start="20261221040000 +0000" stop="20261221043000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>Ah, Wilderness</sub-title>
+    <desc>Zack steals Cody's spotlight when on a camping trip with Mr. Mosby. London and Maddie fight over a boy that they both like.</desc>
+    <episode-num system="xmltv_ns">230</episode-num>
+  </programme>
+  <programme start="20261221043000 +0000" stop="20261221050000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>Birdman of Boston</sub-title>
+    <desc>Zack and Cody find a hawk and its nest on the edge of London's balcony.</desc>
+    <episode-num system="xmltv_ns">220</episode-num>
+  </programme>
+  <programme start="20261221050000 +0000" stop="20261221053000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>Nurse Zack</sub-title>
+    <desc>When Cody and Carrie catch the flu, Zack has to take care of them. The entire staff of the Tipton Hotel goes crazy trying to impress Mr. Moseby for Employee of the Month.</desc>
+    <episode-num system="xmltv_ns">229</episode-num>
+  </programme>
+  <programme start="20261221053000 +0000" stop="20261221060000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>Club Twin</sub-title>
+    <desc>Zack and Cody decide to open a teen club at the Tipton; London needs help naming her new cosmetics line.</desc>
+    <episode-num system="xmltv_ns">231</episode-num>
+  </programme>
+  <programme start="20261221060000 +0000" stop="20261221063000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>Risk It All</sub-title>
+    <desc>Zack and Cody become contestants on an elaborate local game show, while Maddie tries to retrieve her angry email that London sent to Mr. Moseby.</desc>
+    <episode-num system="xmltv_ns">234</episode-num>
+  </programme>
+  <programme start="20261221063000 +0000" stop="20261221070000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>Nugget of History</sub-title>
+    <desc>Mr. Moseby's grandmother helps Zack with a school report; Mr. Tipton makes London get a job.</desc>
+    <episode-num system="xmltv_ns">236</episode-num>
+  </programme>
+  <programme start="20261221070000 +0000" stop="20261221073000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>Miniature Golf</sub-title>
+    <desc>Zack and Cody go miniature golfing on a double date; London joins a book club; Carey tries to live healthier.</desc>
+    <episode-num system="xmltv_ns">232</episode-num>
+  </programme>
+  <programme start="20261221073000 +0000" stop="20261221080000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>Health &amp;amp; Fitness</sub-title>
+    <desc>Staff members examine their eating habits; Maddie and London take part in a charity fashion show.</desc>
+    <episode-num system="xmltv_ns">226</episode-num>
+  </programme>
+  <programme start="20261221080000 +0000" stop="20261221083000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>Back in the Game</sub-title>
+    <desc>A wheelchair basketball team visits the Tipton and plays against Zack and Cody's team.</desc>
+    <episode-num system="xmltv_ns">237</episode-num>
+  </programme>
+  <programme start="20261221083000 +0000" stop="20261221090000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>The Suite Life Goes Hollywood</sub-title>
+    <desc>Zack and Cody are discovered by a talent scout, and when they go to Hollywood to record a pilot film about their lives, the staff of the Tipton decide to go along.</desc>
+    <episode-num system="xmltv_ns">238</episode-num>
+  </programme>
+  <programme start="20261221090000 +0000" stop="20261221093000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>The Suite Life Goes Hollywood</sub-title>
+    <desc>Zack and Cody have a chance to become stars in a show about their lives. However, when the recording all goes horribly wrong, they find themselves heading back to their lives at the Tipton.</desc>
+    <episode-num system="xmltv_ns">239</episode-num>
+  </programme>
+  <programme start="20261221093000 +0000" stop="20261221100000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>I Want My Mummy</sub-title>
+    <desc>London returns from Peru with ancient artifacts and a mummy that will go on display at the Tipton.</desc>
+    <episode-num system="xmltv_ns">235</episode-num>
+  </programme>
+  <programme start="20261221100000 +0000" stop="20261221103000 +0000" channel="disney-xd">
+    <title>Tangled: The Series</title>
+    <sub-title>What the Hair?!</sub-title>
+    <desc>Rapunzel and Cassandra go to a wizard's cottage to learn what has happened to Rapunzel's hair.</desc>
+    <episode-num system="xmltv_ns">101</episode-num>
+  </programme>
+  <programme start="20261221103000 +0000" stop="20261221110000 +0000" channel="disney-xd">
+    <title>Tangled: The Series</title>
+    <sub-title>Rapunzel's Enemy</sub-title>
+    <desc>After Rapunzel gets booed, she becomes determined to win over her naysayer, a little old man who is loved by everyone in the kingdom.</desc>
+    <episode-num system="xmltv_ns">102</episode-num>
+  </programme>
+</tv>

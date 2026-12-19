@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tv>
+  <channel id="syfy-east">
+    <display-name>Syfy East</display-name>
+    <icon src="https://cdn.tvpassport.com/image/station/240x135/v2/s11097_h15_ae.png"/>
+  </channel>
+  <programme start="20261218110000 +0000" stop="20261218113000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Nothing in the Dark</sub-title>
+    <desc>An aged recluse hides in her home fearing the arrival of death. With Robert Redford.</desc>
+    <episode-num system="xmltv_ns">81</episode-num>
+  </programme>
+  <programme start="20261218113000 +0000" stop="20261218123000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>I Dream of Genie</sub-title>
+    <desc>A man considers several possibilities when he is offered one wish by a genie in a magic lamp. With Jack Albertson.</desc>
+    <episode-num system="xmltv_ns">12</episode-num>
+  </programme>
+  <programme start="20261218123000 +0000" stop="20261218130000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Spur of the Moment</sub-title>
+    <desc>While horseback riding, a wealthy girl is nearly run down by another woman, who chases her.</desc>
+    <episode-num system="xmltv_ns">123</episode-num>
+  </programme>
+  <programme start="20261218130000 +0000" stop="20261218133000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Dead Man's Shoes</sub-title>
+    <desc>A down-and-out man steals the fancy shoes from the body of a murdered gangster and finds himself living in the dead man's footsteps.</desc>
+    <episode-num system="xmltv_ns">83</episode-num>
+  </programme>
+  <programme start="20261218133000 +0000" stop="20261218140000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Nightmare at 20,000 Feet</sub-title>
+    <desc>A man recovering from a nervous breakdown sees a horrifying creature on the wing of his plane. With William Shatner.</desc>
+    <episode-num system="xmltv_ns">105</episode-num>
+  </programme>
+  <programme start="20261218140000 +0000" stop="20261218143000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Dust</sub-title>
+    <desc>An unscrupulous traveling salesman sells some magic dust he claims will save a man due to hang for killing a little girl during a drunken spree.</desc>
+    <episode-num system="xmltv_ns">48</episode-num>
+  </programme>
+  <programme start="20261218143000 +0000" stop="20261218150000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>The Prime Mover</sub-title>
+    <desc>Two men try to make their fortune at Las Vegas from the power one of them has to move inanimate objects.</desc>
+    <episode-num system="xmltv_ns">57</episode-num>
+  </programme>
+  <programme start="20261218150000 +0000" stop="20261218170000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>Strays</sub-title>
+    <desc>Abandoned by his lowlife owner, Doug, a naive but lovable dog named Reggie falls in with a gang of strays. Determined to seek revenge, Reggie and his new canine pals embark on an epic adventure to get him home and make Doug pay for his dirty deed.</desc>
+  </programme>
+  <programme start="20261218170000 +0000" stop="20261218193000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>News of the World</sub-title>
+    <desc>A Civil War veteran agrees to escort a 10-year-old girl across the harsh and unforgiving plains of Texas. However, the long journey turns into a fight for survival as the traveling companions encounter danger at every turn -- both human and natural.</desc>
+  </programme>
+  <programme start="20261218193000 +0000" stop="20261218220000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>The Last Voyage of the Demeter</sub-title>
+    <desc>The crew of the merchant ship Demeter sets sail from Carpathia to London to deliver a cargo of 50 unmarked wooden crates. However, they soon discover they're not alone as Dracula's unholy presence turns the trip into a nightmarish fight for survival.</desc>
+  </programme>
+  <programme start="20261218220000 +0000" stop="20261219000000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>1992</sub-title>
+    <desc>Mercer is trying to rebuild his life and his relationship with his son amid the turbulent Los Angeles riots in 1992. Across town, another father and son put their own strained relationship to the test as they plan a risky heist where Mercer works.</desc>
+  </programme>
+  <programme start="20261219000000 +0000" stop="20261219023000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>Monkey Man</sub-title>
+    <desc>After years of suppressed rage, an underground fighter discovers a way to infiltrate the enclave of the city's sinister elite. He soon embarks on an explosive campaign of retribution to settle the score with the men who took everything from him.</desc>
+  </programme>
+  <programme start="20261219023000 +0000" stop="20261219053000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>The Northman</sub-title>
+    <desc>Prince Amleth is on the verge of becoming a man when his father is brutally murdered by his uncle, who kidnaps the boy's mother. Two decades later, Amleth is now a Viking who's on a mission to save his mother, kill his uncle and avenge his father.</desc>
+  </programme>
+  <programme start="20261219053000 +0000" stop="20261219080000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>Asteroid City</sub-title>
+    <desc>World-changing events spectacularly disrupt the itinerary of a Junior Stargazer/Space Cadet convention in an American desert town circa 1955.</desc>
+  </programme>
+  <programme start="20261219080000 +0000" stop="20261219083000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>People Are Alike All Over</sub-title>
+    <desc>An astronaut (Roddy McDowall) experiences Martian hospitality.</desc>
+    <episode-num system="xmltv_ns">25</episode-num>
+  </programme>
+  <programme start="20261219083000 +0000" stop="20261219090000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>The Night of the Meek</sub-title>
+    <desc>A drunken department-store Santa (Art Carney) finds a magic bag of gifts.</desc>
+    <episode-num system="xmltv_ns">47</episode-num>
+  </programme>
+  <programme start="20261219090000 +0000" stop="20261219093000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Hocus Pocus &amp;amp; Frisby</sub-title>
+    <desc>Mr. Frisby impresses quite a few people with his vivid imagination.</desc>
+    <episode-num system="xmltv_ns">97</episode-num>
+  </programme>
+  <programme start="20261219093000 +0000" stop="20261219103000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>In His Image</sub-title>
+    <desc>A scientist (George Grizzard) creates a near-perfect mechanical man endowed with all the qualities he feels he is lacking.</desc>
+    <episode-num system="xmltv_ns">1</episode-num>
+  </programme>
+  <programme start="20261219103000 +0000" stop="20261219110000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Twenty-Two</sub-title>
+    <desc>A young woman complains of a recurring nightmare in which she always ends up in Room 22 - the hospital morgue.</desc>
+    <episode-num system="xmltv_ns">53</episode-num>
+  </programme>
+  <programme start="20261219110000 +0000" stop="20261219120000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Death Ship</sub-title>
+    <desc>Three astronauts discover the wreckage of a ship identical to their own on an unexplored planet. With Jack Klugman.</desc>
+    <episode-num system="xmltv_ns">5</episode-num>
+  </programme>
+  <programme start="20261219120000 +0000" stop="20261219130000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Jess-Belle</sub-title>
+    <desc>A girl (Anne Francis) strikes a bargain with a witch to win a young man's heart. With James Best, Jeanette Nolan.</desc>
+    <episode-num system="xmltv_ns">4</episode-num>
+  </programme>
+  <programme start="20261219130000 +0000" stop="20261219133000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>What You Need</sub-title>
+    <desc>A down-and-out man tries to turn another man's ability to tell the future into a money-making scheme.</desc>
+    <episode-num system="xmltv_ns">12</episode-num>
+  </programme>
+  <programme start="20261219133000 +0000" stop="20261219140000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Probe 7: Over &amp;amp; Out</sub-title>
+    <desc>An astronaut (Richard Basehart) learns war has killed his people.</desc>
+    <episode-num system="xmltv_ns">112</episode-num>
+  </programme>
+  <programme start="20261219140000 +0000" stop="20261219163000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>Asteroid City</sub-title>
+    <desc>World-changing events spectacularly disrupt the itinerary of a Junior Stargazer/Space Cadet convention in an American desert town circa 1955.</desc>
+  </programme>
+  <programme start="20261219163000 +0000" stop="20261219183000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>The Last Sharknado: It's About Time</sub-title>
+    <desc>Our hero Fin has battled sharks all over the globe, but in this last installment he will tackle the final shark-tier - time travel.</desc>
+  </programme>
+  <programme start="20261219183000 +0000" stop="20261219203000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>1992</sub-title>
+    <desc>Mercer is trying to rebuild his life and his relationship with his son amid the turbulent Los Angeles riots in 1992. Across town, another father and son put their own strained relationship to the test as they plan a risky heist where Mercer works.</desc>
+  </programme>
+  <programme start="20261219203000 +0000" stop="20261219233000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>Snowpiercer</sub-title>
+    <desc>A post-apocalyptic ice age forces humanity's last survivors aboard a globe-spanning supertrain. One man will risk everything to lead a revolt for control of the engine and the future of the world.</desc>
+  </programme>
+  <programme start="20261219233000 +0000" stop="20261220023000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>The Northman</sub-title>
+    <desc>Prince Amleth is on the verge of becoming a man when his father is brutally murdered by his uncle, who kidnaps the boy's mother. Two decades later, Amleth is now a Viking who's on a mission to save his mother, kill his uncle and avenge his father.</desc>
+  </programme>
+  <programme start="20261220023000 +0000" stop="20261220050000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>The Crow</sub-title>
+    <desc>Soulmates Eric Draven and Shelly Webster are brutally murdered when the demons of her dark past catch up with them. Traversing the worlds of the living and the dead, Draven returns to seek bloody revenge against the killers.</desc>
+  </programme>
+  <programme start="20261220050000 +0000" stop="20261220070000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>The Last Sharknado: It's About Time</sub-title>
+    <desc>Our hero Fin has battled sharks all over the globe, but in this last installment he will tackle the final shark-tier - time travel.</desc>
+  </programme>
+  <programme start="20261220070000 +0000" stop="20261220073000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>And When the Sky Was Opened</sub-title>
+    <desc>Three astronauts, returning from man's first space flight, can not remember the events of their trip; they begin to disappear one by one.</desc>
+    <episode-num system="xmltv_ns">11</episode-num>
+  </programme>
+  <programme start="20261220073000 +0000" stop="20261220080000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Steel</sub-title>
+    <desc>Two small-time promoters find that their fighter can't meet his opponent in the ring. With Lee Marvin.</desc>
+    <episode-num system="xmltv_ns">104</episode-num>
+  </programme>
+  <programme start="20261220080000 +0000" stop="20261220090000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Mute</sub-title>
+    <desc>Parents raise their daughter (Ann Jillian) without verbal communication in order to fully develop her telepathic powers.</desc>
+    <episode-num system="xmltv_ns">3</episode-num>
+  </programme>
+  <programme start="20261220090000 +0000" stop="20261220093000 +0000" channel="syfy-east">
+    <title>CSN Mint - 2027 Silver Eagles MS70 First Strike Presale</title>
+    <desc>Be among the first to reserve the new 2027 Silver American Eagle! CSN Mint offers these stunning coins certified PERFECT MS70 First Strike by ANACS, individually numbered out of 35,000; don't miss this exclusive presale opportunity!</desc>
+  </programme>
+  <programme start="20261220093000 +0000" stop="20261220100000 +0000" channel="syfy-east">
+    <title>Tired of Aging? Super Pill's Secret to Lasting Youth &amp;amp; Vitality!</title>
+    <desc>Tired of feeling old? Discover The Super Pill! 6 elite formulas packed with clinically studied ingredients for revolutionary heart, brain, joint, immune, skin, and eye health. Don't just age-thrive! Unlock your ultimate vitality and well-being today.</desc>
+  </programme>
+  <programme start="20261220100000 +0000" stop="20261220103000 +0000" channel="syfy-east">
+    <title>Inogen Portable Oxygen - No More Tanks!</title>
+    <desc>Regain independence and enjoy greater mobility with the compact design and long-lasting battery of portable oxygen.</desc>
+  </programme>
+  <programme start="20261220103000 +0000" stop="20261220110000 +0000" channel="syfy-east">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261220110000 +0000" stop="20261220120000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>On Thursday We Leave for Home</sub-title>
+    <desc>The leader (James Whitmore) of a colony stranded on an asteroid resists rescue. With James Broderick.</desc>
+    <episode-num system="xmltv_ns">16</episode-num>
+  </programme>
+  <programme start="20261220120000 +0000" stop="20261220123000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Five Characters in Search of an Exit</sub-title>
+    <desc>Five people - a ballet dancer, a major, a clown, a tramp and a bagpipe player - trapped in a featureless enclosure with no idea how they got there attempt to escape.</desc>
+    <episode-num system="xmltv_ns">79</episode-num>
+  </programme>
+  <programme start="20261220123000 +0000" stop="20261220130000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Walking Distance</sub-title>
+    <desc>A man's need to escape the pressure of his work takes him back to his childhood.</desc>
+    <episode-num system="xmltv_ns">5</episode-num>
+  </programme>
+  <programme start="20261220130000 +0000" stop="20261220140000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>The Parallel</sub-title>
+    <desc>An astronaut (Steve Forrest) arrives in a world much like his own -- except for a few small differences. With Frank Aletter.</desc>
+    <episode-num system="xmltv_ns">11</episode-num>
+  </programme>
+  <programme start="20261220140000 +0000" stop="20261220143000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>The Jeopardy Room</sub-title>
+    <desc>An assassin plots a unique death for a defector (Martin Landau).</desc>
+    <episode-num system="xmltv_ns">132</episode-num>
+  </programme>
+  <programme start="20261220143000 +0000" stop="20261220150000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Time Enough at Last</sub-title>
+    <desc>Unique circumstances allow a meek bank teller to indulge his passion for reading. With Burgess Meredith.</desc>
+    <episode-num system="xmltv_ns">8</episode-num>
+  </programme>
+  <programme start="20261220150000 +0000" stop="20261220153000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Queen of the Nile</sub-title>
+    <desc>The everlasting youth of a movie star arouses the curiosity of a magazine writer.</desc>
+    <episode-num system="xmltv_ns">126</episode-num>
+  </programme>
+  <programme start="20261220153000 +0000" stop="20261220173000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>Please Don't Destroy: The Treasure of Foggy Mountain</sub-title>
+    <desc>It follows three friends who live together. When they realize that they don't like their life trajectory, they set off to find a gold treasure that is rumored to be buried in the nearby mountain.</desc>
+  </programme>
+  <programme start="20261220173000 +0000" stop="20261220203000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>Snowpiercer</sub-title>
+    <desc>A post-apocalyptic ice age forces humanity's last survivors aboard a globe-spanning supertrain. One man will risk everything to lead a revolt for control of the engine and the future of the world.</desc>
+  </programme>
+  <programme start="20261220203000 +0000" stop="20261220230000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>Never Let Go</sub-title>
+    <desc>When an unspeakable evil takes over the world, the only protection for a mother and her twin sons is their house and strong bond. Needing to stay connected at all times, they tether themselves with ropes, clinging to one another and never letting go.</desc>
+  </programme>
+  <programme start="20261220230000 +0000" stop="20261221013000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>The Crow</sub-title>
+    <desc>Soulmates Eric Draven and Shelly Webster are brutally murdered when the demons of her dark past catch up with them. Traversing the worlds of the living and the dead, Draven returns to seek bloody revenge against the killers.</desc>
+  </programme>
+  <programme start="20261221013000 +0000" stop="20261221050000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>Kingsman: The Golden Circle</sub-title>
+    <desc>With their headquarters destroyed and the world held hostage, members of Kingsman join forces with their American counterparts to battle a ruthless and common enemy.</desc>
+  </programme>
+  <programme start="20261221050000 +0000" stop="20261221073000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>Lisa Frankenstein</sub-title>
+    <desc>A misunderstood teenager and a reanimated corpse embark on a murderous journey to find love, happiness and a few missing body parts.</desc>
+  </programme>
+  <programme start="20261221073000 +0000" stop="20261221080000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Mr. Dingle, the Strong</sub-title>
+    <desc>A timid man (Burgess Meredith) acquires superhuman strength; with Don Rickles.</desc>
+    <episode-num system="xmltv_ns">55</episode-num>
+  </programme>
+  <programme start="20261221080000 +0000" stop="20261221083000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>A Penny for Your Thoughts</sub-title>
+    <desc>Timid bank clerk Victor Pool discovers that a coin that lands on its edge as he pays for a paper leaves him with the power to read minds.</desc>
+    <episode-num system="xmltv_ns">52</episode-num>
+  </programme>
+  <programme start="20261221083000 +0000" stop="20261221090000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Ring-a-Ding Girl</sub-title>
+    <desc>Movie star Bunny Blake receives an opal ring from her hometown fan club which enables her to see images of her friends and family.</desc>
+    <episode-num system="xmltv_ns">116</episode-num>
+  </programme>
+  <programme start="20261221090000 +0000" stop="20261221093000 +0000" channel="syfy-east">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20261221093000 +0000" stop="20261221100000 +0000" channel="syfy-east">
+    <title>Bathroom Makeover</title>
+    <desc>Transform your bath affordably in just one day!</desc>
+  </programme>
+  <programme start="20261221100000 +0000" stop="20261221103000 +0000" channel="syfy-east">
+    <title>Tired of Aging? Super Pill's Secret to Lasting Youth &amp;amp; Vitality!</title>
+    <desc>Tired of feeling old? Discover The Super Pill! 6 elite formulas packed with clinically studied ingredients for revolutionary heart, brain, joint, immune, skin, and eye health. Don't just age-thrive! Unlock your ultimate vitality and well-being today.</desc>
+  </programme>
+  <programme start="20261221103000 +0000" stop="20261221110000 +0000" channel="syfy-east">
+    <title>CSN Mint - 2027 Silver Eagles MS70 First Strike Presale</title>
+    <desc>Be among the first to reserve the new 2027 Silver American Eagle! CSN Mint offers these stunning coins certified PERFECT MS70 First Strike by ANACS, individually numbered out of 35,000; don't miss this exclusive presale opportunity!</desc>
+  </programme>
+</tv>

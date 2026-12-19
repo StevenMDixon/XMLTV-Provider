@@ -1,0 +1,629 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tv>
+  <channel id="cn-east">
+    <display-name>Cn East</display-name>
+    <icon src="https://cdn.tvpassport.com/image/station/240x135/v2/s60048_h15_ac.png"/>
+  </channel>
+  <programme start="20261218110000 +0000" stop="20261218112800 +0000" channel="cn-east">
+    <title>Batwheels</title>
+    <sub-title>Calling All Batmobiles</sub-title>
+    <desc>When the vilest villains of Gotham team up to create an unstoppable crime-committing car, Bam turns to Batman's past Batmobiles for help.</desc>
+  </programme>
+  <programme start="20261218112800 +0000" stop="20261218114000 +0000" channel="cn-east">
+    <title>Regular Show</title>
+    <sub-title>The Postcard</sub-title>
+    <desc>High Five Ghost hopes to reunite with a lady from his past.</desc>
+    <episode-num system="xmltv_ns">144</episode-num>
+  </programme>
+  <programme start="20261218114000 +0000" stop="20261218115600 +0000" channel="cn-east">
+    <title>Regular Show</title>
+    <sub-title>Rigby in the Sky With Burrito</sub-title>
+    <desc>Before his high school reunion, Rigby hopes to accomplish something he said he would do.</desc>
+    <episode-num system="xmltv_ns">139</episode-num>
+  </programme>
+  <programme start="20261218115600 +0000" stop="20261218120000 +0000" channel="cn-east">
+    <title>The Heroic Quest of the Valiant Prince Ivandoe</title>
+    <sub-title>The Prince and the Raspberry Fairy</sub-title>
+    <desc>Whilst escaping from a grizzly bear, Ivandoe and Bert fall into an underground cave where a large Troll-woman in a party dress keeps them captive in order to play with them like dolls.</desc>
+  </programme>
+  <programme start="20261218120000 +0000" stop="20261218121200 +0000" channel="cn-east">
+    <title>Regular Show</title>
+    <sub-title>Journey to the Bottom of the Crash Pit</sub-title>
+    <desc>The guys must retrieve the park video camera from the bottom of the crash pit.</desc>
+    <episode-num system="xmltv_ns">140</episode-num>
+  </programme>
+  <programme start="20261218121200 +0000" stop="20261218122800 +0000" channel="cn-east">
+    <title>Regular Show</title>
+    <sub-title>Saving Time</sub-title>
+    <desc>Mordecai and Rigby are in charge of changing the clocks in the park for daylight saving time.</desc>
+    <episode-num system="xmltv_ns">146</episode-num>
+  </programme>
+  <programme start="20261218122800 +0000" stop="20261218124000 +0000" channel="cn-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Origins</sub-title>
+    <desc>When Mom and Dad struggle to keep hyperactive, toddler-aged Gumball from trashing the house and exhausting them, they decide to buy him a pet.</desc>
+    <episode-num system="xmltv_ns">77</episode-num>
+  </programme>
+  <programme start="20261218124000 +0000" stop="20261218125600 +0000" channel="cn-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Origins</sub-title>
+    <desc>Via the sewers, Darwin finds himself flushed out to sea; he is terrified but determined to make his way back to the Wattersons; a fish can't get very far on land, so Darwin does millions of years of evolution in a matter of hours.</desc>
+    <episode-num system="xmltv_ns">78</episode-num>
+  </programme>
+  <programme start="20261218125600 +0000" stop="20261218130800 +0000" channel="cn-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Girlfriend</sub-title>
+    <desc>When Jamie decides she needs to have a sweetheart, she targets Darwin as the best candidate.</desc>
+    <episode-num system="xmltv_ns">82</episode-num>
+  </programme>
+  <programme start="20261218130800 +0000" stop="20261218132400 +0000" channel="cn-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Advice</sub-title>
+    <desc>Gumball and Darwin try to cheer up Mr. Small, who feels depressed because he believes he has not inspired his students.</desc>
+    <episode-num system="xmltv_ns">80</episode-num>
+  </programme>
+  <programme start="20261218132400 +0000" stop="20261218133600 +0000" channel="cn-east">
+    <title>Teen Titans Go!</title>
+    <sub-title>Let's Get Serious</sub-title>
+    <desc>When the members of Young Justice take out the H.I.V.E. while the Titans joke around, Robin forces the team to become more serious.</desc>
+  </programme>
+  <programme start="20261218133600 +0000" stop="20261218135200 +0000" channel="cn-east">
+    <title>Teen Titans Go!</title>
+    <sub-title>Tamaranian Vacation</sub-title>
+    <desc>The Titans visit Starfire's home world of Tamaran to try and learn what makes her so sweet and loving.</desc>
+  </programme>
+  <programme start="20261218135200 +0000" stop="20261218140400 +0000" channel="cn-east">
+    <title>Teen Titans Go!</title>
+    <sub-title>Rocks and Water</sub-title>
+    <desc>Raven and Beast Boy are surprised to discover that their exes, Terra and Aqualad, are dating each other.</desc>
+  </programme>
+  <programme start="20261218140400 +0000" stop="20261218141600 +0000" channel="cn-east">
+    <title>We Baby Bears</title>
+    <sub-title>Worlds Apart Pt3: Panda Goes West</sub-title>
+    <desc>After a mishap with Malin's teleport cannon, Panda lands in a cowboy world of cacti; can he get home, and do cowboy worlds even have Wi-Fi?</desc>
+  </programme>
+  <programme start="20261218141600 +0000" stop="20261218143200 +0000" channel="cn-east">
+    <title>We Baby Bears</title>
+    <sub-title>Worlds Apart Pt4: Ice Bear v. Cyber City</sub-title>
+    <desc>Ice Bear must traverse a dangerous city alongside a sworn enemy to reunite with his bros.</desc>
+  </programme>
+  <programme start="20261218143200 +0000" stop="20261218144000 +0000" channel="cn-east">
+    <title>Grizzy and the Lemmings</title>
+    <sub-title>Musical Discord</sub-title>
+    <desc>The Lemmings improvise a trampoline with bagpipes, only each jump is accompanied by a deafening outburst.</desc>
+  </programme>
+  <programme start="20261218144000 +0000" stop="20261218144800 +0000" channel="cn-east">
+    <title>Grizzy and the Lemmings</title>
+    <sub-title>A Bear in the Sheepfold</sub-title>
+    <desc>Grizzy puts a stop to the Lemmings' furious rodeo game on a sheep; annoyed, they decide to banish the bear to the bottom of the castle dungeons while he's taking a nap; in his prison, Grizzy finds a magic shepherd's crook.</desc>
+  </programme>
+  <programme start="20261218144800 +0000" stop="20261218150000 +0000" channel="cn-east">
+    <title>Grizzy and the Lemmings</title>
+    <sub-title>Jelly World</sub-title>
+    <desc>While fighting over a jelly cake, Grizzy banishes the lemmings to the castle dungeons and the rodents discover a passageway leading to a secret elfin room.</desc>
+  </programme>
+  <programme start="20261218150000 +0000" stop="20261218153000 +0000" channel="cn-east">
+    <title>What's New Scooby-Doo?</title>
+    <sub-title>Gold Paw</sub-title>
+    <desc>The gang's visit to Fort Knox uncovers a priceless monster.</desc>
+    <episode-num system="onscreen">39A</episode-num>
+  </programme>
+  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="cn-east">
+    <title>What's New Scooby-Doo?</title>
+    <sub-title>E-Scream</sub-title>
+    <desc>The gang has an encounter with some video game characters.</desc>
+    <episode-num system="onscreen">40A</episode-num>
+  </programme>
+  <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="cn-east">
+    <title>Scooby-Doo, Where Are You!</title>
+    <sub-title>Who's Afraid of the Big Bad Werewolf?</sub-title>
+    <desc>A werewolf haunts an old mill.</desc>
+    <episode-num system="xmltv_ns">70007</episode-num>
+  </programme>
+  <programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="cn-east">
+    <title>Scooby-Doo, Where Are You!</title>
+    <sub-title>Don't Fool With a Phantom</sub-title>
+    <desc>During a dance contest, a wax phantom steals a safe full of money.</desc>
+  </programme>
+  <programme start="20261218170000 +0000" stop="20261218171000 +0000" channel="cn-east">
+    <title>Looney Tunes</title>
+    <sub-title>Long-Haired Hare</sub-title>
+    <desc>Bugs annoys an opera singer who is rehearsing for a concert.</desc>
+  </programme>
+  <programme start="20261218171000 +0000" stop="20261218172000 +0000" channel="cn-east">
+    <title>Looney Tunes</title>
+    <sub-title>The Windblown Hare</sub-title>
+    <desc>Bugs buys houses from the Three Little Pigs, not knowing the Big Bad Wolf is lurking nearby.</desc>
+  </programme>
+  <programme start="20261218172000 +0000" stop="20261218173000 +0000" channel="cn-east">
+    <title>Looney Tunes</title>
+    <sub-title>Fast and Furry-ous</sub-title>
+    <desc>Wile E. Coyote tries to use a boomerang, a fake tunnel and a boulder to catch the Road Runner.</desc>
+    <episode-num system="xmltv_ns">16540160</episode-num>
+  </programme>
+  <programme start="20261218173000 +0000" stop="20261218174000 +0000" channel="cn-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Mice Follies</sub-title>
+    <desc>Tom pursues Jerry and Nibbles after they turn the kitchen into a skating rink.</desc>
+  </programme>
+  <programme start="20261218174000 +0000" stop="20261218175000 +0000" channel="cn-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Neapolitan Mouse</sub-title>
+    <desc>Tom and Jerry are befriended by a mouse named Topo while touring Naples, Italy.</desc>
+  </programme>
+  <programme start="20261218175000 +0000" stop="20261218180000 +0000" channel="cn-east">
+    <title>Tom and Jerry</title>
+    <sub-title>Pet Peeve</sub-title>
+    <desc>The husband and wife decide either Tom or Spike must go.</desc>
+  </programme>
+  <programme start="20261218180000 +0000" stop="20261218181500 +0000" channel="cn-east">
+    <title>Teen Titans Go!</title>
+    <sub-title>Multiple Trick Pony</sub-title>
+    <desc>After losing his Titan leadership in a bet with Kid Flash, Robin is determined to prove he is more than a </desc>
+  </programme>
+  <programme start="20261218181500 +0000" stop="20261218183000 +0000" channel="cn-east">
+    <title>Teen Titans Go!</title>
+    <sub-title>Truth, Justice and What?</sub-title>
+    <desc>Pizza is the source of the Titans' goofy humor.</desc>
+  </programme>
+  <programme start="20261218183000 +0000" stop="20261218184500 +0000" channel="cn-east">
+    <title>Teen Titans Go!</title>
+    <sub-title>Two Bumble Bees and a Wasp</sub-title>
+    <desc>When Robin tries to teach the others to have more respect for money, he ends up learning a lesson himself.</desc>
+  </programme>
+  <programme start="20261218184500 +0000" stop="20261218190000 +0000" channel="cn-east">
+    <title>Teen Titans Go!</title>
+    <sub-title>Beast Boy on a Shelf</sub-title>
+    <desc>Santa Claus forces Beast Boy to become a spy and report on the Titans' naughty behavior.</desc>
+    <episode-num system="xmltv_ns">265</episode-num>
+  </programme>
+  <programme start="20261218190000 +0000" stop="20261218191500 +0000" channel="cn-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Signal</sub-title>
+    <desc>When Gumball develops a bizarre stutter, he unintentionally offends Darwin.</desc>
+    <episode-num system="xmltv_ns">81</episode-num>
+  </programme>
+  <programme start="20261218191500 +0000" stop="20261218193000 +0000" channel="cn-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Parasite</sub-title>
+    <desc>Gumball and Darwin read Anais' diary and discover her relationship with a new friend is one-sided.</desc>
+    <episode-num system="xmltv_ns">83</episode-num>
+  </programme>
+  <programme start="20261218193000 +0000" stop="20261218194500 +0000" channel="cn-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Love</sub-title>
+    <desc>The people of Elmore search for the meaning of love.</desc>
+    <episode-num system="xmltv_ns">84</episode-num>
+  </programme>
+  <programme start="20261218194500 +0000" stop="20261218200000 +0000" channel="cn-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Awkwardness</sub-title>
+    <desc>Gumball runs into Hot Dog Guy while on the way to the store to get ketchup.</desc>
+    <episode-num system="xmltv_ns">86</episode-num>
+  </programme>
+  <programme start="20261218200000 +0000" stop="20261218201500 +0000" channel="cn-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Nest</sub-title>
+    <desc>Upon a neighbor's mysterious disappearance, the Wattersons' search for clues leads them to a strange egg.</desc>
+    <episode-num system="xmltv_ns">87</episode-num>
+  </programme>
+  <programme start="20261218201500 +0000" stop="20261218203000 +0000" channel="cn-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Points</sub-title>
+    <desc>In order for Tobias to let them use his points in a video game, Gumball and Darwin must do his chores for him.</desc>
+    <episode-num system="xmltv_ns">88</episode-num>
+  </programme>
+  <programme start="20261218203000 +0000" stop="20261218204500 +0000" channel="cn-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Bus</sub-title>
+    <desc>Parents try to teach the students of Elmore High a lesson about skipping school.</desc>
+    <episode-num system="xmltv_ns">89</episode-num>
+  </programme>
+  <programme start="20261218204500 +0000" stop="20261218210000 +0000" channel="cn-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Authority</sub-title>
+    <desc>Granny JoJo's behavior puts the Wattersons in danger.</desc>
+  </programme>
+  <programme start="20261219100000 +0000" stop="20261219103000 +0000" channel="cn-east">
+    <title>Dragon Ball Z Kai</title>
+    <sub-title>Get Angry, Gohan! Release Your Hidden Power!</sub-title>
+    <desc>Gohan replaces his father in a match against Cell; Gohan must unleash his inner fury.</desc>
+    <episode-num system="xmltv_ns">91</episode-num>
+  </programme>
+  <programme start="20261219103000 +0000" stop="20261219110000 +0000" channel="cn-east">
+    <title>Dragon Ball Z Kai</title>
+    <sub-title>Tears for an Android! Gohan's Inner Rage Bursts Forth!</sub-title>
+    <desc>Android 16 tries to take out the bad guy; Cell summons his minions; a champion risks his life to deliver a message.</desc>
+    <episode-num system="xmltv_ns">92</episode-num>
+  </programme>
+  <programme start="20261219110000 +0000" stop="20261219111500 +0000" channel="cn-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Night</sub-title>
+    <desc>As night falls in Elmore, the Moon goes on a tour through the various dreams and nightmares of the town's slumbering inhabitants; each character's dream shows their innermost desires, their greatest fears or just how plain weird they are.</desc>
+    <episode-num system="xmltv_ns">90</episode-num>
+  </programme>
+  <programme start="20261219111500 +0000" stop="20261219113000 +0000" channel="cn-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Misunderstandings</sub-title>
+    <desc>Gumball has a misunderstanding about his date with Penny; he thought they were meeting for dinner, but they were actually meeting for lunch at a diner called Dinner.</desc>
+    <episode-num system="xmltv_ns">91</episode-num>
+  </programme>
+  <programme start="20261219113000 +0000" stop="20261219114500 +0000" channel="cn-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Roots</sub-title>
+    <desc>Thinking that he is homesick for the sea, the family try to make Darwin connect with his roots.</desc>
+    <episode-num system="xmltv_ns">92</episode-num>
+  </programme>
+  <programme start="20261219114500 +0000" stop="20261219120000 +0000" channel="cn-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Blame</sub-title>
+    <desc>Gumball gives Billy his first taste of video games, but the sheer excitement causes him to pass out; his mother, Felicity, summons the PTA and threatens to ban video games all across Elmore.</desc>
+    <episode-num system="xmltv_ns">93</episode-num>
+  </programme>
+  <programme start="20261219120000 +0000" stop="20261219121500 +0000" channel="cn-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Sweaters</sub-title>
+    <desc>Gumball and Darwin's reputation is challenged, and they really couldn't care less.</desc>
+  </programme>
+  <programme start="20261219121500 +0000" stop="20261219123000 +0000" channel="cn-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Authority</sub-title>
+    <desc>Granny JoJo's behavior puts the Wattersons in danger.</desc>
+  </programme>
+  <programme start="20261219123000 +0000" stop="20261219124500 +0000" channel="cn-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>Christmas</sub-title>
+    <desc>The Wattersons run over Santa and must save Christmas.</desc>
+  </programme>
+  <programme start="20261219124500 +0000" stop="20261219130000 +0000" channel="cn-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Lie</sub-title>
+    <desc>Noticing that everyone is in the doldrums of January, Gumball and Anais invent a new holiday to spark excitement.</desc>
+  </programme>
+  <programme start="20261219130000 +0000" stop="20261219131500 +0000" channel="cn-east">
+    <title>We Baby Bears</title>
+    <sub-title>Worlds Apart Episode 1: Blarfenpleepo</sub-title>
+    <desc>Everything is perfect for the bears in the town of Flumenblurgen, until a certain pair of villainous foxes make their return.</desc>
+  </programme>
+  <programme start="20261219131500 +0000" stop="20261219133000 +0000" channel="cn-east">
+    <title>We Baby Bears</title>
+    <sub-title>Worlds Apart Episode 2: Grizz Island</sub-title>
+    <desc>Grizz ends up in an alien world, and he is all alone; can he find his way home?</desc>
+  </programme>
+  <programme start="20261219133000 +0000" stop="20261219134500 +0000" channel="cn-east">
+    <title>We Baby Bears</title>
+    <sub-title>Worlds Apart Pt3: Panda Goes West</sub-title>
+    <desc>After a mishap with Malin's teleport cannon, Panda lands in a cowboy world of cacti; can he get home, and do cowboy worlds even have Wi-Fi?</desc>
+  </programme>
+  <programme start="20261219134500 +0000" stop="20261219140000 +0000" channel="cn-east">
+    <title>We Baby Bears</title>
+    <sub-title>Worlds Apart Pt4: Ice Bear v. Cyber City</sub-title>
+    <desc>Ice Bear must traverse a dangerous city alongside a sworn enemy to reunite with his bros.</desc>
+  </programme>
+  <programme start="20261219140000 +0000" stop="20261219143000 +0000" channel="cn-east">
+    <title>We Baby Bears</title>
+    <sub-title>The Box and the Fox</sub-title>
+    <desc>Madeline and Box settle into Flumenblurgen when the bears and Malin arrive.</desc>
+  </programme>
+  <programme start="20261219143000 +0000" stop="20261219144000 +0000" channel="cn-east">
+    <title>Grizzy and the Lemmings</title>
+    <sub-title>Pet Sheep</sub-title>
+    <desc>The Lemmings take Polaroid snapshots of themselves disguised outside the castle along with a sheep who poses with them.</desc>
+  </programme>
+  <programme start="20261219144000 +0000" stop="20261219145000 +0000" channel="cn-east">
+    <title>Grizzy and the Lemmings</title>
+    <sub-title>Sheep Joust</sub-title>
+    <desc>Grizzy is pulled out of his dreams by the rambunctious Lemmings who are jousting on sheep.</desc>
+  </programme>
+  <programme start="20261219145000 +0000" stop="20261219150000 +0000" channel="cn-east">
+    <title>Grizzy and the Lemmings</title>
+    <sub-title>Foodie Phantoms</sub-title>
+    <desc>Grizzy pursues the Lemmings throughout the castle to recover the jelly cake they stole from him; in an impasse, the bear runs smack into a ghost.</desc>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219151500 +0000" channel="cn-east">
+    <title>Teen Titans Go!</title>
+    <sub-title>Christmas Crusaders</sub-title>
+    <desc>Santa Claus and Robin must stop the nefarious Coal Miner.</desc>
+    <episode-num system="xmltv_ns">264</episode-num>
+  </programme>
+  <programme start="20261219151500 +0000" stop="20261219153000 +0000" channel="cn-east">
+    <title>Teen Titans Go!</title>
+    <sub-title>The Great Holiday Escape</sub-title>
+    <desc>Viewers finally get the opportunity to watch what life is like for the super teens when their capes are left at home.</desc>
+  </programme>
+  <programme start="20261219153000 +0000" stop="20261219154500 +0000" channel="cn-east">
+    <title>Teen Titans Go!</title>
+    <sub-title>Christmas Magic</sub-title>
+    <desc>After the Titans get shrunken by Mumbo's magic, they must scale a Christmas tree to prevent Mumbo from ruining their Christmas.</desc>
+  </programme>
+  <programme start="20261219154500 +0000" stop="20261219160000 +0000" channel="cn-east">
+    <title>Teen Titans Go!</title>
+    <sub-title>White Elephant</sub-title>
+    <desc>The Titans are forced to play a game of White Elephant to save their Christmas presents.</desc>
+  </programme>
+  <programme start="20261219160000 +0000" stop="20261219161500 +0000" channel="cn-east">
+    <title>Craig of the Creek</title>
+    <sub-title>Snow Day</sub-title>
+    <desc>Craig and his friends desperately want a snow day, so they turn to the most powerful people they know - the Witches of the Creek.</desc>
+  </programme>
+  <programme start="20261219161500 +0000" stop="20261219163000 +0000" channel="cn-east">
+    <title>Craig of the Creek</title>
+    <sub-title>Locked Out Cold</sub-title>
+    <desc>On the eve of a big holiday party, the Williams kids are locked out of the house, leading to a frantic search all over town for a spare key.</desc>
+  </programme>
+  <programme start="20261219163000 +0000" stop="20261219164500 +0000" channel="cn-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Sweaters</sub-title>
+    <desc>Gumball and Darwin's reputation is challenged, and they really couldn't care less.</desc>
+  </programme>
+  <programme start="20261219164500 +0000" stop="20261219170000 +0000" channel="cn-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Authority</sub-title>
+    <desc>Granny JoJo's behavior puts the Wattersons in danger.</desc>
+  </programme>
+  <programme start="20261219170000 +0000" stop="20261219171500 +0000" channel="cn-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>Christmas</sub-title>
+    <desc>The Wattersons run over Santa and must save Christmas.</desc>
+  </programme>
+  <programme start="20261219171500 +0000" stop="20261219173000 +0000" channel="cn-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Lie</sub-title>
+    <desc>Noticing that everyone is in the doldrums of January, Gumball and Anais invent a new holiday to spark excitement.</desc>
+  </programme>
+  <programme start="20261219173000 +0000" stop="20261219174500 +0000" channel="cn-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Sweaters</sub-title>
+    <desc>Gumball and Darwin's reputation is challenged, and they really couldn't care less.</desc>
+  </programme>
+  <programme start="20261219174500 +0000" stop="20261219180000 +0000" channel="cn-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Authority</sub-title>
+    <desc>Granny JoJo's behavior puts the Wattersons in danger.</desc>
+  </programme>
+  <programme start="20261219180000 +0000" stop="20261219181500 +0000" channel="cn-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>Christmas</sub-title>
+    <desc>The Wattersons run over Santa and must save Christmas.</desc>
+  </programme>
+  <programme start="20261219181500 +0000" stop="20261219183000 +0000" channel="cn-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Lie</sub-title>
+    <desc>Noticing that everyone is in the doldrums of January, Gumball and Anais invent a new holiday to spark excitement.</desc>
+  </programme>
+  <programme start="20261219183000 +0000" stop="20261219190000 +0000" channel="cn-east">
+    <title>Tiny Toons Looniversity</title>
+    <sub-title>I Got a New Aptitude</sub-title>
+    <desc>Buster, Plucky and Hamton take an </desc>
+  </programme>
+  <programme start="20261219190000 +0000" stop="20261219200000 +0000" channel="cn-east">
+    <title>Tiny Toons Looniversity</title>
+    <sub-title>Winter Blunderland</sub-title>
+    <desc>Buster is a lucky bunny until he isn't; when his luck runs out, it puts Acme Loo at risk of closing; with pirates, danger and lots of snow, the toons embark on an adventure to save their beloved school.</desc>
+  </programme>
+  <programme start="20261219200000 +0000" stop="20261219203000 +0000" channel="cn-east">
+    <title>Scooby-Doo, Where Are You!</title>
+    <sub-title>That's Snow Ghost</sub-title>
+    <desc>The kids stumble upon an abominable snow creature while on vacation.</desc>
+    <episode-num system="xmltv_ns">69017</episode-num>
+  </programme>
+  <programme start="20261219203000 +0000" stop="20261219210000 +0000" channel="cn-east">
+    <title>The Scooby-Doo Show</title>
+    <sub-title>Watt a Shocking Ghost</sub-title>
+    <desc>The gang investigates the mystery surrounding a high-voltage ghost who plans to destroy the local power plant.</desc>
+    <episode-num system="xmltv_ns">16540740</episode-num>
+  </programme>
+  <programme start="20261219210000 +0000" stop="20261220100000 +0000" channel="cn-east">
+    <title>Off Air</title>
+    <sub-title>Off Air</sub-title>
+    <desc>Off Air</desc>
+  </programme>
+  <programme start="20261220100000 +0000" stop="20261220103000 +0000" channel="cn-east">
+    <title>Invincible Fight Girl</title>
+    <sub-title>The Perfect Strike</sub-title>
+    <desc>Andy and new friend Rikko take their chances in the Sthetica Glam Slam, only to learn the world of wrestling aesthetics and style is more complex than they imagined; they seek to understand this city and Poblana's connection to it.</desc>
+  </programme>
+  <programme start="20261220103000 +0000" stop="20261220110000 +0000" channel="cn-east">
+    <title>Invincible Fight Girl</title>
+    <sub-title>Behind the Wall: The Finger &amp;amp; the Toe</sub-title>
+    <desc>In search of those who hold the secret to the Perfect Strike, Andy and her friends are caught in a town divided by grudges and differing philosophies.</desc>
+  </programme>
+  <programme start="20261220110000 +0000" stop="20261220111000 +0000" channel="cn-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Southbound Duckling</sub-title>
+    <desc>After deciding to fly south for winter, Quacker inadvertently lands on Tom's plate.</desc>
+  </programme>
+  <programme start="20261220111000 +0000" stop="20261220112000 +0000" channel="cn-east">
+    <title>Tom and Jerry</title>
+    <sub-title>Pup on a Picnic</sub-title>
+    <desc>Spike tries to ensure that he and his son have a peaceful picnic.</desc>
+  </programme>
+  <programme start="20261220112000 +0000" stop="20261220113000 +0000" channel="cn-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Mouse for Sale</sub-title>
+    <desc>Jerry paints Tom white and sells him to a pet shop, only to have Joan buy the mouse and bring him home.</desc>
+  </programme>
+  <programme start="20261220113000 +0000" stop="20261220114000 +0000" channel="cn-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Tom and Chérie</sub-title>
+    <desc>Cat Tom and mouse Jerry try to outwit each other.</desc>
+  </programme>
+  <programme start="20261220114000 +0000" stop="20261220115000 +0000" channel="cn-east">
+    <title>Tom and Jerry</title>
+    <sub-title>Smarty Cat</sub-title>
+    <desc>Tom and his alley cat pals watch home movies involving Tom outwitting Spike; Jerry decides to let the bulldog know about it.</desc>
+  </programme>
+  <programme start="20261220115000 +0000" stop="20261220120000 +0000" channel="cn-east">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Pecos Pest</sub-title>
+    <desc>Jerry's uncle tries to use Tom's whisker as a guitar string.</desc>
+  </programme>
+  <programme start="20261220120000 +0000" stop="20261220121000 +0000" channel="cn-east">
+    <title>Looney Tunes</title>
+    <sub-title>Henhouse Henery</sub-title>
+    <desc>Foghorn toys with Henery Hawk as he attempts to catch chickens.</desc>
+  </programme>
+  <programme start="20261220121000 +0000" stop="20261220122000 +0000" channel="cn-east">
+    <title>Looney Tunes</title>
+    <sub-title>Boobs in the Woods</sub-title>
+    <desc>Daffy Duck disguises himself as an old mountain man, as a sheriff, as an executioner and as Pocahontas to heckle Porky Pig, who has come to what he thought was a secluded woodland to paint pictures of the scenery.</desc>
+  </programme>
+  <programme start="20261220122000 +0000" stop="20261220123000 +0000" channel="cn-east">
+    <title>Looney Tunes</title>
+    <sub-title>Canary Row</sub-title>
+    <desc>Sylvester spots Tweety inside the Broken Arms Hotel, but no cats are allowed in the lobby, so Sylvester has to think up other means of getting in.</desc>
+  </programme>
+  <programme start="20261220123000 +0000" stop="20261220124000 +0000" channel="cn-east">
+    <title>Looney Tunes</title>
+    <sub-title>Pop 'im Pop!</sub-title>
+    <desc>Sylvester Cat befriends a baby kangaroo who escapes from the circus.</desc>
+  </programme>
+  <programme start="20261220124000 +0000" stop="20261220125000 +0000" channel="cn-east">
+    <title>Looney Tunes</title>
+    <sub-title>Rabbit of Seville</sub-title>
+    <desc>Bugs and Elmer Fudd stage a bizarre version of </desc>
+  </programme>
+  <programme start="20261220125000 +0000" stop="20261220130000 +0000" channel="cn-east">
+    <title>Looney Tunes</title>
+    <sub-title>The Ducksters</sub-title>
+    <desc>Daffy is an obnoxious radio host who puts the guest, Porky, through an arduous series of quiz tests, and the more questions he gets wrong, the more penalties Daffy gives him.</desc>
+  </programme>
+  <programme start="20261220130000 +0000" stop="20261220133000 +0000" channel="cn-east">
+    <title>Scooby-Doo, Where Are You!</title>
+    <sub-title>That's Snow Ghost</sub-title>
+    <desc>The kids stumble upon an abominable snow creature while on vacation.</desc>
+    <episode-num system="xmltv_ns">69017</episode-num>
+  </programme>
+  <programme start="20261220133000 +0000" stop="20261220140000 +0000" channel="cn-east">
+    <title>The Scooby-Doo Show</title>
+    <sub-title>Watt a Shocking Ghost</sub-title>
+    <desc>The gang investigates the mystery surrounding a high-voltage ghost who plans to destroy the local power plant.</desc>
+    <episode-num system="xmltv_ns">16540740</episode-num>
+  </programme>
+  <programme start="20261220140000 +0000" stop="20261220143000 +0000" channel="cn-east">
+    <title>What's New Scooby-Doo?</title>
+    <sub-title>There's No Creature Like Snow Creature</sub-title>
+    <desc>When Scooby enters a snowboard competition with champion Chris Klug, the other snowboarders start disappearing one by one.</desc>
+    <episode-num system="xmltv_ns">1</episode-num>
+  </programme>
+  <programme start="20261220143000 +0000" stop="20261220150000 +0000" channel="cn-east">
+    <title>What's New Scooby-Doo?</title>
+    <sub-title>A Scooby-Doo Christmas</sub-title>
+    <desc>The gang arrives in a town terrorized by a headless snowman.</desc>
+  </programme>
+  <programme start="20261220150000 +0000" stop="20261220160000 +0000" channel="cn-east">
+    <title>Tiny Toons Looniversity</title>
+    <sub-title>Winter Blunderland</sub-title>
+    <desc>Buster is a lucky bunny until he isn't; when his luck runs out, it puts Acme Loo at risk of closing; with pirates, danger and lots of snow, the toons embark on an adventure to save their beloved school.</desc>
+  </programme>
+  <programme start="20261220160000 +0000" stop="20261220161000 +0000" channel="cn-east">
+    <title>Grizzy and the Lemmings</title>
+    <sub-title>Pet Sheep</sub-title>
+    <desc>The Lemmings take Polaroid snapshots of themselves disguised outside the castle along with a sheep who poses with them.</desc>
+  </programme>
+  <programme start="20261220161000 +0000" stop="20261220162000 +0000" channel="cn-east">
+    <title>Grizzy and the Lemmings</title>
+    <sub-title>Sheep Joust</sub-title>
+    <desc>Grizzy is pulled out of his dreams by the rambunctious Lemmings who are jousting on sheep.</desc>
+  </programme>
+  <programme start="20261220162000 +0000" stop="20261220163000 +0000" channel="cn-east">
+    <title>Grizzy and the Lemmings</title>
+    <sub-title>Foodie Phantoms</sub-title>
+    <desc>Grizzy pursues the Lemmings throughout the castle to recover the jelly cake they stole from him; in an impasse, the bear runs smack into a ghost.</desc>
+  </programme>
+  <programme start="20261220163000 +0000" stop="20261220164500 +0000" channel="cn-east">
+    <title>We Baby Bears</title>
+    <sub-title>Worlds Apart Episode 1: Blarfenpleepo</sub-title>
+    <desc>Everything is perfect for the bears in the town of Flumenblurgen, until a certain pair of villainous foxes make their return.</desc>
+  </programme>
+  <programme start="20261220164500 +0000" stop="20261220170000 +0000" channel="cn-east">
+    <title>We Baby Bears</title>
+    <sub-title>Worlds Apart Episode 2: Grizz Island</sub-title>
+    <desc>Grizz ends up in an alien world, and he is all alone; can he find his way home?</desc>
+  </programme>
+  <programme start="20261220170000 +0000" stop="20261220171500 +0000" channel="cn-east">
+    <title>We Baby Bears</title>
+    <sub-title>Worlds Apart Pt3: Panda Goes West</sub-title>
+    <desc>After a mishap with Malin's teleport cannon, Panda lands in a cowboy world of cacti; can he get home, and do cowboy worlds even have Wi-Fi?</desc>
+  </programme>
+  <programme start="20261220171500 +0000" stop="20261220173000 +0000" channel="cn-east">
+    <title>We Baby Bears</title>
+    <sub-title>Worlds Apart Pt4: Ice Bear v. Cyber City</sub-title>
+    <desc>Ice Bear must traverse a dangerous city alongside a sworn enemy to reunite with his bros.</desc>
+  </programme>
+  <programme start="20261220173000 +0000" stop="20261220180000 +0000" channel="cn-east">
+    <title>We Baby Bears</title>
+    <sub-title>The Box and the Fox</sub-title>
+    <desc>Madeline and Box settle into Flumenblurgen when the bears and Malin arrive.</desc>
+  </programme>
+  <programme start="20261220180000 +0000" stop="20261220181500 +0000" channel="cn-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Detective</sub-title>
+    <desc>Anais believes Gumball and Darwin stole Daisy.</desc>
+    <episode-num system="xmltv_ns">95</episode-num>
+  </programme>
+  <programme start="20261220181500 +0000" stop="20261220183000 +0000" channel="cn-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Fury</sub-title>
+    <desc>The kids are surprised that Nicole doesn't fight back when insulted by a strange figure.</desc>
+    <episode-num system="xmltv_ns">96</episode-num>
+  </programme>
+  <programme start="20261220183000 +0000" stop="20261220184500 +0000" channel="cn-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Compilation</sub-title>
+    <desc>Funny and bizarre clips uploaded to the Internet by the people of Elmore.</desc>
+    <episode-num system="xmltv_ns">97</episode-num>
+  </programme>
+  <programme start="20261220184500 +0000" stop="20261220190000 +0000" channel="cn-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Lie</sub-title>
+    <desc>Noticing that everyone is in the doldrums of January, Gumball and Anais invent a new holiday to spark excitement.</desc>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220193000 +0000" channel="cn-east">
+    <title>Adventure Time</title>
+    <sub-title>Holly Jolly Secrets Part I; Holly Jolly Secrets Part II</sub-title>
+    <desc>Finn and Jake set out to learn the Ice King's secrets by watching his video diary.</desc>
+    <episode-num system="xmltv_ns">36</episode-num>
+  </programme>
+  <programme start="20261220193000 +0000" stop="20261220200000 +0000" channel="cn-east">
+    <title>Adventure Time</title>
+    <sub-title>The More You Moe; The Moe You Know</sub-title>
+    <desc>Moe visits the tree house with a special birthday mission for BMO; while BMO's mission stands on the brink of disaster, Finn and Jake host Moe.</desc>
+    <episode-num system="onscreen">224/228</episode-num>
+  </programme>
+  <programme start="20261220200000 +0000" stop="20261220203000 +0000" channel="cn-east">
+    <title>Regular Show</title>
+    <sub-title>The Christmas Special</sub-title>
+    <desc>In order to save Christmas, Mordecai and Rigby must destroy a gift for Santa.</desc>
+    <episode-num system="onscreen">93/34</episode-num>
+  </programme>
+  <programme start="20261220203000 +0000" stop="20261220204500 +0000" channel="cn-east">
+    <title>Regular Show</title>
+    <sub-title>White Elephant Gift Exchange</sub-title>
+    <desc>The guys want to take revenge on Muscle Man for his terrible gifts.</desc>
+    <episode-num system="xmltv_ns">168</episode-num>
+  </programme>
+  <programme start="20261220204500 +0000" stop="20261220210000 +0000" channel="cn-east">
+    <title>Regular Show</title>
+    <sub-title>Merry Christmas Mordecai</sub-title>
+    <desc>Mordecai has to make it through a Christmas party with CJ without messing everything up.</desc>
+    <episode-num system="xmltv_ns">173</episode-num>
+  </programme>
+  <programme start="20261220210000 +0000" stop="20261221100000 +0000" channel="cn-east">
+    <title>Off Air</title>
+    <sub-title>Off Air</sub-title>
+    <desc>Off Air</desc>
+  </programme>
+  <programme start="20261221100000 +0000" stop="20261221103000 +0000" channel="cn-east">
+    <title>Home Movies</title>
+    <sub-title>Temporary Blindness</sub-title>
+    <desc>Brendon, Jason, and Melissa are assigned a family tree project in school; Coach McGuirk's laser eye surgery goes wrong.</desc>
+    <episode-num system="xmltv_ns">51</episode-num>
+  </programme>
+  <programme start="20261221103000 +0000" stop="20261221110000 +0000" channel="cn-east">
+    <title>Home Movies</title>
+    <sub-title>Focus Grill</sub-title>
+    <desc>Brendon, Jason and Melissa find their unfinished first film, and test new endings on Addleburg, Fenton, Walter and Perry.</desc>
+    <episode-num system="xmltv_ns">52</episode-num>
+  </programme>
+</tv>

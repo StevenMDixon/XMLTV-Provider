@@ -1,0 +1,1104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tv>
+  <channel id="cn-as">
+    <display-name>Cn As</display-name>
+    <icon src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5vx0VSEF7UPsqZ3ny476cYFsOr-YquKGAeKvu9B0z2KY3fI8avwDMdjzm&amp;s=10"/>
+  </channel>
+  <programme start="20261218110000 +0000" stop="20261218112800 +0000" channel="cn-as">
+    <title>Batwheels</title>
+    <sub-title>Calling All Batmobiles</sub-title>
+    <desc>When the vilest villains of Gotham team up to create an unstoppable crime-committing car, Bam turns to Batman's past Batmobiles for help.</desc>
+  </programme>
+  <programme start="20261218112800 +0000" stop="20261218114000 +0000" channel="cn-as">
+    <title>Regular Show</title>
+    <sub-title>The Postcard</sub-title>
+    <desc>High Five Ghost hopes to reunite with a lady from his past.</desc>
+    <episode-num system="xmltv_ns">144</episode-num>
+  </programme>
+  <programme start="20261218114000 +0000" stop="20261218115600 +0000" channel="cn-as">
+    <title>Regular Show</title>
+    <sub-title>Rigby in the Sky With Burrito</sub-title>
+    <desc>Before his high school reunion, Rigby hopes to accomplish something he said he would do.</desc>
+    <episode-num system="xmltv_ns">139</episode-num>
+  </programme>
+  <programme start="20261218115600 +0000" stop="20261218120000 +0000" channel="cn-as">
+    <title>The Heroic Quest of the Valiant Prince Ivandoe</title>
+    <sub-title>The Prince and the Raspberry Fairy</sub-title>
+    <desc>Whilst escaping from a grizzly bear, Ivandoe and Bert fall into an underground cave where a large Troll-woman in a party dress keeps them captive in order to play with them like dolls.</desc>
+  </programme>
+  <programme start="20261218120000 +0000" stop="20261218121200 +0000" channel="cn-as">
+    <title>Regular Show</title>
+    <sub-title>Journey to the Bottom of the Crash Pit</sub-title>
+    <desc>The guys must retrieve the park video camera from the bottom of the crash pit.</desc>
+    <episode-num system="xmltv_ns">140</episode-num>
+  </programme>
+  <programme start="20261218121200 +0000" stop="20261218122800 +0000" channel="cn-as">
+    <title>Regular Show</title>
+    <sub-title>Saving Time</sub-title>
+    <desc>Mordecai and Rigby are in charge of changing the clocks in the park for daylight saving time.</desc>
+    <episode-num system="xmltv_ns">146</episode-num>
+  </programme>
+  <programme start="20261218122800 +0000" stop="20261218124000 +0000" channel="cn-as">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Origins</sub-title>
+    <desc>When Mom and Dad struggle to keep hyperactive, toddler-aged Gumball from trashing the house and exhausting them, they decide to buy him a pet.</desc>
+    <episode-num system="xmltv_ns">77</episode-num>
+  </programme>
+  <programme start="20261218124000 +0000" stop="20261218125600 +0000" channel="cn-as">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Origins</sub-title>
+    <desc>Via the sewers, Darwin finds himself flushed out to sea; he is terrified but determined to make his way back to the Wattersons; a fish can't get very far on land, so Darwin does millions of years of evolution in a matter of hours.</desc>
+    <episode-num system="xmltv_ns">78</episode-num>
+  </programme>
+  <programme start="20261218125600 +0000" stop="20261218130800 +0000" channel="cn-as">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Girlfriend</sub-title>
+    <desc>When Jamie decides she needs to have a sweetheart, she targets Darwin as the best candidate.</desc>
+    <episode-num system="xmltv_ns">82</episode-num>
+  </programme>
+  <programme start="20261218130800 +0000" stop="20261218132400 +0000" channel="cn-as">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Advice</sub-title>
+    <desc>Gumball and Darwin try to cheer up Mr. Small, who feels depressed because he believes he has not inspired his students.</desc>
+    <episode-num system="xmltv_ns">80</episode-num>
+  </programme>
+  <programme start="20261218132400 +0000" stop="20261218133600 +0000" channel="cn-as">
+    <title>Teen Titans Go!</title>
+    <sub-title>Let's Get Serious</sub-title>
+    <desc>When the members of Young Justice take out the H.I.V.E. while the Titans joke around, Robin forces the team to become more serious.</desc>
+  </programme>
+  <programme start="20261218133600 +0000" stop="20261218135200 +0000" channel="cn-as">
+    <title>Teen Titans Go!</title>
+    <sub-title>Tamaranian Vacation</sub-title>
+    <desc>The Titans visit Starfire's home world of Tamaran to try and learn what makes her so sweet and loving.</desc>
+  </programme>
+  <programme start="20261218135200 +0000" stop="20261218140400 +0000" channel="cn-as">
+    <title>Teen Titans Go!</title>
+    <sub-title>Rocks and Water</sub-title>
+    <desc>Raven and Beast Boy are surprised to discover that their exes, Terra and Aqualad, are dating each other.</desc>
+  </programme>
+  <programme start="20261218140400 +0000" stop="20261218141600 +0000" channel="cn-as">
+    <title>We Baby Bears</title>
+    <sub-title>Worlds Apart Pt3: Panda Goes West</sub-title>
+    <desc>After a mishap with Malin's teleport cannon, Panda lands in a cowboy world of cacti; can he get home, and do cowboy worlds even have Wi-Fi?</desc>
+  </programme>
+  <programme start="20261218141600 +0000" stop="20261218143200 +0000" channel="cn-as">
+    <title>We Baby Bears</title>
+    <sub-title>Worlds Apart Pt4: Ice Bear v. Cyber City</sub-title>
+    <desc>Ice Bear must traverse a dangerous city alongside a sworn enemy to reunite with his bros.</desc>
+  </programme>
+  <programme start="20261218143200 +0000" stop="20261218144000 +0000" channel="cn-as">
+    <title>Grizzy and the Lemmings</title>
+    <sub-title>Musical Discord</sub-title>
+    <desc>The Lemmings improvise a trampoline with bagpipes, only each jump is accompanied by a deafening outburst.</desc>
+  </programme>
+  <programme start="20261218144000 +0000" stop="20261218144800 +0000" channel="cn-as">
+    <title>Grizzy and the Lemmings</title>
+    <sub-title>A Bear in the Sheepfold</sub-title>
+    <desc>Grizzy puts a stop to the Lemmings' furious rodeo game on a sheep; annoyed, they decide to banish the bear to the bottom of the castle dungeons while he's taking a nap; in his prison, Grizzy finds a magic shepherd's crook.</desc>
+  </programme>
+  <programme start="20261218144800 +0000" stop="20261218150000 +0000" channel="cn-as">
+    <title>Grizzy and the Lemmings</title>
+    <sub-title>Jelly World</sub-title>
+    <desc>While fighting over a jelly cake, Grizzy banishes the lemmings to the castle dungeons and the rodents discover a passageway leading to a secret elfin room.</desc>
+  </programme>
+  <programme start="20261218150000 +0000" stop="20261218153000 +0000" channel="cn-as">
+    <title>What's New Scooby-Doo?</title>
+    <sub-title>Gold Paw</sub-title>
+    <desc>The gang's visit to Fort Knox uncovers a priceless monster.</desc>
+    <episode-num system="onscreen">39A</episode-num>
+  </programme>
+  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="cn-as">
+    <title>What's New Scooby-Doo?</title>
+    <sub-title>E-Scream</sub-title>
+    <desc>The gang has an encounter with some video game characters.</desc>
+    <episode-num system="onscreen">40A</episode-num>
+  </programme>
+  <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="cn-as">
+    <title>Scooby-Doo, Where Are You!</title>
+    <sub-title>Who's Afraid of the Big Bad Werewolf?</sub-title>
+    <desc>A werewolf haunts an old mill.</desc>
+    <episode-num system="xmltv_ns">70007</episode-num>
+  </programme>
+  <programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="cn-as">
+    <title>Scooby-Doo, Where Are You!</title>
+    <sub-title>Don't Fool With a Phantom</sub-title>
+    <desc>During a dance contest, a wax phantom steals a safe full of money.</desc>
+  </programme>
+  <programme start="20261218170000 +0000" stop="20261218171000 +0000" channel="cn-as">
+    <title>Looney Tunes</title>
+    <sub-title>Long-Haired Hare</sub-title>
+    <desc>Bugs annoys an opera singer who is rehearsing for a concert.</desc>
+  </programme>
+  <programme start="20261218171000 +0000" stop="20261218172000 +0000" channel="cn-as">
+    <title>Looney Tunes</title>
+    <sub-title>The Windblown Hare</sub-title>
+    <desc>Bugs buys houses from the Three Little Pigs, not knowing the Big Bad Wolf is lurking nearby.</desc>
+  </programme>
+  <programme start="20261218172000 +0000" stop="20261218173000 +0000" channel="cn-as">
+    <title>Looney Tunes</title>
+    <sub-title>Fast and Furry-ous</sub-title>
+    <desc>Wile E. Coyote tries to use a boomerang, a fake tunnel and a boulder to catch the Road Runner.</desc>
+    <episode-num system="xmltv_ns">16540160</episode-num>
+  </programme>
+  <programme start="20261218173000 +0000" stop="20261218174000 +0000" channel="cn-as">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Mice Follies</sub-title>
+    <desc>Tom pursues Jerry and Nibbles after they turn the kitchen into a skating rink.</desc>
+  </programme>
+  <programme start="20261218174000 +0000" stop="20261218175000 +0000" channel="cn-as">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Neapolitan Mouse</sub-title>
+    <desc>Tom and Jerry are befriended by a mouse named Topo while touring Naples, Italy.</desc>
+  </programme>
+  <programme start="20261218175000 +0000" stop="20261218180000 +0000" channel="cn-as">
+    <title>Tom and Jerry</title>
+    <sub-title>Pet Peeve</sub-title>
+    <desc>The husband and wife decide either Tom or Spike must go.</desc>
+  </programme>
+  <programme start="20261218180000 +0000" stop="20261218181500 +0000" channel="cn-as">
+    <title>Teen Titans Go!</title>
+    <sub-title>Multiple Trick Pony</sub-title>
+    <desc>After losing his Titan leadership in a bet with Kid Flash, Robin is determined to prove he is more than a </desc>
+  </programme>
+  <programme start="20261218181500 +0000" stop="20261218183000 +0000" channel="cn-as">
+    <title>Teen Titans Go!</title>
+    <sub-title>Truth, Justice and What?</sub-title>
+    <desc>Pizza is the source of the Titans' goofy humor.</desc>
+  </programme>
+  <programme start="20261218183000 +0000" stop="20261218184500 +0000" channel="cn-as">
+    <title>Teen Titans Go!</title>
+    <sub-title>Two Bumble Bees and a Wasp</sub-title>
+    <desc>When Robin tries to teach the others to have more respect for money, he ends up learning a lesson himself.</desc>
+  </programme>
+  <programme start="20261218184500 +0000" stop="20261218190000 +0000" channel="cn-as">
+    <title>Teen Titans Go!</title>
+    <sub-title>Beast Boy on a Shelf</sub-title>
+    <desc>Santa Claus forces Beast Boy to become a spy and report on the Titans' naughty behavior.</desc>
+    <episode-num system="xmltv_ns">265</episode-num>
+  </programme>
+  <programme start="20261218190000 +0000" stop="20261218191500 +0000" channel="cn-as">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Signal</sub-title>
+    <desc>When Gumball develops a bizarre stutter, he unintentionally offends Darwin.</desc>
+    <episode-num system="xmltv_ns">81</episode-num>
+  </programme>
+  <programme start="20261218191500 +0000" stop="20261218193000 +0000" channel="cn-as">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Parasite</sub-title>
+    <desc>Gumball and Darwin read Anais' diary and discover her relationship with a new friend is one-sided.</desc>
+    <episode-num system="xmltv_ns">83</episode-num>
+  </programme>
+  <programme start="20261218193000 +0000" stop="20261218194500 +0000" channel="cn-as">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Love</sub-title>
+    <desc>The people of Elmore search for the meaning of love.</desc>
+    <episode-num system="xmltv_ns">84</episode-num>
+  </programme>
+  <programme start="20261218194500 +0000" stop="20261218200000 +0000" channel="cn-as">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Awkwardness</sub-title>
+    <desc>Gumball runs into Hot Dog Guy while on the way to the store to get ketchup.</desc>
+    <episode-num system="xmltv_ns">86</episode-num>
+  </programme>
+  <programme start="20261218200000 +0000" stop="20261218201500 +0000" channel="cn-as">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Nest</sub-title>
+    <desc>Upon a neighbor's mysterious disappearance, the Wattersons' search for clues leads them to a strange egg.</desc>
+    <episode-num system="xmltv_ns">87</episode-num>
+  </programme>
+  <programme start="20261218201500 +0000" stop="20261218203000 +0000" channel="cn-as">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Points</sub-title>
+    <desc>In order for Tobias to let them use his points in a video game, Gumball and Darwin must do his chores for him.</desc>
+    <episode-num system="xmltv_ns">88</episode-num>
+  </programme>
+  <programme start="20261218203000 +0000" stop="20261218204500 +0000" channel="cn-as">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Bus</sub-title>
+    <desc>Parents try to teach the students of Elmore High a lesson about skipping school.</desc>
+    <episode-num system="xmltv_ns">89</episode-num>
+  </programme>
+  <programme start="20261218204500 +0000" stop="20261218210000 +0000" channel="cn-as">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Authority</sub-title>
+    <desc>Granny JoJo's behavior puts the Wattersons in danger.</desc>
+  </programme>
+  <programme start="20261218210000 +0000" stop="20261218213000 +0000" channel="cn-as">
+    <title>Regular Show</title>
+    <sub-title>Christmas in Space</sub-title>
+    <desc>The guys celebrate their first Christmas in space by sharing stories and opening presents, but Benson gets annoyed that the stories have scary elements.</desc>
+    <episode-num system="xmltv_ns">254</episode-num>
+  </programme>
+  <programme start="20261218213000 +0000" stop="20261218214500 +0000" channel="cn-as">
+    <title>Regular Show</title>
+    <sub-title>Snow Tubing</sub-title>
+    <desc>Rigby wants Eileen to go snow tubing, but she is scared of it.</desc>
+    <episode-num system="xmltv_ns">210</episode-num>
+  </programme>
+  <programme start="20261218214500 +0000" stop="20261218220000 +0000" channel="cn-as">
+    <title>Regular Show: The Lost Tapes</title>
+    <sub-title>Blade Games</sub-title>
+    <desc>Benson struggles with his motivational approach; a secret nap spot causes major problems.</desc>
+  </programme>
+  <programme start="20261218220000 +0000" stop="20261218223000 +0000" channel="cn-as">
+    <title>Courage the Cowardly Dog</title>
+    <sub-title>Courage the Fly; Katz Kandy</sub-title>
+    <desc>A boy experimenting with his science kit turns Courage into a fly; Katz wants to eliminate Muriel as competition in a sweets contest.</desc>
+    <episode-num system="xmltv_ns">19</episode-num>
+  </programme>
+  <programme start="20261218223000 +0000" stop="20261218230000 +0000" channel="cn-as">
+    <title>Courage the Cowardly Dog</title>
+    <sub-title>Nowhere TV; Mega Muriel the Magnificent</sub-title>
+    <desc>The television breaks before a lottery drawing; Muriel's body is taken over by The Computer.</desc>
+  </programme>
+  <programme start="20261218230000 +0000" stop="20261218233000 +0000" channel="cn-as">
+    <title>Bob's Burgers</title>
+    <sub-title>Driving Miss Ragey</sub-title>
+    <desc>Nat the limo driver helps Linda with her road rage; the kids and Bob discover both the joys and the risk involved in riding a mattress down the stairs.</desc>
+    <episode-num system="xmltv_ns">1507</episode-num>
+  </programme>
+  <programme start="20261218233000 +0000" stop="20261219000000 +0000" channel="cn-as">
+    <title>Bob's Burgers</title>
+    <sub-title>Burger War</sub-title>
+    <desc>Bob's landlord tells him Jimmy Pesto wants to take over his lease to expand his gift shop, forcing the Belcher family to scramble to save the restaurant.</desc>
+    <episode-num system="onscreen">1ASA03</episode-num>
+  </programme>
+  <programme start="20261219000000 +0000" stop="20261219003000 +0000" channel="cn-as">
+    <title>Bob's Burgers</title>
+    <sub-title>Weekend at Mort's</sub-title>
+    <desc>Bob and his family spend the weekend with Mort the mortician while work is done on the restaurant; Linda and Bob double date with Mort and a female mortician (Amy Sedaris).</desc>
+    <episode-num system="onscreen">1ASA11</episode-num>
+  </programme>
+  <programme start="20261219003000 +0000" stop="20261219010000 +0000" channel="cn-as">
+    <title>Bob's Burgers</title>
+    <sub-title>Torpedo</sub-title>
+    <desc>Bob befriends his favorite baseball player when the pitcher starts playing for the local team; the dark side of minor league baseball threatens to corrupt the Belchers.</desc>
+    <episode-num system="onscreen">1ASA12</episode-num>
+  </programme>
+  <programme start="20261219010000 +0000" stop="20261219013000 +0000" channel="cn-as">
+    <title>Bob's Burgers</title>
+    <sub-title>Father of the Bob</sub-title>
+    <desc>At Bob's father's Christmas party, he and Bob rehash an old argument; the kids compete to get the best gift for Bob.</desc>
+    <episode-num system="onscreen">4ASA18</episode-num>
+  </programme>
+  <programme start="20261219013000 +0000" stop="20261219020000 +0000" channel="cn-as">
+    <title>Family Guy</title>
+    <sub-title>The 2,000-Year-Old-Virgin</sub-title>
+    <desc>When Peter runs into Jesus at the mall and learns he's still a virgin, he enlists Quagmire and Cleveland to help get him a woman.</desc>
+    <episode-num system="onscreen">CACX03</episode-num>
+  </programme>
+  <programme start="20261219020000 +0000" stop="20261219023000 +0000" channel="cn-as">
+    <title>Family Guy</title>
+    <sub-title>Excellence in Broadcasting</sub-title>
+    <desc>Brian decides to confront Rush Limbaugh when he comes to Quahog for a book signing.</desc>
+    <episode-num system="onscreen">8ACX03</episode-num>
+  </programme>
+  <programme start="20261219023000 +0000" stop="20261219030000 +0000" channel="cn-as">
+    <title>Family Guy</title>
+    <sub-title>Welcome Back Carter</sub-title>
+    <desc>Lois' mom demands a divorce after discovering Carter is having an affair; Peter becomes Carter's wing man.</desc>
+    <episode-num system="onscreen">8ACX04</episode-num>
+  </programme>
+  <programme start="20261219030000 +0000" stop="20261219033000 +0000" channel="cn-as">
+    <title>Family Guy</title>
+    <sub-title>Baby, You Knock Me Out</sub-title>
+    <desc>Peter volunteers Lois to compete when he receives tickets to a boxing match.</desc>
+    <episode-num system="onscreen">8ACX05</episode-num>
+  </programme>
+  <programme start="20261219033000 +0000" stop="20261219040000 +0000" channel="cn-as">
+    <title>Rick and Morty</title>
+    <sub-title>Anatomy Park</sub-title>
+    <desc>On a special Christmas episode, Rick and Morty try to save the life of a homeless man. Meanwhile, Jerry's parents visit and the family bonds.</desc>
+    <episode-num system="xmltv_ns">3</episode-num>
+  </programme>
+  <programme start="20261219040000 +0000" stop="20261219043000 +0000" channel="cn-as">
+    <title>Rick and Morty</title>
+    <sub-title>Rattlestar Ricklactica</sub-title>
+    <desc>Things in space include snakes and sharp stuff.</desc>
+    <episode-num system="xmltv_ns">405</episode-num>
+  </programme>
+  <programme start="20261219043000 +0000" stop="20261219050000 +0000" channel="cn-as">
+    <title>President Curtis</title>
+    <sub-title>Synths</sub-title>
+    <desc>With Christmas spirit at an all-time low across the country, Curtis attempts to find a fix by deploying a group of synthetic beings, custom-designed to spread cheer.</desc>
+  </programme>
+  <programme start="20261219050000 +0000" stop="20261219053000 +0000" channel="cn-as">
+    <title>Rick and Morty</title>
+    <sub-title>Ricktional Mortpoon's Rickmas Mortcation</sub-title>
+    <desc>What starts as a merry Christmas in the Smith household takes an ugly turn when Morty uncovers a betrayal, thanks to a gift from a galaxy far, far away.</desc>
+    <episode-num system="xmltv_ns">608</episode-num>
+  </programme>
+  <programme start="20261219053000 +0000" stop="20261219054500 +0000" channel="cn-as">
+    <title>Smiling Friends</title>
+    <sub-title>Charlie Dies and Doesn't Come Back</sub-title>
+    <desc>Charlie actually dies for real.</desc>
+  </programme>
+  <programme start="20261219054500 +0000" stop="20261219060000 +0000" channel="cn-as">
+    <title>Smiling Friends</title>
+    <sub-title>Pim Finally Turns Green</sub-title>
+    <desc>Pim mysteriously turns bright green after eating an ancient artifact and his friends and rivals are horrified; they eventually learn to accept and love the new Pim.</desc>
+  </programme>
+  <programme start="20261219060000 +0000" stop="20261219061500 +0000" channel="cn-as">
+    <title>Smiling Friends</title>
+    <sub-title>The Glep Ep</sub-title>
+    <desc>We learn about Glep, the green character who sits on the bean bag and spits on the ground and stuff like that.</desc>
+  </programme>
+  <programme start="20261219061500 +0000" stop="20261219063000 +0000" channel="cn-as">
+    <title>YOLO Crystal Fantasy</title>
+    <sub-title>A Very Extremely Very Yolo Christmas: Reloaded</sub-title>
+    <desc>Sarah and Rachel are invited by Sarah's nan to attend her Christmas cruise party, but a large, handsome crocodile sinks the ship; the girls are shipwrecked on a nearby island, where they search for the crocodile for different reasons.</desc>
+    <episode-num system="xmltv_ns">103</episode-num>
+  </programme>
+  <programme start="20261219063000 +0000" stop="20261219070000 +0000" channel="cn-as">
+    <title>Metalocalypse</title>
+    <sub-title>Dethmas</sub-title>
+    <desc>Dethklok live through the worst part of the Holiday season when they have to spend time with their mothers.</desc>
+    <episode-num system="xmltv_ns">304</episode-num>
+  </programme>
+  <programme start="20261219070000 +0000" stop="20261219071500 +0000" channel="cn-as">
+    <title>The Venture Bros.</title>
+    <sub-title>A Very Venture Brothers Christmas</sub-title>
+    <desc>Everyone on the Venture Compound prepare for Dr. Venture's Christmas Eve party.</desc>
+  </programme>
+  <programme start="20261219071500 +0000" stop="20261219073000 +0000" channel="cn-as">
+    <title>Sealab 2021</title>
+    <sub-title>Feast of Alvis</sub-title>
+    <desc>Murphy prepares the Sealab for the biggest Feast of Alvis ever.</desc>
+    <episode-num system="xmltv_ns">21</episode-num>
+  </programme>
+  <programme start="20261219073000 +0000" stop="20261219080000 +0000" channel="cn-as">
+    <title>Black Dynamite</title>
+    <sub-title>A Crisis for Christmas or The Dark Side of the Dark Side of the Moon</sub-title>
+    <desc>Black Dynamite cannot decide what to get the orphans for Christmas.</desc>
+    <episode-num system="xmltv_ns">104</episode-num>
+  </programme>
+  <programme start="20261219080000 +0000" stop="20261219083000 +0000" channel="cn-as">
+    <title>American Dad!</title>
+    <sub-title>Nasty Christmas</sub-title>
+    <desc>Bullock throws a private, star-studded Christmas party the same night as the CIA work party; Stan and Klaus are determined to get in, by any means necessary.</desc>
+    <episode-num system="xmltv_ns">1810</episode-num>
+  </programme>
+  <programme start="20261219083000 +0000" stop="20261219090000 +0000" channel="cn-as">
+    <title>Rick and Morty</title>
+    <sub-title>Anatomy Park</sub-title>
+    <desc>On a special Christmas episode, Rick and Morty try to save the life of a homeless man. Meanwhile, Jerry's parents visit and the family bonds.</desc>
+    <episode-num system="xmltv_ns">3</episode-num>
+  </programme>
+  <programme start="20261219090000 +0000" stop="20261219093000 +0000" channel="cn-as">
+    <title>Rick and Morty</title>
+    <sub-title>Rattlestar Ricklactica</sub-title>
+    <desc>Things in space include snakes and sharp stuff.</desc>
+    <episode-num system="xmltv_ns">405</episode-num>
+  </programme>
+  <programme start="20261219093000 +0000" stop="20261219094500 +0000" channel="cn-as">
+    <title>The Terrors of Jordan Mendoza</title>
+    <sub-title>Found a Leprechaun</sub-title>
+    <desc>Found this leprechaun; went to war and my best friend died, but there's a therapy that will make that okay.</desc>
+  </programme>
+  <programme start="20261219094500 +0000" stop="20261219100000 +0000" channel="cn-as">
+    <title>The Terrors of Jordan Mendoza</title>
+    <sub-title>I Gotta Relax.</sub-title>
+    <desc>Time for me to relax and get a massage.</desc>
+  </programme>
+  <programme start="20261219100000 +0000" stop="20261219103000 +0000" channel="cn-as">
+    <title>Dragon Ball Z Kai</title>
+    <sub-title>Get Angry, Gohan! Release Your Hidden Power!</sub-title>
+    <desc>Gohan replaces his father in a match against Cell; Gohan must unleash his inner fury.</desc>
+    <episode-num system="xmltv_ns">91</episode-num>
+  </programme>
+  <programme start="20261219103000 +0000" stop="20261219110000 +0000" channel="cn-as">
+    <title>Dragon Ball Z Kai</title>
+    <sub-title>Tears for an Android! Gohan's Inner Rage Bursts Forth!</sub-title>
+    <desc>Android 16 tries to take out the bad guy; Cell summons his minions; a champion risks his life to deliver a message.</desc>
+    <episode-num system="xmltv_ns">92</episode-num>
+  </programme>
+  <programme start="20261219110000 +0000" stop="20261219111500 +0000" channel="cn-as">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Night</sub-title>
+    <desc>As night falls in Elmore, the Moon goes on a tour through the various dreams and nightmares of the town's slumbering inhabitants; each character's dream shows their innermost desires, their greatest fears or just how plain weird they are.</desc>
+    <episode-num system="xmltv_ns">90</episode-num>
+  </programme>
+  <programme start="20261219111500 +0000" stop="20261219113000 +0000" channel="cn-as">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Misunderstandings</sub-title>
+    <desc>Gumball has a misunderstanding about his date with Penny; he thought they were meeting for dinner, but they were actually meeting for lunch at a diner called Dinner.</desc>
+    <episode-num system="xmltv_ns">91</episode-num>
+  </programme>
+  <programme start="20261219113000 +0000" stop="20261219114500 +0000" channel="cn-as">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Roots</sub-title>
+    <desc>Thinking that he is homesick for the sea, the family try to make Darwin connect with his roots.</desc>
+    <episode-num system="xmltv_ns">92</episode-num>
+  </programme>
+  <programme start="20261219114500 +0000" stop="20261219120000 +0000" channel="cn-as">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Blame</sub-title>
+    <desc>Gumball gives Billy his first taste of video games, but the sheer excitement causes him to pass out; his mother, Felicity, summons the PTA and threatens to ban video games all across Elmore.</desc>
+    <episode-num system="xmltv_ns">93</episode-num>
+  </programme>
+  <programme start="20261219120000 +0000" stop="20261219121500 +0000" channel="cn-as">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Sweaters</sub-title>
+    <desc>Gumball and Darwin's reputation is challenged, and they really couldn't care less.</desc>
+  </programme>
+  <programme start="20261219121500 +0000" stop="20261219123000 +0000" channel="cn-as">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Authority</sub-title>
+    <desc>Granny JoJo's behavior puts the Wattersons in danger.</desc>
+  </programme>
+  <programme start="20261219123000 +0000" stop="20261219124500 +0000" channel="cn-as">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>Christmas</sub-title>
+    <desc>The Wattersons run over Santa and must save Christmas.</desc>
+  </programme>
+  <programme start="20261219124500 +0000" stop="20261219130000 +0000" channel="cn-as">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Lie</sub-title>
+    <desc>Noticing that everyone is in the doldrums of January, Gumball and Anais invent a new holiday to spark excitement.</desc>
+  </programme>
+  <programme start="20261219130000 +0000" stop="20261219131500 +0000" channel="cn-as">
+    <title>We Baby Bears</title>
+    <sub-title>Worlds Apart Episode 1: Blarfenpleepo</sub-title>
+    <desc>Everything is perfect for the bears in the town of Flumenblurgen, until a certain pair of villainous foxes make their return.</desc>
+  </programme>
+  <programme start="20261219131500 +0000" stop="20261219133000 +0000" channel="cn-as">
+    <title>We Baby Bears</title>
+    <sub-title>Worlds Apart Episode 2: Grizz Island</sub-title>
+    <desc>Grizz ends up in an alien world, and he is all alone; can he find his way home?</desc>
+  </programme>
+  <programme start="20261219133000 +0000" stop="20261219134500 +0000" channel="cn-as">
+    <title>We Baby Bears</title>
+    <sub-title>Worlds Apart Pt3: Panda Goes West</sub-title>
+    <desc>After a mishap with Malin's teleport cannon, Panda lands in a cowboy world of cacti; can he get home, and do cowboy worlds even have Wi-Fi?</desc>
+  </programme>
+  <programme start="20261219134500 +0000" stop="20261219140000 +0000" channel="cn-as">
+    <title>We Baby Bears</title>
+    <sub-title>Worlds Apart Pt4: Ice Bear v. Cyber City</sub-title>
+    <desc>Ice Bear must traverse a dangerous city alongside a sworn enemy to reunite with his bros.</desc>
+  </programme>
+  <programme start="20261219140000 +0000" stop="20261219143000 +0000" channel="cn-as">
+    <title>We Baby Bears</title>
+    <sub-title>The Box and the Fox</sub-title>
+    <desc>Madeline and Box settle into Flumenblurgen when the bears and Malin arrive.</desc>
+  </programme>
+  <programme start="20261219143000 +0000" stop="20261219144000 +0000" channel="cn-as">
+    <title>Grizzy and the Lemmings</title>
+    <sub-title>Pet Sheep</sub-title>
+    <desc>The Lemmings take Polaroid snapshots of themselves disguised outside the castle along with a sheep who poses with them.</desc>
+  </programme>
+  <programme start="20261219144000 +0000" stop="20261219145000 +0000" channel="cn-as">
+    <title>Grizzy and the Lemmings</title>
+    <sub-title>Sheep Joust</sub-title>
+    <desc>Grizzy is pulled out of his dreams by the rambunctious Lemmings who are jousting on sheep.</desc>
+  </programme>
+  <programme start="20261219145000 +0000" stop="20261219150000 +0000" channel="cn-as">
+    <title>Grizzy and the Lemmings</title>
+    <sub-title>Foodie Phantoms</sub-title>
+    <desc>Grizzy pursues the Lemmings throughout the castle to recover the jelly cake they stole from him; in an impasse, the bear runs smack into a ghost.</desc>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219151500 +0000" channel="cn-as">
+    <title>Teen Titans Go!</title>
+    <sub-title>Christmas Crusaders</sub-title>
+    <desc>Santa Claus and Robin must stop the nefarious Coal Miner.</desc>
+    <episode-num system="xmltv_ns">264</episode-num>
+  </programme>
+  <programme start="20261219151500 +0000" stop="20261219153000 +0000" channel="cn-as">
+    <title>Teen Titans Go!</title>
+    <sub-title>The Great Holiday Escape</sub-title>
+    <desc>Viewers finally get the opportunity to watch what life is like for the super teens when their capes are left at home.</desc>
+  </programme>
+  <programme start="20261219153000 +0000" stop="20261219154500 +0000" channel="cn-as">
+    <title>Teen Titans Go!</title>
+    <sub-title>Christmas Magic</sub-title>
+    <desc>After the Titans get shrunken by Mumbo's magic, they must scale a Christmas tree to prevent Mumbo from ruining their Christmas.</desc>
+  </programme>
+  <programme start="20261219154500 +0000" stop="20261219160000 +0000" channel="cn-as">
+    <title>Teen Titans Go!</title>
+    <sub-title>White Elephant</sub-title>
+    <desc>The Titans are forced to play a game of White Elephant to save their Christmas presents.</desc>
+  </programme>
+  <programme start="20261219160000 +0000" stop="20261219161500 +0000" channel="cn-as">
+    <title>Craig of the Creek</title>
+    <sub-title>Snow Day</sub-title>
+    <desc>Craig and his friends desperately want a snow day, so they turn to the most powerful people they know - the Witches of the Creek.</desc>
+  </programme>
+  <programme start="20261219161500 +0000" stop="20261219163000 +0000" channel="cn-as">
+    <title>Craig of the Creek</title>
+    <sub-title>Locked Out Cold</sub-title>
+    <desc>On the eve of a big holiday party, the Williams kids are locked out of the house, leading to a frantic search all over town for a spare key.</desc>
+  </programme>
+  <programme start="20261219163000 +0000" stop="20261219164500 +0000" channel="cn-as">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Sweaters</sub-title>
+    <desc>Gumball and Darwin's reputation is challenged, and they really couldn't care less.</desc>
+  </programme>
+  <programme start="20261219164500 +0000" stop="20261219170000 +0000" channel="cn-as">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Authority</sub-title>
+    <desc>Granny JoJo's behavior puts the Wattersons in danger.</desc>
+  </programme>
+  <programme start="20261219170000 +0000" stop="20261219171500 +0000" channel="cn-as">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>Christmas</sub-title>
+    <desc>The Wattersons run over Santa and must save Christmas.</desc>
+  </programme>
+  <programme start="20261219171500 +0000" stop="20261219173000 +0000" channel="cn-as">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Lie</sub-title>
+    <desc>Noticing that everyone is in the doldrums of January, Gumball and Anais invent a new holiday to spark excitement.</desc>
+  </programme>
+  <programme start="20261219173000 +0000" stop="20261219174500 +0000" channel="cn-as">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Sweaters</sub-title>
+    <desc>Gumball and Darwin's reputation is challenged, and they really couldn't care less.</desc>
+  </programme>
+  <programme start="20261219174500 +0000" stop="20261219180000 +0000" channel="cn-as">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Authority</sub-title>
+    <desc>Granny JoJo's behavior puts the Wattersons in danger.</desc>
+  </programme>
+  <programme start="20261219180000 +0000" stop="20261219181500 +0000" channel="cn-as">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>Christmas</sub-title>
+    <desc>The Wattersons run over Santa and must save Christmas.</desc>
+  </programme>
+  <programme start="20261219181500 +0000" stop="20261219183000 +0000" channel="cn-as">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Lie</sub-title>
+    <desc>Noticing that everyone is in the doldrums of January, Gumball and Anais invent a new holiday to spark excitement.</desc>
+  </programme>
+  <programme start="20261219183000 +0000" stop="20261219190000 +0000" channel="cn-as">
+    <title>Tiny Toons Looniversity</title>
+    <sub-title>I Got a New Aptitude</sub-title>
+    <desc>Buster, Plucky and Hamton take an </desc>
+  </programme>
+  <programme start="20261219190000 +0000" stop="20261219200000 +0000" channel="cn-as">
+    <title>Tiny Toons Looniversity</title>
+    <sub-title>Winter Blunderland</sub-title>
+    <desc>Buster is a lucky bunny until he isn't; when his luck runs out, it puts Acme Loo at risk of closing; with pirates, danger and lots of snow, the toons embark on an adventure to save their beloved school.</desc>
+  </programme>
+  <programme start="20261219200000 +0000" stop="20261219203000 +0000" channel="cn-as">
+    <title>Scooby-Doo, Where Are You!</title>
+    <sub-title>That's Snow Ghost</sub-title>
+    <desc>The kids stumble upon an abominable snow creature while on vacation.</desc>
+    <episode-num system="xmltv_ns">69017</episode-num>
+  </programme>
+  <programme start="20261219203000 +0000" stop="20261219210000 +0000" channel="cn-as">
+    <title>The Scooby-Doo Show</title>
+    <sub-title>Watt a Shocking Ghost</sub-title>
+    <desc>The gang investigates the mystery surrounding a high-voltage ghost who plans to destroy the local power plant.</desc>
+    <episode-num system="xmltv_ns">16540740</episode-num>
+  </programme>
+  <programme start="20261219210000 +0000" stop="20261219213000 +0000" channel="cn-as">
+    <title>What's New Scooby-Doo?</title>
+    <sub-title>There's No Creature Like Snow Creature</sub-title>
+    <desc>When Scooby enters a snowboard competition with champion Chris Klug, the other snowboarders start disappearing one by one.</desc>
+    <episode-num system="xmltv_ns">1</episode-num>
+  </programme>
+  <programme start="20261219213000 +0000" stop="20261219220000 +0000" channel="cn-as">
+    <title>What's New Scooby-Doo?</title>
+    <sub-title>A Scooby-Doo Christmas</sub-title>
+    <desc>The gang arrives in a town terrorized by a headless snowman.</desc>
+  </programme>
+  <programme start="20261219220000 +0000" stop="20261219223000 +0000" channel="cn-as">
+    <title>Bob's Burgers</title>
+    <sub-title>The Belchies</sub-title>
+    <desc>When the kids go on a treasure hunt in an abandoned taffy factory, Linda and Bob must find them before a scheduled demolition takes place.</desc>
+    <episode-num system="onscreen">2ASA01</episode-num>
+  </programme>
+  <programme start="20261219223000 +0000" stop="20261219230000 +0000" channel="cn-as">
+    <title>Bob's Burgers</title>
+    <sub-title>Bob Day Afternoon</sub-title>
+    <desc>When a bank robbery across from the restaurant goes awry, Bob finds himself in the middle of a hostage situation.</desc>
+    <episode-num system="onscreen">2ASA02</episode-num>
+  </programme>
+  <programme start="20261219230000 +0000" stop="20261219233000 +0000" channel="cn-as">
+    <title>Bob's Burgers</title>
+    <sub-title>Synchronized Swimming</sub-title>
+    <desc>A bogus synchronized swimming independent study helps the kids avoid gym class; Bob adds a soft-serve ice cream machine to the restaurant.</desc>
+    <episode-num system="onscreen">2ASA03</episode-num>
+  </programme>
+  <programme start="20261219233000 +0000" stop="20261220000000 +0000" channel="cn-as">
+    <title>Bob's Burgers</title>
+    <sub-title>Burgerboss</sub-title>
+    <desc>Bob becomes obsessed with a burger-flipping video game after Jimmy Pesto gets a high score and insults Bob.</desc>
+    <episode-num system="onscreen">2ASA04</episode-num>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220003000 +0000" channel="cn-as">
+    <title>Bob's Burgers</title>
+    <sub-title>Nice-Capades</sub-title>
+    <desc>A grumpy mall Santa (Henry Winkler) threatens to put Gene, Tina and Louise on the naughty list, inspiring them to arrange a musical performance in hopes of changing Santa's mind before Christmas.</desc>
+    <episode-num system="onscreen">5ASA18</episode-num>
+  </programme>
+  <programme start="20261220003000 +0000" stop="20261220010000 +0000" channel="cn-as">
+    <title>Family Guy</title>
+    <sub-title>How the Griffin Stole Christmas</sub-title>
+    <desc>Peter gets power hungry when he's asked to fill in for a mall Santa; Stewie and Brian decide to crash holiday office parties for free food, fun and women.</desc>
+    <episode-num system="onscreen">EACX06</episode-num>
+  </programme>
+  <programme start="20261220010000 +0000" stop="20261220013000 +0000" channel="cn-as">
+    <title>Family Guy</title>
+    <sub-title>Brian Writes a Bestseller</sub-title>
+    <desc>One of Brian's books becomes a bestseller after Stewie becomes his manager; Lois decides that she and Peter need separate beds, leaving him to look for a new cuddle buddy.</desc>
+    <episode-num system="onscreen">8ACX07</episode-num>
+  </programme>
+  <programme start="20261220013000 +0000" stop="20261220020000 +0000" channel="cn-as">
+    <title>Family Guy</title>
+    <sub-title>New Kidney in Town</sub-title>
+    <desc>After years of drinking, Peter needs a kidney transplant; Chris and Meg write a poem to honor an important visitor.</desc>
+    <episode-num system="onscreen">8ACX10</episode-num>
+  </programme>
+  <programme start="20261220020000 +0000" stop="20261220023000 +0000" channel="cn-as">
+    <title>Family Guy</title>
+    <sub-title>And I'm Joyce Kinney</sub-title>
+    <desc>Lois is forced to defend her reputation after the new local news anchor (Christine Lakin) does a story on her.</desc>
+    <episode-num system="onscreen">8ACX12</episode-num>
+  </programme>
+  <programme start="20261220023000 +0000" stop="20261220030000 +0000" channel="cn-as">
+    <title>Family Guy</title>
+    <sub-title>Friends of Peter G.</sub-title>
+    <desc>Brian and Peter are required to attend a 12-step program to deal with their drinking problems; Death (Adam Carolla) gives Peter a glimpse of what life would be like without alcohol.</desc>
+    <episode-num system="onscreen">8ACX13</episode-num>
+  </programme>
+  <programme start="20261220030000 +0000" stop="20261220033000 +0000" channel="cn-as">
+    <title>Family Guy</title>
+    <sub-title>German Guy</sub-title>
+    <desc>Chris' search for a new hobby leads him to befriend a puppeteer named Franz, until the man's checkered past is revealed.</desc>
+    <episode-num system="onscreen">8ACX14</episode-num>
+  </programme>
+  <programme start="20261220033000 +0000" stop="20261220040000 +0000" channel="cn-as">
+    <title>Rick and Morty</title>
+    <sub-title>Vindicators 3: The Return of Worldender</sub-title>
+    <desc>This one is real good bro. It has action and heroes.</desc>
+    <episode-num system="xmltv_ns">304</episode-num>
+  </programme>
+  <programme start="20261220040000 +0000" stop="20261220043000 +0000" channel="cn-as">
+    <title>Rick and Morty</title>
+    <sub-title>The Whirly Dirly Conspiracy</sub-title>
+    <desc>Beth blows it as a mom in this one bro. Summer has body issues.</desc>
+    <episode-num system="xmltv_ns">305</episode-num>
+  </programme>
+  <programme start="20261220043000 +0000" stop="20261220050000 +0000" channel="cn-as">
+    <title>Rick and Morty</title>
+    <sub-title>Rest and Ricklaxation</sub-title>
+    <desc>Rick and Morty need a break in this one, bro. Times are getting tough.</desc>
+    <episode-num system="xmltv_ns">306</episode-num>
+  </programme>
+  <programme start="20261220050000 +0000" stop="20261220053000 +0000" channel="cn-as">
+    <title>Wind Breaker</title>
+    <sub-title>Dialogue</sub-title>
+    <desc>Admitting defeat, Tomiyama tries to pass Shishitoren on to Umemiya; talks progress, food is brought and a celebratory after party starts.</desc>
+  </programme>
+  <programme start="20261220053000 +0000" stop="20261220060000 +0000" channel="cn-as">
+    <title>Gachiakuta</title>
+    <sub-title>The City of Graffiti</sub-title>
+    <desc>To get a spell for their next mission, the Cleaners head to Canvas Town, where they make a tragic discovery.</desc>
+  </programme>
+  <programme start="20261220060000 +0000" stop="20261220063000 +0000" channel="cn-as">
+    <title>One Piece</title>
+    <sub-title>A Heartbreaking Duel! Luffy vs. Sanji!</sub-title>
+    <desc>Sanji's past with Zeff and the Straw Hats is revealed; Luffy and Nami ride King Baum out of the Seducing Woods.</desc>
+    <episode-num system="xmltv_ns">807</episode-num>
+  </programme>
+  <programme start="20261220063000 +0000" stop="20261220070000 +0000" channel="cn-as">
+    <title>One Piece</title>
+    <sub-title>A Heartbreaking Duel! Luffy vs. Sanji!</sub-title>
+    <desc>Luffy finally catches up with Sanji; as a happy past plays before his eyes in which he, Sanji and the crew deepened their bonds, a new page is turning in the history of the Straw Hats; Sanji's journey with the crew looks to be coming to an end.</desc>
+    <episode-num system="xmltv_ns">808</episode-num>
+  </programme>
+  <programme start="20261220070000 +0000" stop="20261220073000 +0000" channel="cn-as">
+    <title>IGPX</title>
+    <sub-title>Hostile Contradiction</sub-title>
+    <desc>Immortal Grand Prix is the world's most popular sport and Team Satomi competes to be the best.</desc>
+    <episode-num system="xmltv_ns">25</episode-num>
+  </programme>
+  <programme start="20261220073000 +0000" stop="20261220080000 +0000" channel="cn-as">
+    <title>Lazarus</title>
+    <sub-title>Close to the Edge</sub-title>
+    <desc>Elena gets a lead to Skinner from Popcorn Wizard, but with Hirsch, Axel and Doug out of commission, it's up to Chris and Leland to crack the case.</desc>
+  </programme>
+  <programme start="20261220080000 +0000" stop="20261220083000 +0000" channel="cn-as">
+    <title>Blue Exorcist: Kyoto Saga</title>
+    <sub-title>Unbowed and Unbroken</sub-title>
+    <desc>The sporangium has finally burst, revealing the Impure King; assaulted by the miasma, Suguro barely maintains the barrier.</desc>
+  </programme>
+  <programme start="20261220083000 +0000" stop="20261220090000 +0000" channel="cn-as">
+    <title>Rooster Fighter</title>
+    <sub-title>The Parable of the Three Birds</sub-title>
+    <desc>Elizabeth challenges Keiji to a fight and divulges info about the White Demon, his sworn enemy.</desc>
+  </programme>
+  <programme start="20261220090000 +0000" stop="20261220093000 +0000" channel="cn-as">
+    <title>American Dad!</title>
+    <sub-title>Gernot and Strudel</sub-title>
+    <desc>Hoping to teach him the value of sharing, the family recreates a television show from Klaus' childhood; Roger has a piano recital.</desc>
+    <episode-num system="xmltv_ns">1621</episode-num>
+  </programme>
+  <programme start="20261220093000 +0000" stop="20261220100000 +0000" channel="cn-as">
+    <title>American Dad!</title>
+    <sub-title>Echoes</sub-title>
+    <desc>Steve starts a work-study program and discovers that not all is what it seems at Channel 3 News; Roger seeks redemption in the Nashville country music scene.</desc>
+    <episode-num system="xmltv_ns">1622</episode-num>
+  </programme>
+  <programme start="20261220100000 +0000" stop="20261220103000 +0000" channel="cn-as">
+    <title>Invincible Fight Girl</title>
+    <sub-title>The Perfect Strike</sub-title>
+    <desc>Andy and new friend Rikko take their chances in the Sthetica Glam Slam, only to learn the world of wrestling aesthetics and style is more complex than they imagined; they seek to understand this city and Poblana's connection to it.</desc>
+  </programme>
+  <programme start="20261220103000 +0000" stop="20261220110000 +0000" channel="cn-as">
+    <title>Invincible Fight Girl</title>
+    <sub-title>Behind the Wall: The Finger &amp;amp; the Toe</sub-title>
+    <desc>In search of those who hold the secret to the Perfect Strike, Andy and her friends are caught in a town divided by grudges and differing philosophies.</desc>
+  </programme>
+  <programme start="20261220110000 +0000" stop="20261220111000 +0000" channel="cn-as">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Southbound Duckling</sub-title>
+    <desc>After deciding to fly south for winter, Quacker inadvertently lands on Tom's plate.</desc>
+  </programme>
+  <programme start="20261220111000 +0000" stop="20261220112000 +0000" channel="cn-as">
+    <title>Tom and Jerry</title>
+    <sub-title>Pup on a Picnic</sub-title>
+    <desc>Spike tries to ensure that he and his son have a peaceful picnic.</desc>
+  </programme>
+  <programme start="20261220112000 +0000" stop="20261220113000 +0000" channel="cn-as">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Mouse for Sale</sub-title>
+    <desc>Jerry paints Tom white and sells him to a pet shop, only to have Joan buy the mouse and bring him home.</desc>
+  </programme>
+  <programme start="20261220113000 +0000" stop="20261220114000 +0000" channel="cn-as">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Tom and Chérie</sub-title>
+    <desc>Cat Tom and mouse Jerry try to outwit each other.</desc>
+  </programme>
+  <programme start="20261220114000 +0000" stop="20261220115000 +0000" channel="cn-as">
+    <title>Tom and Jerry</title>
+    <sub-title>Smarty Cat</sub-title>
+    <desc>Tom and his alley cat pals watch home movies involving Tom outwitting Spike; Jerry decides to let the bulldog know about it.</desc>
+  </programme>
+  <programme start="20261220115000 +0000" stop="20261220120000 +0000" channel="cn-as">
+    <title>Tom &amp;amp; Jerry</title>
+    <sub-title>Pecos Pest</sub-title>
+    <desc>Jerry's uncle tries to use Tom's whisker as a guitar string.</desc>
+  </programme>
+  <programme start="20261220120000 +0000" stop="20261220121000 +0000" channel="cn-as">
+    <title>Looney Tunes</title>
+    <sub-title>Henhouse Henery</sub-title>
+    <desc>Foghorn toys with Henery Hawk as he attempts to catch chickens.</desc>
+  </programme>
+  <programme start="20261220121000 +0000" stop="20261220122000 +0000" channel="cn-as">
+    <title>Looney Tunes</title>
+    <sub-title>Boobs in the Woods</sub-title>
+    <desc>Daffy Duck disguises himself as an old mountain man, as a sheriff, as an executioner and as Pocahontas to heckle Porky Pig, who has come to what he thought was a secluded woodland to paint pictures of the scenery.</desc>
+  </programme>
+  <programme start="20261220122000 +0000" stop="20261220123000 +0000" channel="cn-as">
+    <title>Looney Tunes</title>
+    <sub-title>Canary Row</sub-title>
+    <desc>Sylvester spots Tweety inside the Broken Arms Hotel, but no cats are allowed in the lobby, so Sylvester has to think up other means of getting in.</desc>
+  </programme>
+  <programme start="20261220123000 +0000" stop="20261220124000 +0000" channel="cn-as">
+    <title>Looney Tunes</title>
+    <sub-title>Pop 'im Pop!</sub-title>
+    <desc>Sylvester Cat befriends a baby kangaroo who escapes from the circus.</desc>
+  </programme>
+  <programme start="20261220124000 +0000" stop="20261220125000 +0000" channel="cn-as">
+    <title>Looney Tunes</title>
+    <sub-title>Rabbit of Seville</sub-title>
+    <desc>Bugs and Elmer Fudd stage a bizarre version of </desc>
+  </programme>
+  <programme start="20261220125000 +0000" stop="20261220130000 +0000" channel="cn-as">
+    <title>Looney Tunes</title>
+    <sub-title>The Ducksters</sub-title>
+    <desc>Daffy is an obnoxious radio host who puts the guest, Porky, through an arduous series of quiz tests, and the more questions he gets wrong, the more penalties Daffy gives him.</desc>
+  </programme>
+  <programme start="20261220130000 +0000" stop="20261220133000 +0000" channel="cn-as">
+    <title>Scooby-Doo, Where Are You!</title>
+    <sub-title>That's Snow Ghost</sub-title>
+    <desc>The kids stumble upon an abominable snow creature while on vacation.</desc>
+    <episode-num system="xmltv_ns">69017</episode-num>
+  </programme>
+  <programme start="20261220133000 +0000" stop="20261220140000 +0000" channel="cn-as">
+    <title>The Scooby-Doo Show</title>
+    <sub-title>Watt a Shocking Ghost</sub-title>
+    <desc>The gang investigates the mystery surrounding a high-voltage ghost who plans to destroy the local power plant.</desc>
+    <episode-num system="xmltv_ns">16540740</episode-num>
+  </programme>
+  <programme start="20261220140000 +0000" stop="20261220143000 +0000" channel="cn-as">
+    <title>What's New Scooby-Doo?</title>
+    <sub-title>There's No Creature Like Snow Creature</sub-title>
+    <desc>When Scooby enters a snowboard competition with champion Chris Klug, the other snowboarders start disappearing one by one.</desc>
+    <episode-num system="xmltv_ns">1</episode-num>
+  </programme>
+  <programme start="20261220143000 +0000" stop="20261220150000 +0000" channel="cn-as">
+    <title>What's New Scooby-Doo?</title>
+    <sub-title>A Scooby-Doo Christmas</sub-title>
+    <desc>The gang arrives in a town terrorized by a headless snowman.</desc>
+  </programme>
+  <programme start="20261220150000 +0000" stop="20261220160000 +0000" channel="cn-as">
+    <title>Tiny Toons Looniversity</title>
+    <sub-title>Winter Blunderland</sub-title>
+    <desc>Buster is a lucky bunny until he isn't; when his luck runs out, it puts Acme Loo at risk of closing; with pirates, danger and lots of snow, the toons embark on an adventure to save their beloved school.</desc>
+  </programme>
+  <programme start="20261220160000 +0000" stop="20261220161000 +0000" channel="cn-as">
+    <title>Grizzy and the Lemmings</title>
+    <sub-title>Pet Sheep</sub-title>
+    <desc>The Lemmings take Polaroid snapshots of themselves disguised outside the castle along with a sheep who poses with them.</desc>
+  </programme>
+  <programme start="20261220161000 +0000" stop="20261220162000 +0000" channel="cn-as">
+    <title>Grizzy and the Lemmings</title>
+    <sub-title>Sheep Joust</sub-title>
+    <desc>Grizzy is pulled out of his dreams by the rambunctious Lemmings who are jousting on sheep.</desc>
+  </programme>
+  <programme start="20261220162000 +0000" stop="20261220163000 +0000" channel="cn-as">
+    <title>Grizzy and the Lemmings</title>
+    <sub-title>Foodie Phantoms</sub-title>
+    <desc>Grizzy pursues the Lemmings throughout the castle to recover the jelly cake they stole from him; in an impasse, the bear runs smack into a ghost.</desc>
+  </programme>
+  <programme start="20261220163000 +0000" stop="20261220164500 +0000" channel="cn-as">
+    <title>We Baby Bears</title>
+    <sub-title>Worlds Apart Episode 1: Blarfenpleepo</sub-title>
+    <desc>Everything is perfect for the bears in the town of Flumenblurgen, until a certain pair of villainous foxes make their return.</desc>
+  </programme>
+  <programme start="20261220164500 +0000" stop="20261220170000 +0000" channel="cn-as">
+    <title>We Baby Bears</title>
+    <sub-title>Worlds Apart Episode 2: Grizz Island</sub-title>
+    <desc>Grizz ends up in an alien world, and he is all alone; can he find his way home?</desc>
+  </programme>
+  <programme start="20261220170000 +0000" stop="20261220171500 +0000" channel="cn-as">
+    <title>We Baby Bears</title>
+    <sub-title>Worlds Apart Pt3: Panda Goes West</sub-title>
+    <desc>After a mishap with Malin's teleport cannon, Panda lands in a cowboy world of cacti; can he get home, and do cowboy worlds even have Wi-Fi?</desc>
+  </programme>
+  <programme start="20261220171500 +0000" stop="20261220173000 +0000" channel="cn-as">
+    <title>We Baby Bears</title>
+    <sub-title>Worlds Apart Pt4: Ice Bear v. Cyber City</sub-title>
+    <desc>Ice Bear must traverse a dangerous city alongside a sworn enemy to reunite with his bros.</desc>
+  </programme>
+  <programme start="20261220173000 +0000" stop="20261220180000 +0000" channel="cn-as">
+    <title>We Baby Bears</title>
+    <sub-title>The Box and the Fox</sub-title>
+    <desc>Madeline and Box settle into Flumenblurgen when the bears and Malin arrive.</desc>
+  </programme>
+  <programme start="20261220180000 +0000" stop="20261220181500 +0000" channel="cn-as">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Detective</sub-title>
+    <desc>Anais believes Gumball and Darwin stole Daisy.</desc>
+    <episode-num system="xmltv_ns">95</episode-num>
+  </programme>
+  <programme start="20261220181500 +0000" stop="20261220183000 +0000" channel="cn-as">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Fury</sub-title>
+    <desc>The kids are surprised that Nicole doesn't fight back when insulted by a strange figure.</desc>
+    <episode-num system="xmltv_ns">96</episode-num>
+  </programme>
+  <programme start="20261220183000 +0000" stop="20261220184500 +0000" channel="cn-as">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Compilation</sub-title>
+    <desc>Funny and bizarre clips uploaded to the Internet by the people of Elmore.</desc>
+    <episode-num system="xmltv_ns">97</episode-num>
+  </programme>
+  <programme start="20261220184500 +0000" stop="20261220190000 +0000" channel="cn-as">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Lie</sub-title>
+    <desc>Noticing that everyone is in the doldrums of January, Gumball and Anais invent a new holiday to spark excitement.</desc>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220193000 +0000" channel="cn-as">
+    <title>Adventure Time</title>
+    <sub-title>Holly Jolly Secrets Part I; Holly Jolly Secrets Part II</sub-title>
+    <desc>Finn and Jake set out to learn the Ice King's secrets by watching his video diary.</desc>
+    <episode-num system="xmltv_ns">36</episode-num>
+  </programme>
+  <programme start="20261220193000 +0000" stop="20261220200000 +0000" channel="cn-as">
+    <title>Adventure Time</title>
+    <sub-title>The More You Moe; The Moe You Know</sub-title>
+    <desc>Moe visits the tree house with a special birthday mission for BMO; while BMO's mission stands on the brink of disaster, Finn and Jake host Moe.</desc>
+    <episode-num system="onscreen">224/228</episode-num>
+  </programme>
+  <programme start="20261220200000 +0000" stop="20261220203000 +0000" channel="cn-as">
+    <title>Regular Show</title>
+    <sub-title>The Christmas Special</sub-title>
+    <desc>In order to save Christmas, Mordecai and Rigby must destroy a gift for Santa.</desc>
+    <episode-num system="onscreen">93/34</episode-num>
+  </programme>
+  <programme start="20261220203000 +0000" stop="20261220204500 +0000" channel="cn-as">
+    <title>Regular Show</title>
+    <sub-title>White Elephant Gift Exchange</sub-title>
+    <desc>The guys want to take revenge on Muscle Man for his terrible gifts.</desc>
+    <episode-num system="xmltv_ns">168</episode-num>
+  </programme>
+  <programme start="20261220204500 +0000" stop="20261220210000 +0000" channel="cn-as">
+    <title>Regular Show</title>
+    <sub-title>Merry Christmas Mordecai</sub-title>
+    <desc>Mordecai has to make it through a Christmas party with CJ without messing everything up.</desc>
+    <episode-num system="xmltv_ns">173</episode-num>
+  </programme>
+  <programme start="20261220210000 +0000" stop="20261220211500 +0000" channel="cn-as">
+    <title>Regular Show</title>
+    <sub-title>New Year's Kiss</sub-title>
+    <desc>Rigby must stop Mordecai from kissing a girl on New Year's Eve.</desc>
+    <episode-num system="xmltv_ns">128</episode-num>
+  </programme>
+  <programme start="20261220211500 +0000" stop="20261220213000 +0000" channel="cn-as">
+    <title>Regular Show</title>
+    <sub-title>Snow Tubing</sub-title>
+    <desc>Rigby wants Eileen to go snow tubing, but she is scared of it.</desc>
+    <episode-num system="xmltv_ns">210</episode-num>
+  </programme>
+  <programme start="20261220213000 +0000" stop="20261220220000 +0000" channel="cn-as">
+    <title>Regular Show</title>
+    <sub-title>Christmas in Space</sub-title>
+    <desc>The guys celebrate their first Christmas in space by sharing stories and opening presents, but Benson gets annoyed that the stories have scary elements.</desc>
+    <episode-num system="xmltv_ns">254</episode-num>
+  </programme>
+  <programme start="20261220220000 +0000" stop="20261220223000 +0000" channel="cn-as">
+    <title>Bob's Burgers</title>
+    <sub-title>Bob Rest Ye Merry Gentle-Mannequin</sub-title>
+    <desc>The family has high hopes when Bob inherits a storage unit; when they learn a man named Chet (Zach Galifianakis) is living inside the unit, Linda invites Chet to stay at the restaurant.</desc>
+    <episode-num system="onscreen">2ASA18</episode-num>
+  </programme>
+  <programme start="20261220223000 +0000" stop="20261220230000 +0000" channel="cn-as">
+    <title>Bob's Burgers</title>
+    <sub-title>Christmas in the Car</sub-title>
+    <desc>The Belchers spend Christmas Eve running from a candy cane-shaped truck; Teddy gets stuck in the Santa trap.</desc>
+    <episode-num system="onscreen">3ASA17</episode-num>
+  </programme>
+  <programme start="20261220230000 +0000" stop="20261220233000 +0000" channel="cn-as">
+    <title>Bob's Burgers</title>
+    <sub-title>Father of the Bob</sub-title>
+    <desc>At Bob's father's Christmas party, he and Bob rehash an old argument; the kids compete to get the best gift for Bob.</desc>
+    <episode-num system="onscreen">4ASA18</episode-num>
+  </programme>
+  <programme start="20261220233000 +0000" stop="20261221000000 +0000" channel="cn-as">
+    <title>Bob's Burgers</title>
+    <sub-title>Nice-Capades</sub-title>
+    <desc>A grumpy mall Santa (Henry Winkler) threatens to put Gene, Tina and Louise on the naughty list, inspiring them to arrange a musical performance in hopes of changing Santa's mind before Christmas.</desc>
+    <episode-num system="onscreen">5ASA18</episode-num>
+  </programme>
+  <programme start="20261221000000 +0000" stop="20261221003000 +0000" channel="cn-as">
+    <title>Bob's Burgers</title>
+    <sub-title>The Last Gingerbread House on the Left</sub-title>
+    <desc>Bob unexpectedly gets involved in an intense gingerbread house-building competition with Mr. Fischoeder's friends; Linda and Teddy take the kids caroling.</desc>
+    <episode-num system="onscreen">6ASA18</episode-num>
+  </programme>
+  <programme start="20261221003000 +0000" stop="20261221010000 +0000" channel="cn-as">
+    <title>Bob's Burgers</title>
+    <sub-title>The Bleakening</sub-title>
+    <desc>Linda begins questioning guests after her prized ornaments have been stolen.</desc>
+    <episode-num system="onscreen">7ASA16</episode-num>
+  </programme>
+  <programme start="20261221010000 +0000" stop="20261221013000 +0000" channel="cn-as">
+    <title>Bob's Burgers</title>
+    <sub-title>The Bleakening</sub-title>
+    <desc>Linda begins questioning guests at her party after her prized ornaments are stolen; the kids suspect the anti-Santa.</desc>
+    <episode-num system="onscreen">7ASA17</episode-num>
+  </programme>
+  <programme start="20261221013000 +0000" stop="20261221020000 +0000" channel="cn-as">
+    <title>Bob's Burgers</title>
+    <sub-title>Better off Sled</sub-title>
+    <desc>Teenagers take over the Belchers' sledding territory, inciting an epic turf war; Bob steps in to help Linda, who's in a time crunch to get three scarves knitted before Christmas.</desc>
+    <episode-num system="onscreen">8ASA10</episode-num>
+  </programme>
+  <programme start="20261221020000 +0000" stop="20261221023000 +0000" channel="cn-as">
+    <title>Bob's Burgers</title>
+    <sub-title>Have Yourself a Maily Linda Christmas</sub-title>
+    <desc>Linda works a temp job at the post office to make extra money for the holidays; Bob and Tina get trapped at home with Linda's fussy family; Gene and Louise scramble to find the perfect gift for Tina.</desc>
+    <episode-num system="xmltv_ns">909</episode-num>
+  </programme>
+  <programme start="20261221023000 +0000" stop="20261221030000 +0000" channel="cn-as">
+    <title>Bob's Burgers</title>
+    <sub-title>Yachty or Nice</sub-title>
+    <desc>When the Belchers get an unexpected invitation to cater the Glencrest Yacht Club's holiday boat parade, Bob wonders if there's a catch; Louise has her eye on the present-loaded Santa Schooner.</desc>
+    <episode-num system="xmltv_ns">1009</episode-num>
+  </programme>
+  <programme start="20261221030000 +0000" stop="20261221033000 +0000" channel="cn-as">
+    <title>Bob's Burgers</title>
+    <sub-title>Gene's Christmas Break</sub-title>
+    <desc>After Gene breaks his favorite, extremely rare '70s era Christmas record, Tina and Louise join him in the search for another copy; Teddy wants to do a neighborhood Secret Santa with Bob and Linda.</desc>
+    <episode-num system="xmltv_ns">1107</episode-num>
+  </programme>
+  <programme start="20261221033000 +0000" stop="20261221040000 +0000" channel="cn-as">
+    <title>Bob's Burgers</title>
+    <sub-title>The Plight Before Christmas</sub-title>
+    <desc>Bob and Linda try to attend all three kids' holiday performances at the same time.</desc>
+    <episode-num system="xmltv_ns">1210</episode-num>
+  </programme>
+  <programme start="20261221040000 +0000" stop="20261221043000 +0000" channel="cn-as">
+    <title>Bob's Burgers</title>
+    <sub-title>The Nightmare 2 Days Before Christmas</sub-title>
+    <desc>When the power goes out two days before Christmas, the Belchers must spend the holiday at Mr. Fischoeder's family's old hunting lodge.</desc>
+    <episode-num system="xmltv_ns">1309</episode-num>
+  </programme>
+  <programme start="20261221043000 +0000" stop="20261221050000 +0000" channel="cn-as">
+    <title>Bob's Burgers</title>
+    <sub-title>Dog Christmas Day After Afternoon</sub-title>
+    <desc>A family trip to see Christmas lights turns into a rescue mission, in more ways than one.</desc>
+    <episode-num system="xmltv_ns">1402</episode-num>
+  </programme>
+  <programme start="20261221050000 +0000" stop="20261221053000 +0000" channel="cn-as">
+    <title>Common Side Effects</title>
+    <sub-title>Pilot</sub-title>
+    <desc>Marshall Cuso shows up in NYC with a mushroom that can cure any disease or injury; his old classmate, Frances, meets him by chance, but keeps secret that she works for Reutical, a pharmaceutical company.</desc>
+  </programme>
+  <programme start="20261221053000 +0000" stop="20261221060000 +0000" channel="cn-as">
+    <title>Common Side Effects</title>
+    <sub-title>Lakeshore Limited</sub-title>
+    <desc>Marshall is on the run, trying to flee New York; Frances confides to her boss, Rick, about the mushroom; Rick sends her to Marshall's farm to get more, but the situation gets out of hand.</desc>
+  </programme>
+  <programme start="20261221060000 +0000" stop="20261221063000 +0000" channel="cn-as">
+    <title>American Dad!</title>
+    <sub-title>Season's Beatings</sub-title>
+    <desc>Father Donovan (Martin Mull) casts Stan and Roger in a Christmas play at the mall; Jeff and Hayley adopt a kid who turns out to be possessed.</desc>
+    <episode-num system="onscreen">6AJN21</episode-num>
+  </programme>
+  <programme start="20261221063000 +0000" stop="20261221070000 +0000" channel="cn-as">
+    <title>American Dad!</title>
+    <sub-title>Minstrel Krampus</sub-title>
+    <desc>When Steve begins acting like a spoiled brat, Stan takes him to see Grandpa Jack (Daran Norris), who shares a story about a demon (Danny Glover) who would punish naughty children on Christmas; Hayley lands a job at the airport.</desc>
+    <episode-num system="onscreen">7AJN19</episode-num>
+  </programme>
+  <programme start="20261221070000 +0000" stop="20261221073000 +0000" channel="cn-as">
+    <title>American Dad!</title>
+    <sub-title>Dreaming of a White Porsche Christmas</sub-title>
+    <desc>Stan's wish to have principal Lewis' carefree life comes true; meanwhile, Principal Lewis has Stan's family.</desc>
+    <episode-num system="onscreen">9AJN08</episode-num>
+  </programme>
+  <programme start="20261221073000 +0000" stop="20261221080000 +0000" channel="cn-as">
+    <title>Rick and Morty</title>
+    <sub-title>The Ricklantis Mixup</sub-title>
+    <desc>Atlantis here we come bro! A nice self-contained episode about Atlantis!</desc>
+    <episode-num system="xmltv_ns">307</episode-num>
+  </programme>
+  <programme start="20261221080000 +0000" stop="20261221083000 +0000" channel="cn-as">
+    <title>Rick and Morty</title>
+    <sub-title>Morty's Mind Blowers</sub-title>
+    <desc>Morty asks Rick to remove a bad memory from his mind; Morty finds out the truth when his memories are restored, and he sees it's not the first time.</desc>
+    <episode-num system="xmltv_ns">309</episode-num>
+  </programme>
+  <programme start="20261221083000 +0000" stop="20261221090000 +0000" channel="cn-as">
+    <title>Rick and Morty</title>
+    <sub-title>The ABCs of Beth</sub-title>
+    <desc>Jerry pulls in some lady in this one bro. Beth revisits her childhood.</desc>
+    <episode-num system="xmltv_ns">308</episode-num>
+  </programme>
+  <programme start="20261221090000 +0000" stop="20261221093000 +0000" channel="cn-as">
+    <title>Common Side Effects</title>
+    <sub-title>Pilot</sub-title>
+    <desc>Marshall Cuso shows up in NYC with a mushroom that can cure any disease or injury; his old classmate, Frances, meets him by chance, but keeps secret that she works for Reutical, a pharmaceutical company.</desc>
+  </programme>
+  <programme start="20261221093000 +0000" stop="20261221100000 +0000" channel="cn-as">
+    <title>Common Side Effects</title>
+    <sub-title>Lakeshore Limited</sub-title>
+    <desc>Marshall is on the run, trying to flee New York; Frances confides to her boss, Rick, about the mushroom; Rick sends her to Marshall's farm to get more, but the situation gets out of hand.</desc>
+  </programme>
+  <programme start="20261221100000 +0000" stop="20261221103000 +0000" channel="cn-as">
+    <title>Home Movies</title>
+    <sub-title>Temporary Blindness</sub-title>
+    <desc>Brendon, Jason, and Melissa are assigned a family tree project in school; Coach McGuirk's laser eye surgery goes wrong.</desc>
+    <episode-num system="xmltv_ns">51</episode-num>
+  </programme>
+  <programme start="20261221103000 +0000" stop="20261221110000 +0000" channel="cn-as">
+    <title>Home Movies</title>
+    <sub-title>Focus Grill</sub-title>
+    <desc>Brendon, Jason and Melissa find their unfinished first film, and test new endings on Addleburg, Fenton, Walter and Perry.</desc>
+    <episode-num system="xmltv_ns">52</episode-num>
+  </programme>
+</tv>
