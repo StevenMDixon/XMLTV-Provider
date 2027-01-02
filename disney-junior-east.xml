@@ -1,0 +1,857 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tv>
+  <channel id="disney-junior-east">
+    <display-name>Disney Junior East</display-name>
+    <icon src="https://cdn.tvpassport.com/image/station/240x135/v2/s74885_h15_ac.png"/>
+  </channel>
+  <programme start="20270101110000 +0000" stop="20270101113000 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse+</title>
+    <sub-title>Home Aloners</sub-title>
+    <desc>Little Helper gets locked inside Minnie's Clubhouse with Pluto; when the gang searches for their missing pals, they find that Little Helper and Pluto had a day of mischief.</desc>
+  </programme>
+  <programme start="20270101113000 +0000" stop="20270101120000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>The Weekend; BBQ; Fruitbat</sub-title>
+    <desc>Bingo gets upset when Dad is too distracted to notice a walking leaf; Bluey dreams about being a nocturnal fruit bat; Bingo makes a salad.</desc>
+  </programme>
+  <programme start="20270101120000 +0000" stop="20270101123000 +0000" channel="disney-junior-east">
+    <title>SuperKitties</title>
+    <sub-title>Purdy Birdy Picnic; Swimmy Zone</sub-title>
+    <desc>Zsa-Zsa takes her Aunt Lola on a picnic, where she makes all the park animals start to float away; Mr. Puppypaws puts the Zoomie Zone in a giant fishbowl for King Fishyfins.</desc>
+    <episode-num system="xmltv_ns">316</episode-num>
+  </programme>
+  <programme start="20270101123000 +0000" stop="20270101130000 +0000" channel="disney-junior-east">
+    <title>Sofia the First: Royal Magic</title>
+    <sub-title>Magic Mayhem; Royal Mix It Up</sub-title>
+    <desc>Camila wants to be Cedric's apprentice but causes chaos with advanced spells; Sofia is paired up with Zane's sister Zaria for a tri-castle activity, but they have nothing in common.</desc>
+  </programme>
+  <programme start="20270101130000 +0000" stop="20270101133000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Army; Fancy Restaurant; Stumpfest</sub-title>
+    <desc>Jack and Rusty play Army at school; the girls set up a fancy restaurant for Mum and Dad; Bluey, Bingo and Muffin strike a deal with the dads.</desc>
+  </programme>
+  <programme start="20270101133000 +0000" stop="20270101140000 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse+</title>
+    <sub-title>The Missing Songbird</sub-title>
+    <desc>One of Queen Clarabelle's Songbirds has gone missing; it's up to Mickey and the gang to find her so Clarabelle can finish singing her Morning Song with them.</desc>
+  </programme>
+  <programme start="20270101140000 +0000" stop="20270101142500 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse+</title>
+    <sub-title>The Friendship Day Adventure</sub-title>
+    <desc>Minnie goes on a big adventure to rescue Mickey on Friendship Day.</desc>
+  </programme>
+  <programme start="20270101142500 +0000" stop="20270101145000 +0000" channel="disney-junior-east">
+    <title>Pupstruction</title>
+    <sub-title>Pups On the Moon; Too Many Toys</sub-title>
+    <desc>The Pups build a Moon Camp; the Toy Store build.</desc>
+  </programme>
+  <programme start="20270101145000 +0000" stop="20270101151500 +0000" channel="disney-junior-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>Sandman's Mountain Mayhem; Pufferfish Problems</sub-title>
+    <desc>When Sandman causes trouble on a mountain, Team Spidey uses their Rescue-Webs vehicles to stop him; Rocket and Groot help Spidey save a stolen pufferfish from Lizard.</desc>
+  </programme>
+  <programme start="20270101151500 +0000" stop="20270101160500 +0000" channel="disney-junior-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>Lights, Sirens, Action; Symbie's Slimy Scheme</sub-title>
+    <desc>When Zola steals the Rescue-Webs Firetruck, he learns that being a hero isn't so easy; when Symbie slimes the city, Team Spidey chases him to his Slime Factory to stop him.</desc>
+  </programme>
+  <programme start="20270101160500 +0000" stop="20270101162500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Horsey Ride; Hotel; Bike</sub-title>
+    <desc>The kids stage a horsey wedding; Bluey, Bingo and Dad play a game of Hotel; Bluey struggles to ride her bike and won't give up.</desc>
+  </programme>
+  <programme start="20270101162500 +0000" stop="20270101164500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Backpackers; The Adventure; Copycat</sub-title>
+    <desc>Bluey and Bingo are worn as Mum and Dad's backpacks; Bluey and Chloe embark on a quest to save the kingdom; while playing copycat, Bluey finds a hurt budgie.</desc>
+    <episode-num system="xmltv_ns">112</episode-num>
+  </programme>
+  <programme start="20270101164500 +0000" stop="20270101171000 +0000" channel="disney-junior-east">
+    <title>Sofia the First: Royal Magic</title>
+    <sub-title>Sleepy Time Spell; Zane the Hero</sub-title>
+    <desc>At a sleepover at Sofia's castle with Camila and Layla, stuffies magically come to life; a grumpy dragon is on the loose at Charmswell; Zane tries to tame the bumbling beast.</desc>
+  </programme>
+  <programme start="20270101171000 +0000" stop="20270101173500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Trampoline; The Dump; Zoo</sub-title>
+    <desc>Dad plays trampoline games with Bluey and Bingo; Dad plans on throwing out Bluey's old drawings; Bingo causes chaos at Bluey's backyard zoo.</desc>
+  </programme>
+  <programme start="20270101173500 +0000" stop="20270101180000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Ice Cream / Bad Mood / Double Babysitter</sub-title>
+    <desc>Bluey and Bingo want a lick of each other's ice cream; Bingo is playing Bad Mood with Dad; two babysitters turn up to look after Bluey and Bingo.</desc>
+  </programme>
+  <programme start="20270101180000 +0000" stop="20270101182500 +0000" channel="disney-junior-east">
+    <title>SuperKitties</title>
+    <sub-title>Tricky Treat Trickster; Jungle Junk Pile</sub-title>
+    <desc>Lab Rat tricks Wiggles, the robot pig, into taking things and it's up to the SuperKitties to stop them; Cat Burglar and Cousin Sassy make a mess in the jungle.</desc>
+  </programme>
+  <programme start="20270101182500 +0000" stop="20270101185000 +0000" channel="disney-junior-east">
+    <title>SuperKitties</title>
+    <sub-title>Vanishing Veggies; Octo-Gummies</sub-title>
+    <desc>The SuperKitties must stop the Glamsters from stealing all the veggies in Kittydale; the SuperKitties save Kittydale from Lab Rat's purple Octo-Gummies.</desc>
+  </programme>
+  <programme start="20270101185000 +0000" stop="20270101191500 +0000" channel="disney-junior-east">
+    <title>SuperKitties</title>
+    <sub-title>Bubble Bathin' Burbles; Favorite - Favorites</sub-title>
+    <desc>When Lab Rat's Burbles steal all the bubble bath, the Super Kitties must save bath time!; the Kitties and Willa pounce to the rescue when Cat Burglar swipes stuffies around town!</desc>
+    <episode-num system="xmltv_ns">313</episode-num>
+  </programme>
+  <programme start="20270101191500 +0000" stop="20270101194000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Bus; Mum School; Piggyback</sub-title>
+    <desc>The Heelers play a game of Bus; Mum and Bluey play Mum School, where Mum teaches Bluey how to corral her rowdy kids; Bingo decides she's too tired to walk and needs a piggyback.</desc>
+  </programme>
+  <programme start="20270101194000 +0000" stop="20270101200500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Wagon Ride; Taxi; The Beach</sub-title>
+    <desc>Bluey is upset when Dad keeps stopping on their walk; Bluey is Dad's only hope to make it to the airport; Bluey takes a solo adventure on the beach.</desc>
+  </programme>
+  <programme start="20270101200500 +0000" stop="20270101203000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Housework; Sheepdog; Explorers</sub-title>
+    <desc>Mum and Dad need to finish their housework; Dad, Bluey and Bingo play Sheepdog; Jack pretends to be a sailor on his way home.</desc>
+  </programme>
+  <programme start="20270101203000 +0000" stop="20270101205500 +0000" channel="disney-junior-east">
+    <title>Disney Jr. Ariel - The Little Mermaid</title>
+    <sub-title>Detective Flounder; Bath Time for Ebb and Flo</sub-title>
+    <desc>Flounder embarks on a silly search to find Ariel's lost doll; when Ariel and friends give Ebb and Flo their bath, they learn that trying to catch and clean the eels is a lot harder.</desc>
+    <episode-num system="xmltv_ns">215</episode-num>
+  </programme>
+  <programme start="20270101205500 +0000" stop="20270101212000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Grannies; Yoga Ball; Calypso</sub-title>
+    <desc>Bluey and Bingo call Nana to ask one major question; Bingo finds her big girl bark; teacher Calypso has her hands full in the classroom.</desc>
+  </programme>
+  <programme start="20270101212000 +0000" stop="20270101215500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Keepy Uppy; Magic Xylophone; Shadowlands</sub-title>
+    <desc>Bluey, Bingo and Mum enjoy a game of Keepy-Uppy around the house; Bluey and Bingo squabble over their magic xylophone; Coco keeps taking shortcuts while playing Shadowlands.</desc>
+  </programme>
+  <programme start="20270101215500 +0000" stop="20270101222000 +0000" channel="disney-junior-east">
+    <title>Robogobo</title>
+    <sub-title>Little Heroes; A Pirate's Life for Crabitha</sub-title>
+    <desc>After Mönkey Wrënch shrinks him, a tiny Dax must reunite his team without the help of his Robo-Arm; Team RoboGobo rescue Crabitha from Captain Shrimperton's ship.</desc>
+  </programme>
+  <programme start="20270101222000 +0000" stop="20270101224500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>The Show; Tickle Crabs; Escape</sub-title>
+    <desc>Bingo and Bluey put on a Mother's Day show; The kids play Tickle Crabs with Dad; Bluey and Bingo get dropped off at Nana's.</desc>
+  </programme>
+  <programme start="20270101224500 +0000" stop="20270101231500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>The Weekend; BBQ; Fruitbat</sub-title>
+    <desc>Bingo gets upset when Dad is too distracted to notice a walking leaf; Bluey dreams about being a nocturnal fruit bat; Bingo makes a salad.</desc>
+  </programme>
+  <programme start="20270101231500 +0000" stop="20270101234000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Squash; Charades; Bingo</sub-title>
+    <desc>Bluey and Bingo help Uncle Stripe and Bandit play squash and spend the day with Nana; Bingo has to learn to play alone.</desc>
+  </programme>
+  <programme start="20270101234000 +0000" stop="20270102000500 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse+</title>
+    <sub-title>Mickey's Get-Up-And-Go Day</sub-title>
+    <desc>Mickey and pals do outdoor chores using Mouseketools to tidy the Clubhouse yard; after cleaning, they enjoy a pool party to end the day together.</desc>
+  </programme>
+  <programme start="20270102000500 +0000" stop="20270102003000 +0000" channel="disney-junior-east">
+    <title>Sofia the First: Royal Magic</title>
+    <sub-title>Du godeste grøntsag / Liljenissen</sub-title>
+    <desc>Wanting to do a good deed, Amber helps Sofia with the village feast but causes some magical problems instead; Sofia needs Layla's help to tame a mischievous magical flower.</desc>
+  </programme>
+  <programme start="20270102003000 +0000" stop="20270102005500 +0000" channel="disney-junior-east">
+    <title>SuperKitties</title>
+    <sub-title>Tooth Fairy; Muffin Mess</sub-title>
+    <desc>Zsa-Zsa disguises herself as the Tooth Fairy so she can steal Bitsy's tooth and get a present; the SuperKitties save Kittydale from Lab Rat's stinky muffins.</desc>
+  </programme>
+  <programme start="20270102005500 +0000" stop="20270102012000 +0000" channel="disney-junior-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>Fantastiset yllätysjuhlat / Kisulikaaos</sub-title>
+    <desc>Spidey helps Mr. Fantastic when his hiccups cause him to change shapes; after a potion turns them into kittens, Spidey and Spin must get creative to defeat Lizard.</desc>
+  </programme>
+  <programme start="20270102012000 +0000" stop="20270102015000 +0000" channel="disney-junior-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>It's Raining Pranks; Jeff Bites Back</sub-title>
+    <desc>Spidey, Rocket and Groot save a beautiful day from Green Goblin's prank machine; Team Spidey helps Jeff the Land Shark after he loses a tooth and is captured by Doc Ock.</desc>
+    <episode-num system="xmltv_ns">511</episode-num>
+  </programme>
+  <programme start="20270102015000 +0000" stop="20270102021500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Army; Fancy Restaurant; Stumpfest</sub-title>
+    <desc>Jack and Rusty play Army at school; the girls set up a fancy restaurant for Mum and Dad; Bluey, Bingo and Muffin strike a deal with the dads.</desc>
+  </programme>
+  <programme start="20270102021500 +0000" stop="20270102024000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Horsey Ride; Hotel; Bike</sub-title>
+    <desc>The kids stage a horsey wedding; Bluey, Bingo and Dad play a game of Hotel; Bluey struggles to ride her bike and won't give up.</desc>
+  </programme>
+  <programme start="20270102024000 +0000" stop="20270102030500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Backpackers; The Adventure; Copycat</sub-title>
+    <desc>Bluey and Bingo are worn as Mum and Dad's backpacks; Bluey and Chloe embark on a quest to save the kingdom; while playing copycat, Bluey finds a hurt budgie.</desc>
+    <episode-num system="xmltv_ns">112</episode-num>
+  </programme>
+  <programme start="20270102030500 +0000" stop="20270102032500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Ice Cream / Bad Mood / Double Babysitter</sub-title>
+    <desc>Bluey and Bingo want a lick of each other's ice cream; Bingo is playing Bad Mood with Dad; two babysitters turn up to look after Bluey and Bingo.</desc>
+  </programme>
+  <programme start="20270102032500 +0000" stop="20270102035000 +0000" channel="disney-junior-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>Adventures in Fossil Hunting; Lizard's Buggy Bonanza</sub-title>
+    <desc>Team Spidey searches for Mr. Von Carnegie, who is fossil hunting in an active volcano; when Lizard supersizes bugs in town, Team Spidey and White Tiger team up to stop him.</desc>
+    <episode-num system="xmltv_ns">317</episode-num>
+  </programme>
+  <programme start="20270102035000 +0000" stop="20270102041500 +0000" channel="disney-junior-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>The Maltese Kitten; A Day With Black Panther</sub-title>
+    <desc>Team Spidey and Black Cat join forces to stop Doc Ock from destroying the Maltese kitten; Miles and Black Panther's special day is nearly spoiled by Electro.</desc>
+    <episode-num system="xmltv_ns">217</episode-num>
+  </programme>
+  <programme start="20270102041500 +0000" stop="20270102044000 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Funhouse</title>
+    <sub-title>Is There a Plumber in the House?; A Fish Tale</sub-title>
+    <desc>When Funny needs a plumber, he tries to distract the gang with errands to avoid a visit from the funhouse doctor; Funny takes everyone to Big Fish Swamp to go fishing.</desc>
+    <episode-num system="xmltv_ns">104</episode-num>
+  </programme>
+  <programme start="20270102044000 +0000" stop="20270102050500 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Funhouse</title>
+    <sub-title>Homesick; Goldfish Goofy!</sub-title>
+    <desc>Mickey, Minnie and friends want to take Funny on a picnic, but Funny isn't feeling well; Funny takes the gang to Underwater Ocean World, transforming them into mer-people.</desc>
+    <episode-num system="xmltv_ns">102</episode-num>
+  </programme>
+  <programme start="20270102050500 +0000" stop="20270102053000 +0000" channel="disney-junior-east">
+    <title>BeddyByes</title>
+    <sub-title>Friend Song; Squish Up</sub-title>
+    <desc>MeMo, BaBa and their friends listen to the sounds all around them and create a song; MeMo and BaBa need to find the right home for the squishy ball they've been playing with.</desc>
+  </programme>
+  <programme start="20270102053000 +0000" stop="20270102055500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Bus; Mum School; Piggyback</sub-title>
+    <desc>The Heelers play a game of Bus; Mum and Bluey play Mum School, where Mum teaches Bluey how to corral her rowdy kids; Bingo decides she's too tired to walk and needs a piggyback.</desc>
+  </programme>
+  <programme start="20270102055500 +0000" stop="20270102062000 +0000" channel="disney-junior-east">
+    <title>PJ Masks</title>
+    <sub-title>Pirate Robot; Owlette, The Pirate Queen</sub-title>
+    <desc>Gekko wants to play a pirate but is overshadowed by a pirate villain; GK tries to catch the villain; Owlette accidentally helps Pirate Robot.</desc>
+  </programme>
+  <programme start="20270102062000 +0000" stop="20270102064500 +0000" channel="disney-junior-east">
+    <title>PJ Masks</title>
+    <sub-title>Catboy's Magic Trick; Gekko the Croc</sub-title>
+    <desc>Determined to perform a magic trick, Connor finds a teleporting sarcophagus; Gekko is forced to be a sneaky crocodile when Pharaoh Boy has taken his friends prisoner.</desc>
+  </programme>
+  <programme start="20270102064500 +0000" stop="20270102071000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Housework; Sheepdog; Explorers</sub-title>
+    <desc>Mum and Dad need to finish their housework; Dad, Bluey and Bingo play Sheepdog; Jack pretends to be a sailor on his way home.</desc>
+  </programme>
+  <programme start="20270102071000 +0000" stop="20270102073500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Wagon Ride; Taxi; The Beach</sub-title>
+    <desc>Bluey is upset when Dad keeps stopping on their walk; Bluey is Dad's only hope to make it to the airport; Bluey takes a solo adventure on the beach.</desc>
+  </programme>
+  <programme start="20270102073500 +0000" stop="20270102080000 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse</title>
+    <sub-title>Goofy's Goofbot</sub-title>
+    <desc>Goofy builds a stronger, smarter robot version of himself.</desc>
+    <episode-num system="xmltv_ns">328</episode-num>
+  </programme>
+  <programme start="20270102080000 +0000" stop="20270102082500 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse</title>
+    <sub-title>Goofy Baby</sub-title>
+    <desc>Professor Von Drake has invented a time machine and Goofy is his first volunteer.</desc>
+    <episode-num system="xmltv_ns">204</episode-num>
+  </programme>
+  <programme start="20270102082500 +0000" stop="20270102085000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Grannies; Yoga Ball; Calypso</sub-title>
+    <desc>Bluey and Bingo call Nana to ask one major question; Bingo finds her big girl bark; teacher Calypso has her hands full in the classroom.</desc>
+  </programme>
+  <programme start="20270102085000 +0000" stop="20270102091500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Keepy Uppy; Magic Xylophone; Shadowlands</sub-title>
+    <desc>Bluey, Bingo and Mum enjoy a game of Keepy-Uppy around the house; Bluey and Bingo squabble over their magic xylophone; Coco keeps taking shortcuts while playing Shadowlands.</desc>
+  </programme>
+  <programme start="20270102091500 +0000" stop="20270102094000 +0000" channel="disney-junior-east">
+    <title>Mickey and the Roadster Racers</title>
+    <sub-title>Pit Stop and Go!; Alarm on the Farm!</sub-title>
+    <desc>The pit crews compete against each other to determine the fastest and most efficient team; the Happy Helpers look after Clara Cluck's farm while she goes out of town.</desc>
+    <episode-num system="xmltv_ns">123</episode-num>
+  </programme>
+  <programme start="20270102094000 +0000" stop="20270102100500 +0000" channel="disney-junior-east">
+    <title>Mickey and the Roadster Racers</title>
+    <sub-title>Super-Charged: Two Close Friends; Mr. Bigby's Big Night</sub-title>
+    <desc>Mickey and Donald's bad day gets worse when they accidentally become handcuffed together; the Happy Helpers help Mr. Bigby throw an anniversary party for his wife.</desc>
+    <episode-num system="xmltv_ns">223</episode-num>
+  </programme>
+  <programme start="20270102100500 +0000" stop="20270102103000 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse</title>
+    <sub-title>Goofy on Mars</sub-title>
+    <desc>Goofy needs someone to rescue him from Mars.</desc>
+    <episode-num system="xmltv_ns">108</episode-num>
+  </programme>
+  <programme start="20270102103000 +0000" stop="20270102110000 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse+</title>
+    <sub-title>Goofy's Sock Hunt</sub-title>
+    <desc>Goofy's socks vanish during naps and soon, Mickey's stuff goes missing too; they find Pluto gathering items to build a cozy bed for a mama cat and her kittens.</desc>
+  </programme>
+  <programme start="20270102110000 +0000" stop="20270102112500 +0000" channel="disney-junior-east">
+    <title>Pupstruction</title>
+    <sub-title>Karate Kitties; The Long Haul</sub-title>
+    <desc>The pups build a dojo; Tank and friends haul a school.</desc>
+  </programme>
+  <programme start="20270102112500 +0000" stop="20270102115000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Pirates; Chickenrat; Neighbours</sub-title>
+    <desc>Bluey and Bingo play pirates on the hammock swing; Bingo's favorite toy goes missing; Bluey needs advice on dealing with noisy neighbors.</desc>
+    <episode-num system="xmltv_ns">116</episode-num>
+  </programme>
+  <programme start="20270102115000 +0000" stop="20270102121500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Early Baby; Hospital; Daddy Putdown</sub-title>
+    <desc>Rusty interrupts Bluey's game at playgroup; Doctor Bluey operates on a cat in Dad's tummy; Bluey misses Mum when she goes out for the night.</desc>
+    <episode-num system="xmltv_ns">117</episode-num>
+  </programme>
+  <programme start="20270102121500 +0000" stop="20270102124000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Ghost Basket; Escape; Surprise</sub-title>
+    <desc>Dad pretends to sell the Grannies' house to Mum; Mum and Dad drop the girls off at Nana's so they can have some time to themselves; Bluey and Bingo want Dad to play two different games.</desc>
+  </programme>
+  <programme start="20270102124000 +0000" stop="20270102130000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Bob Bilby; Spygame; Takeaway</sub-title>
+    <desc>It's Bingo's turn with Kindy's Bob Bilby puppet; a game goes haywire when Bingo stops playing; five minutes feel like an eternity when waiting.</desc>
+  </programme>
+  <programme start="20270102130000 +0000" stop="20270102143000 +0000" channel="disney-junior-east">
+    <title>Movie</title>
+    <sub-title>Wish</sub-title>
+    <desc>Asha makes a wish that's answered by a cosmic force, a little ball of energy called Star. With Star's help, Asha must save her kingdom from King Magnifico and prove that when a human connects with the magic of the stars, wondrous things can happen.</desc>
+  </programme>
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="disney-junior-east">
+    <title>Sofia the First: Royal Magic</title>
+    <sub-title>Kidding Around; Puppercorn Ruckus</sub-title>
+    <desc>Sofia turns her mom into a kid; Camila's big project.</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Mum and Dads; Mount Mumandad; Asparagus</sub-title>
+    <desc>Indy and Rusty can't agree in a game of Mum and Dads; Bluey and Bingo work together to climb Mount MumandDad; magic asparagus turns the family into wild animals.</desc>
+    <episode-num system="xmltv_ns">114</episode-num>
+  </programme>
+  <programme start="20270102153000 +0000" stop="20270102160000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>The Sleepover; Hide and Seek; Camping</sub-title>
+    <desc>Bluey and Bingo plan to stay up late at a sleepover; Bluey needs to focus during a game of hide-and-seek; Bluey makes a new friend while camping.</desc>
+    <episode-num system="xmltv_ns">113</episode-num>
+  </programme>
+  <programme start="20270102160000 +0000" stop="20270102163000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Dirt; Cricket; Driving</sub-title>
+    <desc>Judo wants to play in the dirt with Bluey and Bingo; during a cricket game, the dads struggle to bowl Rusty out; Bluey and Mum race against the clock to buy milk for a grumpy guest.</desc>
+  </programme>
+  <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Shops; The Pool; Blue Mountains</sub-title>
+    <desc>Bluey plays a game of </desc>
+  </programme>
+  <programme start="20270102170000 +0000" stop="20270102172500 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse+</title>
+    <sub-title>Three Knights Are We</sub-title>
+    <desc>Minnie, Daisy and Goofy attend Clarabelle's Princess School where they learn princesses are strong, clever and brave.</desc>
+  </programme>
+  <programme start="20270102172500 +0000" stop="20270102180000 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse+</title>
+    <sub-title>Minnie's Pet Party</sub-title>
+    <desc>Minnie hosts a pet party at her clubhouse; Daisy accidentally spooks the pets, and they run away; Mickey, Minnie and Daisy need our help to find the pets in time.</desc>
+  </programme>
+  <programme start="20270102180000 +0000" stop="20270102182500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Dunny / Duck Cake / Handstand</sub-title>
+    <desc>Mum bans the girls from saying the word 'dunny'; Bluey wants to help Dad make Bingo's birthday cake; Bingo is desperate to show off her handstand skills.</desc>
+    <episode-num system="xmltv_ns">215</episode-num>
+  </programme>
+  <programme start="20270102182500 +0000" stop="20270102185000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>The Quiet Game / Postman / Cafe</sub-title>
+    <desc>Bluey and Bingo play The Quiet Game; when Mum and Dad have a disagreement, Bluey makes Dad write a love letter to Mum; in the park, Bluey meets a new playmate, Winnie.</desc>
+  </programme>
+  <programme start="20270102185000 +0000" stop="20270102191000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>TV Shop; Dragon; Slide</sub-title>
+    <desc>At the pharmacy, Bluey and Bingo have fun playing with the CCTV screens.</desc>
+  </programme>
+  <programme start="20270102191000 +0000" stop="20270102193500 +0000" channel="disney-junior-east">
+    <title>SuperKitties</title>
+    <sub-title>Copter Caper; Sneaky Statue</sub-title>
+    <desc>Someone steals the Kitty Copter; when Cat Burglar and Cousin Sassy hide in a statue to swipe Amara's tiara for Granny, the SuperKitties pounce to stop them.</desc>
+    <episode-num system="xmltv_ns">315</episode-num>
+  </programme>
+  <programme start="20270102193500 +0000" stop="20270102200000 +0000" channel="disney-junior-east">
+    <title>SuperKitties</title>
+    <sub-title>Diamond Duckie; Mystery Monster</sub-title>
+    <desc>The Kitties and Willa stop Mr. Puppypaws from stealing a special duckie diamond hidden in the Wild Jungle; the SuperKitties and Willa help Zsa-Zsa, who says she saw a monster.</desc>
+    <episode-num system="xmltv_ns">308</episode-num>
+  </programme>
+  <programme start="20270102200000 +0000" stop="20270102202500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Fairies; Work; Bumpy and the Wise Old Wolfhound</sub-title>
+    <desc>Invisible mischievous fairies infest the house; Bluey, Bingo and Dad play </desc>
+  </programme>
+  <programme start="20270102202500 +0000" stop="20270102205000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>The Kids; Butterflies; The Creek</sub-title>
+    <desc>Bluey decides to be Mum during a game of </desc>
+  </programme>
+  <programme start="20270102205000 +0000" stop="20270102211500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Mr Monkeyjocks / Typewriter / Burger Shop</sub-title>
+    <desc>Dad thinks Bluey and Bingo have too many toys; Bluey and friends get ambushed by the Terriers; Bluey and Bingo play a game of Burger Shop with Dad.</desc>
+  </programme>
+  <programme start="20270102211500 +0000" stop="20270102214000 +0000" channel="disney-junior-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>Aunt May's Flying House / Spidery vs Flies!</sub-title>
+    <desc>Aunt May's house houseflies away after Peter leaves Doc Ock's Octo-Floater in his room; when Swarm sets her robo-flies on the city, Team Spidey uses their spider knowledge to stop them.</desc>
+  </programme>
+  <programme start="20270102214000 +0000" stop="20270102223000 +0000" channel="disney-junior-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>Remote Controlled Zola; Super Cat</sub-title>
+    <desc>Team Spidey must stop Green Goblin from controlling Zola with a remote; Spidey, Ghost-Spider and Mr. Fantastic must get a super-powered belt back from Black Cat.</desc>
+  </programme>
+  <programme start="20270102223000 +0000" stop="20270102230000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Phones; Pavlova; Rain</sub-title>
+    <desc>Bluey and Bingo play restaurant with Grandad; the kids play Café, so Bingo can eat Pavlova; Bluey tracks mud into the house.</desc>
+  </programme>
+  <programme start="20270102230000 +0000" stop="20270102232500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Pirates; Chickenrat; Neighbours</sub-title>
+    <desc>Bluey and Bingo play pirates on the hammock swing; Bingo's favorite toy goes missing; Bluey needs advice on dealing with noisy neighbors.</desc>
+    <episode-num system="xmltv_ns">116</episode-num>
+  </programme>
+  <programme start="20270102232500 +0000" stop="20270102235000 +0000" channel="disney-junior-east">
+    <title>Sofia the First: Royal Magic</title>
+    <sub-title>New Horse on the Block; The Green-Eyed Monster</sub-title>
+    <desc>Sofia meets Wildfyre; Zane creates a Goo Monster.</desc>
+  </programme>
+  <programme start="20270102235000 +0000" stop="20270103001500 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse+</title>
+    <sub-title>Pete's Big Surprise</sub-title>
+    <desc>With the help of some clever Mouseketools, Mickey, Donald and Goofy deliver a special present for Pete's birthday.</desc>
+  </programme>
+  <programme start="20270103001500 +0000" stop="20270103004000 +0000" channel="disney-junior-east">
+    <title>Hey AJ!</title>
+    <sub-title>Lights Out; AJ &amp;amp; Grandad's Epic Playlist</sub-title>
+    <desc>Lights go out during bad weather and AJ and her friends find a way to save the night; when AJ's grandad visits from England, he and AJ put together an epic music playlist.</desc>
+  </programme>
+  <programme start="20270103004000 +0000" stop="20270103010500 +0000" channel="disney-junior-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>Symbie's Blobbies; Gobby's Barnyard Blaster</sub-title>
+    <desc>Symbie unleashes naughty mini Symbies on the city; Spin and HERBIE must work together to defeat Green Goblin.</desc>
+  </programme>
+  <programme start="20270103010500 +0000" stop="20270103013000 +0000" channel="disney-junior-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>Zola's Royal Robot Revolt; A Watery Webs Rescue</sub-title>
+    <desc>Zola declares himself King of Robots and hypnotizes HERBIE and the Spider bots to be his minions; Spidey and Ghosty must save Captain Web-Beard from the belly of a sea monster.</desc>
+    <episode-num system="xmltv_ns">512</episode-num>
+  </programme>
+  <programme start="20270103013000 +0000" stop="20270103015500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Early Baby; Hospital; Daddy Putdown</sub-title>
+    <desc>Rusty interrupts Bluey's game at playgroup; Doctor Bluey operates on a cat in Dad's tummy; Bluey misses Mum when she goes out for the night.</desc>
+    <episode-num system="xmltv_ns">117</episode-num>
+  </programme>
+  <programme start="20270103015500 +0000" stop="20270103022000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Ghost Basket; Escape; Surprise</sub-title>
+    <desc>Dad pretends to sell the Grannies' house to Mum; Mum and Dad drop the girls off at Nana's so they can have some time to themselves; Bluey and Bingo want Dad to play two different games.</desc>
+  </programme>
+  <programme start="20270103022000 +0000" stop="20270103024000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Bob Bilby; Spygame; Takeaway</sub-title>
+    <desc>It's Bingo's turn with Kindy's Bob Bilby puppet; a game goes haywire when Bingo stops playing; five minutes feel like an eternity when waiting.</desc>
+  </programme>
+  <programme start="20270103024000 +0000" stop="20270103030000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Mum and Dads; Mount Mumandad; Asparagus</sub-title>
+    <desc>Indy and Rusty can't agree in a game of Mum and Dads; Bluey and Bingo work together to climb Mount MumandDad; magic asparagus turns the family into wild animals.</desc>
+    <episode-num system="xmltv_ns">114</episode-num>
+  </programme>
+  <programme start="20270103030000 +0000" stop="20270103032500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>The Sleepover; Hide and Seek; Camping</sub-title>
+    <desc>Bluey and Bingo plan to stay up late at a sleepover; Bluey needs to focus during a game of hide-and-seek; Bluey makes a new friend while camping.</desc>
+    <episode-num system="xmltv_ns">113</episode-num>
+  </programme>
+  <programme start="20270103032500 +0000" stop="20270103035000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Dirt; Cricket; Driving</sub-title>
+    <desc>Judo wants to play in the dirt with Bluey and Bingo; during a cricket game, the dads struggle to bowl Rusty out; Bluey and Mum race against the clock to buy milk for a grumpy guest.</desc>
+  </programme>
+  <programme start="20270103035000 +0000" stop="20270103041500 +0000" channel="disney-junior-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>Dinosaurs on the Loose; WEB-STER'S Big Bad Bug</sub-title>
+    <desc>When Lizard's potion turns the villains into dinosaurs, the Spidey team and White Tiger help capture them; Doc Ock's bug sneaks into WEB-Quarters and turns WEBSTER evil.</desc>
+  </programme>
+  <programme start="20270103041500 +0000" stop="20270103044000 +0000" channel="disney-junior-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>A Helping Handful; Adventures Down the Drain</sub-title>
+    <desc>When Herbie gets bonked and forgets who he is, he accidentally helps Rhino with his villainous ideas; Spidey and Lizard get shrunk down by Lizard's potion and lost in the sewers.</desc>
+  </programme>
+  <programme start="20270103044000 +0000" stop="20270103050500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Dunny / Duck Cake / Handstand</sub-title>
+    <desc>Mum bans the girls from saying the word 'dunny'; Bluey wants to help Dad make Bingo's birthday cake; Bingo is desperate to show off her handstand skills.</desc>
+    <episode-num system="xmltv_ns">215</episode-num>
+  </programme>
+  <programme start="20270103050500 +0000" stop="20270103053000 +0000" channel="disney-junior-east">
+    <title>BeddyByes</title>
+    <sub-title>Den; Mirror</sub-title>
+    <desc>MeMo helps BaBa to build a den that's just right. MeMo and BaBa have fun playing with their reflections.</desc>
+  </programme>
+  <programme start="20270103053000 +0000" stop="20270103055500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>The Quiet Game / Postman / Cafe</sub-title>
+    <desc>Bluey and Bingo play The Quiet Game; when Mum and Dad have a disagreement, Bluey makes Dad write a love letter to Mum; in the park, Bluey meets a new playmate, Winnie.</desc>
+  </programme>
+  <programme start="20270103055500 +0000" stop="20270103062000 +0000" channel="disney-junior-east">
+    <title>PJ Masks</title>
+    <sub-title>Dragon Dance; An Yu and the Cave Stones</sub-title>
+    <desc>A Yu won't show Munki-gu how to do the Dragon Dance, but Night Ninja will; A Yu needs to find a magic stone in the city.</desc>
+  </programme>
+  <programme start="20270103062000 +0000" stop="20270103064500 +0000" channel="disney-junior-east">
+    <title>PJ Masks</title>
+    <sub-title>Luna's Mega Moth; Captain Pirate Robot</sub-title>
+    <desc>Luna Girl wants to get back at Motsuki and get to the moon by badness and deviousness; to get his ship back from Octobella, Pirate Robot becomes the captain of the PJMs.</desc>
+  </programme>
+  <programme start="20270103064500 +0000" stop="20270103071000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>TV Shop; Dragon; Slide</sub-title>
+    <desc>At the pharmacy, Bluey and Bingo have fun playing with the CCTV screens.</desc>
+  </programme>
+  <programme start="20270103071000 +0000" stop="20270103073500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>The Kids; Butterflies; The Creek</sub-title>
+    <desc>Bluey decides to be Mum during a game of </desc>
+  </programme>
+  <programme start="20270103073500 +0000" stop="20270103080000 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse</title>
+    <sub-title>Prince Pete's Catnap</sub-title>
+    <desc>Prince Pete is having trouble sleeping; his new friends try every way they can to send him to Slumberland.</desc>
+    <episode-num system="xmltv_ns">315</episode-num>
+  </programme>
+  <programme start="20270103080000 +0000" stop="20270103082500 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse</title>
+    <sub-title>Pluto's Tale</sub-title>
+    <desc>It's Pluto's turn to tell a story; Pluto chooses the tale of a pup that wins a golden ball and is pursued by Sneaky Pete.</desc>
+    <episode-num system="xmltv_ns">320</episode-num>
+  </programme>
+  <programme start="20270103082500 +0000" stop="20270103085000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Mr Monkeyjocks / Typewriter / Burger Shop</sub-title>
+    <desc>Dad thinks Bluey and Bingo have too many toys; Bluey and friends get ambushed by the Terriers; Bluey and Bingo play a game of Burger Shop with Dad.</desc>
+  </programme>
+  <programme start="20270103085000 +0000" stop="20270103091500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Phones; Pavlova; Rain</sub-title>
+    <desc>Bluey and Bingo play restaurant with Grandad; the kids play Café, so Bingo can eat Pavlova; Bluey tracks mud into the house.</desc>
+  </programme>
+  <programme start="20270103091500 +0000" stop="20270103094000 +0000" channel="disney-junior-east">
+    <title>Mickey and the Roadster Racers</title>
+    <sub-title>Goofy's Drive-In; The Iron Mouse</sub-title>
+    <desc>The gang works to save Goofy's favorite drive-in movie theater with a grand reopening.</desc>
+    <episode-num system="xmltv_ns">218</episode-num>
+  </programme>
+  <programme start="20270103094000 +0000" stop="20270103100500 +0000" channel="disney-junior-east">
+    <title>Mickey and the Roadster Racers</title>
+    <sub-title>Mickey's Fun-tastical Field Day; Clarabelle on the Mooo-ve!</sub-title>
+    <desc>During Fun-tastical Field Day, Donald tries to do all the competitions himself; the girls reunite for a race so that Clarabelle can try to become a Roadsterette.</desc>
+    <episode-num system="xmltv_ns">221</episode-num>
+  </programme>
+  <programme start="20270103100500 +0000" stop="20270103103000 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse</title>
+    <sub-title>Mickey's Color Adventure</sub-title>
+    <desc>The Rainbow Color Machine runs low on colors.</desc>
+    <episode-num system="xmltv_ns">123</episode-num>
+  </programme>
+  <programme start="20270103103000 +0000" stop="20270103110000 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse+</title>
+    <sub-title>The Ice Cream Mystery</sub-title>
+    <desc>It's Ice Cream Day, but the ice cream is missing; Mickey and the Go-Getters use their gadgets and Mouseketools to solve the mystery and find who took it.</desc>
+  </programme>
+  <programme start="20270103110000 +0000" stop="20270103112500 +0000" channel="disney-junior-east">
+    <title>Pupstruction</title>
+    <sub-title>Pawnut Butter Jelly Time; Can't Stop the Hop</sub-title>
+    <desc>Crew leader Phinny, an innovative young corgi who dreams of ideas to help his town of Petsburg, leads a construction crew of dogs.</desc>
+    <episode-num system="xmltv_ns">316</episode-num>
+  </programme>
+  <programme start="20270103112500 +0000" stop="20270103115000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Family Meeting; Barky Boats; Smoochy Kiss</sub-title>
+    <desc>Dad is accused of fluffing in Bluey's face; Bluey and Mackenzie play with two older friends; Bluey and Bingo want Dad all to themselves.</desc>
+  </programme>
+  <programme start="20270103115000 +0000" stop="20270103121500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Granny Mobile / Space / Cubby</sub-title>
+    <desc>Muffin is playing Grouchy Granny at a garage sale, making Dad push her on an old mobility scooter; Mackenzie, Jack and Rusty are playing astronauts, but Mackenzie keeps going missing; Bluey and Bingo build a very special cubby for their stuffed toy.</desc>
+  </programme>
+  <programme start="20270103121500 +0000" stop="20270103124000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Turtle Boy; Onesies; Tradies</sub-title>
+    <desc>Bingo finds a toy turtle at the playground and wants to take him home; Mom's sister Brandy comes over for a visit; Bluey and Bingo hide under the house and spy on two mysterious tradies working in the backyard.</desc>
+  </programme>
+  <programme start="20270103124000 +0000" stop="20270103130000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Promises; Magic; Mini Bluey</sub-title>
+    <desc>Bluey keeps breaking her promises; Bluey teaches Bingo how to use magic; Bluey teaches Bingo to be more like him.</desc>
+    <episode-num system="xmltv_ns">302</episode-num>
+  </programme>
+  <programme start="20270103130000 +0000" stop="20270103144500 +0000" channel="disney-junior-east">
+    <title>Movie</title>
+    <sub-title>Raya and the Last Dragon</sub-title>
+    <desc>Long ago, dragons sacrificed themselves to save humanity from sinister monsters known as the Druun. Now, 500 years later, those same monsters have returned, and it's up to a lone warrior to track down the last dragon and stop the Druun for good.</desc>
+  </programme>
+  <programme start="20270103144500 +0000" stop="20270103153000 +0000" channel="disney-junior-east">
+    <title>Bluey Compilations</title>
+    <sub-title>Playdates With Friends (2026)</sub-title>
+    <desc>Bluey, Bingo and their friends play lots more games.</desc>
+  </programme>
+  <programme start="20270103153000 +0000" stop="20270103160000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Musical Statues; Stories; Puppets</sub-title>
+    <desc>Mum gets everyone to play musical statues.</desc>
+  </programme>
+  <programme start="20270103160000 +0000" stop="20270103163000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Show and Tell; Wild Girls; The Decider</sub-title>
+    <desc>Bluey wants to know why Dad's always bossing her around; Coco wants to play Wild Girls with Indy, but Chloe wants her to play another game; Lucky's Dad, Lucky and Chucky have come over to the Heelers' house to watch a rugby final together.</desc>
+  </programme>
+  <programme start="20270103163000 +0000" stop="20270103170000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Teasing; Shaun; Daddy Robot</sub-title>
+    <desc>The girls convince Mum that Dad is a Big Teaser; Bluey struggles to train her new pet; Daddy Robot helps Bluey and Bingo tidy the playroom.</desc>
+    <episode-num system="xmltv_ns">118</episode-num>
+  </programme>
+  <programme start="20270103170000 +0000" stop="20270103172500 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse+</title>
+    <sub-title>Hot Dog Day</sub-title>
+    <desc>Mickey and his friends celebrate Hot Dog Day together; when Willie the Giant cannot join the festivities, the group decides to surprise him with a giant hot dog at his farm in the clouds.</desc>
+  </programme>
+  <programme start="20270103172500 +0000" stop="20270103180000 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse+</title>
+    <sub-title>Three Knights Are We</sub-title>
+    <desc>Minnie, Daisy and Goofy attend Clarabelle's Princess School where they learn princesses are strong, clever and brave.</desc>
+  </programme>
+  <programme start="20270103180000 +0000" stop="20270103182500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Helicopter; Octopus; Baby Race</sub-title>
+    <desc>Bluey and her friends play a game of helicopter with a tree stump; Chloe tries to teach her dad to improvise and play Bluey's game of Octopus at home; Mum reminisces about Bluey and Judo as babies, where it was a race to see who would walk first.</desc>
+    <episode-num system="xmltv_ns">216</episode-num>
+  </programme>
+  <programme start="20270103182500 +0000" stop="20270103185000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Chest; Omelette; Pass the Parcel</sub-title>
+    <desc>Dad tries to teach Bluey how to play chess, but Mom thinks she is still too young; Bingo helps Mom make an omelette for Dad's birthday; Lucky's Dad is outraged that modern Pass the Parcel has a present in every layer.</desc>
+  </programme>
+  <programme start="20270103185000 +0000" stop="20270103191000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Muffin Cone; Circus; Road Trip</sub-title>
+    <desc>The Heelers go on a road trip! Mum bans the girls from saying the word 'dunny.' Bluey wants to help Dad make Bingo's birthday cake.</desc>
+  </programme>
+  <programme start="20270103191000 +0000" stop="20270103193500 +0000" channel="disney-junior-east">
+    <title>SuperKitties</title>
+    <sub-title>Elephantastic Elephant; Glam-tastrophe</sub-title>
+    <desc>It's up to the Kitties to stop a baby elephant on the loose! The SuperKitties and Willa step in when Mr. Puppypaws' glam new look gets out of control.</desc>
+  </programme>
+  <programme start="20270103193500 +0000" stop="20270103200000 +0000" channel="disney-junior-east">
+    <title>SuperKitties</title>
+    <sub-title>Fin-tastic Getaway; Boo Boo Bandit</sub-title>
+    <desc>Mr. Puppypaws sends the SuperKitties on a wild stroller chase through Kittydale; Zsa-Zsa steals the Glamster's ball to shield George from getting another boo-boo.</desc>
+  </programme>
+  <programme start="20270103200000 +0000" stop="20270103202500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Library; Swim School; Bin Night</sub-title>
+    <desc>Muffin plays the game of library her way; Mum, Dad and Bingo must pass swim school; Bluey, Bingo and Dad always take out the bins.</desc>
+  </programme>
+  <programme start="20270103202500 +0000" stop="20270103205000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Unicorse; Born Yesterday; Curry Quest</sub-title>
+    <desc>Bluey can't get to sleep, so Mum reads her a story; Dad pretends he was born yesterday; Bingo and Dad brave a magpie protecting its nest.</desc>
+  </programme>
+  <programme start="20270103205000 +0000" stop="20270103211500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Flat Pack; Queens; Train</sub-title>
+    <desc>Bluey and Bingo construct a mini-civilization; Mum is crowned Queen with the girls as her butlers; Bluey and Bingo commute on the Dad-Train.</desc>
+  </programme>
+  <programme start="20270103211500 +0000" stop="20270103214000 +0000" channel="disney-junior-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>Gobby's Leprechaun Caper; Kitty Cat Thief</sub-title>
+    <desc>Green Goblin disguises himself as a leprechaun; a special library story time is interrupted by a string of villains trying to steal the book to be read.</desc>
+  </programme>
+  <programme start="20270103214000 +0000" stop="20270103223000 +0000" channel="disney-junior-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>Silk Swings In; Gobby and Rhino's Webby Adventure</sub-title>
+    <desc>Team Spidey and their new friend Silk must stop Doc Ock from using her Slo-Go Ray; Team Spidey must defeat new spider-villains and retrieve their stolen web-shooters.</desc>
+    <episode-num system="xmltv_ns">510</episode-num>
+  </programme>
+  <programme start="20270103223000 +0000" stop="20270103230000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Sleepytime; Daddy Dropoff; Favorite Thing</sub-title>
+    <desc>The Heelers take turns remembering their favorite thing from the day; it's Dad's turn to give the kids breakfast and drop them off at school; Bingo promises to wake up in her own bed.</desc>
+  </programme>
+  <programme start="20270103230000 +0000" stop="20270103232500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Pizza Girls; Tina; Whale Watching</sub-title>
+    <desc>Bluey and Bingo make mud pizzas; Bluey and Bingo's giant, invisible friend, Tina; Bluey promises her customer Bingo the best tour ever.</desc>
+  </programme>
+  <programme start="20270103232500 +0000" stop="20270103235000 +0000" channel="disney-junior-east">
+    <title>Sofia the First: Royal Magic</title>
+    <sub-title>Welcome to Charmswell</sub-title>
+    <desc>It's Sofia's first day of royal magic school, and she teams up with new friends to win a race and gets a magical visit from Rapunzel.</desc>
+    <episode-num system="xmltv_ns">101</episode-num>
+  </programme>
+  <programme start="20270103235000 +0000" stop="20270104001500 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse+</title>
+    <sub-title>A Goofy Clubhouse</sub-title>
+    <desc>When Goofy accidentally builds his new Clubhouse upside down, he, Mickey and Minnie must travel to Magic Island to collect a magic potion that will turn it right side up again!</desc>
+  </programme>
+  <programme start="20270104001500 +0000" stop="20270104004000 +0000" channel="disney-junior-east">
+    <title>Hey AJ!</title>
+    <sub-title>Somebunny's Missing; Follow the Leader</sub-title>
+    <desc>AJ loses track of Theo and discovers that playing with friends is more fun than gaming; AJ and her friends go camping at the park and attempt to stop a squirrel thief.</desc>
+  </programme>
+  <programme start="20270104004000 +0000" stop="20270104010500 +0000" channel="disney-junior-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>Lights, Sirens, Action; Symbie's Slimy Scheme</sub-title>
+    <desc>When Zola steals the Rescue-Webs Firetruck, he learns that being a hero isn't so easy; when Symbie slimes the city, Team Spidey chases him to his Slime Factory to stop him.</desc>
+  </programme>
+  <programme start="20270104010500 +0000" stop="20270104013000 +0000" channel="disney-junior-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>Mighty May!; Electro Overload</sub-title>
+    <desc>Aunt May becomes a superhero for the day; Team Spidey uses their Rescue-Webs vehicles to stop Electro.</desc>
+  </programme>
+  <programme start="20270104013000 +0000" stop="20270104015500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Family Meeting; Barky Boats; Smoochy Kiss</sub-title>
+    <desc>Dad is accused of fluffing in Bluey's face; Bluey and Mackenzie play with two older friends; Bluey and Bingo want Dad all to themselves.</desc>
+  </programme>
+  <programme start="20270104015500 +0000" stop="20270104022000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Granny Mobile / Space / Cubby</sub-title>
+    <desc>Muffin is playing Grouchy Granny at a garage sale, making Dad push her on an old mobility scooter; Mackenzie, Jack and Rusty are playing astronauts, but Mackenzie keeps going missing; Bluey and Bingo build a very special cubby for their stuffed toy.</desc>
+  </programme>
+  <programme start="20270104022000 +0000" stop="20270104024000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Turtle Boy; Onesies; Tradies</sub-title>
+    <desc>Bingo finds a toy turtle at the playground and wants to take him home; Mom's sister Brandy comes over for a visit; Bluey and Bingo hide under the house and spy on two mysterious tradies working in the backyard.</desc>
+  </programme>
+  <programme start="20270104024000 +0000" stop="20270104030000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Promises; Magic; Mini Bluey</sub-title>
+    <desc>Bluey keeps breaking her promises; Bluey teaches Bingo how to use magic; Bluey teaches Bingo to be more like him.</desc>
+    <episode-num system="xmltv_ns">302</episode-num>
+  </programme>
+  <programme start="20270104030000 +0000" stop="20270104032500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Musical Statues; Stories; Puppets</sub-title>
+    <desc>Mum gets everyone to play musical statues.</desc>
+  </programme>
+  <programme start="20270104032500 +0000" stop="20270104035000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Show and Tell; Wild Girls; The Decider</sub-title>
+    <desc>Bluey wants to know why Dad's always bossing her around; Coco wants to play Wild Girls with Indy, but Chloe wants her to play another game; Lucky's Dad, Lucky and Chucky have come over to the Heelers' house to watch a rugby final together.</desc>
+  </programme>
+  <programme start="20270104035000 +0000" stop="20270104041500 +0000" channel="disney-junior-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>A Syrupy Solution; Little Ant, Big Problem</sub-title>
+    <desc>Gwen teams up with her dad to save the forest from Doc Ock; Peter accidentally grows his pet ant to the size of a dog.</desc>
+    <episode-num system="xmltv_ns">220</episode-num>
+  </programme>
+  <programme start="20270104041500 +0000" stop="20270104044000 +0000" channel="disney-junior-east">
+    <title>Marvel's Spidey and His Amazing Friends</title>
+    <sub-title>Spin Saves the Day; Water Woes</sub-title>
+    <desc>Spin accidentally puts his own arm to sleep with his arachno-sting.</desc>
+    <episode-num system="xmltv_ns">216</episode-num>
+  </programme>
+  <programme start="20270104044000 +0000" stop="20270104050500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Helicopter; Octopus; Baby Race</sub-title>
+    <desc>Bluey and her friends play a game of helicopter with a tree stump; Chloe tries to teach her dad to improvise and play Bluey's game of Octopus at home; Mum reminisces about Bluey and Judo as babies, where it was a race to see who would walk first.</desc>
+    <episode-num system="xmltv_ns">216</episode-num>
+  </programme>
+  <programme start="20270104050500 +0000" stop="20270104053000 +0000" channel="disney-junior-east">
+    <title>BeddyByes</title>
+    <sub-title>Seeds; Hug</sub-title>
+    <desc>MeMo and BaBa discover a dandelion and marvel at how a seed can become a beautiful flower; MeMo and BaBa discover that sometimes all you need is a hug to make things better.</desc>
+    <episode-num system="xmltv_ns">101</episode-num>
+  </programme>
+  <programme start="20270104053000 +0000" stop="20270104055500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Chest; Omelette; Pass the Parcel</sub-title>
+    <desc>Dad tries to teach Bluey how to play chess, but Mom thinks she is still too young; Bingo helps Mom make an omelette for Dad's birthday; Lucky's Dad is outraged that modern Pass the Parcel has a present in every layer.</desc>
+  </programme>
+  <programme start="20270104055500 +0000" stop="20270104062000 +0000" channel="disney-junior-east">
+    <title>PJ Masks</title>
+    <sub-title>Night Ninja's School of Ninja Naughtiness; The Jolly Ninjalino</sub-title>
+    <desc>Night Ninja sets up a school for villains; Pirate Robot seeks help when Night Ninja steals his hat.</desc>
+  </programme>
+  <programme start="20270104062000 +0000" stop="20270104064500 +0000" channel="disney-junior-east">
+    <title>PJ Masks</title>
+    <sub-title>Newton's Discovery; Romeo's Pirate Trap</sub-title>
+    <desc>Newton's powers have been neutralized because of Romeo's blockade of the asteroids; Pirate Robot wants to upgrade his ship.</desc>
+  </programme>
+  <programme start="20270104064500 +0000" stop="20270104071000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Muffin Cone; Circus; Road Trip</sub-title>
+    <desc>The Heelers go on a road trip! Mum bans the girls from saying the word 'dunny.' Bluey wants to help Dad make Bingo's birthday cake.</desc>
+  </programme>
+  <programme start="20270104071000 +0000" stop="20270104073500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Unicorse; Born Yesterday; Curry Quest</sub-title>
+    <desc>Bluey can't get to sleep, so Mum reads her a story; Dad pretends he was born yesterday; Bingo and Dad brave a magpie protecting its nest.</desc>
+  </programme>
+  <programme start="20270104073500 +0000" stop="20270104080000 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse</title>
+    <sub-title>Sir Goofs-a-Lot</sub-title>
+    <desc>Goofy wishes to be knighted by Queen Clarabelle.</desc>
+    <episode-num system="xmltv_ns">230</episode-num>
+  </programme>
+  <programme start="20270104080000 +0000" stop="20270104082500 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse</title>
+    <sub-title>Donald Jr.</sub-title>
+    <desc>With the help of his friends, Donald teaches Donald Jr. a song and dance routine for </desc>
+    <episode-num system="xmltv_ns">402</episode-num>
+  </programme>
+  <programme start="20270104082500 +0000" stop="20270104085000 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Flat Pack; Queens; Train</sub-title>
+    <desc>Bluey and Bingo construct a mini-civilization; Mum is crowned Queen with the girls as her butlers; Bluey and Bingo commute on the Dad-Train.</desc>
+  </programme>
+  <programme start="20270104085000 +0000" stop="20270104091500 +0000" channel="disney-junior-east">
+    <title>Bluey</title>
+    <sub-title>Sleepytime; Daddy Dropoff; Favorite Thing</sub-title>
+    <desc>The Heelers take turns remembering their favorite thing from the day; it's Dad's turn to give the kids breakfast and drop them off at school; Bingo promises to wake up in her own bed.</desc>
+  </programme>
+  <programme start="20270104091500 +0000" stop="20270104094000 +0000" channel="disney-junior-east">
+    <title>Mickey and the Roadster Racers</title>
+    <sub-title>Super-Charged!; Super-Charged: Mickey's Monster Rally</sub-title>
+    <desc>Professor Von Drake super-charges Mickey's roadster, giving it super-speed and a few surprises; Mickey and the gang must chase after Pete's truck, which was accidentally transformed into a Monster Truck.</desc>
+    <episode-num system="xmltv_ns">212</episode-num>
+  </programme>
+  <programme start="20270104094000 +0000" stop="20270104100500 +0000" channel="disney-junior-east">
+    <title>Mickey and the Roadster Racers</title>
+    <sub-title>Stop That Heist!; Lights! Camera! Help!</sub-title>
+    <desc>Billy Beagle's famous Golden Rumble Seat Roadster becomes the target of an infamous international thief; the Happy Helpers become personal assistants to a movie star.</desc>
+    <episode-num system="xmltv_ns">116</episode-num>
+  </programme>
+  <programme start="20270104100500 +0000" stop="20270104103000 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse</title>
+    <sub-title>Mickey Goes Fishing</sub-title>
+    <desc>Goofy drops off his kitten, Mr. Pettibone, at the Clubhouse for the day.</desc>
+    <episode-num system="xmltv_ns">107</episode-num>
+  </programme>
+  <programme start="20270104103000 +0000" stop="20270104110000 +0000" channel="disney-junior-east">
+    <title>Mickey Mouse Clubhouse+</title>
+    <sub-title>The Late, Late Show</sub-title>
+    <desc>When Mickey and friends hear about a meteor shower in the night sky, they do everything to stay awake and watch.</desc>
+    <episode-num system="xmltv_ns">128</episode-num>
+  </programme>
+</tv>

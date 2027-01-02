@@ -1,0 +1,505 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tv>
+  <channel id="nick-east">
+    <display-name>Nick East</display-name>
+    <icon src="https://cdn.tvpassport.com/image/station/240x135/v2/s11006_h15_ab.png"/>
+  </channel>
+  <programme start="20270101110000 +0000" stop="20270101113000 +0000" channel="nick-east">
+    <title>The Neighborhood</title>
+    <sub-title>Welcome to Co-Habitation</sub-title>
+    <desc>When Dave accidentally knocks out the Butlers' power during a heat wave, Calvin and Tina spend the night at the Johnsons' home; Malcolm has some fun at Marty's expense when he crashes at his little brother's refurbished apartment.</desc>
+    <episode-num system="xmltv_ns">204</episode-num>
+  </programme>
+  <programme start="20270101113000 +0000" stop="20270101120000 +0000" channel="nick-east">
+    <title>SpongeBob SquarePants</title>
+    <sub-title>The Krusty Slammer; Pineapple RV</sub-title>
+    <desc>Mr. Krabs turns the Krusty Krab into a jailhouse after Plankton breaks the law; SpongeBob and Patrick turn the pineapple into a mobile home to take Squidward on the road trip he deserves.</desc>
+    <episode-num system="xmltv_ns">244</episode-num>
+  </programme>
+  <programme start="20270101120000 +0000" stop="20270101123000 +0000" channel="nick-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save a Dino Documentary; Pups Save a Grump-A-Saurus</sub-title>
+    <desc>Vanessa Pressley is on Dino Island to film her new dino documentary; she and the cameraman get carried off by a Brachiosaurus; when Daring Danny X's dino-stunt goes awry, he winds up with a grouchy Spinosaurus on his trail!</desc>
+  </programme>
+  <programme start="20270101123000 +0000" stop="20270101130000 +0000" channel="nick-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save the Dino Chicken</sub-title>
+    <desc>The PAW Patrol team and Mayor Goodway travel to Dino Island for a tour led by Rex; during the visit, the group discovers that Timmy the Tyrannosaurus rex fears Mayor Goodway's pet chicken, Chickaletta.</desc>
+  </programme>
+  <programme start="20270101130000 +0000" stop="20270101140000 +0000" channel="nick-east">
+    <title>PAW Patrol</title>
+    <sub-title>A Zuma Pirate Adventure</sub-title>
+    <desc>Having made a big blunder in a recent rescue, Zuma trades in his usual chill attitude and becomes a super serious pup; his new persona gets tested when an actual pirate arrives, bent on hidden treasure and willing to destroy things to get it!</desc>
+  </programme>
+  <programme start="20270101140000 +0000" stop="20270101173000 +0000" channel="nick-east">
+    <title>Movie</title>
+    <sub-title>Harry Potter and the Sorcerer's Stone</sub-title>
+    <desc>On his 11th birthday Harry Potter learns he is the orphaned son of two wizards and is invited to attend Hogwarts School of Witchcraft and Wizardry where he embarks on the adventure of a lifetime.</desc>
+  </programme>
+  <programme start="20270101173000 +0000" stop="20270101210000 +0000" channel="nick-east">
+    <title>Movie</title>
+    <sub-title>Harry Potter and the Chamber of Secrets</sub-title>
+    <desc>Harry Potter returns to Hogwarts for his second year, but dreadful things begin to happen at the school. Harry, Hermione and Ron do everything wizardly possible to solve this deadly mystery.</desc>
+  </programme>
+  <programme start="20270101210000 +0000" stop="20270102000000 +0000" channel="nick-east">
+    <title>Movie</title>
+    <sub-title>Harry Potter and the Prisoner of Azkaban</sub-title>
+    <desc>Harry, Ron and Hermione return for a third term at Hogwarts. But Harry's fate, and that of the entire community of wizards, looks bleak when the infamous Sirius Black escapes from prison.</desc>
+  </programme>
+  <programme start="20270102000000 +0000" stop="20270102033000 +0000" channel="nick-east">
+    <title>Movie</title>
+    <sub-title>Harry Potter and the Sorcerer's Stone</sub-title>
+    <desc>On his 11th birthday Harry Potter learns he is the orphaned son of two wizards and is invited to attend Hogwarts School of Witchcraft and Wizardry where he embarks on the adventure of a lifetime.</desc>
+  </programme>
+  <programme start="20270102033000 +0000" stop="20270102040000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One Where Old Yeller Dies</sub-title>
+    <desc>Monica's boyfriend proves to be the life of the party when he attends a basketball game with Chandler and Joey.</desc>
+    <episode-num system="onscreen">44/457320</episode-num>
+  </programme>
+  <programme start="20270102040000 +0000" stop="20270102043000 +0000" channel="nick-east">
+    <title>The Big Bang Theory</title>
+    <sub-title>The Habitation Configuration</sub-title>
+    <desc>Bernadette wants Wolowitz to move out of his mom's house; Sheldon is caught in the middle of Amy and Wil Wheaton's argument.</desc>
+    <episode-num system="xmltv_ns">118</episode-num>
+  </programme>
+  <programme start="20270102043000 +0000" stop="20270102050000 +0000" channel="nick-east">
+    <title>The Big Bang Theory</title>
+    <sub-title>The 43 Peculiarity</sub-title>
+    <desc>Raj and Howard try to figure out why Sheldon disappears at 2:45 every afternoon; jealousy arises in Penny and Leonard's relationship.</desc>
+    <episode-num system="xmltv_ns">119</episode-num>
+  </programme>
+  <programme start="20270102050000 +0000" stop="20270102053000 +0000" channel="nick-east">
+    <title>The Big Bang Theory</title>
+    <sub-title>The Parking Spot Escalation</sub-title>
+    <desc>Sheldon and Wolowitz's fight over a parking spot at the university impacts the whole gang.</desc>
+    <episode-num system="xmltv_ns">120</episode-num>
+  </programme>
+  <programme start="20270102053000 +0000" stop="20270102060000 +0000" channel="nick-east">
+    <title>The Big Bang Theory</title>
+    <sub-title>The Fish Guts Displacement</sub-title>
+    <desc>When Amy gets sick, Sheldon tries to nurse her back to health; Wolowitz and his father-in-law plan a fishing trip.</desc>
+    <episode-num system="xmltv_ns">121</episode-num>
+  </programme>
+  <programme start="20270102060000 +0000" stop="20270102063000 +0000" channel="nick-east">
+    <title>The Big Bang Theory</title>
+    <sub-title>The Santa Simulation</sub-title>
+    <desc>During a game, Sheldon revisits Christmas memories; Amy, Penny and Bernadette look for a date for Koothrappali.</desc>
+    <episode-num system="xmltv_ns">122</episode-num>
+  </programme>
+  <programme start="20270102063000 +0000" stop="20270102070000 +0000" channel="nick-east">
+    <title>The Big Bang Theory</title>
+    <sub-title>The Egg Salad Equivalency</sub-title>
+    <desc>When Sheldon is accused of sexual harassment, he ends up getting Raj, Leonard and Wolowitz in trouble.</desc>
+    <episode-num system="xmltv_ns">123</episode-num>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102073000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With the Bullies</sub-title>
+    <desc>Two bullies (Peter DeLuise, Nicky Katt) banish Ross and Chandler from Central Perk; Monica plays the stock market.</desc>
+    <episode-num system="onscreen">45/457321</episode-num>
+  </programme>
+  <programme start="20270102073000 +0000" stop="20270102080000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With Two Parties</sub-title>
+    <desc>Rachel's separated parents (Marlo Thomas, Ron Leibman) unexpectedly attend her surprise birthday party.</desc>
+    <episode-num system="onscreen">46/457322</episode-num>
+  </programme>
+  <programme start="20270102080000 +0000" stop="20270102083000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With the Chicken Pox</sub-title>
+    <desc>Phoebe's romantic meeting with an old friend (Charlie Sheen) is stalled by a case of the chickenpox; Ben celebrates his first birthday; Monica frets about her relationship with Richard (Tom Selleck).</desc>
+    <episode-num system="onscreen">47/457324</episode-num>
+  </programme>
+  <programme start="20270102083000 +0000" stop="20270102090000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With Barry and Mindy's Wedding</sub-title>
+    <desc>Rachel is a bridesmaid at her ex-fiancé's wedding; she has flashbacks of her own failed wedding day; Monica and Richard's relationship is jeopardized when the subject of children is discussed.</desc>
+    <episode-num system="onscreen">48/457323</episode-num>
+  </programme>
+  <programme start="20270102090000 +0000" stop="20270102093000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With the Princess Leia Fantasy</sub-title>
+    <desc>Monica is distraught after her break-up with Richard; Chandler and Janice begin seeing each other again; Ross tells Rachel and Chandler about his </desc>
+    <episode-num system="onscreen">49/465251</episode-num>
+  </programme>
+  <programme start="20270102093000 +0000" stop="20270102100000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One Where No One's Ready</sub-title>
+    <desc>In a race against the clock, Ross tries to get the gang dressed and ready for a black-tie benefit at the museum.</desc>
+    <episode-num system="onscreen">50/465252</episode-num>
+  </programme>
+  <programme start="20270102100000 +0000" stop="20270102103000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With the Jam</sub-title>
+    <desc>Phoebe dates a man who thinks he's stalking her twin sister, Ursula; Ross and Rachel give Chandler </desc>
+    <episode-num system="onscreen">51/465253</episode-num>
+  </programme>
+  <programme start="20270102103000 +0000" stop="20270102110000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With the Metaphorical Tunnel</sub-title>
+    <desc>Chandler tries to get over his fear of commitment; Phoebe poses as Joey's agent after she forgets to tell him about an audition.</desc>
+    <episode-num system="onscreen">52/465254</episode-num>
+  </programme>
+  <programme start="20270102110000 +0000" stop="20270102113000 +0000" channel="nick-east">
+    <title>SpongeBob SquarePants</title>
+    <sub-title>My Leg!; Ink Lemonade</sub-title>
+    <desc>Once Fred's leg heals up, SpongeBob is determined to keep it out of harm's way; Patrick's lemonade stand is unsuccessful until he gets a secret ingredient from Squidward.</desc>
+    <episode-num system="xmltv_ns">231</episode-num>
+  </programme>
+  <programme start="20270102113000 +0000" stop="20270102120000 +0000" channel="nick-east">
+    <title>SpongeBob SquarePants</title>
+    <sub-title>Handemonium; Breakin'</sub-title>
+    <desc>Plankton's giant Chum Bucket glove runs wild in town, but SpongeBob has a handy friend to help them out; SpongeBob takes his first break ever at work.</desc>
+    <episode-num system="xmltv_ns">257</episode-num>
+  </programme>
+  <programme start="20270102120000 +0000" stop="20270102123000 +0000" channel="nick-east">
+    <title>PAW Patrol</title>
+    <sub-title>Air Rescue: Pups Save the Mother Tree; Pups Save the Ice Cream Truck</sub-title>
+    <desc>Tracker and Lucita Buena call on the Air Rescue Pups to help save an irreplaceable Mother Tree; it's then up to the Paw Patrol to fix Mr. Porter's ice cream freezer before everything melts!</desc>
+  </programme>
+  <programme start="20270102123000 +0000" stop="20270102130000 +0000" channel="nick-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Stop the Garboni; Pups Save the Porcupine</sub-title>
+    <desc>Farmer Al's new machine, the Garboni, goes haywire, and it's up to Ryder and the Paw Patrol to stop it before it gives them the slip; the Paw Patrol have to catch a trouble-making sleepy porcupine and bring it back to the woods.</desc>
+  </programme>
+  <programme start="20270102130000 +0000" stop="20270102133000 +0000" channel="nick-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups and the Ace of the Skies; Pups Save the Babysitter</sub-title>
+    <desc>Farmer Al has a new ice resurfacing machine, but when it goes haywire, it's up to Ryder and the Paw Patrol to help; when the Turbots accidentally bring a porcupine to Adventure Bay, the prickly critter gets loose and causes trouble.</desc>
+  </programme>
+  <programme start="20270102133000 +0000" stop="20270102140000 +0000" channel="nick-east">
+    <title>PAW Patrol</title>
+    <sub-title>Hum-Patrol to the Rescue!; Pups Save Morning Mountain Yoga</sub-title>
+    <desc>When Adventure Bay holds a raffle, a pair of nest-building seagulls snatch the winning prize; a rockslide leaves Mayor Goodway, Farmer Yumi and Garby stranded on the side of a mountain.</desc>
+  </programme>
+  <programme start="20270102140000 +0000" stop="20270102143000 +0000" channel="nick-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Stop a Topiary Tal; Pups Save a Hum-Ball</sub-title>
+    <desc>Mr. Park has a Chickaletta topiary, but when Digi and Tal try to help, things get worse; Humdinger creates havoc with a moose and geyser as he tours Yellowbone Park in his rolling Hum-Ball.</desc>
+  </programme>
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="nick-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save the Orienteers; Pups Save Teatime</sub-title>
+    <desc>Things go wrong for Mr. Porter and Winnie Winnington at the orienteering relay in Yellowbone National Park; Mayor Goodway invites her friend Helga Humdinger and her rival Mayor Humdinger to City Hall for afternoon tea.</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="nick-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save a Goldfish; Pups Save a Flying Florist</sub-title>
+    <desc>Uncle Otis accidentally slips and tosses Julia and Julius's new goldfish, Marigold, into the river! When Ms. Marjorie and Mr. Park don wingsuits to see a rare flower, a flying squirrel sends them off course!</desc>
+  </programme>
+  <programme start="20270102153000 +0000" stop="20270102154500 +0000" channel="nick-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups and the Alien Grandpa</sub-title>
+    <desc>Cap'n Turbot tells the tale of how he learned to speak fluent alien while shipwrecked with an Alien Grandpa!; a lemon-loving baby duckling from Yumi's Farm gets mixed up in a delivery to Lizzy's Lemonade Shoppe.</desc>
+  </programme>
+  <programme start="20270102154500 +0000" stop="20270102174500 +0000" channel="nick-east">
+    <title>Movie</title>
+    <sub-title>PAW Patrol: The Movie</sub-title>
+    <desc>When their biggest rival, Humdinger, starts wreaking havoc as the mayor of Adventure City, Ryder and everyone's favorite heroic pups kick into high gear to face the challenge.</desc>
+  </programme>
+  <programme start="20270102174500 +0000" stop="20270102194500 +0000" channel="nick-east">
+    <title>Movie</title>
+    <sub-title>Trolls World Tour</sub-title>
+    <desc>When the Queen of the Hard Rock Trolls tries to take over all the Troll kingdoms, Queen Poppy and her friends try different ways to save all the Trolls.</desc>
+  </programme>
+  <programme start="20270102194500 +0000" stop="20270102220000 +0000" channel="nick-east">
+    <title>Movie</title>
+    <sub-title>The Boss Baby 2: Family Business</sub-title>
+    <desc>Now adults, Tim Templeton and his estranged brother, Ted, take a magical formula that transforms them into babies for 48 hours. Together, they must go undercover to prevent an evil genius from turning fellow toddlers into monstrous brats.</desc>
+  </programme>
+  <programme start="20270102220000 +0000" stop="20270103000000 +0000" channel="nick-east">
+    <title>Movie</title>
+    <sub-title>The SpongeBob Movie: Sponge Out of Water</sub-title>
+    <desc>Perpetual adversaries SpongeBob and Plankton join forces and come ashore to battle a pirate who has plans for the stolen Krabby Patties recipe.</desc>
+  </programme>
+  <programme start="20270103000000 +0000" stop="20270103033000 +0000" channel="nick-east">
+    <title>Movie</title>
+    <sub-title>Harry Potter and the Chamber of Secrets</sub-title>
+    <desc>Harry Potter returns to Hogwarts for his second year, but dreadful things begin to happen at the school. Harry, Hermione and Ron do everything wizardly possible to solve this deadly mystery.</desc>
+  </programme>
+  <programme start="20270103033000 +0000" stop="20270103040000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With Frank Jr.</sub-title>
+    <desc>Phoebe tries to bond with her half brother, Frank Jr., by offering to buy a massage; Ross spots Isabella Rossellini; Joey tries to build an entertainment center.</desc>
+    <episode-num system="onscreen">53/465255</episode-num>
+  </programme>
+  <programme start="20270103040000 +0000" stop="20270103043000 +0000" channel="nick-east">
+    <title>The Big Bang Theory</title>
+    <sub-title>The Bakersfield Expedition</sub-title>
+    <desc>As the guys don costumes and go on a road trip to a comic book convention, the ladies decide to stay home and try to interpret a comic book.</desc>
+    <episode-num system="xmltv_ns">124</episode-num>
+  </programme>
+  <programme start="20270103043000 +0000" stop="20270103050000 +0000" channel="nick-east">
+    <title>The Big Bang Theory</title>
+    <sub-title>The Cooper/Kripke Inversion</sub-title>
+    <desc>Sheldon faces a crisis of confidence when he is forced to work with his nemesis, Barry Kripke; Raj and Howard buy expensive action figures of themselves.</desc>
+    <episode-num system="xmltv_ns">125</episode-num>
+  </programme>
+  <programme start="20270103050000 +0000" stop="20270103053000 +0000" channel="nick-east">
+    <title>The Big Bang Theory</title>
+    <sub-title>The Spoiler Alert Segmentation</sub-title>
+    <desc>A fight between Sheldon and Leonard impacts Amy and Penny's living arrangements; while Howard is away, Raj helps Mrs. Wolowitz out.</desc>
+    <episode-num system="xmltv_ns">126</episode-num>
+  </programme>
+  <programme start="20270103053000 +0000" stop="20270103060000 +0000" channel="nick-east">
+    <title>The Big Bang Theory</title>
+    <sub-title>The Tangible Affection Proof</sub-title>
+    <desc>The guys search for a perfect Valentine's Day gift for their significant others; Stuart and Raj host a </desc>
+    <episode-num system="xmltv_ns">127</episode-num>
+  </programme>
+  <programme start="20270103060000 +0000" stop="20270103063000 +0000" channel="nick-east">
+    <title>The Big Bang Theory</title>
+    <sub-title>The Monster Isolation</sub-title>
+    <desc>After a bad date, Koothrappali decides to never leave his apartment; Penny's acting skills impress Sheldon.</desc>
+    <episode-num system="xmltv_ns">128</episode-num>
+  </programme>
+  <programme start="20270103063000 +0000" stop="20270103070000 +0000" channel="nick-east">
+    <title>The Big Bang Theory</title>
+    <sub-title>The Contractual Obligation Implementation</sub-title>
+    <desc>Leonard, Sheldon and Wolowitz talk to junior high girls about science-related careers; Raj plans a date with Lucy.</desc>
+    <episode-num system="xmltv_ns">129</episode-num>
+  </programme>
+  <programme start="20270103070000 +0000" stop="20270103073000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With the Flashback</sub-title>
+    <desc>When Janice asks the gang if any of them have ever slept together, the friends flash back to three years earlier.</desc>
+    <episode-num system="onscreen">54/465256</episode-num>
+  </programme>
+  <programme start="20270103073000 +0000" stop="20270103080000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With the Race Car Bed</sub-title>
+    <desc>Joey sees Janice kissing her husband, whom she is divorcing while she dates Chandler; Rachel's father clashes with Ross.</desc>
+    <episode-num system="onscreen">55/465257</episode-num>
+  </programme>
+  <programme start="20270103080000 +0000" stop="20270103083000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With the Giant Poking Device</sub-title>
+    <desc>Chandler is devastated after Joey tells him he saw Janice kissing her ex-husband; Monica accidentally bumps Ben's head into a post when she and Rachel babysit; Phoebe is paranoid if she goes to dentist someone she knows will die.</desc>
+    <episode-num system="onscreen">56/465258</episode-num>
+  </programme>
+  <programme start="20270103083000 +0000" stop="20270103090000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With the Football</sub-title>
+    <desc>Emotions become the feast of the day when the gang plays a game of touch football on Thanksgiving; the turkey is left stewing when the losing team calls for a rematch.</desc>
+    <episode-num system="onscreen">57/465259</episode-num>
+  </programme>
+  <programme start="20270103090000 +0000" stop="20270103093000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One Where Rachel Quits</sub-title>
+    <desc>Rachel wonders if she'll ever get another job after she quits Central Perk; Joey's new job selling Christmas trees upsets Phoebe; Ross accidentally breaks a little girl's leg.</desc>
+    <episode-num system="onscreen">58/465260</episode-num>
+  </programme>
+  <programme start="20270103093000 +0000" stop="20270103100000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One Where Chandler Can't Remember Which Sister</sub-title>
+    <desc>Ross is suspicious about Rachel's possible job offer from a good-looking stranger (Steven Eckholdt); Chandler can't remember which of Joey's many sisters he kissed at a party.</desc>
+    <episode-num system="onscreen">59/465261</episode-num>
+  </programme>
+  <programme start="20270103100000 +0000" stop="20270103103000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With All the Jealousy</sub-title>
+    <desc>Ross becomes jealous when he hears Rachel's new co-worker (Steven Eckholdt) whispering sweet nothings to her.</desc>
+    <episode-num system="onscreen">60/465262</episode-num>
+  </programme>
+  <programme start="20270103103000 +0000" stop="20270103110000 +0000" channel="nick-east">
+    <title>The Neighborhood</title>
+    <sub-title>Welcome to the Procedure</sub-title>
+    <desc>When Dave discovers Calvin hasn't seen a physician in nearly a decade, he insists that he schedule a physical; Calvin gets more than he bargained for when Dr. Fisher insists he undergo a routine colonoscopy.</desc>
+    <episode-num system="xmltv_ns">310</episode-num>
+  </programme>
+  <programme start="20270103110000 +0000" stop="20270103113000 +0000" channel="nick-east">
+    <title>SpongeBob SquarePants</title>
+    <sub-title>Pablum Plankton; MuseBob ModelPants</sub-title>
+    <desc>Plankton wins the cutest baby contest and becomes the face of a baby food brand; when Squidward's one-off portrait of SpongeBob takes the art world by storm, he has no choice but to produce more.</desc>
+  </programme>
+  <programme start="20270103113000 +0000" stop="20270103120000 +0000" channel="nick-east">
+    <title>SpongeBob SquarePants</title>
+    <sub-title>UpWard / Unidentified Flailing Octopus</sub-title>
+    <desc>Lady Upturn becomes Squidward's patron and introduces his music to her rich friends; Squidward tries to disprove aliens until he has a close encounter with one.</desc>
+  </programme>
+  <programme start="20270103120000 +0000" stop="20270103130000 +0000" channel="nick-east">
+    <title>PAW Patrol</title>
+    <sub-title>Rocky's Cat-astrophe</sub-title>
+    <desc>When one of Humdinger's schemes goes awry, a Junkyard Kitten's home is destroyed and Rocky bites off more than he can chew when he invites the kitten to stay at the Lookout overnight.</desc>
+    <episode-num system="xmltv_ns">977</episode-num>
+  </programme>
+  <programme start="20270103130000 +0000" stop="20270103133000 +0000" channel="nick-east">
+    <title>PAW Patrol</title>
+    <sub-title>Search and Rescue: Pups Save a Swept-Away Sweetheart; Search and Rescue: Mystery of the Missing Kitt</sub-title>
+    <desc>Ms. Marjorie is paddleboarding out to celebrate her anniversary with Hurricane Harrigan on Seal Island when she disappears!; Mayor Humdinger can't find his kitties, so he runs to the Safety and Rescue Pups for help!</desc>
+  </programme>
+  <programme start="20270103133000 +0000" stop="20270103140000 +0000" channel="nick-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups vs. the Robo-Ducky; Pups Save the Lost Penguin</sub-title>
+    <desc>Digi and Tal build a big Robo-Ducky that runs amok through Adventure Bay; when Mayor Goodway tries to catch a glimpse of a migrating penguin colony, her precious Chickaletta and a Baby Penguin accidentally switch places.</desc>
+  </programme>
+  <programme start="20270103140000 +0000" stop="20270103143000 +0000" channel="nick-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups and the Digi Tal Safety Suit; Pups Put a Mouse on the Move</sub-title>
+    <desc>After Danny's baseball accident, Digi and Tal create a safety suit for him to wear, designed to protect him from danger; Francois' fancy fromage goes missing before the competition, so he enlists Squeak the mouse to lead the rescue.</desc>
+  </programme>
+  <programme start="20270103143000 +0000" stop="20270103144500 +0000" channel="nick-east">
+    <title>PAW Patrol</title>
+    <sub-title>Pups Save the Babbysitter</sub-title>
+    <desc>Roles are reversed when Priya has to save the Paw Patrol when animal hijinks occur at the farm.</desc>
+  </programme>
+  <programme start="20270103144500 +0000" stop="20270103164500 +0000" channel="nick-east">
+    <title>Movie</title>
+    <sub-title>PAW Patrol: The Movie</sub-title>
+    <desc>When their biggest rival, Humdinger, starts wreaking havoc as the mayor of Adventure City, Ryder and everyone's favorite heroic pups kick into high gear to face the challenge.</desc>
+  </programme>
+  <programme start="20270103164500 +0000" stop="20270103184500 +0000" channel="nick-east">
+    <title>Movie</title>
+    <sub-title>Trolls World Tour</sub-title>
+    <desc>When the Queen of the Hard Rock Trolls tries to take over all the Troll kingdoms, Queen Poppy and her friends try different ways to save all the Trolls.</desc>
+  </programme>
+  <programme start="20270103184500 +0000" stop="20270103210000 +0000" channel="nick-east">
+    <title>Movie</title>
+    <sub-title>The Boss Baby 2: Family Business</sub-title>
+    <desc>Now adults, Tim Templeton and his estranged brother, Ted, take a magical formula that transforms them into babies for 48 hours. Together, they must go undercover to prevent an evil genius from turning fellow toddlers into monstrous brats.</desc>
+  </programme>
+  <programme start="20270103210000 +0000" stop="20270103230000 +0000" channel="nick-east">
+    <title>Movie</title>
+    <sub-title>The SpongeBob Movie: Sponge Out of Water</sub-title>
+    <desc>Perpetual adversaries SpongeBob and Plankton join forces and come ashore to battle a pirate who has plans for the stolen Krabby Patties recipe.</desc>
+  </programme>
+  <programme start="20270103230000 +0000" stop="20270104000000 +0000" channel="nick-east">
+    <title>SpongeBob SquarePants</title>
+    <sub-title>SpongeBob and Patrick's Timeline Twist-Up</sub-title>
+    <desc>When Patrick's Time Closet goes on the fritz, SpongeBob's history is re-written by time traveling interlopers.</desc>
+    <episode-num system="xmltv_ns">860</episode-num>
+  </programme>
+  <programme start="20270104000000 +0000" stop="20270104003000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With Phoebe's Ex-Partner</sub-title>
+    <desc>Phoebe's ex-singing partner wants to make Phoebe's signature song, </desc>
+    <episode-num system="onscreen">62/465266</episode-num>
+  </programme>
+  <programme start="20270104003000 +0000" stop="20270104010000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One Where Ross and Rachel Take a Break</sub-title>
+    <desc>Phoebe can't communicate with her new boyfriend, a UN diplomat who doesn't speak English; Ross seeks solace at a party after a bitter fight with Rachel.</desc>
+    <episode-num system="onscreen">63/465263</episode-num>
+  </programme>
+  <programme start="20270104010000 +0000" stop="20270104013000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With the Morning After</sub-title>
+    <desc>A remorseful Ross tries to prevent Rachel from learning his disturbing secret; Monica, Phoebe, Chandler and Joey spend a night eavesdropping.</desc>
+    <episode-num system="onscreen">64/465264</episode-num>
+  </programme>
+  <programme start="20270104013000 +0000" stop="20270104020000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With the Hypnosis Tape</sub-title>
+    <desc>Phoebe's brother wants to marry a woman twice his age; Monica gets a huge tip from an admirer.</desc>
+    <episode-num system="xmltv_ns">66</episode-num>
+  </programme>
+  <programme start="20270104020000 +0000" stop="20270104023000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With the Tiny T-Shirt</sub-title>
+    <desc>Ross is upset when Rachel returns his personal belongings and dates Mark; Monica dates a millionaire.</desc>
+    <episode-num system="onscreen">67/465268</episode-num>
+  </programme>
+  <programme start="20270104023000 +0000" stop="20270104030000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With a Chick and a Duck</sub-title>
+    <desc>Monica considers accepting a dream job in Pete's new restaurant but fears there is more to the deal; Ross makes a sacrifice for Rachel.</desc>
+    <episode-num system="onscreen">69/465271</episode-num>
+  </programme>
+  <programme start="20270104030000 +0000" stop="20270104033000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With the Screamer</sub-title>
+    <desc>The gang goes to the opening night of Joey's plays; Rachel brings a date (Ben Stiller) to make Ross jealous; Joey's play gets terrible reviews, but his co-star provides some comfort.</desc>
+    <episode-num system="onscreen">70/465272</episode-num>
+  </programme>
+  <programme start="20270104033000 +0000" stop="20270104040000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With the Dollhouse</sub-title>
+    <desc>Monica's aunt dies and leaves her an antique dollhouse that she doesn't want Phoebe to play with; Rachel regrets making a date for Chandler and her boss, Joanna; Joey's interest in Kate intensifies.</desc>
+    <episode-num system="onscreen">68/465270</episode-num>
+  </programme>
+  <programme start="20270104040000 +0000" stop="20270104043000 +0000" channel="nick-east">
+    <title>The Big Bang Theory</title>
+    <sub-title>The Closet Reconfiguration</sub-title>
+    <desc>Howard considers whether he should open a letter from his father; Penny and Leonard host a </desc>
+    <episode-num system="xmltv_ns">130</episode-num>
+  </programme>
+  <programme start="20270104043000 +0000" stop="20270104050000 +0000" channel="nick-east">
+    <title>The Big Bang Theory</title>
+    <sub-title>The Closure Alternative</sub-title>
+    <desc>Amy tries to help Sheldon get over his compulsive need for closure when one of his favorite TV shows is canceled; Raj discovers a secret about Lucy.</desc>
+    <episode-num system="xmltv_ns">132</episode-num>
+  </programme>
+  <programme start="20270104050000 +0000" stop="20270104053000 +0000" channel="nick-east">
+    <title>The Big Bang Theory</title>
+    <sub-title>The Proton Resurgence</sub-title>
+    <desc>Leonard and Sheldon hire the host (Bob Newhart) of their favorite childhood TV show to perform; Bernadette and Howard run into trouble while dog-sitting for Raj's pet.</desc>
+    <episode-num system="xmltv_ns">133</episode-num>
+  </programme>
+  <programme start="20270104053000 +0000" stop="20270104060000 +0000" channel="nick-east">
+    <title>The Big Bang Theory</title>
+    <sub-title>The Love Spell Potential</sub-title>
+    <desc>Amy and Sheldon's relationship takes a surprising turn during a game of </desc>
+    <episode-num system="xmltv_ns">134</episode-num>
+  </programme>
+  <programme start="20270104060000 +0000" stop="20270104063000 +0000" channel="nick-east">
+    <title>The Big Bang Theory</title>
+    <sub-title>The Bon Voyage Reaction</sub-title>
+    <desc>When Leonard receives an exciting opportunity to work overseas, Penny and Sheldon are thrown for a loop.</desc>
+    <episode-num system="xmltv_ns">135</episode-num>
+  </programme>
+  <programme start="20270104063000 +0000" stop="20270104070000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With Ross's Thing</sub-title>
+    <desc>Afflicted with a mysterious skin condition, Ross seeks advice from Guru Saj; Monica can't decide about Pete.</desc>
+    <episode-num system="onscreen">71/465274</episode-num>
+  </programme>
+  <programme start="20270104070000 +0000" stop="20270104073000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With the Ultimate Fighting Champion</sub-title>
+    <desc>To her horror, Monica's boyfriend plans to fight; the friends are intrigued by a conversation between two strangers.</desc>
+    <episode-num system="onscreen">72/465273</episode-num>
+  </programme>
+  <programme start="20270104073000 +0000" stop="20270104080000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One at the Beach</sub-title>
+    <desc>The friends stay at a beach house; Phoebe meets someone who knows details about her family; Rachel expresses her jealousy of Ross' uninhibited girlfriend.</desc>
+    <episode-num system="onscreen">73/465275</episode-num>
+  </programme>
+  <programme start="20270104080000 +0000" stop="20270104083000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With the Jellyfish</sub-title>
+    <desc>Ross dates Rachel again after unwittingly agreeing to take responsibility for their breakup; Phoebe reconciles with her mother; Monica is stung by a jellyfish.</desc>
+    <episode-num system="onscreen">74/466601</episode-num>
+  </programme>
+  <programme start="20270104083000 +0000" stop="20270104090000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With the Cat</sub-title>
+    <desc>Phoebe becomes convinced that the spirit of her dead mother is inside a cat; Chandler and Joey are robbed; Monica goes on a date with a guy from her high school.</desc>
+    <episode-num system="onscreen">75/466602</episode-num>
+  </programme>
+  <programme start="20270104090000 +0000" stop="20270104093000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With the 'Cuffs</sub-title>
+    <desc>Rachel's boss, Joanna, leaves Chandler in an awkward situation that will require Rachel's help; Monica's catering fiasco.</desc>
+    <episode-num system="onscreen">76/466603</episode-num>
+  </programme>
+  <programme start="20270104093000 +0000" stop="20270104100000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With the Ballroom Dancing</sub-title>
+    <desc>Joey intervenes when the superintendent, Mr. Treeger, moves to evict Rachel and Monica; Chandler tries to quit a health club.</desc>
+    <episode-num system="onscreen">77/466604</episode-num>
+  </programme>
+  <programme start="20270104100000 +0000" stop="20270104103000 +0000" channel="nick-east">
+    <title>Friends</title>
+    <sub-title>The One With Joey's New Girlfriend</sub-title>
+    <desc>Chandler falls for a woman who is already involved with Joey; Rachel and Ross play the jealousy game.</desc>
+    <episode-num system="onscreen">78/466605</episode-num>
+  </programme>
+  <programme start="20270104103000 +0000" stop="20270104110000 +0000" channel="nick-east">
+    <title>The Neighborhood</title>
+    <sub-title>Welcome to the Treehouse</sub-title>
+    <desc>Concerned about the safety of a treehouse Calvin's building for Grover, Dave recruits Marty to supervise covertly; an innocent mistake on Malcolm's part leads to a heated bake-off between Tina and Gemma.</desc>
+    <episode-num system="xmltv_ns">312</episode-num>
+  </programme>
+</tv>

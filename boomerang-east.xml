@@ -1,0 +1,1223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tv>
+  <channel id="boomerang-east">
+    <display-name>Boomerang East</display-name>
+    <icon src="https://cdn.tvpassport.com/image/station/240x135/v2/s21883_h15_ab.png"/>
+  </channel>
+  <programme start="20270101110000 +0000" stop="20270101111500 +0000" channel="boomerang-east">
+    <title>We Bare Bears</title>
+    <sub-title>Our Stuff</sub-title>
+    <desc>After the bears play a little pickup basketball, they go back to grab their stuff by the side of the court, only to find it's been stolen; the Bears race across town trying to track down their stuff and end up cracking a giant case in the process.</desc>
+    <episode-num system="xmltv_ns">03</episode-num>
+  </programme>
+  <programme start="20270101111500 +0000" stop="20270101113000 +0000" channel="boomerang-east">
+    <title>We Bare Bears</title>
+    <sub-title>Viral Video</sub-title>
+    <desc>The Bears think they have what it takes to make and star in a viral video; Nom-Nom decides that they don't, Grizz breaks into the koala's limo in an effort to change his mind.</desc>
+    <episode-num system="xmltv_ns">02</episode-num>
+  </programme>
+  <programme start="20270101113000 +0000" stop="20270101114500 +0000" channel="boomerang-east">
+    <title>We Bare Bears</title>
+    <sub-title>Food Truck</sub-title>
+    <desc>The Bears open up a food truck after being disappointed by the food options available to them; to drum up business, they start selling their food to animals until the animals go a little crazy.</desc>
+    <episode-num system="xmltv_ns">09</episode-num>
+  </programme>
+  <programme start="20270101114500 +0000" stop="20270101120000 +0000" channel="boomerang-east">
+    <title>We Bare Bears</title>
+    <sub-title>Chloe</sub-title>
+    <desc>Chloe spends time with the Bears to research them for an upcoming presentation; but when the Bears sneak a peek at her very dry report, the Bears decide to jazz it up with exaggerated facts about themselves and their lifestyle.</desc>
+    <episode-num system="xmltv_ns">04</episode-num>
+  </programme>
+  <programme start="20270101120000 +0000" stop="20270101123000 +0000" channel="boomerang-east">
+    <title>Foster's Home for Imaginary Friends</title>
+    <sub-title>Cheese A-Go-Go</sub-title>
+    <desc>Bloo believes that Cheese is a brain-sucking alien.</desc>
+    <episode-num system="xmltv_ns">53</episode-num>
+  </programme>
+  <programme start="20270101123000 +0000" stop="20270101130000 +0000" channel="boomerang-east">
+    <title>Foster's Home for Imaginary Friends</title>
+    <sub-title>Good Wilt Hunting, Part 1</sub-title>
+    <desc>When Wilt sets out to find his creator, the concerned Foster's gang takes a road trip to find him.</desc>
+  </programme>
+  <programme start="20270101130000 +0000" stop="20270101131500 +0000" channel="boomerang-east">
+    <title>Craig of the Creek</title>
+    <sub-title>Itch to Explore</sub-title>
+    <desc>Craig's quest to map the entire Creek takes him and his friends into the treacherous Poison Ivy Grove.</desc>
+    <episode-num system="xmltv_ns">2</episode-num>
+  </programme>
+  <programme start="20270101131500 +0000" stop="20270101133000 +0000" channel="boomerang-east">
+    <title>Craig of the Creek</title>
+    <sub-title>You're It</sub-title>
+    <desc>A vicious game of tag wreaks havoc on the Creek, claiming Kelsey as the next </desc>
+    <episode-num system="xmltv_ns">1</episode-num>
+  </programme>
+  <programme start="20270101133000 +0000" stop="20270101134500 +0000" channel="boomerang-east">
+    <title>Craig of the Creek</title>
+    <sub-title>Jessica Goes to the Creek</sub-title>
+    <desc>When Craig and Jessica get locked out of the house, Craig has no choice but to bring his little sister to the creek.</desc>
+    <episode-num system="xmltv_ns">3</episode-num>
+  </programme>
+  <programme start="20270101134500 +0000" stop="20270101140000 +0000" channel="boomerang-east">
+    <title>Craig of the Creek</title>
+    <sub-title>The Final Book</sub-title>
+    <desc>The last book of Kelsey's favorite fantasy series goes missing from the library, so Craig decides to help her solve the mystery of who took it.</desc>
+    <episode-num system="xmltv_ns">5</episode-num>
+  </programme>
+  <programme start="20270101140000 +0000" stop="20270101141500 +0000" channel="boomerang-east">
+    <title>Uncle Grandpa</title>
+    <sub-title>Belly Bros</sub-title>
+    <desc>When a kid is bummed that his favorite shirt won't fit over his big belly, it's up to Uncle Grandpa to show him that T-shirts come and go but having a big belly is always cool.</desc>
+    <episode-num system="xmltv_ns">1</episode-num>
+  </programme>
+  <programme start="20270101141500 +0000" stop="20270101143000 +0000" channel="boomerang-east">
+    <title>Uncle Grandpa</title>
+    <sub-title>Tiger Trails</sub-title>
+    <desc>Uncle Grandpa needs his Giant Realistic Flying Tiger, but finds that she is gone.</desc>
+    <episode-num system="xmltv_ns">4</episode-num>
+  </programme>
+  <programme start="20270101143000 +0000" stop="20270101144500 +0000" channel="boomerang-east">
+    <title>Uncle Grandpa</title>
+    <sub-title>Space Emperor</sub-title>
+    <desc>Uncle Grandpa mistakes a costumed child for an evil space emperor.</desc>
+    <episode-num system="xmltv_ns">3</episode-num>
+  </programme>
+  <programme start="20270101144500 +0000" stop="20270101150000 +0000" channel="boomerang-east">
+    <title>Uncle Grandpa</title>
+    <sub-title>Funny Face</sub-title>
+    <desc>A floating Funny Face drives people to laugh themselves insane, and only Gus' seriousness can save them.</desc>
+    <episode-num system="xmltv_ns">2</episode-num>
+  </programme>
+  <programme start="20270101150000 +0000" stop="20270101153000 +0000" channel="boomerang-east">
+    <title>Chowder</title>
+    <sub-title>Kid Shnitzel; Gazpacho Fights Back</sub-title>
+    <desc>Tired of adult responsibilities, Shnitzel decides to act like a child; Chowder and Gazpacho want to fight back against a bully.</desc>
+    <episode-num system="xmltv_ns">31</episode-num>
+  </programme>
+  <programme start="20270101153000 +0000" stop="20270101160000 +0000" channel="boomerang-east">
+    <title>Chowder</title>
+    <sub-title>The Snail Car; The Lollistops</sub-title>
+    <desc>Mung wants to get a new car, but Chowder wants to keep the old one; Chowder sabotages his teeth so he can visit the dentist.</desc>
+    <episode-num system="xmltv_ns">33</episode-num>
+  </programme>
+  <programme start="20270101160000 +0000" stop="20270101163000 +0000" channel="boomerang-east">
+    <title>Adventure Time</title>
+    <sub-title>Slumber Party Panic; Trouble in Lumpy Space</sub-title>
+    <desc>Princess Bubblegum and Finn create candy zombies; Jake starts to turn lumpy after being bitten.</desc>
+    <episode-num system="xmltv_ns">1</episode-num>
+  </programme>
+  <programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="boomerang-east">
+    <title>Adventure Time</title>
+    <sub-title>The Enchiridion!; The Jiggler</sub-title>
+    <desc>Finn and Jake go on a quest for a book; a jiggly creature follows Finn and Jake home.</desc>
+    <episode-num system="xmltv_ns">2</episode-num>
+  </programme>
+  <programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="boomerang-east">
+    <title>Camp Lazlo</title>
+    <sub-title>Parasitic Pal; It's No Picnic</sub-title>
+    <desc>A parasitic leech sticks to Laszlo's head; the Bean Scouts and Squirrel Scouts settle a squabble.</desc>
+    <episode-num system="xmltv_ns">1</episode-num>
+  </programme>
+  <programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="boomerang-east">
+    <title>Camp Lazlo</title>
+    <sub-title>The Weakest Link; Lumpy Treasure</sub-title>
+    <desc>The campers send the Jelly Beans on a wild goose chase; mosquito bites form a treasure map.</desc>
+    <episode-num system="xmltv_ns">2</episode-num>
+  </programme>
+  <programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="boomerang-east">
+    <title>Codename: Kids Next Door</title>
+    <sub-title>Operation C.H.O.C.O.L.A.T.E.; Operation M.A.T.A.D.O.R.</sub-title>
+    <desc>Numbah Five's family is attacked; Numbah Four must choose between a mission and being a matador.</desc>
+    <episode-num system="xmltv_ns">46</episode-num>
+  </programme>
+  <programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="boomerang-east">
+    <title>Codename: Kids Next Door</title>
+    <sub-title>Operation C.A.K.E.D. F.O.U.R.</sub-title>
+    <desc>The Kids Next Door race the Delightful Children from Down the Lane.</desc>
+    <episode-num system="xmltv_ns">44</episode-num>
+  </programme>
+  <programme start="20270101190000 +0000" stop="20270101191500 +0000" channel="boomerang-east">
+    <title>We Bare Bears</title>
+    <sub-title>Our Stuff</sub-title>
+    <desc>After the bears play a little pickup basketball, they go back to grab their stuff by the side of the court, only to find it's been stolen; the Bears race across town trying to track down their stuff and end up cracking a giant case in the process.</desc>
+    <episode-num system="xmltv_ns">03</episode-num>
+  </programme>
+  <programme start="20270101191500 +0000" stop="20270101193000 +0000" channel="boomerang-east">
+    <title>We Bare Bears</title>
+    <sub-title>Viral Video</sub-title>
+    <desc>The Bears think they have what it takes to make and star in a viral video; Nom-Nom decides that they don't, Grizz breaks into the koala's limo in an effort to change his mind.</desc>
+    <episode-num system="xmltv_ns">02</episode-num>
+  </programme>
+  <programme start="20270101193000 +0000" stop="20270101194500 +0000" channel="boomerang-east">
+    <title>We Bare Bears</title>
+    <sub-title>Food Truck</sub-title>
+    <desc>The Bears open up a food truck after being disappointed by the food options available to them; to drum up business, they start selling their food to animals until the animals go a little crazy.</desc>
+    <episode-num system="xmltv_ns">09</episode-num>
+  </programme>
+  <programme start="20270101194500 +0000" stop="20270101200000 +0000" channel="boomerang-east">
+    <title>We Bare Bears</title>
+    <sub-title>Chloe</sub-title>
+    <desc>Chloe spends time with the Bears to research them for an upcoming presentation; but when the Bears sneak a peek at her very dry report, the Bears decide to jazz it up with exaggerated facts about themselves and their lifestyle.</desc>
+    <episode-num system="xmltv_ns">04</episode-num>
+  </programme>
+  <programme start="20270101200000 +0000" stop="20270101203000 +0000" channel="boomerang-east">
+    <title>Foster's Home for Imaginary Friends</title>
+    <sub-title>Cheese A-Go-Go</sub-title>
+    <desc>Bloo believes that Cheese is a brain-sucking alien.</desc>
+    <episode-num system="xmltv_ns">53</episode-num>
+  </programme>
+  <programme start="20270101203000 +0000" stop="20270101210000 +0000" channel="boomerang-east">
+    <title>Foster's Home for Imaginary Friends</title>
+    <sub-title>Good Wilt Hunting, Part 1</sub-title>
+    <desc>When Wilt sets out to find his creator, the concerned Foster's gang takes a road trip to find him.</desc>
+  </programme>
+  <programme start="20270101210000 +0000" stop="20270101211500 +0000" channel="boomerang-east">
+    <title>Craig of the Creek</title>
+    <sub-title>Itch to Explore</sub-title>
+    <desc>Craig's quest to map the entire Creek takes him and his friends into the treacherous Poison Ivy Grove.</desc>
+    <episode-num system="xmltv_ns">2</episode-num>
+  </programme>
+  <programme start="20270101211500 +0000" stop="20270101213000 +0000" channel="boomerang-east">
+    <title>Craig of the Creek</title>
+    <sub-title>You're It</sub-title>
+    <desc>A vicious game of tag wreaks havoc on the Creek, claiming Kelsey as the next </desc>
+    <episode-num system="xmltv_ns">1</episode-num>
+  </programme>
+  <programme start="20270101213000 +0000" stop="20270101214500 +0000" channel="boomerang-east">
+    <title>Craig of the Creek</title>
+    <sub-title>Jessica Goes to the Creek</sub-title>
+    <desc>When Craig and Jessica get locked out of the house, Craig has no choice but to bring his little sister to the creek.</desc>
+    <episode-num system="xmltv_ns">3</episode-num>
+  </programme>
+  <programme start="20270101214500 +0000" stop="20270101220000 +0000" channel="boomerang-east">
+    <title>Craig of the Creek</title>
+    <sub-title>The Final Book</sub-title>
+    <desc>The last book of Kelsey's favorite fantasy series goes missing from the library, so Craig decides to help her solve the mystery of who took it.</desc>
+    <episode-num system="xmltv_ns">5</episode-num>
+  </programme>
+  <programme start="20270101220000 +0000" stop="20270101221500 +0000" channel="boomerang-east">
+    <title>Uncle Grandpa</title>
+    <sub-title>Belly Bros</sub-title>
+    <desc>When a kid is bummed that his favorite shirt won't fit over his big belly, it's up to Uncle Grandpa to show him that T-shirts come and go but having a big belly is always cool.</desc>
+    <episode-num system="xmltv_ns">1</episode-num>
+  </programme>
+  <programme start="20270101221500 +0000" stop="20270101223000 +0000" channel="boomerang-east">
+    <title>Uncle Grandpa</title>
+    <sub-title>Tiger Trails</sub-title>
+    <desc>Uncle Grandpa needs his Giant Realistic Flying Tiger, but finds that she is gone.</desc>
+    <episode-num system="xmltv_ns">4</episode-num>
+  </programme>
+  <programme start="20270101223000 +0000" stop="20270101224500 +0000" channel="boomerang-east">
+    <title>Uncle Grandpa</title>
+    <sub-title>Space Emperor</sub-title>
+    <desc>Uncle Grandpa mistakes a costumed child for an evil space emperor.</desc>
+    <episode-num system="xmltv_ns">3</episode-num>
+  </programme>
+  <programme start="20270101224500 +0000" stop="20270101230000 +0000" channel="boomerang-east">
+    <title>Uncle Grandpa</title>
+    <sub-title>Funny Face</sub-title>
+    <desc>A floating Funny Face drives people to laugh themselves insane, and only Gus' seriousness can save them.</desc>
+    <episode-num system="xmltv_ns">2</episode-num>
+  </programme>
+  <programme start="20270101230000 +0000" stop="20270101233000 +0000" channel="boomerang-east">
+    <title>Chowder</title>
+    <sub-title>Kid Shnitzel; Gazpacho Fights Back</sub-title>
+    <desc>Tired of adult responsibilities, Shnitzel decides to act like a child; Chowder and Gazpacho want to fight back against a bully.</desc>
+    <episode-num system="xmltv_ns">31</episode-num>
+  </programme>
+  <programme start="20270101233000 +0000" stop="20270102000000 +0000" channel="boomerang-east">
+    <title>Chowder</title>
+    <sub-title>The Snail Car; The Lollistops</sub-title>
+    <desc>Mung wants to get a new car, but Chowder wants to keep the old one; Chowder sabotages his teeth so he can visit the dentist.</desc>
+    <episode-num system="xmltv_ns">33</episode-num>
+  </programme>
+  <programme start="20270102000000 +0000" stop="20270102003000 +0000" channel="boomerang-east">
+    <title>Adventure Time</title>
+    <sub-title>Slumber Party Panic; Trouble in Lumpy Space</sub-title>
+    <desc>Princess Bubblegum and Finn create candy zombies; Jake starts to turn lumpy after being bitten.</desc>
+    <episode-num system="xmltv_ns">1</episode-num>
+  </programme>
+  <programme start="20270102003000 +0000" stop="20270102010000 +0000" channel="boomerang-east">
+    <title>Adventure Time</title>
+    <sub-title>The Enchiridion!; The Jiggler</sub-title>
+    <desc>Finn and Jake go on a quest for a book; a jiggly creature follows Finn and Jake home.</desc>
+    <episode-num system="xmltv_ns">2</episode-num>
+  </programme>
+  <programme start="20270102010000 +0000" stop="20270102013000 +0000" channel="boomerang-east">
+    <title>Camp Lazlo</title>
+    <sub-title>Parasitic Pal; It's No Picnic</sub-title>
+    <desc>A parasitic leech sticks to Laszlo's head; the Bean Scouts and Squirrel Scouts settle a squabble.</desc>
+    <episode-num system="xmltv_ns">1</episode-num>
+  </programme>
+  <programme start="20270102013000 +0000" stop="20270102020000 +0000" channel="boomerang-east">
+    <title>Camp Lazlo</title>
+    <sub-title>The Weakest Link; Lumpy Treasure</sub-title>
+    <desc>The campers send the Jelly Beans on a wild goose chase; mosquito bites form a treasure map.</desc>
+    <episode-num system="xmltv_ns">2</episode-num>
+  </programme>
+  <programme start="20270102020000 +0000" stop="20270102023000 +0000" channel="boomerang-east">
+    <title>Codename: Kids Next Door</title>
+    <sub-title>Operation C.H.O.C.O.L.A.T.E.; Operation M.A.T.A.D.O.R.</sub-title>
+    <desc>Numbah Five's family is attacked; Numbah Four must choose between a mission and being a matador.</desc>
+    <episode-num system="xmltv_ns">46</episode-num>
+  </programme>
+  <programme start="20270102023000 +0000" stop="20270102030000 +0000" channel="boomerang-east">
+    <title>Codename: Kids Next Door</title>
+    <sub-title>Operation C.A.K.E.D. F.O.U.R.</sub-title>
+    <desc>The Kids Next Door race the Delightful Children from Down the Lane.</desc>
+    <episode-num system="xmltv_ns">44</episode-num>
+  </programme>
+  <programme start="20270102030000 +0000" stop="20270102031500 +0000" channel="boomerang-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Responsible</sub-title>
+    <desc>Nicole and Richard are called to attend a PTA meeting, so Darwin and Gumball babysit Anais for the night; they try to behave responsibly, but all does not go to plan.</desc>
+    <episode-num system="onscreen">3a</episode-num>
+  </programme>
+  <programme start="20270102031500 +0000" stop="20270102033000 +0000" channel="boomerang-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The DVD</sub-title>
+    <desc>Gumball wants to avoid a late fee on a rented DVD.</desc>
+  </programme>
+  <programme start="20270102033000 +0000" stop="20270102034500 +0000" channel="boomerang-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Third</sub-title>
+    <desc>Gumball and Darwin believe that their friendship can be improved by expanding their circle; they begin to believe that they are growing bored with each other and think another best friend will help.</desc>
+  </programme>
+  <programme start="20270102034500 +0000" stop="20270102040000 +0000" channel="boomerang-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Debt</sub-title>
+    <desc>Gumball believes he is in debt to Mr Robinson after he saves Gumball's life; as a result, Gumball tries to think of different ways that he can repay the debt.</desc>
+  </programme>
+  <programme start="20270102040000 +0000" stop="20270102041500 +0000" channel="boomerang-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The End</sub-title>
+    <desc>Gumball and Darwin believe the world is ending.</desc>
+  </programme>
+  <programme start="20270102041500 +0000" stop="20270102043000 +0000" channel="boomerang-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Dress</sub-title>
+    <desc>Gumball ends up wearing a dress to school one day, which has interesting repercussions when he inadvertently becomes the darling of Elmore High and assumes a new identity.</desc>
+  </programme>
+  <programme start="20270102043000 +0000" stop="20270102044500 +0000" channel="boomerang-east">
+    <title>Regular Show</title>
+    <sub-title>The Power</sub-title>
+    <desc>After making a hole in the wall, the guys try to fix it before it is discovered.</desc>
+    <episode-num system="xmltv_ns">1</episode-num>
+  </programme>
+  <programme start="20270102044500 +0000" stop="20270102050000 +0000" channel="boomerang-east">
+    <title>Regular Show</title>
+    <sub-title>Just Set Up the Chairs</sub-title>
+    <desc>Mordecai and Rigby try to prove to Benson that they aren't slackers.</desc>
+    <episode-num system="xmltv_ns">2</episode-num>
+  </programme>
+  <programme start="20270102050000 +0000" stop="20270102051500 +0000" channel="boomerang-east">
+    <title>Regular Show</title>
+    <sub-title>Caffeinated Concert Tickets</sub-title>
+    <desc>Rigby hears about a new concert for his favorite band and tries to get tickets.</desc>
+    <episode-num system="xmltv_ns">4</episode-num>
+  </programme>
+  <programme start="20270102051500 +0000" stop="20270102053000 +0000" channel="boomerang-east">
+    <title>Regular Show</title>
+    <sub-title>Death Punchies</sub-title>
+    <desc>Tired of Mordecai always beating him, Rigby decides to learn the martial art of Death Kwon Do.</desc>
+    <episode-num system="xmltv_ns">7</episode-num>
+  </programme>
+  <programme start="20270102053000 +0000" stop="20270102054500 +0000" channel="boomerang-east">
+    <title>Teen Titans Go!</title>
+    <sub-title>Beast Boy on a Shelf</sub-title>
+    <desc>Santa Claus forces Beast Boy to become a spy and report on the Titans' naughty behavior.</desc>
+    <episode-num system="xmltv_ns">265</episode-num>
+  </programme>
+  <programme start="20270102054500 +0000" stop="20270102060000 +0000" channel="boomerang-east">
+    <title>Teen Titans Go!</title>
+    <sub-title>Christmas Crusaders</sub-title>
+    <desc>Santa Claus and Robin must stop the nefarious Coal Miner.</desc>
+    <episode-num system="xmltv_ns">264</episode-num>
+  </programme>
+  <programme start="20270102060000 +0000" stop="20270102061500 +0000" channel="boomerang-east">
+    <title>Teen Titans Go!</title>
+    <sub-title>We're Off to Get Awards</sub-title>
+    <desc>During an awards ceremony, Robin is swept up by a tornado and arrives in a magical land.</desc>
+    <episode-num system="xmltv_ns">275</episode-num>
+  </programme>
+  <programme start="20270102061500 +0000" stop="20270102063000 +0000" channel="boomerang-east">
+    <title>Teen Titans Go!</title>
+    <sub-title>Bat Scouts</sub-title>
+    <desc>To reach the highest rank in the Bat Scouts, Robin teaches the other Titans important vigilante skills.</desc>
+    <episode-num system="xmltv_ns">272</episode-num>
+  </programme>
+  <programme start="20270102063000 +0000" stop="20270102070000 +0000" channel="boomerang-east">
+    <title>The Powerpuff Girls</title>
+    <sub-title>Criss-Cross Crisis</sub-title>
+    <desc>The professor switches apples for oranges.</desc>
+    <episode-num system="xmltv_ns">29</episode-num>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102073000 +0000" channel="boomerang-east">
+    <title>The New Adventures of Captain Planet</title>
+    <sub-title>Nothing's Sacred</sub-title>
+    <desc>The Planeteers must retrieve a stolen South American artifact from Verminous Skumm.</desc>
+    <episode-num system="xmltv_ns">9319</episode-num>
+  </programme>
+  <programme start="20270102073000 +0000" stop="20270102080000 +0000" channel="boomerang-east">
+    <title>The New Adventures of Captain Planet</title>
+    <sub-title>Who's Running the Show?</sub-title>
+    <desc>The eco-villains crash an environmental TV show to replace it with programming dedicated to pollution; the Planeteers attempt to stop their broadcast, but Duke Nukem threatens to detonate a nuclear bomb live on camera.</desc>
+    <episode-num system="xmltv_ns">9320</episode-num>
+  </programme>
+  <programme start="20270102080000 +0000" stop="20270102083000 +0000" channel="boomerang-east">
+    <title>The Marvelous Misadventures of Flapjack</title>
+    <sub-title>Several Leagues Under the Sea; Cammie Island</sub-title>
+    <desc>Flapjack brags that Bubbie is faster than a machine; while looking for candy, Flapjack and K'nuckles end up on a mysterious island.</desc>
+    <episode-num system="xmltv_ns">1</episode-num>
+  </programme>
+  <programme start="20270102083000 +0000" stop="20270102090000 +0000" channel="boomerang-east">
+    <title>The Marvelous Misadventures of Flapjack</title>
+    <sub-title>Skooled; Snarked</sub-title>
+    <desc>K'nuckles takes Flapjack to school to learn; Flapjack and K'nuckles go undercover aboard a mysterious ship.</desc>
+    <episode-num system="xmltv_ns">4</episode-num>
+  </programme>
+  <programme start="20270102090000 +0000" stop="20270102093000 +0000" channel="boomerang-east">
+    <title>Ben 10</title>
+    <sub-title>The Visitor</sub-title>
+    <desc>Xylene, the alien, comes to Earth to try and make sure the Omnitrix goes to Max, who she thinks is its rightful owner.</desc>
+    <episode-num system="xmltv_ns">39</episode-num>
+  </programme>
+  <programme start="20270102093000 +0000" stop="20270102100000 +0000" channel="boomerang-east">
+    <title>Ben 10</title>
+    <sub-title>Perfect Day</sub-title>
+    <desc>Ben believes he is having the perfect day.</desc>
+    <episode-num system="xmltv_ns">43</episode-num>
+  </programme>
+  <programme start="20270102100000 +0000" stop="20270102101500 +0000" channel="boomerang-east">
+    <title>Apple &amp;amp; Onion</title>
+    <sub-title>A New Life</sub-title>
+    <desc>How best friends Apple and Onion first meet and decide to leave their hometowns to experience big-city life.</desc>
+    <episode-num system="xmltv_ns">7</episode-num>
+  </programme>
+  <programme start="20270102101500 +0000" stop="20270102103000 +0000" channel="boomerang-east">
+    <title>Apple &amp;amp; Onion</title>
+    <sub-title>The Perfect Team</sub-title>
+    <desc>A stray cat causes Onion to fear that his friendship with Apple may be in jeopardy.</desc>
+    <episode-num system="xmltv_ns">1</episode-num>
+  </programme>
+  <programme start="20270102103000 +0000" stop="20270102104500 +0000" channel="boomerang-east">
+    <title>Apple &amp;amp; Onion</title>
+    <sub-title>Tips</sub-title>
+    <desc>Apple and Onion have to find a way to ride the hot-air balloon that is in town for one day only.</desc>
+    <episode-num system="xmltv_ns">6</episode-num>
+  </programme>
+  <programme start="20270102104500 +0000" stop="20270102110000 +0000" channel="boomerang-east">
+    <title>Apple &amp;amp; Onion</title>
+    <sub-title>Falafel's Fun Day</sub-title>
+    <desc>When Falafel decides to pack up and leave the city, Apple and Onion have to convince him to stay, or they'll have to leave too.</desc>
+    <episode-num system="xmltv_ns">2</episode-num>
+  </programme>
+  <programme start="20270102110000 +0000" stop="20270102111500 +0000" channel="boomerang-east">
+    <title>We Bare Bears</title>
+    <sub-title>Panda's Date</sub-title>
+    <desc>When a vendor at the Farmer's Market sticks Panda with an EpiPen, reviving him, Panda comes to in the arms of his dream girl; Panda tries to woo this woman of his dreams, but his brothers and his own insecurities get in the way.</desc>
+    <episode-num system="xmltv_ns">05</episode-num>
+  </programme>
+  <programme start="20270102111500 +0000" stop="20270102113000 +0000" channel="boomerang-east">
+    <title>We Bare Bears</title>
+    <sub-title>Everyday Bears</sub-title>
+    <desc>Ice fights with a Roomba; a mouse invades Panda's room; Grizz gets stuck in a tree.</desc>
+    <episode-num system="xmltv_ns">11</episode-num>
+  </programme>
+  <programme start="20270102113000 +0000" stop="20270102114500 +0000" channel="boomerang-east">
+    <title>We Bare Bears</title>
+    <sub-title>Burrito</sub-title>
+    <desc>Grizz likes burritos a lot; so much so that after a restaurant makes a Bear-Sized Burrito, he can't bring himself to eat such a majestic work of art; he carries the burrito everywhere, making it an increasingly smelly part of his life.</desc>
+    <episode-num system="xmltv_ns">06</episode-num>
+  </programme>
+  <programme start="20270102114500 +0000" stop="20270102120000 +0000" channel="boomerang-east">
+    <title>We Bare Bears</title>
+    <sub-title>Primal</sub-title>
+    <desc>Grizz gets the bears lost in the deep forest to test whether they have lost their survival instincts in the modern world.</desc>
+    <episode-num system="xmltv_ns">10</episode-num>
+  </programme>
+  <programme start="20270102120000 +0000" stop="20270102123000 +0000" channel="boomerang-east">
+    <title>Foster's Home for Imaginary Friends</title>
+    <sub-title>Good Wilt Hunting, Part 2</sub-title>
+    <desc>When Wilt sets out to find his creator, the concerned Foster's gang takes a road trip to find him.</desc>
+  </programme>
+  <programme start="20270102123000 +0000" stop="20270102130000 +0000" channel="boomerang-east">
+    <title>Foster's Home for Imaginary Friends</title>
+    <sub-title>The Buck Swaps Here</sub-title>
+    <desc>Eduardo finds a $100 bill at a swap meet.</desc>
+    <episode-num system="xmltv_ns">54</episode-num>
+  </programme>
+  <programme start="20270102130000 +0000" stop="20270102131500 +0000" channel="boomerang-east">
+    <title>Craig of the Creek</title>
+    <sub-title>Too Many Treasures</sub-title>
+    <desc>Hoping to fix the fort, Craig enlists the 10 Speeds for a ride to the legendary Junk Pile.</desc>
+    <episode-num system="xmltv_ns">4</episode-num>
+  </programme>
+  <programme start="20270102131500 +0000" stop="20270102133000 +0000" channel="boomerang-east">
+    <title>Craig of the Creek</title>
+    <sub-title>Wildernessa</sub-title>
+    <desc>An encounter with Wildernessa, guardian of the wilderness, inspires Kelsey to take up a cause.</desc>
+    <episode-num system="xmltv_ns">6</episode-num>
+  </programme>
+  <programme start="20270102133000 +0000" stop="20270102134500 +0000" channel="boomerang-east">
+    <title>Craig of the Creek</title>
+    <sub-title>Sunday Clothes</sub-title>
+    <desc>JP dirties his last clean clothes, and he must wear his Sunday best to the creek.</desc>
+    <episode-num system="xmltv_ns">7</episode-num>
+  </programme>
+  <programme start="20270102134500 +0000" stop="20270102140000 +0000" channel="boomerang-east">
+    <title>Craig of the Creek</title>
+    <sub-title>Escape From Family Dinner</sub-title>
+    <desc>Craig tries to escape a family dinner so he can attend a water balloon fight at the creek.</desc>
+    <episode-num system="xmltv_ns">8</episode-num>
+  </programme>
+  <programme start="20270102140000 +0000" stop="20270102141500 +0000" channel="boomerang-east">
+    <title>Uncle Grandpa</title>
+    <sub-title>Moustache Cream</sub-title>
+    <desc>Uncle Grandpa needs to purchase emergency mustache cream.</desc>
+    <episode-num system="xmltv_ns">5</episode-num>
+  </programme>
+  <programme start="20270102141500 +0000" stop="20270102143000 +0000" channel="boomerang-east">
+    <title>Uncle Grandpa</title>
+    <sub-title>Nickname</sub-title>
+    <desc>Uncle Grandpa encourages a child to earn his nickname through yard work.</desc>
+    <episode-num system="xmltv_ns">6</episode-num>
+  </programme>
+  <programme start="20270102143000 +0000" stop="20270102144500 +0000" channel="boomerang-east">
+    <title>Uncle Grandpa</title>
+    <sub-title>Drivers Test</sub-title>
+    <desc>Uncle Grandpa tries to help a girl pass her driver's test, but inadvertently set a Crazy Baby loose.</desc>
+    <episode-num system="xmltv_ns">8</episode-num>
+  </programme>
+  <programme start="20270102144500 +0000" stop="20270102150000 +0000" channel="boomerang-east">
+    <title>Uncle Grandpa</title>
+    <sub-title>Uncle Grandpa Sitter</sub-title>
+    <desc>Gus and Pizza Steve must find someone to look after Uncle Grandpa.</desc>
+    <episode-num system="xmltv_ns">9</episode-num>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="boomerang-east">
+    <title>Chowder</title>
+    <sub-title>The Garden; Sheboodles</sub-title>
+    <desc>Chowder decides to apprentice under Truffles; Miss Endive tries to cook herself a man-dish for a date.</desc>
+    <episode-num system="xmltv_ns">37</episode-num>
+  </programme>
+  <programme start="20270102153000 +0000" stop="20270102160000 +0000" channel="boomerang-east">
+    <title>Chowder</title>
+    <sub-title>Apprentice Appreciation Day; The Grape Worm</sub-title>
+    <desc>Mung and Ms. Endive grandstand each other with their parties; Chowder's friends are driven away by a parasite.</desc>
+    <episode-num system="xmltv_ns">39</episode-num>
+  </programme>
+  <programme start="20270102160000 +0000" stop="20270102163000 +0000" channel="boomerang-east">
+    <title>Adventure Time</title>
+    <sub-title>Prisoners of Love; Tree Trunks</sub-title>
+    <desc>The Ice King kidnaps Finn and Jake; an elephant joins Finn and Jake on a quest for the crystal apple.</desc>
+    <episode-num system="xmltv_ns">3</episode-num>
+  </programme>
+  <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="boomerang-east">
+    <title>Adventure Time</title>
+    <sub-title>Ricardio the Heart Guy; Business Time</sub-title>
+    <desc>Finn is jealous of the new guy in the Candy Kingdom; Jake convinces Finn to take businessmen under his wing.</desc>
+    <episode-num system="xmltv_ns">4</episode-num>
+  </programme>
+  <programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="boomerang-east">
+    <title>Camp Lazlo</title>
+    <sub-title>Lights Out; Swimming Buddy</sub-title>
+    <desc>Lumpus cannot get Lazlo, Raj and Clam to turn their lights off; Lazlo helps Raj prepare for the camp swimming test.</desc>
+    <episode-num system="xmltv_ns">3</episode-num>
+  </programme>
+  <programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="boomerang-east">
+    <title>Camp Lazlo</title>
+    <sub-title>Tree Hugger; Marshmallow Jones</sub-title>
+    <desc>Lumpus and Lazlo try to capture a migrating tree; Raj becomes consumed with marshmallows.</desc>
+    <episode-num system="xmltv_ns">4</episode-num>
+  </programme>
+  <programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="boomerang-east">
+    <title>Codename: Kids Next Door</title>
+    <sub-title>Operation K.N.O.T.; Operation C.L.O.S.E.T.</sub-title>
+    <desc>Numbah One teams up with an adult to battle school ties; the Kids must save a child from a clothes avalanche.</desc>
+    <episode-num system="xmltv_ns">48</episode-num>
+  </programme>
+  <programme start="20270102183000 +0000" stop="20270102190000 +0000" channel="boomerang-east">
+    <title>Codename: Kids Next Door</title>
+    <sub-title>Operation M.A.U.R.I.C.E.</sub-title>
+    <desc>Numbuh Five works to ensure her old boss will not become an agent of evil as a teen.</desc>
+    <episode-num system="xmltv_ns">50</episode-num>
+  </programme>
+  <programme start="20270102190000 +0000" stop="20270102191500 +0000" channel="boomerang-east">
+    <title>We Bare Bears</title>
+    <sub-title>Panda's Date</sub-title>
+    <desc>When a vendor at the Farmer's Market sticks Panda with an EpiPen, reviving him, Panda comes to in the arms of his dream girl; Panda tries to woo this woman of his dreams, but his brothers and his own insecurities get in the way.</desc>
+    <episode-num system="xmltv_ns">05</episode-num>
+  </programme>
+  <programme start="20270102191500 +0000" stop="20270102193000 +0000" channel="boomerang-east">
+    <title>We Bare Bears</title>
+    <sub-title>Everyday Bears</sub-title>
+    <desc>Ice fights with a Roomba; a mouse invades Panda's room; Grizz gets stuck in a tree.</desc>
+    <episode-num system="xmltv_ns">11</episode-num>
+  </programme>
+  <programme start="20270102193000 +0000" stop="20270102194500 +0000" channel="boomerang-east">
+    <title>We Bare Bears</title>
+    <sub-title>Burrito</sub-title>
+    <desc>Grizz likes burritos a lot; so much so that after a restaurant makes a Bear-Sized Burrito, he can't bring himself to eat such a majestic work of art; he carries the burrito everywhere, making it an increasingly smelly part of his life.</desc>
+    <episode-num system="xmltv_ns">06</episode-num>
+  </programme>
+  <programme start="20270102194500 +0000" stop="20270102200000 +0000" channel="boomerang-east">
+    <title>We Bare Bears</title>
+    <sub-title>Primal</sub-title>
+    <desc>Grizz gets the bears lost in the deep forest to test whether they have lost their survival instincts in the modern world.</desc>
+    <episode-num system="xmltv_ns">10</episode-num>
+  </programme>
+  <programme start="20270102200000 +0000" stop="20270102203000 +0000" channel="boomerang-east">
+    <title>Foster's Home for Imaginary Friends</title>
+    <sub-title>Good Wilt Hunting, Part 2</sub-title>
+    <desc>When Wilt sets out to find his creator, the concerned Foster's gang takes a road trip to find him.</desc>
+  </programme>
+  <programme start="20270102203000 +0000" stop="20270102210000 +0000" channel="boomerang-east">
+    <title>Foster's Home for Imaginary Friends</title>
+    <sub-title>The Buck Swaps Here</sub-title>
+    <desc>Eduardo finds a $100 bill at a swap meet.</desc>
+    <episode-num system="xmltv_ns">54</episode-num>
+  </programme>
+  <programme start="20270102210000 +0000" stop="20270102211500 +0000" channel="boomerang-east">
+    <title>Craig of the Creek</title>
+    <sub-title>Too Many Treasures</sub-title>
+    <desc>Hoping to fix the fort, Craig enlists the 10 Speeds for a ride to the legendary Junk Pile.</desc>
+    <episode-num system="xmltv_ns">4</episode-num>
+  </programme>
+  <programme start="20270102211500 +0000" stop="20270102213000 +0000" channel="boomerang-east">
+    <title>Craig of the Creek</title>
+    <sub-title>Wildernessa</sub-title>
+    <desc>An encounter with Wildernessa, guardian of the wilderness, inspires Kelsey to take up a cause.</desc>
+    <episode-num system="xmltv_ns">6</episode-num>
+  </programme>
+  <programme start="20270102213000 +0000" stop="20270102214500 +0000" channel="boomerang-east">
+    <title>Craig of the Creek</title>
+    <sub-title>Sunday Clothes</sub-title>
+    <desc>JP dirties his last clean clothes, and he must wear his Sunday best to the creek.</desc>
+    <episode-num system="xmltv_ns">7</episode-num>
+  </programme>
+  <programme start="20270102214500 +0000" stop="20270102220000 +0000" channel="boomerang-east">
+    <title>Craig of the Creek</title>
+    <sub-title>Escape From Family Dinner</sub-title>
+    <desc>Craig tries to escape a family dinner so he can attend a water balloon fight at the creek.</desc>
+    <episode-num system="xmltv_ns">8</episode-num>
+  </programme>
+  <programme start="20270102220000 +0000" stop="20270102221500 +0000" channel="boomerang-east">
+    <title>Uncle Grandpa</title>
+    <sub-title>Moustache Cream</sub-title>
+    <desc>Uncle Grandpa needs to purchase emergency mustache cream.</desc>
+    <episode-num system="xmltv_ns">5</episode-num>
+  </programme>
+  <programme start="20270102221500 +0000" stop="20270102223000 +0000" channel="boomerang-east">
+    <title>Uncle Grandpa</title>
+    <sub-title>Nickname</sub-title>
+    <desc>Uncle Grandpa encourages a child to earn his nickname through yard work.</desc>
+    <episode-num system="xmltv_ns">6</episode-num>
+  </programme>
+  <programme start="20270102223000 +0000" stop="20270102224500 +0000" channel="boomerang-east">
+    <title>Uncle Grandpa</title>
+    <sub-title>Drivers Test</sub-title>
+    <desc>Uncle Grandpa tries to help a girl pass her driver's test, but inadvertently set a Crazy Baby loose.</desc>
+    <episode-num system="xmltv_ns">8</episode-num>
+  </programme>
+  <programme start="20270102224500 +0000" stop="20270102230000 +0000" channel="boomerang-east">
+    <title>Uncle Grandpa</title>
+    <sub-title>Uncle Grandpa Sitter</sub-title>
+    <desc>Gus and Pizza Steve must find someone to look after Uncle Grandpa.</desc>
+    <episode-num system="xmltv_ns">9</episode-num>
+  </programme>
+  <programme start="20270102230000 +0000" stop="20270102233000 +0000" channel="boomerang-east">
+    <title>Chowder</title>
+    <sub-title>The Garden; Sheboodles</sub-title>
+    <desc>Chowder decides to apprentice under Truffles; Miss Endive tries to cook herself a man-dish for a date.</desc>
+    <episode-num system="xmltv_ns">37</episode-num>
+  </programme>
+  <programme start="20270102233000 +0000" stop="20270103000000 +0000" channel="boomerang-east">
+    <title>Chowder</title>
+    <sub-title>Apprentice Appreciation Day; The Grape Worm</sub-title>
+    <desc>Mung and Ms. Endive grandstand each other with their parties; Chowder's friends are driven away by a parasite.</desc>
+    <episode-num system="xmltv_ns">39</episode-num>
+  </programme>
+  <programme start="20270103000000 +0000" stop="20270103003000 +0000" channel="boomerang-east">
+    <title>Adventure Time</title>
+    <sub-title>Prisoners of Love; Tree Trunks</sub-title>
+    <desc>The Ice King kidnaps Finn and Jake; an elephant joins Finn and Jake on a quest for the crystal apple.</desc>
+    <episode-num system="xmltv_ns">3</episode-num>
+  </programme>
+  <programme start="20270103003000 +0000" stop="20270103010000 +0000" channel="boomerang-east">
+    <title>Adventure Time</title>
+    <sub-title>Ricardio the Heart Guy; Business Time</sub-title>
+    <desc>Finn is jealous of the new guy in the Candy Kingdom; Jake convinces Finn to take businessmen under his wing.</desc>
+    <episode-num system="xmltv_ns">4</episode-num>
+  </programme>
+  <programme start="20270103010000 +0000" stop="20270103013000 +0000" channel="boomerang-east">
+    <title>Camp Lazlo</title>
+    <sub-title>Lights Out; Swimming Buddy</sub-title>
+    <desc>Lumpus cannot get Lazlo, Raj and Clam to turn their lights off; Lazlo helps Raj prepare for the camp swimming test.</desc>
+    <episode-num system="xmltv_ns">3</episode-num>
+  </programme>
+  <programme start="20270103013000 +0000" stop="20270103020000 +0000" channel="boomerang-east">
+    <title>Camp Lazlo</title>
+    <sub-title>Tree Hugger; Marshmallow Jones</sub-title>
+    <desc>Lumpus and Lazlo try to capture a migrating tree; Raj becomes consumed with marshmallows.</desc>
+    <episode-num system="xmltv_ns">4</episode-num>
+  </programme>
+  <programme start="20270103020000 +0000" stop="20270103023000 +0000" channel="boomerang-east">
+    <title>Codename: Kids Next Door</title>
+    <sub-title>Operation K.N.O.T.; Operation C.L.O.S.E.T.</sub-title>
+    <desc>Numbah One teams up with an adult to battle school ties; the Kids must save a child from a clothes avalanche.</desc>
+    <episode-num system="xmltv_ns">48</episode-num>
+  </programme>
+  <programme start="20270103023000 +0000" stop="20270103030000 +0000" channel="boomerang-east">
+    <title>Codename: Kids Next Door</title>
+    <sub-title>Operation M.A.U.R.I.C.E.</sub-title>
+    <desc>Numbuh Five works to ensure her old boss will not become an agent of evil as a teen.</desc>
+    <episode-num system="xmltv_ns">50</episode-num>
+  </programme>
+  <programme start="20270103030000 +0000" stop="20270103031500 +0000" channel="boomerang-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Quest</sub-title>
+    <desc>Gumball and Darwin must rescue Anais' doll from Tina Rex.</desc>
+  </programme>
+  <programme start="20270103031500 +0000" stop="20270103033000 +0000" channel="boomerang-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Spoon</sub-title>
+    <desc>Gumball and his friend Darwin embark on insanely funny, everyday adventures.</desc>
+  </programme>
+  <programme start="20270103033000 +0000" stop="20270103034500 +0000" channel="boomerang-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Pressure</sub-title>
+    <desc>Masami thinks that she will be able to impress the Treehouse Girls by pretending that Darwin is her boyfriend; Gumball tries to stop Darwin from having to kiss her.</desc>
+  </programme>
+  <programme start="20270103034500 +0000" stop="20270103040000 +0000" channel="boomerang-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Painting</sub-title>
+    <desc>Principal Brown wants to help the Wattersons become a normal family and recover from their dysfunction; he tries to make them change their habits, to better fit in with society.</desc>
+  </programme>
+  <programme start="20270103040000 +0000" stop="20270103041500 +0000" channel="boomerang-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Laziest</sub-title>
+    <desc>Gumball and Darwin realize how lazy their father is; Richard says if they can find someone lazier than him, he will do the chores for a whole day.</desc>
+  </programme>
+  <programme start="20270103041500 +0000" stop="20270103043000 +0000" channel="boomerang-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Ghost</sub-title>
+    <desc>Gumball must learn to say no when a ghost named Carrie shows up and wants to borrow his body so she can eat with it.</desc>
+  </programme>
+  <programme start="20270103043000 +0000" stop="20270103044500 +0000" channel="boomerang-east">
+    <title>Regular Show</title>
+    <sub-title>Free Cake</sub-title>
+    <desc>Mordecai and Rigby want cake.</desc>
+    <episode-num system="xmltv_ns">6</episode-num>
+  </programme>
+  <programme start="20270103044500 +0000" stop="20270103050000 +0000" channel="boomerang-east">
+    <title>Regular Show</title>
+    <sub-title>Meat Your Maker</sub-title>
+    <desc>Mordecai and Rigby must bring hot dogs to the annual park barbecue.</desc>
+    <episode-num system="xmltv_ns">9</episode-num>
+  </programme>
+  <programme start="20270103050000 +0000" stop="20270103051500 +0000" channel="boomerang-east">
+    <title>Regular Show</title>
+    <sub-title>Grilled Cheese Deluxe</sub-title>
+    <desc>Mordecai and Rigby have to get Benson a grilled cheese sandwich.</desc>
+    <episode-num system="xmltv_ns">11</episode-num>
+  </programme>
+  <programme start="20270103051500 +0000" stop="20270103053000 +0000" channel="boomerang-east">
+    <title>Regular Show</title>
+    <sub-title>The Unicorns Have Got to Go</sub-title>
+    <desc>Rigby's brother with accounting knowledge returns to save the park, which is being audited. While everyone likes Don very much, Rigby wants nothing to do with him.</desc>
+    <episode-num system="xmltv_ns">5</episode-num>
+  </programme>
+  <programme start="20270103053000 +0000" stop="20270103054500 +0000" channel="boomerang-east">
+    <title>Teen Titans Go!</title>
+    <sub-title>Walk Away</sub-title>
+    <desc>After the T-Car is destroyed in a fight, the Titans go to a used car lot to find a replacement.</desc>
+    <episode-num system="xmltv_ns">270</episode-num>
+  </programme>
+  <programme start="20270103054500 +0000" stop="20270103060000 +0000" channel="boomerang-east">
+    <title>Teen Titans Go!</title>
+    <sub-title>Record Book</sub-title>
+    <desc>Starfire wants a world record, so she decides to grow her fingernails.</desc>
+    <episode-num system="xmltv_ns">271</episode-num>
+  </programme>
+  <programme start="20270103060000 +0000" stop="20270103061500 +0000" channel="boomerang-east">
+    <title>Teen Titans Go!</title>
+    <sub-title>Magic Man</sub-title>
+    <desc>In a quest to become a magic man, Beast Boy accidentally destroys Raven's spell book, so they must find another.</desc>
+    <episode-num system="xmltv_ns">273</episode-num>
+  </programme>
+  <programme start="20270103061500 +0000" stop="20270103063000 +0000" channel="boomerang-east">
+    <title>Teen Titans Go!</title>
+    <sub-title>The Titans Go Casual</sub-title>
+    <desc>The Titans introduce </desc>
+  </programme>
+  <programme start="20270103063000 +0000" stop="20270103070000 +0000" channel="boomerang-east">
+    <title>The Powerpuff Girls</title>
+    <sub-title>Moral Decay; Meet the Beat Alls</sub-title>
+    <desc>When Buttercup accidentally knocks out Bubbles' tooth she gets a business idea; Mojo, Him, Princess and Fuzzy form an alliance intent on destroying the Powerpuff Girls.</desc>
+    <episode-num system="xmltv_ns">39</episode-num>
+  </programme>
+  <programme start="20270103070000 +0000" stop="20270103073000 +0000" channel="boomerang-east">
+    <title>Captain Planet and the Planeteers</title>
+    <sub-title>A Hero for Earth</sub-title>
+    <desc>The spirit of the Earth, Gaia, gathers five youngsters from around the world and gives them rings that can summon Captain Planet, an environmental superhero; the newly formed Planeteers must stop Hoggish Greedly before his oil rig pollutes the coast.</desc>
+    <episode-num system="xmltv_ns">7697</episode-num>
+  </programme>
+  <programme start="20270103073000 +0000" stop="20270103080000 +0000" channel="boomerang-east">
+    <title>Captain Planet and the Planeteers</title>
+    <sub-title>Rain of Terror</sub-title>
+    <desc>Verminous Skumm revives a factory and creates an enormous acid rain cloud that endangers a city.</desc>
+  </programme>
+  <programme start="20270103080000 +0000" stop="20270103083000 +0000" channel="boomerang-east">
+    <title>The Marvelous Misadventures of Flapjack</title>
+    <sub-title>Foot Burn; Hand It Over</sub-title>
+    <desc>Flapjack and K'nuckles are forced to take the public trolley home; Capt. Handy believes that K'nuckles has stolen his fake hand.</desc>
+    <episode-num system="xmltv_ns">7</episode-num>
+  </programme>
+  <programme start="20270103083000 +0000" stop="20270103090000 +0000" channel="boomerang-east">
+    <title>The Marvelous Misadventures of Flapjack</title>
+    <sub-title>How the West Was Fun; K'nuckles Is a Filthy Rat</sub-title>
+    <desc>Flapjack and K'nuckles sail to the dangerous West; while K'nuckles is away, Flapjack befriends an unhealthy rat.</desc>
+    <episode-num system="xmltv_ns">6</episode-num>
+  </programme>
+  <programme start="20270103090000 +0000" stop="20270103093000 +0000" channel="boomerang-east">
+    <title>Ben 10</title>
+    <sub-title>Divided We Stand</sub-title>
+    <desc>While at the beach, Ben discovers a new hero.</desc>
+    <episode-num system="xmltv_ns">44</episode-num>
+  </programme>
+  <programme start="20270103093000 +0000" stop="20270103100000 +0000" channel="boomerang-east">
+    <title>Ben 10</title>
+    <sub-title>Don't Drink the Water</sub-title>
+    <desc>Ben and Max come in contact with water from the Fountain of Youth.</desc>
+    <episode-num system="xmltv_ns">45</episode-num>
+  </programme>
+  <programme start="20270103100000 +0000" stop="20270103101500 +0000" channel="boomerang-east">
+    <title>Apple &amp;amp; Onion</title>
+    <sub-title>Apple's in Trouble</sub-title>
+    <desc>A grumpy Cheesesteak challenges Apple to a fight, so he and Onion go on a quest to find the source of Cheesesteak's grumpiness.</desc>
+    <episode-num system="xmltv_ns">4</episode-num>
+  </programme>
+  <programme start="20270103101500 +0000" stop="20270103103000 +0000" channel="boomerang-east">
+    <title>Apple &amp;amp; Onion</title>
+    <sub-title>4 on 1</sub-title>
+    <desc>Onion's fear of crowds threatens his basketball team's success.</desc>
+    <episode-num system="xmltv_ns">3</episode-num>
+  </programme>
+  <programme start="20270103103000 +0000" stop="20270103104500 +0000" channel="boomerang-east">
+    <title>Apple &amp;amp; Onion</title>
+    <sub-title>Hotdog's Movie Premiere</sub-title>
+    <desc>Apple and Onion square off against a no-nonsense security guard after they get banned from the premiere of their friend Hotdog's new movie.</desc>
+    <episode-num system="xmltv_ns">5</episode-num>
+  </programme>
+  <programme start="20270103104500 +0000" stop="20270103110000 +0000" channel="boomerang-east">
+    <title>Apple &amp;amp; Onion</title>
+    <sub-title>Bottle Catch</sub-title>
+    <desc>Apple and Onion's favorite game attracts some unexpected attention.</desc>
+    <episode-num system="xmltv_ns">8</episode-num>
+  </programme>
+  <programme start="20270103110000 +0000" stop="20270103111500 +0000" channel="boomerang-east">
+    <title>We Bare Bears</title>
+    <sub-title>Jean Jacket</sub-title>
+    <desc>The Bears find a bedazzled jean jacket in a dumpster; it's the coolest thing they've seen and seems to make the wearer lucky; but after the Bears fight over who gets the jacket, they have to consider that their denim blessing has become a curse.</desc>
+    <episode-num system="xmltv_ns">08</episode-num>
+  </programme>
+  <programme start="20270103111500 +0000" stop="20270103113000 +0000" channel="boomerang-east">
+    <title>We Bare Bears</title>
+    <sub-title>Nom Nom</sub-title>
+    <desc>After a recent meltdown, a bedraggled Nom Nom asks the bears to help him regain his spot as cutest Internet star.</desc>
+    <episode-num system="xmltv_ns">12</episode-num>
+  </programme>
+  <programme start="20270103113000 +0000" stop="20270103114500 +0000" channel="boomerang-east">
+    <title>We Bare Bears</title>
+    <sub-title>Shush Ninjas</sub-title>
+    <desc>Tired of the decay of etiquette in movie theaters, the bears decide to shush people who ruin movies for others.</desc>
+    <episode-num system="xmltv_ns">14</episode-num>
+  </programme>
+  <programme start="20270103114500 +0000" stop="20270103120000 +0000" channel="boomerang-east">
+    <title>We Bare Bears</title>
+    <sub-title>My Clique</sub-title>
+    <desc>Chloe has a hard time connecting with her classmates, so the bears show her how to make college friends.</desc>
+    <episode-num system="xmltv_ns">16</episode-num>
+  </programme>
+  <programme start="20270103120000 +0000" stop="20270103123000 +0000" channel="boomerang-east">
+    <title>Foster's Home for Imaginary Friends</title>
+    <sub-title>Say It Isn't Sew</sub-title>
+    <desc>Madame Foster and Bloo make a pit stop on the way to the county fair.</desc>
+    <episode-num system="xmltv_ns">55</episode-num>
+  </programme>
+  <programme start="20270103123000 +0000" stop="20270103130000 +0000" channel="boomerang-east">
+    <title>Foster's Home for Imaginary Friends</title>
+    <sub-title>Something Old, Something Bloo</sub-title>
+    <desc>Bloo moves into a retirement home.</desc>
+    <episode-num system="xmltv_ns">56</episode-num>
+  </programme>
+  <programme start="20270103130000 +0000" stop="20270103131500 +0000" channel="boomerang-east">
+    <title>Craig of the Creek</title>
+    <sub-title>Monster in the Garden</sub-title>
+    <desc>Craig is determined to catch the monster that has been wreaking havoc in Granddad's garden.</desc>
+    <episode-num system="xmltv_ns">9</episode-num>
+  </programme>
+  <programme start="20270103131500 +0000" stop="20270103133000 +0000" channel="boomerang-east">
+    <title>Craig of the Creek</title>
+    <sub-title>The Curse</sub-title>
+    <desc>Craig, Kelsey and JP run afoul of some no-good teenage witches and are cursed.</desc>
+    <episode-num system="xmltv_ns">10</episode-num>
+  </programme>
+  <programme start="20270103133000 +0000" stop="20270103134500 +0000" channel="boomerang-east">
+    <title>Craig of the Creek</title>
+    <sub-title>Dog Decider</sub-title>
+    <desc>Unable to make tough decisions, Craig decides to put his choices in the hands of a dog named Fred.</desc>
+    <episode-num system="xmltv_ns">12</episode-num>
+  </programme>
+  <programme start="20270103134500 +0000" stop="20270103140000 +0000" channel="boomerang-east">
+    <title>Craig of the Creek</title>
+    <sub-title>Bring Out Your Beast</sub-title>
+    <desc>Craig wants to play a popular card game, so he decides to borrow Bernard's vintage and valuable cards.</desc>
+    <episode-num system="xmltv_ns">13</episode-num>
+  </programme>
+  <programme start="20270103140000 +0000" stop="20270103141500 +0000" channel="boomerang-east">
+    <title>Uncle Grandpa</title>
+    <sub-title>Uncle Grandpa Ate My Homework</sub-title>
+    <desc>After accidentally eating a child's diorama, Uncle Grandpa helps the child bring an actual pyramid to class.</desc>
+    <episode-num system="xmltv_ns">10</episode-num>
+  </programme>
+  <programme start="20270103141500 +0000" stop="20270103143000 +0000" channel="boomerang-east">
+    <title>Uncle Grandpa</title>
+    <sub-title>Uncle Grandpa for a Day</sub-title>
+    <desc>Mr. Gus and Pizza Steve pretend to be Uncle Grandpa while he is stuck in a peanut butter jar.</desc>
+    <episode-num system="xmltv_ns">11</episode-num>
+  </programme>
+  <programme start="20270103143000 +0000" stop="20270103144500 +0000" channel="boomerang-east">
+    <title>Uncle Grandpa</title>
+    <sub-title>Afraid of the Dark</sub-title>
+    <desc>Uncle Grandpa convinces a girl that the only thing scary about the dark is her imagination.</desc>
+    <episode-num system="xmltv_ns">7</episode-num>
+  </programme>
+  <programme start="20270103144500 +0000" stop="20270103150000 +0000" channel="boomerang-east">
+    <title>Uncle Grandpa</title>
+    <sub-title>Treasure Map</sub-title>
+    <desc>Uncle Grandpa, Mr. Gus and Pizza Steve follow a map on a child's menu in search of treasure.</desc>
+    <episode-num system="xmltv_ns">15</episode-num>
+  </programme>
+  <programme start="20270103150000 +0000" stop="20270103153000 +0000" channel="boomerang-east">
+    <title>Chowder</title>
+    <sub-title>The Fire Breather; The Flying Flinger Lingons</sub-title>
+    <desc>After ingesting hot peppers, Chowder can't stop breathing fire; Chowder is obsessed with joining some circus performers.</desc>
+    <episode-num system="xmltv_ns">22</episode-num>
+  </programme>
+  <programme start="20270103153000 +0000" stop="20270103160000 +0000" channel="boomerang-east">
+    <title>Chowder</title>
+    <sub-title>Hey, Hey It's Knishmas</sub-title>
+    <desc>Chowder worries that he will not get the gift he wants; Mung works on making a Schmingerbread house.</desc>
+    <episode-num system="xmltv_ns">25</episode-num>
+  </programme>
+  <programme start="20270103160000 +0000" stop="20270103163000 +0000" channel="boomerang-east">
+    <title>Adventure Time</title>
+    <sub-title>My Two Favorite People; Memories of Boom Boom Mountain</sub-title>
+    <desc>Jake is jealous when Finn and Lady Rainicorn become friends; Finn tries to fulfill the town's needs.</desc>
+    <episode-num system="xmltv_ns">5</episode-num>
+  </programme>
+  <programme start="20270103163000 +0000" stop="20270103170000 +0000" channel="boomerang-east">
+    <title>Adventure Time</title>
+    <sub-title>Wizard; Evicted!</sub-title>
+    <desc>Finn pursues the powers an old wizard offers him; Finn and Jake are kicked out of their tree house.</desc>
+    <episode-num system="xmltv_ns">6</episode-num>
+  </programme>
+  <programme start="20270103170000 +0000" stop="20270103173000 +0000" channel="boomerang-east">
+    <title>Camp Lazlo</title>
+    <sub-title>Gone Fishin' (Sort Of); Beans Are From Mars</sub-title>
+    <desc>Scoutmaster Lumpus is determined to catch a fish; the Squirrel Scouts suspect the Jelly Beans are from another planet.</desc>
+    <episode-num system="xmltv_ns">5</episode-num>
+  </programme>
+  <programme start="20270103173000 +0000" stop="20270103180000 +0000" channel="boomerang-east">
+    <title>Camp Lazlo</title>
+    <sub-title>Dosey Doe; Prodigious Clamus</sub-title>
+    <desc>Lazlo organizes a dance with the Squirrel Scouts; Lumpus tries to use Clam's genius to his advantage.</desc>
+    <episode-num system="xmltv_ns">6</episode-num>
+  </programme>
+  <programme start="20270103180000 +0000" stop="20270103183000 +0000" channel="boomerang-east">
+    <title>Codename: Kids Next Door</title>
+    <sub-title>Operation D.O.D.G.E.-B.A.L.L.; Operation F.E.R.A.L.</sub-title>
+    <desc>The Dodge-Ball Wizard vanquishes the Dodge-Ball Monks; Numbah One crash-lands on Rainbow Monkey Island.</desc>
+    <episode-num system="xmltv_ns">52</episode-num>
+  </programme>
+  <programme start="20270103183000 +0000" stop="20270103190000 +0000" channel="boomerang-east">
+    <title>Codename: Kids Next Door</title>
+    <sub-title>Operation F.O.O.D.F.I.T.E.; Operation C.L.U.E.S.</sub-title>
+    <desc>Gramma Stuffum unleashes a gastronomic grossness on the school; a Sunday dinner takes a dramatic turn.</desc>
+    <episode-num system="xmltv_ns">41</episode-num>
+  </programme>
+  <programme start="20270103190000 +0000" stop="20270103191500 +0000" channel="boomerang-east">
+    <title>We Bare Bears</title>
+    <sub-title>Jean Jacket</sub-title>
+    <desc>The Bears find a bedazzled jean jacket in a dumpster; it's the coolest thing they've seen and seems to make the wearer lucky; but after the Bears fight over who gets the jacket, they have to consider that their denim blessing has become a curse.</desc>
+    <episode-num system="xmltv_ns">08</episode-num>
+  </programme>
+  <programme start="20270103191500 +0000" stop="20270103193000 +0000" channel="boomerang-east">
+    <title>We Bare Bears</title>
+    <sub-title>Nom Nom</sub-title>
+    <desc>After a recent meltdown, a bedraggled Nom Nom asks the bears to help him regain his spot as cutest Internet star.</desc>
+    <episode-num system="xmltv_ns">12</episode-num>
+  </programme>
+  <programme start="20270103193000 +0000" stop="20270103194500 +0000" channel="boomerang-east">
+    <title>We Bare Bears</title>
+    <sub-title>Shush Ninjas</sub-title>
+    <desc>Tired of the decay of etiquette in movie theaters, the bears decide to shush people who ruin movies for others.</desc>
+    <episode-num system="xmltv_ns">14</episode-num>
+  </programme>
+  <programme start="20270103194500 +0000" stop="20270103200000 +0000" channel="boomerang-east">
+    <title>We Bare Bears</title>
+    <sub-title>My Clique</sub-title>
+    <desc>Chloe has a hard time connecting with her classmates, so the bears show her how to make college friends.</desc>
+    <episode-num system="xmltv_ns">16</episode-num>
+  </programme>
+  <programme start="20270103200000 +0000" stop="20270103203000 +0000" channel="boomerang-east">
+    <title>Foster's Home for Imaginary Friends</title>
+    <sub-title>Say It Isn't Sew</sub-title>
+    <desc>Madame Foster and Bloo make a pit stop on the way to the county fair.</desc>
+    <episode-num system="xmltv_ns">55</episode-num>
+  </programme>
+  <programme start="20270103203000 +0000" stop="20270103210000 +0000" channel="boomerang-east">
+    <title>Foster's Home for Imaginary Friends</title>
+    <sub-title>Something Old, Something Bloo</sub-title>
+    <desc>Bloo moves into a retirement home.</desc>
+    <episode-num system="xmltv_ns">56</episode-num>
+  </programme>
+  <programme start="20270103210000 +0000" stop="20270103211500 +0000" channel="boomerang-east">
+    <title>Craig of the Creek</title>
+    <sub-title>Monster in the Garden</sub-title>
+    <desc>Craig is determined to catch the monster that has been wreaking havoc in Granddad's garden.</desc>
+    <episode-num system="xmltv_ns">9</episode-num>
+  </programme>
+  <programme start="20270103211500 +0000" stop="20270103213000 +0000" channel="boomerang-east">
+    <title>Craig of the Creek</title>
+    <sub-title>The Curse</sub-title>
+    <desc>Craig, Kelsey and JP run afoul of some no-good teenage witches and are cursed.</desc>
+    <episode-num system="xmltv_ns">10</episode-num>
+  </programme>
+  <programme start="20270103213000 +0000" stop="20270103214500 +0000" channel="boomerang-east">
+    <title>Craig of the Creek</title>
+    <sub-title>Dog Decider</sub-title>
+    <desc>Unable to make tough decisions, Craig decides to put his choices in the hands of a dog named Fred.</desc>
+    <episode-num system="xmltv_ns">12</episode-num>
+  </programme>
+  <programme start="20270103214500 +0000" stop="20270103220000 +0000" channel="boomerang-east">
+    <title>Craig of the Creek</title>
+    <sub-title>Bring Out Your Beast</sub-title>
+    <desc>Craig wants to play a popular card game, so he decides to borrow Bernard's vintage and valuable cards.</desc>
+    <episode-num system="xmltv_ns">13</episode-num>
+  </programme>
+  <programme start="20270103220000 +0000" stop="20270103221500 +0000" channel="boomerang-east">
+    <title>Uncle Grandpa</title>
+    <sub-title>Uncle Grandpa Ate My Homework</sub-title>
+    <desc>After accidentally eating a child's diorama, Uncle Grandpa helps the child bring an actual pyramid to class.</desc>
+    <episode-num system="xmltv_ns">10</episode-num>
+  </programme>
+  <programme start="20270103221500 +0000" stop="20270103223000 +0000" channel="boomerang-east">
+    <title>Uncle Grandpa</title>
+    <sub-title>Uncle Grandpa for a Day</sub-title>
+    <desc>Mr. Gus and Pizza Steve pretend to be Uncle Grandpa while he is stuck in a peanut butter jar.</desc>
+    <episode-num system="xmltv_ns">11</episode-num>
+  </programme>
+  <programme start="20270103223000 +0000" stop="20270103224500 +0000" channel="boomerang-east">
+    <title>Uncle Grandpa</title>
+    <sub-title>Afraid of the Dark</sub-title>
+    <desc>Uncle Grandpa convinces a girl that the only thing scary about the dark is her imagination.</desc>
+    <episode-num system="xmltv_ns">7</episode-num>
+  </programme>
+  <programme start="20270103224500 +0000" stop="20270103230000 +0000" channel="boomerang-east">
+    <title>Uncle Grandpa</title>
+    <sub-title>Treasure Map</sub-title>
+    <desc>Uncle Grandpa, Mr. Gus and Pizza Steve follow a map on a child's menu in search of treasure.</desc>
+    <episode-num system="xmltv_ns">15</episode-num>
+  </programme>
+  <programme start="20270103230000 +0000" stop="20270103233000 +0000" channel="boomerang-east">
+    <title>Chowder</title>
+    <sub-title>The Fire Breather; The Flying Flinger Lingons</sub-title>
+    <desc>After ingesting hot peppers, Chowder can't stop breathing fire; Chowder is obsessed with joining some circus performers.</desc>
+    <episode-num system="xmltv_ns">22</episode-num>
+  </programme>
+  <programme start="20270103233000 +0000" stop="20270104000000 +0000" channel="boomerang-east">
+    <title>Chowder</title>
+    <sub-title>Hey, Hey It's Knishmas</sub-title>
+    <desc>Chowder worries that he will not get the gift he wants; Mung works on making a Schmingerbread house.</desc>
+    <episode-num system="xmltv_ns">25</episode-num>
+  </programme>
+  <programme start="20270104000000 +0000" stop="20270104003000 +0000" channel="boomerang-east">
+    <title>Adventure Time</title>
+    <sub-title>My Two Favorite People; Memories of Boom Boom Mountain</sub-title>
+    <desc>Jake is jealous when Finn and Lady Rainicorn become friends; Finn tries to fulfill the town's needs.</desc>
+    <episode-num system="xmltv_ns">5</episode-num>
+  </programme>
+  <programme start="20270104003000 +0000" stop="20270104010000 +0000" channel="boomerang-east">
+    <title>Adventure Time</title>
+    <sub-title>Wizard; Evicted!</sub-title>
+    <desc>Finn pursues the powers an old wizard offers him; Finn and Jake are kicked out of their tree house.</desc>
+    <episode-num system="xmltv_ns">6</episode-num>
+  </programme>
+  <programme start="20270104010000 +0000" stop="20270104013000 +0000" channel="boomerang-east">
+    <title>Camp Lazlo</title>
+    <sub-title>Gone Fishin' (Sort Of); Beans Are From Mars</sub-title>
+    <desc>Scoutmaster Lumpus is determined to catch a fish; the Squirrel Scouts suspect the Jelly Beans are from another planet.</desc>
+    <episode-num system="xmltv_ns">5</episode-num>
+  </programme>
+  <programme start="20270104013000 +0000" stop="20270104020000 +0000" channel="boomerang-east">
+    <title>Camp Lazlo</title>
+    <sub-title>Dosey Doe; Prodigious Clamus</sub-title>
+    <desc>Lazlo organizes a dance with the Squirrel Scouts; Lumpus tries to use Clam's genius to his advantage.</desc>
+    <episode-num system="xmltv_ns">6</episode-num>
+  </programme>
+  <programme start="20270104020000 +0000" stop="20270104023000 +0000" channel="boomerang-east">
+    <title>Codename: Kids Next Door</title>
+    <sub-title>Operation D.O.D.G.E.-B.A.L.L.; Operation F.E.R.A.L.</sub-title>
+    <desc>The Dodge-Ball Wizard vanquishes the Dodge-Ball Monks; Numbah One crash-lands on Rainbow Monkey Island.</desc>
+    <episode-num system="xmltv_ns">52</episode-num>
+  </programme>
+  <programme start="20270104023000 +0000" stop="20270104030000 +0000" channel="boomerang-east">
+    <title>Codename: Kids Next Door</title>
+    <sub-title>Operation F.O.O.D.F.I.T.E.; Operation C.L.U.E.S.</sub-title>
+    <desc>Gramma Stuffum unleashes a gastronomic grossness on the school; a Sunday dinner takes a dramatic turn.</desc>
+    <episode-num system="xmltv_ns">41</episode-num>
+  </programme>
+  <programme start="20270104030000 +0000" stop="20270104031500 +0000" channel="boomerang-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Mystery</sub-title>
+    <desc>Miss Simian demands an explanation when Principal Brown is found stuffed inside Gumball's locker; Gumball investigates.</desc>
+  </programme>
+  <programme start="20270104031500 +0000" stop="20270104033000 +0000" channel="boomerang-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Prank</sub-title>
+    <desc>Richard starts a war when he plays a harmless prank on Gumball at the breakfast table, but Gumball and Darwin take their retaliation too far.</desc>
+  </programme>
+  <programme start="20270104033000 +0000" stop="20270104034500 +0000" channel="boomerang-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The GI</sub-title>
+    <desc>Gumball and Darwin's martial arts costumes make them a laughingstock, even though they seem to love them.</desc>
+  </programme>
+  <programme start="20270104034500 +0000" stop="20270104040000 +0000" channel="boomerang-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Kiss</sub-title>
+    <desc>Grandma JoJo accidentally kisses Gumball on the mouth; Gumball is traumatized.</desc>
+  </programme>
+  <programme start="20270104040000 +0000" stop="20270104041500 +0000" channel="boomerang-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Party</sub-title>
+    <desc>Gumball and Darwin are invited to a high school party and have to bring a date!</desc>
+  </programme>
+  <programme start="20270104041500 +0000" stop="20270104043000 +0000" channel="boomerang-east">
+    <title>The Amazing World of Gumball</title>
+    <sub-title>The Refund</sub-title>
+    <desc>Gumball and Darwin attempt to get a refund for their computer game; however, they are not able to do so.</desc>
+  </programme>
+  <programme start="20270104043000 +0000" stop="20270104044500 +0000" channel="boomerang-east">
+    <title>Regular Show</title>
+    <sub-title>Prank Callers</sub-title>
+    <desc>Mordecai and Rigby make prank calls.</desc>
+    <episode-num system="xmltv_ns">10</episode-num>
+  </programme>
+  <programme start="20270104044500 +0000" stop="20270104050000 +0000" channel="boomerang-east">
+    <title>Regular Show</title>
+    <sub-title>Don</sub-title>
+    <desc>Mordecai and Rigby call in a professional to help the park with tax troubles.</desc>
+    <episode-num system="xmltv_ns">8</episode-num>
+  </programme>
+  <programme start="20270104050000 +0000" stop="20270104051500 +0000" channel="boomerang-east">
+    <title>Regular Show</title>
+    <sub-title>Rigby's Body</sub-title>
+    <desc>Mordecai and Rigby argue over the benefits of a healthy diet.</desc>
+    <episode-num system="xmltv_ns">3</episode-num>
+  </programme>
+  <programme start="20270104051500 +0000" stop="20270104053000 +0000" channel="boomerang-east">
+    <title>Regular Show</title>
+    <sub-title>Mordecai and the Rigbys</sub-title>
+    <desc>Mordecai and Rigby accidentally get enrolled in an open mic night.</desc>
+    <episode-num system="xmltv_ns">12</episode-num>
+  </programme>
+  <programme start="20270104053000 +0000" stop="20270104054500 +0000" channel="boomerang-east">
+    <title>Teen Titans Go!</title>
+    <sub-title>Beast Boy on a Shelf</sub-title>
+    <desc>Santa Claus forces Beast Boy to become a spy and report on the Titans' naughty behavior.</desc>
+    <episode-num system="xmltv_ns">265</episode-num>
+  </programme>
+  <programme start="20270104054500 +0000" stop="20270104060000 +0000" channel="boomerang-east">
+    <title>Teen Titans Go!</title>
+    <sub-title>Egg Hunt</sub-title>
+    <desc>When Robin still regrets not being able to find an Easter egg when he was a kid, the Titans head to Gotham to solve the mystery.</desc>
+    <episode-num system="xmltv_ns">277</episode-num>
+  </programme>
+  <programme start="20270104060000 +0000" stop="20270104061500 +0000" channel="boomerang-east">
+    <title>Teen Titans Go!</title>
+    <sub-title>Ghost With the Most</sub-title>
+    <desc>When the Halloween Spirit is kidnapped, the Titans must team up with Beetlejuice to save the holiday.</desc>
+    <episode-num system="xmltv_ns">305</episode-num>
+  </programme>
+  <programme start="20270104061500 +0000" stop="20270104063000 +0000" channel="boomerang-east">
+    <title>Teen Titans Go!</title>
+    <sub-title>Bucket List</sub-title>
+    <desc>The Titans give Starfire a bucket list of activities to accomplish.</desc>
+    <episode-num system="xmltv_ns">278</episode-num>
+  </programme>
+  <programme start="20270104063000 +0000" stop="20270104070000 +0000" channel="boomerang-east">
+    <title>The Powerpuff Girls</title>
+    <sub-title>Town and Out; Child Fearing</sub-title>
+    <desc>Professor gets a job in a different town; Mojo baby-sits the girls.</desc>
+    <episode-num system="xmltv_ns">28</episode-num>
+  </programme>
+  <programme start="20270104070000 +0000" stop="20270104073000 +0000" channel="boomerang-east">
+    <title>Captain Planet and the Planeteers</title>
+    <sub-title>Beast of the Temple</sub-title>
+    <desc>The Planeteers travel to Thailand to stop Greedly and Rigger's mining activity.</desc>
+  </programme>
+  <programme start="20270104073000 +0000" stop="20270104080000 +0000" channel="boomerang-east">
+    <title>Captain Planet and the Planeteers</title>
+    <sub-title>Skumm Lord</sub-title>
+    <desc>Verminous Skumm poisons the water supplies in South America; the Planeteers become infected by Skumm's disease and turn into rat hybrids.</desc>
+  </programme>
+  <programme start="20270104080000 +0000" stop="20270104083000 +0000" channel="boomerang-east">
+    <title>The Marvelous Misadventures of Flapjack</title>
+    <sub-title>Sittin' Muscle; Knot Funny</sub-title>
+    <desc>Flapjack and K'nuckles search for a long-lost body part at the South Pole; Flapjack and K'nuckles attend the Knot Festival.</desc>
+    <episode-num system="xmltv_ns">8</episode-num>
+  </programme>
+  <programme start="20270104083000 +0000" stop="20270104090000 +0000" channel="boomerang-east">
+    <title>The Marvelous Misadventures of Flapjack</title>
+    <sub-title>Lookin' for Love in All the Wrong Barrels; Beard Buddies</sub-title>
+    <desc>Flapjack helps K'nuckles find love;Flapjack and K'nuckles enter Peppermint Larry's annual Beard-Off.</desc>
+  </programme>
+  <programme start="20270104090000 +0000" stop="20270104093000 +0000" channel="boomerang-east">
+    <title>Ben 10</title>
+    <sub-title>Big Fat Alien Wedding</sub-title>
+    <desc>Ben and Gwen accompany Max to a wedding.</desc>
+    <episode-num system="xmltv_ns">46</episode-num>
+  </programme>
+  <programme start="20270104093000 +0000" stop="20270104100000 +0000" channel="boomerang-east">
+    <title>Ben 10</title>
+    <sub-title>Ben Four Good Buddy</sub-title>
+    <desc>Highway pirates use the Rust bucket in a robbery.</desc>
+    <episode-num system="xmltv_ns">47</episode-num>
+  </programme>
+  <programme start="20270104100000 +0000" stop="20270104101500 +0000" channel="boomerang-east">
+    <title>Apple &amp;amp; Onion</title>
+    <sub-title>Pancake's Bus Tour</sub-title>
+    <desc>Apple and Onion go on a guided bus tour as part of their plan to get Apple's shoe back.</desc>
+    <episode-num system="xmltv_ns">9</episode-num>
+  </programme>
+  <programme start="20270104101500 +0000" stop="20270104103000 +0000" channel="boomerang-east">
+    <title>Apple &amp;amp; Onion</title>
+    <sub-title>Block Party</sub-title>
+    <desc>Apple and Onion try to outwit a mean duck who has taken over their building's roof.</desc>
+    <episode-num system="xmltv_ns">10</episode-num>
+  </programme>
+  <programme start="20270104103000 +0000" stop="20270104104500 +0000" channel="boomerang-east">
+    <title>Apple &amp;amp; Onion</title>
+    <sub-title>Apple's Focus</sub-title>
+    <desc>Apple helps Onion achieve his dream of competing on a baking show.</desc>
+    <episode-num system="xmltv_ns">11</episode-num>
+  </programme>
+  <programme start="20270104104500 +0000" stop="20270104110000 +0000" channel="boomerang-east">
+    <title>Apple &amp;amp; Onion</title>
+    <sub-title>Lil Noodle</sub-title>
+    <desc>Apple and Onion must remain legit enough to be in their favorite rapper's music video.</desc>
+    <episode-num system="xmltv_ns">15</episode-num>
+  </programme>
+</tv>

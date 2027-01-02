@@ -1,0 +1,432 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tv>
+  <channel id="as-east">
+    <display-name>As East</display-name>
+    <icon src="https://cdn.tvpassport.com/image/station/240x135/v2/s26769_h15_ab.png"/>
+  </channel>
+  <programme start="20270101210000 +0000" stop="20270101213000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>Roy Rogers McFreely</sub-title>
+    <desc>When Stan forgets to get grenadine at the grocery store, Roger goes crazy and promises to get him back by taking over a project close to his heart.</desc>
+    <episode-num system="onscreen">4AJN05</episode-num>
+  </programme>
+  <programme start="20270101213000 +0000" stop="20270101220000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>Live and Let Fry</sub-title>
+    <desc>Stan is legally separated from his favorite foods when Langley Falls implements a new ban on trans fats.</desc>
+    <episode-num system="onscreen">4AJN04</episode-num>
+  </programme>
+  <programme start="20270101220000 +0000" stop="20270101223000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>Adam West High</sub-title>
+    <desc>When Brian's proposition to rename Quahog's high school </desc>
+    <episode-num system="onscreen">HACX16</episode-num>
+  </programme>
+  <programme start="20270101223000 +0000" stop="20270101230000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>Throw It Away</sub-title>
+    <desc>After Lois reads a new book on the joys of decluttering, she challenges the rest of the Griffins to throw anything out of the house that does not spark joy.</desc>
+    <episode-num system="onscreen">HACX15</episode-num>
+  </programme>
+  <programme start="20270101230000 +0000" stop="20270101233000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>24 Hour Propane People</sub-title>
+    <desc>When Strickland finds himself banned from his favorite strip club, he refocuses on making Strickland Propane a fun place to work.</desc>
+    <episode-num system="onscreen">AABE01</episode-num>
+  </programme>
+  <programme start="20270101233000 +0000" stop="20270102000000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Church Hopping</sub-title>
+    <desc>When the Rev. Stroup gives the Smith family the Hills' pew at the Arlen First Methodist Church, Hank and the family begin church-hopping.</desc>
+    <episode-num system="onscreen">9ABE22</episode-num>
+  </programme>
+  <programme start="20270102000000 +0000" stop="20270102003000 +0000" channel="as-east">
+    <title>Bob's Burgers</title>
+    <sub-title>The Oeder Games</sub-title>
+    <desc>Faced with a rent increase, Bob and the other tenants on Ocean Avenue organize a strike only to discover they will have to compete with one another at Mr. Fischoeder's estate to keep rent reasonable.</desc>
+    <episode-num system="onscreen">5ASA08</episode-num>
+  </programme>
+  <programme start="20270102003000 +0000" stop="20270102010000 +0000" channel="as-east">
+    <title>Bob's Burgers</title>
+    <sub-title>Hawk &amp;amp; Chick</sub-title>
+    <desc>When Bob and Louise meet Hawk, the star of their favorite monster series, they decide to mastermind a father-daughter reunion.</desc>
+    <episode-num system="onscreen">5ASA09</episode-num>
+  </programme>
+  <programme start="20270102010000 +0000" stop="20270102013000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>Roy Rogers McFreely</sub-title>
+    <desc>When Stan forgets to get grenadine at the grocery store, Roger goes crazy and promises to get him back by taking over a project close to his heart.</desc>
+    <episode-num system="onscreen">4AJN05</episode-num>
+  </programme>
+  <programme start="20270102013000 +0000" stop="20270102020000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>Live and Let Fry</sub-title>
+    <desc>Stan is legally separated from his favorite foods when Langley Falls implements a new ban on trans fats.</desc>
+    <episode-num system="onscreen">4AJN04</episode-num>
+  </programme>
+  <programme start="20270102020000 +0000" stop="20270102023000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>Adam West High</sub-title>
+    <desc>When Brian's proposition to rename Quahog's high school </desc>
+    <episode-num system="onscreen">HACX16</episode-num>
+  </programme>
+  <programme start="20270102023000 +0000" stop="20270102030000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>Throw It Away</sub-title>
+    <desc>After Lois reads a new book on the joys of decluttering, she challenges the rest of the Griffins to throw anything out of the house that does not spark joy.</desc>
+    <episode-num system="onscreen">HACX15</episode-num>
+  </programme>
+  <programme start="20270102030000 +0000" stop="20270102033000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>24 Hour Propane People</sub-title>
+    <desc>When Strickland finds himself banned from his favorite strip club, he refocuses on making Strickland Propane a fun place to work.</desc>
+    <episode-num system="onscreen">AABE01</episode-num>
+  </programme>
+  <programme start="20270102033000 +0000" stop="20270102040000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Church Hopping</sub-title>
+    <desc>When the Rev. Stroup gives the Smith family the Hills' pew at the Arlen First Methodist Church, Hank and the family begin church-hopping.</desc>
+    <episode-num system="onscreen">9ABE22</episode-num>
+  </programme>
+  <programme start="20270102040000 +0000" stop="20270102043000 +0000" channel="as-east">
+    <title>Rick and Morty</title>
+    <sub-title>Never Ricking Morty</sub-title>
+    <desc>Choo Choo, bro. Catch this train bro.</desc>
+    <episode-num system="xmltv_ns">407</episode-num>
+  </programme>
+  <programme start="20270102043000 +0000" stop="20270102044500 +0000" channel="as-east">
+    <title>Robot Chicken</title>
+    <sub-title>The Hobbit: There and Bennigan's</sub-title>
+    <desc>What happens when Dumbledore </desc>
+    <episode-num system="xmltv_ns">135</episode-num>
+  </programme>
+  <programme start="20270102044500 +0000" stop="20270102050000 +0000" channel="as-east">
+    <title>Robot Chicken</title>
+    <sub-title>Batman Forever 21</sub-title>
+    <desc>How Bear Grylls deals with some Wild Things; Brainy Smurf manipulates events; Baloo discovers he hasn't always just been a bear in the jungle.</desc>
+    <episode-num system="xmltv_ns">136</episode-num>
+  </programme>
+  <programme start="20270102050000 +0000" stop="20270102053000 +0000" channel="as-east">
+    <title>Bob's Burgers</title>
+    <sub-title>The Oeder Games</sub-title>
+    <desc>Faced with a rent increase, Bob and the other tenants on Ocean Avenue organize a strike only to discover they will have to compete with one another at Mr. Fischoeder's estate to keep rent reasonable.</desc>
+    <episode-num system="onscreen">5ASA08</episode-num>
+  </programme>
+  <programme start="20270102053000 +0000" stop="20270102060000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>Roy Rogers McFreely</sub-title>
+    <desc>When Stan forgets to get grenadine at the grocery store, Roger goes crazy and promises to get him back by taking over a project close to his heart.</desc>
+    <episode-num system="onscreen">4AJN05</episode-num>
+  </programme>
+  <programme start="20270102060000 +0000" stop="20270102063000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>Adam West High</sub-title>
+    <desc>When Brian's proposition to rename Quahog's high school </desc>
+    <episode-num system="onscreen">HACX16</episode-num>
+  </programme>
+  <programme start="20270102063000 +0000" stop="20270102070000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>24 Hour Propane People</sub-title>
+    <desc>When Strickland finds himself banned from his favorite strip club, he refocuses on making Strickland Propane a fun place to work.</desc>
+    <episode-num system="onscreen">AABE01</episode-num>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102090000 +0000" channel="as-east">
+    <title>Movie</title>
+    <sub-title>Batman: Knightfall Part 1</sub-title>
+    <desc>After destroying Arkham Asylum and freeing the criminals, Bane takes control of Gotham City. Racing against time to capture his enemies, Batman faces extreme physical and mental exhaustion as he prepares for the final confrontation.</desc>
+  </programme>
+  <programme start="20270102090000 +0000" stop="20270102091500 +0000" channel="as-east">
+    <title>Off the Air</title>
+    <sub-title>Bangrz</sub-title>
+    <desc>Do you have a headache yet?</desc>
+  </programme>
+  <programme start="20270102091500 +0000" stop="20270102093000 +0000" channel="as-east">
+    <title>Off the Air</title>
+    <sub-title>Encounters</sub-title>
+    <desc>Where are we? When are they? Who is Einstein? What is taking the dogs? The impossible is knocking at the attic window and seeping out from under your bed. What if there is no window in the attic? Have you met her yet?</desc>
+  </programme>
+  <programme start="20270102093000 +0000" stop="20270102094500 +0000" channel="as-east">
+    <title>Tim and Eric Awesome Show, Great Job!</title>
+    <sub-title>Carol</sub-title>
+    <desc>Carol reveals a secret tape she made for Mr. Henderson.</desc>
+    <episode-num system="xmltv_ns">206</episode-num>
+  </programme>
+  <programme start="20270102094500 +0000" stop="20270102100000 +0000" channel="as-east">
+    <title>Tim and Eric Awesome Show, Great Job!</title>
+    <sub-title>Innernette</sub-title>
+    <desc>Tim and Eric advertise Cinco's new product The Innernette, which packs all of the magic of the Internet onto one tiny CD-ROM.</desc>
+    <episode-num system="xmltv_ns">208</episode-num>
+  </programme>
+  <programme start="20270102100000 +0000" stop="20270102210000 +0000" channel="as-east">
+    <title>Off Air</title>
+    <sub-title>Off Air</sub-title>
+    <desc>Off Air</desc>
+  </programme>
+  <programme start="20270102210000 +0000" stop="20270102213000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>The Texas Panhandler</sub-title>
+    <desc>Bobby meets a young freeloader when he gets a job to pay for a pair of trendy jeans and realizes there could be an easier way to get the pants.</desc>
+    <episode-num system="onscreen">AABE02</episode-num>
+  </programme>
+  <programme start="20270102213000 +0000" stop="20270102220000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Hank's Bully</sub-title>
+    <desc>The Hills get some liberal neighbors; Hank and Bobby try to put the neighborhood bully in his place.</desc>
+    <episode-num system="onscreen">AABE03</episode-num>
+  </programme>
+  <programme start="20270102220000 +0000" stop="20270102223000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Edu-macating Lucky</sub-title>
+    <desc>Peggy tutors Lucky for the GED; Lucky has big ideas about Luanne, who makes a major announcement.</desc>
+    <episode-num system="onscreen">AABE04</episode-num>
+  </programme>
+  <programme start="20270102223000 +0000" stop="20270102230000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>Jack's Back</sub-title>
+    <desc>When Stan's con-man dad, Jack, resurfaces in prison awaiting trial for a crime he did not commit, Steve gets Stan to let Jack stay with them under house arrest; Steve takes the opportunity to reconcile the two.</desc>
+    <episode-num system="onscreen">4AJN07</episode-num>
+  </programme>
+  <programme start="20270102230000 +0000" stop="20270102233000 +0000" channel="as-east">
+    <title>Bob's Burgers</title>
+    <sub-title>Sliding Bobs</sub-title>
+    <desc>When Bob starts to lose his hair, Linda reminisces about his mustache and how it made her fall for him; the kids make up their own versions of how Bob and Linda met.</desc>
+    <episode-num system="onscreen">5ASA10</episode-num>
+  </programme>
+  <programme start="20270102233000 +0000" stop="20270103000000 +0000" channel="as-east">
+    <title>Bob's Burgers</title>
+    <sub-title>The Land Ship</sub-title>
+    <desc>Bob thinks the upcoming Land Ship parade will increase business -- until he learns two porta-potties will be in front of his restaurant; Tina's friends tell her she is boring.</desc>
+    <episode-num system="onscreen">5ASA11</episode-num>
+  </programme>
+  <programme start="20270103000000 +0000" stop="20270103003000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>Girl, Internetted</sub-title>
+    <desc>When Meg suddenly becomes internet famous, she and an excited Peter work together to build her following; Brian and Stewie revel in a new ride while Brian's car gets repaired.</desc>
+    <episode-num system="onscreen">HACX17</episode-num>
+  </programme>
+  <programme start="20270103003000 +0000" stop="20270103010000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>Yacht Rocky</sub-title>
+    <desc>When the brewery announces it will be firing one employee, Peter is nervous he will be the one let go; the family departs on a Yacht Rock cruise that doesn't go as expected.</desc>
+    <episode-num system="xmltv_ns">1618</episode-num>
+  </programme>
+  <programme start="20270103010000 +0000" stop="20270103013000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>Bri-Da</sub-title>
+    <desc>Peter and his friends are tired of forgetting the lucrative business ideas they come up with while drinking; they strap on Joe's police body cams to record their every move; Quagmire tries to come to terms with a family development.</desc>
+    <episode-num system="xmltv_ns">1619</episode-num>
+  </programme>
+  <programme start="20270103013000 +0000" stop="20270103020000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>The Texas Panhandler</sub-title>
+    <desc>Bobby meets a young freeloader when he gets a job to pay for a pair of trendy jeans and realizes there could be an easier way to get the pants.</desc>
+    <episode-num system="onscreen">AABE02</episode-num>
+  </programme>
+  <programme start="20270103020000 +0000" stop="20270103023000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Hank's Bully</sub-title>
+    <desc>The Hills get some liberal neighbors; Hank and Bobby try to put the neighborhood bully in his place.</desc>
+    <episode-num system="onscreen">AABE03</episode-num>
+  </programme>
+  <programme start="20270103023000 +0000" stop="20270103030000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Edu-macating Lucky</sub-title>
+    <desc>Peggy tutors Lucky for the GED; Lucky has big ideas about Luanne, who makes a major announcement.</desc>
+    <episode-num system="onscreen">AABE04</episode-num>
+  </programme>
+  <programme start="20270103030000 +0000" stop="20270103044500 +0000" channel="as-east">
+    <title>Movie</title>
+    <sub-title>The Venture Bros.: Radiant Is the Blood of the Baboon Heart</sub-title>
+    <desc>A nationwide manhunt for Hank Venture leads to untold dangers and unexpected revelations while an imposing evil from the past reemerges to wreak havoc on the Ventures, The Guild, and even the Monarch marriage.</desc>
+  </programme>
+  <programme start="20270103044500 +0000" stop="20270103050000 +0000" channel="as-east">
+    <title>PSI Cops!</title>
+    <sub-title>Small Townies</sub-title>
+    <desc>The Psi Cops Duo explores small town living, cars that crash into nothing, and meets the charming locals like Old Bill, and Old Bill, and Old Bill.</desc>
+  </programme>
+  <programme start="20270103050000 +0000" stop="20270103053000 +0000" channel="as-east">
+    <title>Kite Man: Hell Yeah!</title>
+    <desc>Kite Man and Golden Glider meet an unexpected opponent while dealing with the Anti-Life Equation; as Malice adjusts to life at Noonan's, Darkseid's visit disturbs her peace.</desc>
+  </programme>
+  <programme start="20270103053000 +0000" stop="20270103060000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>Jack's Back</sub-title>
+    <desc>When Stan's con-man dad, Jack, resurfaces in prison awaiting trial for a crime he did not commit, Steve gets Stan to let Jack stay with them under house arrest; Steve takes the opportunity to reconcile the two.</desc>
+    <episode-num system="onscreen">4AJN07</episode-num>
+  </programme>
+  <programme start="20270103060000 +0000" stop="20270103063000 +0000" channel="as-east">
+    <title>President Curtis</title>
+    <sub-title>Timber</sub-title>
+    <desc>When a murderous American legend resurfaces, Curtis once again rises to the challenge -- but doing so proves to be the ultimate test of his public image.</desc>
+  </programme>
+  <programme start="20270103063000 +0000" stop="20270103070000 +0000" channel="as-east">
+    <title>Rick and Morty</title>
+    <sub-title>The Vat of Acid Episode</sub-title>
+    <desc>The one with the acid vat, bro.</desc>
+    <episode-num system="xmltv_ns">408</episode-num>
+  </programme>
+  <programme start="20270103070000 +0000" stop="20270103084500 +0000" channel="as-east">
+    <title>Movie</title>
+    <sub-title>The Venture Bros.: Radiant Is the Blood of the Baboon Heart</sub-title>
+    <desc>A nationwide manhunt for Hank Venture leads to untold dangers and unexpected revelations while an imposing evil from the past reemerges to wreak havoc on the Ventures, The Guild, and even the Monarch marriage.</desc>
+  </programme>
+  <programme start="20270103084500 +0000" stop="20270103090000 +0000" channel="as-east">
+    <title>PSI Cops!</title>
+    <sub-title>Small Townies</sub-title>
+    <desc>The Psi Cops Duo explores small town living, cars that crash into nothing, and meets the charming locals like Old Bill, and Old Bill, and Old Bill.</desc>
+  </programme>
+  <programme start="20270103090000 +0000" stop="20270103104500 +0000" channel="as-east">
+    <title>Movie</title>
+    <sub-title>The Venture Bros.: Radiant Is the Blood of the Baboon Heart</sub-title>
+    <desc>A nationwide manhunt for Hank Venture leads to untold dangers and unexpected revelations while an imposing evil from the past reemerges to wreak havoc on the Ventures, The Guild, and even the Monarch marriage.</desc>
+  </programme>
+  <programme start="20270103100000 +0000" stop="20270103210000 +0000" channel="as-east">
+    <title>Off Air</title>
+    <sub-title>Off Air</sub-title>
+    <desc>Off Air</desc>
+  </programme>
+  <programme start="20270103210000 +0000" stop="20270103213000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>The Peggy Horror Picture Show</sub-title>
+    <desc>Peggy befriends Carolyn, who views her as the epitome of womanhood.</desc>
+    <episode-num system="onscreen">BABE02</episode-num>
+  </programme>
+  <programme start="20270103213000 +0000" stop="20270103220000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>SerPUNt</sub-title>
+    <desc>Hank turns to Animal Control for help when Bobby's pet snake slithers down the toilet.</desc>
+    <episode-num system="onscreen">BABE01</episode-num>
+  </programme>
+  <programme start="20270103220000 +0000" stop="20270103223000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Blood and Sauce</sub-title>
+    <desc>Bill becomes despondent because he does not have children; Bill teaches Bobby his secret barbecue sauce recipe.</desc>
+    <episode-num system="onscreen">BABE03</episode-num>
+  </programme>
+  <programme start="20270103223000 +0000" stop="20270103230000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>Bar Mitzvah Hustle</sub-title>
+    <desc>Steve and company sabotage a stuck-up kid's (Seth Green) bar mitzvah after he hits on Steve's girlfriend.</desc>
+    <episode-num system="onscreen">4AJN06</episode-num>
+  </programme>
+  <programme start="20270103230000 +0000" stop="20270103233000 +0000" channel="as-east">
+    <title>Bob's Burgers</title>
+    <sub-title>The Cook, the Steve, the Gayle, &amp;amp; Her Lover</sub-title>
+    <desc>When Bob throws a dinner party, Gayle takes advantage of the opportunity to introduce her new love interest to the family; a long-standing feud is revealed.</desc>
+    <episode-num system="onscreen">5ASA12</episode-num>
+  </programme>
+  <programme start="20270103233000 +0000" stop="20270104000000 +0000" channel="as-east">
+    <title>Bob's Burgers</title>
+    <sub-title>Sexy Dance Healing</sub-title>
+    <desc>Bob must take legal action after he slips on the sidewalk and needs to pay for surgery; Jairo promises to heal Bob without doctors; the kids form a fake law firm.</desc>
+    <episode-num system="onscreen">5ASA15</episode-num>
+  </programme>
+  <programme start="20270104000000 +0000" stop="20270104003000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>Absolutely Babulous</sub-title>
+    <desc>When Stewie receives a participation medal in his school's toddler games, he begins to question everything he has ever won; Peter causes a fight between Lois' parents and must repair the damage he caused.</desc>
+    <episode-num system="xmltv_ns">1620</episode-num>
+  </programme>
+  <programme start="20270104003000 +0000" stop="20270104010000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>Disney's The Reboot</sub-title>
+    <desc>After the network decides it is time to reboot the series, three versions of the reboot are shown to a focus group, which produces some feedback.</desc>
+    <episode-num system="xmltv_ns">1702</episode-num>
+  </programme>
+  <programme start="20270104010000 +0000" stop="20270104013000 +0000" channel="as-east">
+    <title>Family Guy</title>
+    <sub-title>Cat Fight</sub-title>
+    <desc>When Quagmire opens a cat café in town, Brian decides to take a stand to get the café shut down; when Meg and Brian get in trouble at school, Lois becomes nervous and decides they need to go to church camp to find their way.</desc>
+    <episode-num system="xmltv_ns">1703</episode-num>
+  </programme>
+  <programme start="20270104013000 +0000" stop="20270104020000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>The Peggy Horror Picture Show</sub-title>
+    <desc>Peggy befriends Carolyn, who views her as the epitome of womanhood.</desc>
+    <episode-num system="onscreen">BABE02</episode-num>
+  </programme>
+  <programme start="20270104020000 +0000" stop="20270104023000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>SerPUNt</sub-title>
+    <desc>Hank turns to Animal Control for help when Bobby's pet snake slithers down the toilet.</desc>
+    <episode-num system="onscreen">BABE01</episode-num>
+  </programme>
+  <programme start="20270104023000 +0000" stop="20270104030000 +0000" channel="as-east">
+    <title>King of the Hill</title>
+    <sub-title>Blood and Sauce</sub-title>
+    <desc>Bill becomes despondent because he does not have children; Bill teaches Bobby his secret barbecue sauce recipe.</desc>
+    <episode-num system="onscreen">BABE03</episode-num>
+  </programme>
+  <programme start="20270104030000 +0000" stop="20270104033000 +0000" channel="as-east">
+    <title>American Dad!</title>
+    <sub-title>Bar Mitzvah Hustle</sub-title>
+    <desc>Steve and company sabotage a stuck-up kid's (Seth Green) bar mitzvah after he hits on Steve's girlfriend.</desc>
+    <episode-num system="onscreen">4AJN06</episode-num>
+  </programme>
+  <programme start="20270104033000 +0000" stop="20270104040000 +0000" channel="as-east">
+    <title>Rick and Morty</title>
+    <sub-title>Childrick of Mort</sub-title>
+    <desc>Rick, Morty, Beth, Summer and Jerry share a galactic adventure.</desc>
+    <episode-num system="xmltv_ns">409</episode-num>
+  </programme>
+  <programme start="20270104040000 +0000" stop="20270104043000 +0000" channel="as-east">
+    <title>President Curtis</title>
+    <sub-title>Pilot</sub-title>
+    <desc>As Curtis goes head-to-head with the CIA over a secret tape, he's forced to confront secrets of his own.</desc>
+  </programme>
+  <programme start="20270104043000 +0000" stop="20270104050000 +0000" channel="as-east">
+    <title>President Curtis</title>
+    <sub-title>Triangle</sub-title>
+    <desc>After a dead Loch Ness monster washes ashore, Curtis, Banks and O'Doyle investigate a secret monster prison in the Bermuda Triangle.</desc>
+  </programme>
+  <programme start="20270104050000 +0000" stop="20270104053000 +0000" channel="as-east">
+    <title>President Curtis</title>
+    <sub-title>Ex</sub-title>
+    <desc>Curtis gets an invite to his ex-wife's inauguration gala, while Banks and O'Doyle are forced to undergo a job evaluation at a fully-immersive offsite facility.</desc>
+  </programme>
+  <programme start="20270104053000 +0000" stop="20270104060000 +0000" channel="as-east">
+    <title>President Curtis</title>
+    <sub-title>Purchase</sub-title>
+    <desc>After discovering an addendum on the Louisiana Purchase receipt, Curtis and his team must race against old enemies and friends to maintain control of the Louisiana Purchase territory.</desc>
+  </programme>
+  <programme start="20270104060000 +0000" stop="20270104063000 +0000" channel="as-east">
+    <title>President Curtis</title>
+    <sub-title>David</sub-title>
+    <desc>After butting heads with his own Party, Curtis visits Camp David to undergo a true test of his Presidential prowess.</desc>
+  </programme>
+  <programme start="20270104063000 +0000" stop="20270104070000 +0000" channel="as-east">
+    <title>President Curtis</title>
+    <sub-title>Hollow</sub-title>
+    <desc>When America faces a national energy crisis, Curtis and his team venture deep into Hollow Earth to find a solution.</desc>
+  </programme>
+  <programme start="20270104070000 +0000" stop="20270104073000 +0000" channel="as-east">
+    <title>President Curtis</title>
+    <sub-title>Ghosts</sub-title>
+    <desc>When Banks contracts malware, O'Doyle enters her computer brain to find a fix; Curtis gives the ghost of President Lincoln a gift that empowers him to settle his unfinished business.</desc>
+  </programme>
+  <programme start="20270104073000 +0000" stop="20270104080000 +0000" channel="as-east">
+    <title>President Curtis</title>
+    <sub-title>Knox</sub-title>
+    <desc>A robbery at Fort Knox puts Curtis and the FBI on a manhunt for the culprit, forcing O'Doyle to confront figures from his past to get to the bottom of it.</desc>
+  </programme>
+  <programme start="20270104080000 +0000" stop="20270104083000 +0000" channel="as-east">
+    <title>President Curtis</title>
+    <sub-title>Synths</sub-title>
+    <desc>With Christmas spirit at an all-time low across the country, Curtis attempts to find a fix by deploying a group of synthetic beings, custom-designed to spread cheer.</desc>
+  </programme>
+  <programme start="20270104083000 +0000" stop="20270104090000 +0000" channel="as-east">
+    <title>President Curtis</title>
+    <sub-title>Timber</sub-title>
+    <desc>When a murderous American legend resurfaces, Curtis once again rises to the challenge -- but doing so proves to be the ultimate test of his public image.</desc>
+  </programme>
+  <programme start="20270104090000 +0000" stop="20270104093000 +0000" channel="as-east">
+    <title>Common Side Effects</title>
+    <sub-title>In the System</sub-title>
+    <desc>Marshall arrives in jail and learns that some important people refuse to let him out, while danger lurks around every corner; Frances makes a fateful decision; Copano and Harrington pick up the pieces.</desc>
+  </programme>
+  <programme start="20270104093000 +0000" stop="20270104100000 +0000" channel="as-east">
+    <title>Genndy Tartakovsky's Primal</title>
+    <sub-title>Feast of Flesh</sub-title>
+    <desc>Spear is drawn to follow a very familiar creature which leads him to make a horrific discovery.</desc>
+  </programme>
+</tv>

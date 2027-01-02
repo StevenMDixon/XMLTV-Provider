@@ -1,0 +1,512 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tv>
+  <channel id="syfy-east">
+    <display-name>Syfy East</display-name>
+    <icon src="https://cdn.tvpassport.com/image/station/240x135/v2/s11097_h15_ae.png"/>
+  </channel>
+  <programme start="20270101110000 +0000" stop="20270101113000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Little Girl Lost</sub-title>
+    <desc>A couple is awakened in the middle of the night by the cries of their six-year-old daughter who has fallen through a mysterious door into another dimension.</desc>
+    <episode-num system="xmltv_ns">91</episode-num>
+  </programme>
+  <programme start="20270101113000 +0000" stop="20270101120000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Mr. Denton on Doomsday</sub-title>
+    <desc>A broken-down gunslinger finds a magic potion that restores his shooting skill, but brings an end to his fast-draw career.</desc>
+    <episode-num system="xmltv_ns">3</episode-num>
+  </programme>
+  <programme start="20270101120000 +0000" stop="20270101130000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>In His Image</sub-title>
+    <desc>A scientist (George Grizzard) creates a near-perfect mechanical man endowed with all the qualities he feels he is lacking.</desc>
+    <episode-num system="xmltv_ns">1</episode-num>
+  </programme>
+  <programme start="20270101130000 +0000" stop="20270101133000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>The Little People</sub-title>
+    <desc>A space traveler terrorizes the tiny inhabitants of a space station into accepting him as their God, but when another spaceship arrives the tyrannical man discovers everything is relative.</desc>
+    <episode-num system="xmltv_ns">94</episode-num>
+  </programme>
+  <programme start="20270101133000 +0000" stop="20270101140000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>The Big Tall Wish</sub-title>
+    <desc>A 10-year-old boy tells a prizefighter that he will make a wish for him to win his comeback fight.</desc>
+    <episode-num system="xmltv_ns">27</episode-num>
+  </programme>
+  <programme start="20270101140000 +0000" stop="20270101143000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>I Shot an Arrow Into the Air</sub-title>
+    <desc>Three astronauts, with little water left, land on what appears to be a deserted asteroid.</desc>
+    <episode-num system="xmltv_ns">15</episode-num>
+  </programme>
+  <programme start="20270101143000 +0000" stop="20270101150000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>The Last Night of a Jockey</sub-title>
+    <desc>A jockey's wish to become a giant in his profession has repercussions he may regret. With Mickey Rooney.</desc>
+    <episode-num system="xmltv_ns">107</episode-num>
+  </programme>
+  <programme start="20270101150000 +0000" stop="20270101153000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Where Is Everybody?</sub-title>
+    <desc>An amnesiac (Earl Holliman) in an empty town feels he is being watched.</desc>
+    <episode-num system="xmltv_ns">1</episode-num>
+  </programme>
+  <programme start="20270101153000 +0000" stop="20270101160000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Dead Man's Shoes</sub-title>
+    <desc>A down-and-out man steals the fancy shoes from the body of a murdered gangster and finds himself living in the dead man's footsteps.</desc>
+    <episode-num system="xmltv_ns">83</episode-num>
+  </programme>
+  <programme start="20270101160000 +0000" stop="20270101163000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Long Distance Call</sub-title>
+    <desc>A young boy keeps in touch with his dead grandmother via the toy telephone she once gave him.</desc>
+    <episode-num system="xmltv_ns">58</episode-num>
+  </programme>
+  <programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>The Passersby</sub-title>
+    <desc>A crippled Civil War soldier comes to realize that he and the people around him are not walking away from battle. They are dead.</desc>
+    <episode-num system="xmltv_ns">69</episode-num>
+  </programme>
+  <programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>The Encounter</sub-title>
+    <desc>A World War II veteran and a Japanese-American gardener battle each other over a war that ended more than 20 years ago.</desc>
+    <episode-num system="xmltv_ns">133</episode-num>
+  </programme>
+  <programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Ring-a-Ding Girl</sub-title>
+    <desc>Movie star Bunny Blake receives an opal ring from her hometown fan club which enables her to see images of her friends and family.</desc>
+    <episode-num system="xmltv_ns">116</episode-num>
+  </programme>
+  <programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Probe 7: Over &amp;amp; Out</sub-title>
+    <desc>An astronaut (Richard Basehart) learns war has killed his people.</desc>
+    <episode-num system="xmltv_ns">112</episode-num>
+  </programme>
+  <programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>A Kind of Stopwatch</sub-title>
+    <desc>Thomas Patrick McNulty is given a watch that possesses a strange power.</desc>
+    <episode-num system="xmltv_ns">106</episode-num>
+  </programme>
+  <programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>I Sing the Body Electric</sub-title>
+    <desc>A widower rents an android grandmother to take care of his three children.</desc>
+    <episode-num system="xmltv_ns">101</episode-num>
+  </programme>
+  <programme start="20270101193000 +0000" stop="20270101200000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>The Dummy</sub-title>
+    <desc>A ventriloquist becomes convinced that his dummy has a will and a life of its own.</desc>
+    <episode-num system="xmltv_ns">98</episode-num>
+  </programme>
+  <programme start="20270101200000 +0000" stop="20270101203000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Five Characters in Search of an Exit</sub-title>
+    <desc>Five people - a ballet dancer, a major, a clown, a tramp and a bagpipe player - trapped in a featureless enclosure with no idea how they got there attempt to escape.</desc>
+    <episode-num system="xmltv_ns">79</episode-num>
+  </programme>
+  <programme start="20270101203000 +0000" stop="20270101210000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>In Praise of Pip</sub-title>
+    <desc>Bookmaker Max Phillips learns that his son is dying in Vietnam and tries to save him. With Jack Klugman.</desc>
+    <episode-num system="xmltv_ns">103</episode-num>
+  </programme>
+  <programme start="20270101210000 +0000" stop="20270101213000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>The Long Morrow</sub-title>
+    <desc>An astronaut returns from a 30-year mission to find that his girlfriend hasn't aged at all.</desc>
+    <episode-num system="xmltv_ns">119</episode-num>
+  </programme>
+  <programme start="20270101213000 +0000" stop="20270101220000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>King Nine Will Not Return</sub-title>
+    <desc>A downed bomber pilot crash-lands in the desert; when he regains consciousness he can not find any of his crew members.</desc>
+    <episode-num system="xmltv_ns">37</episode-num>
+  </programme>
+  <programme start="20270101220000 +0000" stop="20270101223000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Still Valley</sub-title>
+    <desc>Confederate scout Paradine is given a book of magic which will help the Confederacy win the Civil War.</desc>
+    <episode-num system="xmltv_ns">76</episode-num>
+  </programme>
+  <programme start="20270101223000 +0000" stop="20270101230000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>The Fear</sub-title>
+    <desc>Two people in a remote cabin find signs of an alien.</desc>
+    <episode-num system="xmltv_ns">137</episode-num>
+  </programme>
+  <programme start="20270101230000 +0000" stop="20270101233000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Come Wander With Me</sub-title>
+    <desc>A popular folk singer persuades a backwoods girl to sing an authentic ballad into his tape recorder and finds the song coming tragically true.</desc>
+    <episode-num system="xmltv_ns">136</episode-num>
+  </programme>
+  <programme start="20270101233000 +0000" stop="20270102000000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Mirror Image</sub-title>
+    <desc>A young woman grows panicky when she is haunted by a strange double who keeps appearing in a bus depot.</desc>
+    <episode-num system="xmltv_ns">21</episode-num>
+  </programme>
+  <programme start="20270102000000 +0000" stop="20270102003000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>The 7th Is Made up of Phantoms</sub-title>
+    <desc>Modern National Guardsmen maneuvering at Little Big Horn find ominous signs of an impending Indian attack.</desc>
+    <episode-num system="xmltv_ns">113</episode-num>
+  </programme>
+  <programme start="20270102003000 +0000" stop="20270102010000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>It's a Good Life</sub-title>
+    <desc>A six-year-old boy holds a town in terror with his powers to change or destroy anyone or anything at will.</desc>
+    <episode-num system="xmltv_ns">73</episode-num>
+  </programme>
+  <programme start="20270102010000 +0000" stop="20270102013000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Nightmare as a Child</sub-title>
+    <desc>A teacher returns to her apartment to find a child waiting for her.</desc>
+    <episode-num system="xmltv_ns">29</episode-num>
+  </programme>
+  <programme start="20270102013000 +0000" stop="20270102020000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>A World of His Own</sub-title>
+    <desc>A playwright describes characters into his tape recorder, and they materialize before his eyes.</desc>
+    <episode-num system="xmltv_ns">36</episode-num>
+  </programme>
+  <programme start="20270102020000 +0000" stop="20270102023000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Mr. Dingle, the Strong</sub-title>
+    <desc>A timid man (Burgess Meredith) acquires superhuman strength; with Don Rickles.</desc>
+    <episode-num system="xmltv_ns">55</episode-num>
+  </programme>
+  <programme start="20270102023000 +0000" stop="20270102030000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>A Penny for Your Thoughts</sub-title>
+    <desc>Timid bank clerk Victor Pool discovers that a coin that lands on its edge as he pays for a paper leaves him with the power to read minds.</desc>
+    <episode-num system="xmltv_ns">52</episode-num>
+  </programme>
+  <programme start="20270102030000 +0000" stop="20270102033000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>A Thing About Machines</sub-title>
+    <desc>A bad-tempered writer is convinced the machines in his home are conspiring to destroy him.</desc>
+    <episode-num system="xmltv_ns">40</episode-num>
+  </programme>
+  <programme start="20270102033000 +0000" stop="20270102040000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>The Man in the Bottle</sub-title>
+    <desc>An impoverished pawnbroker is granted four wishes by a genie in a bottle; it's not just that his wishes ended up not being what he expected it's what they did end up being.</desc>
+    <episode-num system="xmltv_ns">38</episode-num>
+  </programme>
+  <programme start="20270102040000 +0000" stop="20270102043000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>The Night of the Meek</sub-title>
+    <desc>A drunken department-store Santa (Art Carney) finds a magic bag of gifts.</desc>
+    <episode-num system="xmltv_ns">47</episode-num>
+  </programme>
+  <programme start="20270102043000 +0000" stop="20270102050000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>The Mind and the Matter</sub-title>
+    <desc>A book about thought gives a clerk the power to accomplish anything just by willing it, leaving him free to create an ideal world.</desc>
+    <episode-num system="xmltv_ns">63</episode-num>
+  </programme>
+  <programme start="20270102050000 +0000" stop="20270102053000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>The Midnight Sun</sub-title>
+    <desc>The Earth falls out of its orbit and starts moving toward the sun.</desc>
+    <episode-num system="xmltv_ns">75</episode-num>
+  </programme>
+  <programme start="20270102053000 +0000" stop="20270102060000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>A Hundred Yards Over the Rim</sub-title>
+    <desc>The leader of a wagon train across the New Mexico territory in 1847 comes across a highway.</desc>
+    <episode-num system="xmltv_ns">59</episode-num>
+  </programme>
+  <programme start="20270102060000 +0000" stop="20270102063000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>The Self-Improvement of Salvadore Ross</sub-title>
+    <desc>Salvadore Ross trades physical characteristics with others to win the affection of Leah Maitland.</desc>
+    <episode-num system="xmltv_ns">120</episode-num>
+  </programme>
+  <programme start="20270102063000 +0000" stop="20270102070000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>The Four of Us Are Dying</sub-title>
+    <desc>Arch Hammer can change his face to look exactly like someone else, a talent that he depends on for a living.</desc>
+    <episode-num system="xmltv_ns">13</episode-num>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102073000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>A Quality of Mercy</sub-title>
+    <desc>During a battle, a fanatical and racist World War II soldier mysteriously experiences the situation in the body of a Japanese counterpart.</desc>
+    <episode-num system="xmltv_ns">80</episode-num>
+  </programme>
+  <programme start="20270102073000 +0000" stop="20270102080000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Will the Real Martian Please Stand Up</sub-title>
+    <desc>On the night of a UFO sighting, seven people at a diner claim to be of Earth, though one of them is not.</desc>
+    <episode-num system="xmltv_ns">64</episode-num>
+  </programme>
+  <programme start="20270102080000 +0000" stop="20270102083000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>You Drive</sub-title>
+    <desc>Oliver Pope kills a bicyclist in a hit-and-run, but a business rival is identified as the driver.</desc>
+    <episode-num system="xmltv_ns">117</episode-num>
+  </programme>
+  <programme start="20270102083000 +0000" stop="20270102090000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>One for the Angels</sub-title>
+    <desc>A sidewalk pitchman's deal with Death may cost a young girl her life.</desc>
+    <episode-num system="xmltv_ns">2</episode-num>
+  </programme>
+  <programme start="20270102090000 +0000" stop="20270102093000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Twenty-Two</sub-title>
+    <desc>A young woman complains of a recurring nightmare in which she always ends up in Room 22 - the hospital morgue.</desc>
+    <episode-num system="xmltv_ns">53</episode-num>
+  </programme>
+  <programme start="20270102093000 +0000" stop="20270102100000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>The Lateness of the Hour</sub-title>
+    <desc>Jana rebels from the monotonous life she and her parents are living.</desc>
+    <episode-num system="xmltv_ns">44</episode-num>
+  </programme>
+  <programme start="20270102100000 +0000" stop="20270102103000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>A Passage for Trumpet</sub-title>
+    <desc>A down-on-his-luck trumpet player is given a second crack at life after being struck down by a truck.</desc>
+    <episode-num system="xmltv_ns">32</episode-num>
+  </programme>
+  <programme start="20270102103000 +0000" stop="20270102110000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>The Trouble With Templeton</sub-title>
+    <desc>A distinguished but aging actor is thrust into the days of his youth.</desc>
+    <episode-num system="xmltv_ns">45</episode-num>
+  </programme>
+  <programme start="20270102110000 +0000" stop="20270102120000 +0000" channel="syfy-east">
+    <title>Face Off</title>
+    <sub-title>Welcome to the Jungle</sub-title>
+    <desc>The challenge is to create a new human/animal hybrid based from 3 exotic animals that are brought into lab.</desc>
+    <episode-num system="xmltv_ns">101</episode-num>
+  </programme>
+  <programme start="20270102120000 +0000" stop="20270102130000 +0000" channel="syfy-east">
+    <title>Face Off</title>
+    <sub-title>Naked Ambition</sub-title>
+    <desc>Artists must apply full body makeup to nude subjects.</desc>
+    <episode-num system="xmltv_ns">102</episode-num>
+  </programme>
+  <programme start="20270102130000 +0000" stop="20270102140000 +0000" channel="syfy-east">
+    <title>Face Off</title>
+    <sub-title>Out of this World</sub-title>
+    <desc>Makeup artist Michael Westmore meets the contestants at Vasquez Rocks in Southern California, where episodes of Star Trek were shot, and the competitors learn that they must create an alien for a newly discovered world.</desc>
+    <episode-num system="xmltv_ns">103</episode-num>
+  </programme>
+  <programme start="20270102140000 +0000" stop="20270102150000 +0000" channel="syfy-east">
+    <title>Face Off</title>
+    <sub-title>Bad to the Bone</sub-title>
+    <desc>Artists must create an original horror villain and movie poster.</desc>
+    <episode-num system="xmltv_ns">104</episode-num>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102160000 +0000" channel="syfy-east">
+    <title>Face Off</title>
+    <sub-title>Switched and Hitched</sub-title>
+    <desc>In teams of two, the artists must transform brides into grooms and grooms into brides.</desc>
+    <episode-num system="xmltv_ns">105</episode-num>
+  </programme>
+  <programme start="20270102160000 +0000" stop="20270102180000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>Dead 7</sub-title>
+    <desc>A group of gunslingers must take out a horde of zombies to save a small town.</desc>
+  </programme>
+  <programme start="20270102180000 +0000" stop="20270102200000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>Slumber Party Massacre</sub-title>
+    <desc>A slumber party turns into a bloodbath, as a psychotic serial killer wielding a power drill disrupts the fun.</desc>
+  </programme>
+  <programme start="20270102200000 +0000" stop="20270102220000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>Night Swim</sub-title>
+    <desc>Forced into early retirement, a former baseball player moves into a new house with his wife and two children. Soon, a dark secret from the home's past unleashes a malevolent force that drags the family into the depths of inescapable terror.</desc>
+  </programme>
+  <programme start="20270102220000 +0000" stop="20270103000000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>Firestarter</sub-title>
+    <desc>A couple hide their daughter, Charlie, from a shadowy agency that wants to harness her gift for turning fire into a weapon. When a mysterious operative finally finds the family, he tries to seize Charlie once and for all -- but she has other plans.</desc>
+  </programme>
+  <programme start="20270103000000 +0000" stop="20270103023000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>Five Nights at Freddy's</sub-title>
+    <desc>A troubled security guard begins working at Freddy Fazbear's Pizzeria. While spending his first night on the job, he realizes the late shift at Freddy's won't be so easy to make it through.</desc>
+  </programme>
+  <programme start="20270103023000 +0000" stop="20270103053000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>Alien</sub-title>
+    <desc>Crew members aboard an interstellar freighter encounter a monster that crawls around their ship's dark corridors and service ducts as it kills them one by one.</desc>
+  </programme>
+  <programme start="20270103053000 +0000" stop="20270103073000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>Firestarter</sub-title>
+    <desc>A couple hide their daughter, Charlie, from a shadowy agency that wants to harness her gift for turning fire into a weapon. When a mysterious operative finally finds the family, he tries to seize Charlie once and for all -- but she has other plans.</desc>
+  </programme>
+  <programme start="20270103073000 +0000" stop="20270103080000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>People Are Alike All Over</sub-title>
+    <desc>An astronaut (Roddy McDowall) experiences Martian hospitality.</desc>
+    <episode-num system="xmltv_ns">25</episode-num>
+  </programme>
+  <programme start="20270103080000 +0000" stop="20270103083000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>And When the Sky Was Opened</sub-title>
+    <desc>Three astronauts, returning from man's first space flight, can not remember the events of their trip; they begin to disappear one by one.</desc>
+    <episode-num system="xmltv_ns">11</episode-num>
+  </programme>
+  <programme start="20270103083000 +0000" stop="20270103090000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>A Most Unusual Camera</sub-title>
+    <desc>A stolen camera has the ability to predict the future with the pictures it takes.</desc>
+    <episode-num system="xmltv_ns">46</episode-num>
+  </programme>
+  <programme start="20270103090000 +0000" stop="20270103093000 +0000" channel="syfy-east">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20270103093000 +0000" stop="20270103100000 +0000" channel="syfy-east">
+    <title>Injured in an Auto Accident? Call Big Auto</title>
+    <desc>After an accident, discover your options, avoid costly mistakes and learn how to connect with an attorney to review your case.</desc>
+  </programme>
+  <programme start="20270103100000 +0000" stop="20270103103000 +0000" channel="syfy-east">
+    <title>Tired of Aging? Super Pill's Secret to Lasting Youth &amp;amp; Vitality!</title>
+    <desc>Tired of feeling old? Discover The Super Pill! 6 elite formulas packed with clinically studied ingredients for revolutionary heart, brain, joint, immune, skin, and eye health. Don't just age-thrive! Unlock your ultimate vitality and well-being today.</desc>
+  </programme>
+  <programme start="20270103103000 +0000" stop="20270103110000 +0000" channel="syfy-east">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20270103110000 +0000" stop="20270103113000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>The Grave</sub-title>
+    <desc>A hired gunman defies a western outlaw's warning that if he ever came near his grave he'd reach up and snatch away his life.</desc>
+    <episode-num system="xmltv_ns">72</episode-num>
+  </programme>
+  <programme start="20270103113000 +0000" stop="20270103120000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Steel</sub-title>
+    <desc>Two small-time promoters find that their fighter can't meet his opponent in the ring. With Lee Marvin.</desc>
+    <episode-num system="xmltv_ns">104</episode-num>
+  </programme>
+  <programme start="20270103120000 +0000" stop="20270103123000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Walking Distance</sub-title>
+    <desc>A man's need to escape the pressure of his work takes him back to his childhood.</desc>
+    <episode-num system="xmltv_ns">5</episode-num>
+  </programme>
+  <programme start="20270103123000 +0000" stop="20270103130000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Nothing in the Dark</sub-title>
+    <desc>An aged recluse hides in her home fearing the arrival of death. With Robert Redford.</desc>
+    <episode-num system="xmltv_ns">81</episode-num>
+  </programme>
+  <programme start="20270103130000 +0000" stop="20270103133000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Nightmare at 20,000 Feet</sub-title>
+    <desc>A man recovering from a nervous breakdown sees a horrifying creature on the wing of his plane. With William Shatner.</desc>
+    <episode-num system="xmltv_ns">105</episode-num>
+  </programme>
+  <programme start="20270103133000 +0000" stop="20270103140000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>The Jeopardy Room</sub-title>
+    <desc>An assassin plots a unique death for a defector (Martin Landau).</desc>
+    <episode-num system="xmltv_ns">132</episode-num>
+  </programme>
+  <programme start="20270103140000 +0000" stop="20270103143000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>One More Pallbearer</sub-title>
+    <desc>A wealthy man devises an elaborate hoax to force three people to apologize for humiliating him earlier in his life.</desc>
+    <episode-num system="xmltv_ns">82</episode-num>
+  </programme>
+  <programme start="20270103143000 +0000" stop="20270103150000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>What You Need</sub-title>
+    <desc>A down-and-out man tries to turn another man's ability to tell the future into a money-making scheme.</desc>
+    <episode-num system="xmltv_ns">12</episode-num>
+  </programme>
+  <programme start="20270103150000 +0000" stop="20270103153000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>Nick of Time</sub-title>
+    <desc>Newlyweds Don and Pat Carter enter a diner in a small town and have their fortunes told them by a machine.</desc>
+    <episode-num system="xmltv_ns">43</episode-num>
+  </programme>
+  <programme start="20270103153000 +0000" stop="20270103160000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>The Fever</sub-title>
+    <desc>A man fanatically opposed to gambling battles a Las Vegas one-armed bandit with a malevolent will of its own.</desc>
+    <episode-num system="xmltv_ns">17</episode-num>
+  </programme>
+  <programme start="20270103160000 +0000" stop="20270103163000 +0000" channel="syfy-east">
+    <title>The Twilight Zone</title>
+    <sub-title>The Lonely</sub-title>
+    <desc>Convicted of murder, a man is sent to a deserted asteroid in space to serve a 50-year prison sentence.</desc>
+    <episode-num system="xmltv_ns">7</episode-num>
+  </programme>
+  <programme start="20270103163000 +0000" stop="20270103183000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>Night Swim</sub-title>
+    <desc>Forced into early retirement, a former baseball player moves into a new house with his wife and two children. Soon, a dark secret from the home's past unleashes a malevolent force that drags the family into the depths of inescapable terror.</desc>
+  </programme>
+  <programme start="20270103183000 +0000" stop="20270103203000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>Zombie Tidal Wave</sub-title>
+    <desc>Zombies wreak bloodthirsty havoc after a tidal wave hits a small town.</desc>
+  </programme>
+  <programme start="20270103203000 +0000" stop="20270103230000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>Five Nights at Freddy's</sub-title>
+    <desc>A troubled security guard begins working at Freddy Fazbear's Pizzeria. While spending his first night on the job, he realizes the late shift at Freddy's won't be so easy to make it through.</desc>
+  </programme>
+  <programme start="20270103230000 +0000" stop="20270104020000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>Alien</sub-title>
+    <desc>Crew members aboard an interstellar freighter encounter a monster that crawls around their ship's dark corridors and service ducts as it kills them one by one.</desc>
+  </programme>
+  <programme start="20270104020000 +0000" stop="20270104050000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>Aliens</sub-title>
+    <desc>Ripley reawakens from cryogenic sleep a half-century after a narrow escape from her alien foe, only to be sent to a remote colony to help battle an infestation of Xenomorphs.</desc>
+  </programme>
+  <programme start="20270104050000 +0000" stop="20270104070000 +0000" channel="syfy-east">
+    <title>Movie</title>
+    <sub-title>The Forever Purge</sub-title>
+    <desc>All the rules are broken as a sect of lawless marauders decides that the annual Purge does not stop at daybreak and instead should never end.</desc>
+  </programme>
+  <programme start="20270104070000 +0000" stop="20270104080000 +0000" channel="syfy-east">
+    <title>Face Off</title>
+    <sub-title>Dancing Dead</sub-title>
+    <desc>The contestants craft an original zombie. Their design must not only be creative, it must be functional and able to withstand the rigors of performing a choreographed dance routine.</desc>
+    <episode-num system="xmltv_ns">106</episode-num>
+  </programme>
+  <programme start="20270104080000 +0000" stop="20270104090000 +0000" channel="syfy-east">
+    <title>Face Off</title>
+    <sub-title>Family Plot</sub-title>
+    <desc>The families of the five remaining competitors are stationed in a local Los Angeles wig shop in this week's challenge. The contestants will have to disguise themselves and interact with their family members without being discovered.</desc>
+    <episode-num system="xmltv_ns">107</episode-num>
+  </programme>
+  <programme start="20270104090000 +0000" stop="20270104093000 +0000" channel="syfy-east">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+  <programme start="20270104093000 +0000" stop="20270104100000 +0000" channel="syfy-east">
+    <title>Tired of Aging? Super Pill's Secret to Lasting Youth &amp;amp; Vitality!</title>
+    <desc>Tired of feeling old? Discover The Super Pill! 6 elite formulas packed with clinically studied ingredients for revolutionary heart, brain, joint, immune, skin, and eye health. Don't just age-thrive! Unlock your ultimate vitality and well-being today.</desc>
+  </programme>
+  <programme start="20270104100000 +0000" stop="20270104103000 +0000" channel="syfy-east">
+    <title>Natural Blood Pressure Management</title>
+    <desc>Unleash the power of My Best Heart's patented Red Spinach-Potassium Nitrate combination, plus 8 natural dietary blood pressure regulators to maintain a normal healthy range. Improve circulation and restore more youthful energy and vitality.</desc>
+  </programme>
+  <programme start="20270104103000 +0000" stop="20270104110000 +0000" channel="syfy-east">
+    <title>Paid Programming</title>
+    <desc>Paid programming.</desc>
+  </programme>
+</tv>

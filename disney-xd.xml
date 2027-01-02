@@ -1,0 +1,829 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tv>
+  <channel id="disney-xd">
+    <display-name>Disney Xd</display-name>
+    <icon src="https://cdn.tvpassport.com/image/station/240x135/v2/s18279_h15_aa.png"/>
+  </channel>
+  <programme start="20270101110000 +0000" stop="20270101113000 +0000" channel="disney-xd">
+    <title>Pokémon the Series: Indigo League</title>
+    <sub-title>Wake Up, Snorlax!</sub-title>
+    <desc>The group searches for a town and finds one; due to the water supply being blocked by a Snorlax, the town has no food; they try many tricks to wake up the Snorlax, but it does not work.</desc>
+    <episode-num system="xmltv_ns">138</episode-num>
+  </programme>
+  <programme start="20270101113000 +0000" stop="20270101120000 +0000" channel="disney-xd">
+    <title>Pokémon the Series: Indigo League</title>
+    <sub-title>Showdown at Dark City</sub-title>
+    <desc>Ash and his friends arrive in Dark City, which appears to be a ghost town; the gang finds the reason behind the town's disrepair.</desc>
+    <episode-num system="xmltv_ns">139</episode-num>
+  </programme>
+  <programme start="20270101120000 +0000" stop="20270101123000 +0000" channel="disney-xd">
+    <title>Pokémon the Series: Indigo League</title>
+    <sub-title>The March of the Exeggutor Squad</sub-title>
+    <desc>Ash and his friends discover a traveling carnival; Ash, Misty and Brock quickly join in the fun of the fair.</desc>
+    <episode-num system="xmltv_ns">140</episode-num>
+  </programme>
+  <programme start="20270101123000 +0000" stop="20270101130000 +0000" channel="disney-xd">
+    <title>Pokémon the Series: Indigo League</title>
+    <sub-title>The Problem With Paras</sub-title>
+    <desc>Still in hot pursuit of our heroes, Team Rocket is ready to make yet another attempt to catch Pikachu.</desc>
+    <episode-num system="xmltv_ns">141</episode-num>
+  </programme>
+  <programme start="20270101130000 +0000" stop="20270101133000 +0000" channel="disney-xd">
+    <title>Pokémon the Series: Indigo League</title>
+    <sub-title>The Song of Jigglypuff</sub-title>
+    <desc>Ash and the gang come across a Jigglypuff while out camping in the forest; unfortunately, it decides to follow them out of the city.</desc>
+    <episode-num system="xmltv_ns">142</episode-num>
+  </programme>
+  <programme start="20270101133000 +0000" stop="20270101140000 +0000" channel="disney-xd">
+    <title>Pokémon the Series: Indigo League</title>
+    <sub-title>Attack of the Prehistoric Pokémon</sub-title>
+    <desc>According to Ash's rival Gary, fossils from extinct Pokémon have been discovered in the area; Team Rocket joins plots to take all the fossils; Ash decides to join the excavation as a chance to beat Gary!</desc>
+    <episode-num system="xmltv_ns">142</episode-num>
+  </programme>
+  <programme start="20270101140000 +0000" stop="20270101143000 +0000" channel="disney-xd">
+    <title>Pokémon the Series: Indigo League</title>
+    <sub-title>A Chansey Operation</sub-title>
+    <desc>Ash is sleeping peacefully until he is woken up by Brock and Misty with alarming news, there's something wrong with Pikachu's voice; worried, Ash runs off with Pikachu in search of the nearest Pokémon Center.</desc>
+    <episode-num system="xmltv_ns">144</episode-num>
+  </programme>
+  <programme start="20270101143000 +0000" stop="20270101150000 +0000" channel="disney-xd">
+    <title>Pokémon the Series: Indigo League</title>
+    <sub-title>Holy Matrimony!</sub-title>
+    <desc>Ash and his friends notice a missing persons poster of an undeniably familiar face: it looks exactly like James from Team Rocket.</desc>
+    <episode-num system="xmltv_ns">145</episode-num>
+  </programme>
+  <programme start="20270101150000 +0000" stop="20270101153000 +0000" channel="disney-xd">
+    <title>Pokémon the Series: Indigo League</title>
+    <sub-title>So Near, Yet So Farfetch'd</sub-title>
+    <desc>The heroes discuss the rumor that a rare wild Farfetch'd has been seen in the area; Ash and Misty both vow to catch it; soon they get their chance when the Pokémon appears!</desc>
+    <episode-num system="xmltv_ns">146</episode-num>
+  </programme>
+  <programme start="20270101153000 +0000" stop="20270101160000 +0000" channel="disney-xd">
+    <title>Pokémon the Series: Indigo League</title>
+    <sub-title>Who Gets to Keep Togepi?</sub-title>
+    <desc>After leaving the Pokémon Center, Ash and his friends discuss what they think will hatch from the Pokémon Egg Ash discovered; nearby, Team Rocket begins hatching another daring plan to make it theirs.</desc>
+    <episode-num system="xmltv_ns">146</episode-num>
+  </programme>
+  <programme start="20270101160000 +0000" stop="20270101163000 +0000" channel="disney-xd">
+    <title>Pokémon the Series: Indigo League</title>
+    <sub-title>Bulbasaur's Mysterious Garden</sub-title>
+    <desc>During a battle with another trainer's Rhyhorn, the bulb on Bulbasaur's back begins to glow, prompting Ash to take it to the local Pokémon Center.</desc>
+    <episode-num system="xmltv_ns">148</episode-num>
+  </programme>
+  <programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="disney-xd">
+    <title>Pokémon the Series: Indigo League</title>
+    <sub-title>The Case of the K-9 Caper</sub-title>
+    <desc>On their way to Cinnabar Island, the gang joins Officer Jenny and the police force's Growlithe in some special training, hoping to improve Pikachu's battling skills.</desc>
+    <episode-num system="xmltv_ns">149</episode-num>
+  </programme>
+  <programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="disney-xd">
+    <title>Pokémon the Series: Indigo League</title>
+    <sub-title>Pokémon Paparazzi</sub-title>
+    <desc>On a brief stop for lunch, Ash and his friends meet Todd Snap, a Pokémon photographer who has been trying to get a perfect shot of Pikachu.</desc>
+    <episode-num system="xmltv_ns">150</episode-num>
+  </programme>
+  <programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="disney-xd">
+    <title>Pokémon the Series: Indigo League</title>
+    <sub-title>The Ultimate Test</sub-title>
+    <desc>Realizing that he hasn't won any Gym badges for a while, Ash signs up for the Pokémon League admissions Exam.</desc>
+    <episode-num system="xmltv_ns">151</episode-num>
+  </programme>
+  <programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="disney-xd">
+    <title>Pokémon the Series: Indigo League</title>
+    <sub-title>The Breeding Center Secret</sub-title>
+    <desc>Ash and the gang check out a breeding center that turns out to be a cover for a diabolical scheme from Team Rocket members Butch and Cassidy.</desc>
+    <episode-num system="xmltv_ns">152</episode-num>
+  </programme>
+  <programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="disney-xd">
+    <title>Dragon Striker</title>
+    <sub-title>Awakening, The</sub-title>
+    <desc>Key hopes to get a glimpse of a Gorotama game.</desc>
+  </programme>
+  <programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="disney-xd">
+    <title>Dragon Striker</title>
+    <sub-title>Welcome to Kal Asterock - Part 1</sub-title>
+    <desc>Key arrives at Kal Asterock expecting to walk in his mother's footsteps as the Dragon Striker.</desc>
+  </programme>
+  <programme start="20270101193000 +0000" stop="20270101200000 +0000" channel="disney-xd">
+    <title>Dragon Striker</title>
+    <sub-title>Welcome to Kal Asterock - Part 2</sub-title>
+    <desc>The Banner Trials are approaching and time is running out for Key to learn how to use his tama.</desc>
+  </programme>
+  <programme start="20270101200000 +0000" stop="20270101203000 +0000" channel="disney-xd">
+    <title>Dragon Striker</title>
+    <sub-title>Fifth Banner, The</sub-title>
+    <desc>Ssyelle searches for a way to compete in the Tournament with Key and Milo.</desc>
+  </programme>
+  <programme start="20270101203000 +0000" stop="20270101210000 +0000" channel="disney-xd">
+    <title>Dragon Striker</title>
+    <sub-title>The Armorer of Mestras</sub-title>
+    <desc>The Knights spend the day in Mestras getting their armor fixed before their season begins.</desc>
+  </programme>
+  <programme start="20270101210000 +0000" stop="20270101213000 +0000" channel="disney-xd">
+    <title>Dragon Striker</title>
+    <sub-title>Out of Their League</sub-title>
+    <desc>Playing in the Tournament is going to be much harder than The Knights ever imagined.</desc>
+  </programme>
+  <programme start="20270101213000 +0000" stop="20270101220000 +0000" channel="disney-xd">
+    <title>Dragon Striker</title>
+    <sub-title>The Sum of its Parts</sub-title>
+    <desc>The team's unity is in jeopardy in the run-up to their first official game against The Shadows.</desc>
+  </programme>
+  <programme start="20270101220000 +0000" stop="20270101223000 +0000" channel="disney-xd">
+    <title>Dragon Striker</title>
+    <sub-title>Dragon Fever</sub-title>
+    <desc>Key struggles to control his tama when the Shadows accuse the Knights of stealing Pregrina's diadem.</desc>
+  </programme>
+  <programme start="20270101223000 +0000" stop="20270101230000 +0000" channel="disney-xd">
+    <title>Dragon Striker</title>
+    <sub-title>Dragon Within, The</sub-title>
+    <desc>Key is given an ultimatum: to master his destructive tama or be expelled from Kal Asterock.</desc>
+  </programme>
+  <programme start="20270101230000 +0000" stop="20270101233000 +0000" channel="disney-xd">
+    <title>Dragon Striker</title>
+    <sub-title>Leech, The</sub-title>
+    <desc>After the mysterious attack on Falco, the evidence is stacking up against one of the Knights.</desc>
+  </programme>
+  <programme start="20270101233000 +0000" stop="20270102000000 +0000" channel="disney-xd">
+    <title>Dragon Striker</title>
+    <sub-title>Revelations</sub-title>
+    <desc>Key cannot wait to finally show off his new signature move in a heated face-off against The Bards.</desc>
+  </programme>
+  <programme start="20270102000000 +0000" stop="20270102003000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>Miley Hurt the Feelings of the Radio Star</sub-title>
+    <desc>Oliver auditions as a radio co-host but gets stage fright, so Miley helps out.</desc>
+    <episode-num system="xmltv_ns">313</episode-num>
+  </programme>
+  <programme start="20270102003000 +0000" stop="20270102010000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>Super(stitious) Girl</sub-title>
+    <desc>Miley loses both the lucky charm anklet her mother gave her and her Hannah wig and thinks it will bring bad luck.</desc>
+    <episode-num system="xmltv_ns">316</episode-num>
+  </programme>
+  <programme start="20270102010000 +0000" stop="20270102013000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>I Honestly Love You (No, Not You)</sub-title>
+    <desc>Miley breaks her ankle. She has an out-of-body experience where she sees Oliver professing his love for her.</desc>
+    <episode-num system="xmltv_ns">318</episode-num>
+  </programme>
+  <programme start="20270102013000 +0000" stop="20270102020000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>For (Give) a Little Bit</sub-title>
+    <desc>During a radio interview Miley says some things that upset Jackson, then doesn't believe him when he forgives her for it.</desc>
+    <episode-num system="xmltv_ns">319</episode-num>
+  </programme>
+  <programme start="20270102020000 +0000" stop="20270102023000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>B-B-B-Bad to the Chrome</sub-title>
+    <desc>Miley, Jackson and Robby trade in Mamaw's car for a newer one.</desc>
+    <episode-num system="xmltv_ns">322</episode-num>
+  </programme>
+  <programme start="20270102023000 +0000" stop="20270102030000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>Judge Me Tender</sub-title>
+    <desc>Hannah fills in as a guest judge on </desc>
+    <episode-num system="xmltv_ns">323</episode-num>
+  </programme>
+  <programme start="20270102030000 +0000" stop="20270102033000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>Can't Get Home to You, Girl</sub-title>
+    <desc>Miley's flight gets canceled, and she struggles to make it home in time for Lilly's birthday.</desc>
+    <episode-num system="xmltv_ns">324</episode-num>
+  </programme>
+  <programme start="20270102033000 +0000" stop="20270102040000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>Come Fail Away</sub-title>
+    <desc>Miley works with a voice actor to win a role; Rico tries to make his restaurant upscale.</desc>
+    <episode-num system="xmltv_ns">325</episode-num>
+  </programme>
+  <programme start="20270102040000 +0000" stop="20270102043000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>Got to Get Her Out of My House</sub-title>
+    <desc>When Miley accidentally gets Lilly fired, Lilly becomes the Stewarts' housekeeper.</desc>
+    <episode-num system="xmltv_ns">321</episode-num>
+  </programme>
+  <programme start="20270102043000 +0000" stop="20270102050000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>The Wheel Near My Bed (Keeps on Turnin')</sub-title>
+    <desc>Miley offers to share her room with Lilly, but being roommates quickly takes a toll on the girls' friendship.</desc>
+    <episode-num system="xmltv_ns">328</episode-num>
+  </programme>
+  <programme start="20270102050000 +0000" stop="20270102053000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>Miley Says Goodbye?</sub-title>
+    <desc>Everyone has important decisions to make about their futures.</desc>
+    <episode-num system="xmltv_ns">329</episode-num>
+  </programme>
+  <programme start="20270102053000 +0000" stop="20270102060000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>Miley Says Goodbye?</sub-title>
+    <desc>In the second part of this season finale, Miley is contemplating the pros and cons of moving home to Tennessee and Oliver has the opportunity to open for a band during their world tour.</desc>
+    <episode-num system="xmltv_ns">330</episode-num>
+  </programme>
+  <programme start="20270102060000 +0000" stop="20270102063000 +0000" channel="disney-xd">
+    <title>Hannah Montana</title>
+    <sub-title>Sweet Home Hannah Montana</sub-title>
+    <desc>The Stewarts move into their new home; Jackson has his eyes on the neighbor's cousin.</desc>
+    <episode-num system="xmltv_ns">402</episode-num>
+  </programme>
+  <programme start="20270102063000 +0000" stop="20270102070000 +0000" channel="disney-xd">
+    <title>Hannah Montana Forever</title>
+    <sub-title>Hannah Montana to the Principal's Office</sub-title>
+    <desc>Hannah enrolls in Seaview High after a mix-up prevents Miley from attending the school for her senior year.</desc>
+    <episode-num system="xmltv_ns">401</episode-num>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102073000 +0000" channel="disney-xd">
+    <title>Hannah Montana Forever</title>
+    <sub-title>California Screamin'</sub-title>
+    <desc>Miley and Lilly decide it's time for Robby to start dating again, and decide the school nurse would be right for him; Jackson is waiting for his first kiss from Siena.</desc>
+    <episode-num system="xmltv_ns">403</episode-num>
+  </programme>
+  <programme start="20270102073000 +0000" stop="20270102080000 +0000" channel="disney-xd">
+    <title>Hannah Montana Forever</title>
+    <sub-title>De-Do-Do-Do, Da-Don't-Don't-Don't Tell My Secret!</sub-title>
+    <desc>Siena assumes the worst when Jackson can't explain why ex-girlfriend Hannah Montana is lurking outside his new home.</desc>
+    <episode-num system="xmltv_ns">404</episode-num>
+  </programme>
+  <programme start="20270102080000 +0000" stop="20270102083000 +0000" channel="disney-xd">
+    <title>Hannah Montana Forever</title>
+    <sub-title>It's the End of the Jake As We Know It</sub-title>
+    <desc>Oliver returns to visit Miley and Lilly, but also reveals to Miley that Jake is two-timing her, just as Miley is scheduled to film a Hannah Holiday Special with Jake and sing a duet with Sheryl Crow.</desc>
+    <episode-num system="xmltv_ns">405</episode-num>
+  </programme>
+  <programme start="20270102083000 +0000" stop="20270102090000 +0000" channel="disney-xd">
+    <title>Hannah Montana Forever</title>
+    <sub-title>Been Here All Along</sub-title>
+    <desc>Robby Ray is planning a special father and daughter afternoon with Mile, but Miley cancels it to go on a date with Jesse.</desc>
+    <episode-num system="xmltv_ns">407</episode-num>
+  </programme>
+  <programme start="20270102090000 +0000" stop="20270102093000 +0000" channel="disney-xd">
+    <title>Hannah Montana Forever</title>
+    <sub-title>Love That Lets Go</sub-title>
+    <desc>Lilly finally works up the nerve to ride Blue Jeans, and while doing so, a snake bites him, making him ill.</desc>
+    <episode-num system="xmltv_ns">406</episode-num>
+  </programme>
+  <programme start="20270102093000 +0000" stop="20270102100000 +0000" channel="disney-xd">
+    <title>Hannah Montana Forever</title>
+    <sub-title>Hannah's Gonna Get This</sub-title>
+    <desc>Hannah's producer tells her she's got to write a bonus track for her album, but she has writer's block. What she eventually writes is very different from Hannah's normal material.</desc>
+    <episode-num system="xmltv_ns">408</episode-num>
+  </programme>
+  <programme start="20270102100000 +0000" stop="20270102103000 +0000" channel="disney-xd">
+    <title>Hannah Montana Forever</title>
+    <sub-title>Can You See The Real Me</sub-title>
+    <desc>After Miley finally reveals the truth to the world about her other identity as pop superstar Hannah Montana, she's interviewed by Robin Roberts on Good Morning America.</desc>
+    <episode-num system="xmltv_ns">415</episode-num>
+  </programme>
+  <programme start="20270102103000 +0000" stop="20270102110000 +0000" channel="disney-xd">
+    <title>Hannah Montana Forever</title>
+    <sub-title>Kiss It All Goodbye</sub-title>
+    <desc>Miley finds that the critics and parents don't like her after she revealed she was Hannah Montana.</desc>
+    <episode-num system="xmltv_ns">411</episode-num>
+  </programme>
+  <programme start="20270102110000 +0000" stop="20270102113000 +0000" channel="disney-xd">
+    <title>Chibiverse</title>
+    <sub-title>Underground Monster Wrestling Club; Pirates of the Chibibbean; Gone Barry Gone</sub-title>
+    <desc>Cricket discovers a top-secret monster wrestling club; Molly McGee races Pirate Redd to find treasure; Perry and Kiff think Tilly kidnapped Barry.</desc>
+  </programme>
+  <programme start="20270102113000 +0000" stop="20270102120000 +0000" channel="disney-xd">
+    <title>Bakugan</title>
+    <sub-title>Viva Corndogs; Hard Water</sub-title>
+    <desc>When Dan goes viral as the butt of a joke, Drago tries to keep him away from social media, while their other friends try to take the video down.</desc>
+  </programme>
+  <programme start="20270102120000 +0000" stop="20270102123000 +0000" channel="disney-xd">
+    <title>Yu-Gi-Oh! GO RUSH!!</title>
+    <sub-title>The Trumpet Trials</sub-title>
+    <desc>Yudias faces a challenge unlike any he's faced before - the Trumpet Trials!</desc>
+  </programme>
+  <programme start="20270102123000 +0000" stop="20270102130000 +0000" channel="disney-xd">
+    <title>Beyblade X</title>
+    <sub-title>Challenge from the Future</sub-title>
+    <desc>While the Pro Bladers of Xenon City are gearing up for a showdown with the Cross family, Team Persona receive a message.</desc>
+  </programme>
+  <programme start="20270102130000 +0000" stop="20270102133000 +0000" channel="disney-xd">
+    <title>Pokémon the Series: Indigo League</title>
+    <sub-title>The Song of Jigglypuff</sub-title>
+    <desc>Ash and the gang come across a Jigglypuff while out camping in the forest; unfortunately, it decides to follow them out of the city.</desc>
+    <episode-num system="xmltv_ns">142</episode-num>
+  </programme>
+  <programme start="20270102133000 +0000" stop="20270102140000 +0000" channel="disney-xd">
+    <title>Dragon Striker</title>
+    <sub-title>Leech, The</sub-title>
+    <desc>After the mysterious attack on Falco, the evidence is stacking up against one of the Knights.</desc>
+  </programme>
+  <programme start="20270102140000 +0000" stop="20270102143000 +0000" channel="disney-xd">
+    <title>Chibiverse</title>
+    <sub-title>Candace's Old Year Resolutions; Snowball BattleRoyale; Love Boat Liars</sub-title>
+    <desc>Candace tries to finish all her New Year's resolutions in one day; chibis battle for hot cocoa in a snowball war; Helen and Scratch pretend to be a couple to board a cruise ship.</desc>
+  </programme>
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="disney-xd">
+    <title>Miraculous: Tales of Ladybug and Cat Noir</title>
+    <sub-title>Mister Agreste</sub-title>
+    <desc>Marinette finds it increasingly difficult to keep a secret from Adrien... and the arrival of a supervillain who looks just like her old enemy won't help!</desc>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="disney-xd">
+    <title>Miraculous: Tales of Ladybug and Cat Noir</title>
+    <sub-title>The Dark Castle</sub-title>
+    <desc>To allow Alix to celebrate her birthday with her friends and family, Marinette gets the Rabbit Miraculous back and becomes the Keeper of Time for a few hours.</desc>
+  </programme>
+  <programme start="20270102153000 +0000" stop="20270102160000 +0000" channel="disney-xd">
+    <title>Phineas and Ferb</title>
+    <sub-title>The Haberdasher; Out of Character</sub-title>
+    <desc>Doof becomes a Mothman; the boys make a movie set.</desc>
+  </programme>
+  <programme start="20270102160000 +0000" stop="20270102163000 +0000" channel="disney-xd">
+    <title>Phineas and Ferb</title>
+    <sub-title>The Candace Suit; Agent T (for Teen)</sub-title>
+    <desc>Candace puts Mom in a Candace costume in hopes that she'll finally see the boys' invention; Stacy takes on an agent role with OWCA to rescue Perry from some evil scientists.</desc>
+  </programme>
+  <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="disney-xd">
+    <title>Phineas and Ferb</title>
+    <sub-title>The Aurora Perry-Alis; Lord of the Firesides</sub-title>
+    <desc>The Flynn-Fletchers take a cruise; Doof steals shrunken goods; Isabella struggles to lead the Fireside Girls on her own, while Doof renews his evil business license.</desc>
+  </programme>
+  <programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="disney-xd">
+    <title>Chip 'n' Dale Rescue Rangers</title>
+    <sub-title>Prehysterical Pet</sub-title>
+    <desc>Dale's new pet turns out to be a dinosaur from another planet.</desc>
+    <episode-num system="xmltv_ns">26</episode-num>
+  </programme>
+  <programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="disney-xd">
+    <title>Chip 'n' Dale Rescue Rangers</title>
+    <sub-title>A Creep in the Deep</sub-title>
+    <desc>An advocate for the rights of fish terrorizes land dwellers.</desc>
+    <episode-num system="xmltv_ns">29</episode-num>
+  </programme>
+  <programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="disney-xd">
+    <title>Chip 'n' Dale Rescue Rangers</title>
+    <sub-title>Normie's Science Project</sub-title>
+    <desc>Nimnul's nephew enters one of his uncle's inventions in the science fair.</desc>
+    <episode-num system="xmltv_ns">16</episode-num>
+  </programme>
+  <programme start="20270102183000 +0000" stop="20270102190000 +0000" channel="disney-xd">
+    <title>Chip 'n' Dale Rescue Rangers</title>
+    <sub-title>Seer No Evil</sub-title>
+    <desc>A fortune-teller predicts that Chip will be the victim of a terrible accident.</desc>
+    <episode-num system="xmltv_ns">30</episode-num>
+  </programme>
+  <programme start="20270102190000 +0000" stop="20270102193000 +0000" channel="disney-xd">
+    <title>Chip 'n' Dale Rescue Rangers</title>
+    <sub-title>Chipwrecked Shipmunks</sub-title>
+    <desc>The Rangers encounter pirates while shipwrecked on a deserted island.</desc>
+  </programme>
+  <programme start="20270102193000 +0000" stop="20270102200000 +0000" channel="disney-xd">
+    <title>Chip 'n' Dale Rescue Rangers</title>
+    <sub-title>When Mice Were Men</sub-title>
+    <desc>A bull is terrorizing a mouse village in Tramplonia.</desc>
+    <episode-num system="xmltv_ns">48</episode-num>
+  </programme>
+  <programme start="20270102200000 +0000" stop="20270102203000 +0000" channel="disney-xd">
+    <title>Chip 'n' Dale Rescue Rangers</title>
+    <sub-title>Chocolate Chips</sub-title>
+    <desc>A crazed candy-maker's zombies steal chocolate chips.</desc>
+    <episode-num system="xmltv_ns">31</episode-num>
+  </programme>
+  <programme start="20270102203000 +0000" stop="20270102210000 +0000" channel="disney-xd">
+    <title>Chip 'n' Dale Rescue Rangers</title>
+    <sub-title>The Last Leprechaun</sub-title>
+    <desc>Greedy Dale switches places with a leprechaun to find his pot of gold.</desc>
+    <episode-num system="xmltv_ns">34</episode-num>
+  </programme>
+  <programme start="20270102210000 +0000" stop="20270102213000 +0000" channel="disney-xd">
+    <title>Chip 'n' Dale Rescue Rangers</title>
+    <sub-title>Weather or Not</sub-title>
+    <desc>Monty insists there will be a blizzard during a heat wave.</desc>
+    <episode-num system="xmltv_ns">38</episode-num>
+  </programme>
+  <programme start="20270102213000 +0000" stop="20270102220000 +0000" channel="disney-xd">
+    <title>Chip 'n' Dale Rescue Rangers</title>
+    <sub-title>One Upsman-Chip</sub-title>
+    <desc>Chip's practical joke makes Dale believe he has supersecret powers.</desc>
+    <episode-num system="xmltv_ns">51</episode-num>
+  </programme>
+  <programme start="20270102220000 +0000" stop="20270102223000 +0000" channel="disney-xd">
+    <title>Chip 'n' Dale Rescue Rangers</title>
+    <sub-title>Shell Shocked</sub-title>
+    <desc>The Rangers investigate the theft of the outer shells of a bunch of crabs.</desc>
+    <episode-num system="xmltv_ns">53</episode-num>
+  </programme>
+  <programme start="20270102223000 +0000" stop="20270102230000 +0000" channel="disney-xd">
+    <title>Chip 'n' Dale Rescue Rangers</title>
+    <sub-title>Love Is a Many Splintered Thing</sub-title>
+    <desc>An old flame tests Monty's loyalty to the Rescue Rangers.</desc>
+    <episode-num system="xmltv_ns">37</episode-num>
+  </programme>
+  <programme start="20270102230000 +0000" stop="20270102233000 +0000" channel="disney-xd">
+    <title>Chip 'n' Dale Rescue Rangers</title>
+    <sub-title>Song of the Night n' Dale</sub-title>
+    <desc>Dale flies the Ranger Wing into the jet stream and ends up halfway around the world.</desc>
+    <episode-num system="xmltv_ns">36</episode-num>
+  </programme>
+  <programme start="20270102233000 +0000" stop="20270103000000 +0000" channel="disney-xd">
+    <title>Chip 'n' Dale Rescue Rangers</title>
+    <sub-title>Double O'Chipmunk</sub-title>
+    <desc>Dale pretends to be his favorite spy hero while playing with Chip, Monty and Gadget.</desc>
+    <episode-num system="xmltv_ns">35</episode-num>
+  </programme>
+  <programme start="20270103000000 +0000" stop="20270103003000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Showdown at the Crooked D</sub-title>
+    <desc>No one invites Dad to the Crooked D Ranch Research Roundup.</desc>
+    <episode-num system="xmltv_ns">229</episode-num>
+  </programme>
+  <programme start="20270103003000 +0000" stop="20270103010000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Steal Wheels</sub-title>
+    <desc>Motor Ed and Drakken team up to steal advanced cyber-robotic technology.</desc>
+    <episode-num system="xmltv_ns">301</episode-num>
+  </programme>
+  <programme start="20270103010000 +0000" stop="20270103013000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Emotion Sickness</sub-title>
+    <desc>Microchips make Kim and Shego emotionally unstable.</desc>
+    <episode-num system="xmltv_ns">302</episode-num>
+  </programme>
+  <programme start="20270103013000 +0000" stop="20270103020000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Bonding</sub-title>
+    <desc>A strange device makes Kim and Ron stick to people.</desc>
+    <episode-num system="xmltv_ns">303</episode-num>
+  </programme>
+  <programme start="20270103020000 +0000" stop="20270103023000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Bad Boy</sub-title>
+    <desc>A mishap causes Ron to become evil.</desc>
+    <episode-num system="xmltv_ns">304</episode-num>
+  </programme>
+  <programme start="20270103023000 +0000" stop="20270103030000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Dimension Twist</sub-title>
+    <desc>Kim and Ron get sucked into the world of cable television.</desc>
+    <episode-num system="xmltv_ns">308</episode-num>
+  </programme>
+  <programme start="20270103030000 +0000" stop="20270103033000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Overdue; Roachie</sub-title>
+    <desc>Ron must backtrack though recent missions to find a lost library book; Ron displays an unsettling affinity for roaches.</desc>
+    <episode-num system="xmltv_ns">309</episode-num>
+  </programme>
+  <programme start="20270103033000 +0000" stop="20270103040000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Rappin' Drakken</sub-title>
+    <desc>Drakken decides that in order to properly launch his new mind control shampoo, he needs to get the product mentioned in a rap song.</desc>
+    <episode-num system="xmltv_ns">311</episode-num>
+  </programme>
+  <programme start="20270103040000 +0000" stop="20270103043000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Team Impossible</sub-title>
+    <desc>Kim has nothing left to do when a rival crime-fighting team gets angry that she cut into its for-hire crime fighting business and tries to put her out of work.</desc>
+    <episode-num system="xmltv_ns">313</episode-num>
+  </programme>
+  <programme start="20270103043000 +0000" stop="20270103050000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Gorilla Fist</sub-title>
+    <desc>Yori returns to enlist Ron's help in tracking down Sensei, who has mysteriously gone missing; Kim's jealousy gets the better of her, and she can't help but assume Yori is playing Ron when she smothers him with endless praise.</desc>
+  </programme>
+  <programme start="20270103050000 +0000" stop="20270103053000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>And the Mole-rat Will Be CGI ...</sub-title>
+    <desc>A hotshot action film producer named Blamhammer witnesses Kim's and Ron's crime-fighting skills firsthand and decides to base his next movie on them.</desc>
+    <episode-num system="xmltv_ns">310</episode-num>
+  </programme>
+  <programme start="20270103053000 +0000" stop="20270103060000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Ill-Suited</sub-title>
+    <desc>Ron borrows Kim's super suit to join the football team.</desc>
+    <episode-num system="xmltv_ns">401</episode-num>
+  </programme>
+  <programme start="20270103060000 +0000" stop="20270103063000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Trading Faces</sub-title>
+    <desc>Kim works with the Tweebs to catch a celebrity.</desc>
+    <episode-num system="xmltv_ns">403</episode-num>
+  </programme>
+  <programme start="20270103063000 +0000" stop="20270103070000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>The Big Job</sub-title>
+    <desc>Ron looks for the perfect job.</desc>
+    <episode-num system="xmltv_ns">404</episode-num>
+  </programme>
+  <programme start="20270103070000 +0000" stop="20270103073000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>The Cupid Effect</sub-title>
+    <desc>Wade devises a love ray to capture Monique's heart.</desc>
+    <episode-num system="xmltv_ns">409</episode-num>
+  </programme>
+  <programme start="20270103073000 +0000" stop="20270103080000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Car Alarm</sub-title>
+    <desc>Kim wants to buy a car and eventually her father gives her an old car. The twins fix it up just in time to stop Motor Ed and Shego who have stolen an experimental rocket.</desc>
+    <episode-num system="xmltv_ns">402</episode-num>
+  </programme>
+  <programme start="20270103080000 +0000" stop="20270103083000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Mad Dogs and Aliens</sub-title>
+    <desc>Drakken breaks out of prison with the help of an idolizing alien.</desc>
+    <episode-num system="xmltv_ns">405</episode-num>
+  </programme>
+  <programme start="20270103083000 +0000" stop="20270103090000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Grande Size Me</sub-title>
+    <desc>Ron's Bueno Nacho diet has a nasty side effect.</desc>
+    <episode-num system="xmltv_ns">407</episode-num>
+  </programme>
+  <programme start="20270103090000 +0000" stop="20270103093000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Clothes Minded</sub-title>
+    <desc>Kim tries to find alternate clothing when her mission wear is discontinued.</desc>
+    <episode-num system="xmltv_ns">408</episode-num>
+  </programme>
+  <programme start="20270103093000 +0000" stop="20270103100000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Big Bother</sub-title>
+    <desc>Ron tiene que aceptar a su nueva hermana pequeña, Hana Imparable, y, además, él y Kim tendrán que ayudar a Yori a salvar el día de las zarpas de Puño de Mono.</desc>
+    <episode-num system="xmltv_ns">410</episode-num>
+  </programme>
+  <programme start="20270103100000 +0000" stop="20270103103000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Fashion Victim</sub-title>
+    <desc>Monique's promotion is short-lived when Camille Leon gets involved.</desc>
+    <episode-num system="xmltv_ns">406</episode-num>
+  </programme>
+  <programme start="20270103103000 +0000" stop="20270103110000 +0000" channel="disney-xd">
+    <title>Kim Possible</title>
+    <sub-title>Odds Man In</sub-title>
+    <desc>Drakken decides to interfere with global warming, using an Atmos Freezer; when Kim and Wade are captured, it's up to Ron to rescue them.</desc>
+    <episode-num system="xmltv_ns">411</episode-num>
+  </programme>
+  <programme start="20270103110000 +0000" stop="20270103113000 +0000" channel="disney-xd">
+    <title>Bakugan</title>
+    <sub-title>Octogan Wrong!; Eat Meat</sub-title>
+    <desc>A brawler from the Aquatic Clan stops by the Misfit Mod; later, the Misfit Clan tries to get to the bottom of the Bakugan rampages.</desc>
+  </programme>
+  <programme start="20270103113000 +0000" stop="20270103120000 +0000" channel="disney-xd">
+    <title>Yu-Gi-Oh! GO RUSH!!</title>
+    <sub-title>Phazer's Final Reckoning</sub-title>
+    <desc>To save his friends and fellow aliens from Phazer's wrath, Yudias must duel like he's never dueled before!</desc>
+  </programme>
+  <programme start="20270103120000 +0000" stop="20270103123000 +0000" channel="disney-xd">
+    <title>Beyblade X</title>
+    <sub-title>As the Super-Champions</sub-title>
+    <desc>As the mutual revenge match against the Cross family looms nearer, Team Persona train with their new Bey in hand.</desc>
+  </programme>
+  <programme start="20270103123000 +0000" stop="20270103130000 +0000" channel="disney-xd">
+    <title>Chibiverse</title>
+    <sub-title>Return of Pebble; Lost Pets; Mystery Busters</sub-title>
+    <desc>Cricket, Remy and Star Butterfly protect Diamond Pebble from thieves; Perry helps lost Chibi-pets find their way home; the Mystery Busters uncover the truth about the Chibiverse!</desc>
+  </programme>
+  <programme start="20270103130000 +0000" stop="20270103133000 +0000" channel="disney-xd">
+    <title>Pokémon the Series: Indigo League</title>
+    <sub-title>Attack of the Prehistoric Pokémon</sub-title>
+    <desc>According to Ash's rival Gary, fossils from extinct Pokémon have been discovered in the area; Team Rocket joins plots to take all the fossils; Ash decides to join the excavation as a chance to beat Gary!</desc>
+    <episode-num system="xmltv_ns">142</episode-num>
+  </programme>
+  <programme start="20270103133000 +0000" stop="20270103140000 +0000" channel="disney-xd">
+    <title>Dragon Striker</title>
+    <sub-title>Revelations</sub-title>
+    <desc>Key cannot wait to finally show off his new signature move in a heated face-off against The Bards.</desc>
+  </programme>
+  <programme start="20270103140000 +0000" stop="20270103143000 +0000" channel="disney-xd">
+    <title>Kiff</title>
+    <sub-title>Stories Before Snories; Is Patty a Baddie?</sub-title>
+    <desc>Kiff demands a bedtime story from Martin; Kiff and Barry wonder if Patty is a baddie after she steals their science project idea.</desc>
+  </programme>
+  <programme start="20270103143000 +0000" stop="20270103150000 +0000" channel="disney-xd">
+    <title>Kiff</title>
+    <sub-title>Slippery Slopes; Of B&amp;amp;B's and Piano Keys</sub-title>
+    <desc>Kiff goes on a ski trip with Reggie's family; Trevor can't play the piano and needs Kiff and Barry's help.</desc>
+  </programme>
+  <programme start="20270103150000 +0000" stop="20270103153000 +0000" channel="disney-xd">
+    <title>Kiff</title>
+    <sub-title>Souvenir Money; Kiff Loses Barry</sub-title>
+    <desc>Kiff and Barry have to keep a huge sum of money safe; Kiff and Barry get separated while on a road trip.</desc>
+  </programme>
+  <programme start="20270103153000 +0000" stop="20270103160000 +0000" channel="disney-xd">
+    <title>Big City Greens</title>
+    <sub-title>Gloria Green / Daddy Ditty</sub-title>
+    <desc>Gloria tries to move out of the Greens' house, but wonders if she can handle life on her own again; Gramma, Cricket and Tilly force a country music star to write a song for Bill.</desc>
+  </programme>
+  <programme start="20270103160000 +0000" stop="20270103163000 +0000" channel="disney-xd">
+    <title>Big City Greens</title>
+    <sub-title>Fitness Test / The Farmies</sub-title>
+    <desc>Remy excuses himself from the mayoral fitness test and Cricket is turned into a super soldier; Bill competes for the Golden Gourd award while Tilly falls for a Hot Potato.</desc>
+  </programme>
+  <programme start="20270103163000 +0000" stop="20270103170000 +0000" channel="disney-xd">
+    <title>Big City Greens</title>
+    <sub-title>Metal Heads; Potted Meat</sub-title>
+    <desc>Bill buys the kids a metal detector; when Gramma complains that Cricket and Tilly are soft, the kids try to prove they can handle the deprivations of Gramma's childhood.</desc>
+  </programme>
+  <programme start="20270103170000 +0000" stop="20270103173000 +0000" channel="disney-xd">
+    <title>Recess</title>
+    <sub-title>The Experiment; The Great Jungle Gym Standoff</sub-title>
+    <desc>Butch tells everyone that one day they'll enjoy kissing girls, so the kids decide to see how bad it is; TJ and friends rescue their jungle gym from demolition.</desc>
+  </programme>
+  <programme start="20270103173000 +0000" stop="20270103180000 +0000" channel="disney-xd">
+    <title>Recess</title>
+    <sub-title>Jinxed; Officer Mikey</sub-title>
+    <desc>Gus is jinxed and can't talk to anyone until they say his name, but that gets him into trouble; Mikey wants to be a safety ranger, so the friends are determined to help him realize his dream.</desc>
+    <episode-num system="onscreen">RE14</episode-num>
+  </programme>
+  <programme start="20270103180000 +0000" stop="20270103183000 +0000" channel="disney-xd">
+    <title>Recess</title>
+    <sub-title>First Name Ashley; To Finster With Love</sub-title>
+    <desc>Randall finds out Spinelli's first name is Ashley, so she's forced to join The Ashleys, until TJ rescues her; Miss Finster is acting weird, and the gang thinks she's in love.</desc>
+    <episode-num system="onscreen">RE3</episode-num>
+  </programme>
+  <programme start="20270103183000 +0000" stop="20270103190000 +0000" channel="disney-xd">
+    <title>Recess</title>
+    <sub-title>King Gus; Big Brother Chad</sub-title>
+    <desc>King Bob chooses Gus to hold the fort for him while he's away, but the power goes to his head; Vince is Mr Cool, so everyone's shocked when they discover his brother is a nerd.</desc>
+    <episode-num system="onscreen">RE15</episode-num>
+  </programme>
+  <programme start="20270103190000 +0000" stop="20270103193000 +0000" channel="disney-xd">
+    <title>Recess</title>
+    <sub-title>My Fair Gretchen; Speedy We Hardly Knew Ye</sub-title>
+    <desc>Gretchen does well on an IQ test, so the principal wants to send her to a special school; Speedy, the school hamster, dies and the gang arranges a funeral.</desc>
+  </programme>
+  <programme start="20270103193000 +0000" stop="20270103200000 +0000" channel="disney-xd">
+    <title>Recess</title>
+    <sub-title>I Will Kick No More Forever; The Kid Came Back</sub-title>
+    <desc>Vince questions his kickball ability; a strange boy seems to bring bad luck.</desc>
+  </programme>
+  <programme start="20270103200000 +0000" stop="20270103203000 +0000" channel="disney-xd">
+    <title>Recess</title>
+    <sub-title>The Pest; The Legend of Big Kid</sub-title>
+    <desc>Geoffrey annoys Gretchen; savage kindergartners kidnap T.J.</desc>
+  </programme>
+  <programme start="20270103203000 +0000" stop="20270103210000 +0000" channel="disney-xd">
+    <title>Recess</title>
+    <sub-title>Operation Stuart; Pharaoh Bob</sub-title>
+    <desc>Mikey adopts a cat; King Bob wants to be sure he is remembered.</desc>
+    <episode-num system="onscreen">RE24</episode-num>
+  </programme>
+  <programme start="20270103210000 +0000" stop="20270103213000 +0000" channel="disney-xd">
+    <title>Recess</title>
+    <sub-title>The Box; The Trial</sub-title>
+    <desc>Miss Finster devises a new form of punishment; Spinelli is accused of throwing a rock.</desc>
+    <episode-num system="onscreen">RE17</episode-num>
+  </programme>
+  <programme start="20270103213000 +0000" stop="20270103220000 +0000" channel="disney-xd">
+    <title>Recess</title>
+    <sub-title>Teacher's Lounge; Randall's Reform</sub-title>
+    <desc>The kids wonder what it's like in the teachers' lounge; T.J. invites Randall to join the gang.</desc>
+    <episode-num system="onscreen">RE18</episode-num>
+  </programme>
+  <programme start="20270103220000 +0000" stop="20270103223000 +0000" channel="disney-xd">
+    <title>Recess</title>
+    <sub-title>The Great Can Drive; Rainy Days</sub-title>
+    <desc>Friends gather at the playground during school recess.</desc>
+    <episode-num system="onscreen">RE2</episode-num>
+  </programme>
+  <programme start="20270103223000 +0000" stop="20270103230000 +0000" channel="disney-xd">
+    <title>Recess</title>
+    <sub-title>Voice; Kids in the Mist</sub-title>
+    <desc>Mikey has a great singing voice, but he can only sing in the shower; psychologist Dr. Quilty's documentary about the gang suggests banning recess, so the kids decide to fight back.</desc>
+  </programme>
+  <programme start="20270103230000 +0000" stop="20270103233000 +0000" channel="disney-xd">
+    <title>Recess</title>
+    <sub-title>Parent's Night; Swing on Thru to the Other Side</sub-title>
+    <desc>Spinelli's parents have never come to parents' night, and the kids are surprised when they find out why; mysterious Swinger Girl becomes a cult after she disappears.</desc>
+  </programme>
+  <programme start="20270103233000 +0000" stop="20270104000000 +0000" channel="disney-xd">
+    <title>Recess</title>
+    <sub-title>The Break Up; The Hypnotist</sub-title>
+    <desc>An essay subject causes the friends to disagree; the hypnotist, The Amazing Jeffrey, comes to school and hypnotizes the principal, with hilarious results.</desc>
+  </programme>
+  <programme start="20270104000000 +0000" stop="20270104003000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>Arwin That Came to Dinner</sub-title>
+    <desc>Arwin's mother gets married, so Zach and Cody invite him to stay with them for a few days.</desc>
+    <episode-num system="xmltv_ns">308</episode-num>
+  </programme>
+  <programme start="20270104003000 +0000" stop="20270104010000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>Foiled Again</sub-title>
+    <desc>Cody develops a fear of germs while he and Zack work on a science project; skateboarder Tony Hawk checks into the Tipton Hotel.</desc>
+    <episode-num system="xmltv_ns">319</episode-num>
+  </programme>
+  <programme start="20270104010000 +0000" stop="20270104013000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>Romancing the Phone</sub-title>
+    <desc>Zack and Cody use a sophisticated boy to impress their dates; Maddie finds a cell phone and imagines its owner.</desc>
+    <episode-num system="xmltv_ns">317</episode-num>
+  </programme>
+  <programme start="20270104013000 +0000" stop="20270104020000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>Benchwarmers</sub-title>
+    <desc>London, Cody and the gang decide to form their own cheerleading squad.</desc>
+    <episode-num system="xmltv_ns">316</episode-num>
+  </programme>
+  <programme start="20270104020000 +0000" stop="20270104023000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>Let Us Entertain You</sub-title>
+    <desc>The boys arrange a free cruise holiday for themselves and their mother.</desc>
+    <episode-num system="xmltv_ns">321</episode-num>
+  </programme>
+  <programme start="20270104023000 +0000" stop="20270104030000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>Mr. Tipton Comes to Visit</sub-title>
+    <desc>Mr. Tipton comes to the hotel with the intention of firing someone.</desc>
+    <episode-num system="xmltv_ns">322</episode-num>
+  </programme>
+  <programme start="20270104030000 +0000" stop="20270104033000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>Hotel Hangout</sub-title>
+    <desc>The twins become popular when other kids discover they live at the hotel; Maddie tutors London in math.</desc>
+    <episode-num system="xmltv_ns">102</episode-num>
+  </programme>
+  <programme start="20270104033000 +0000" stop="20270104040000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>The Fairest of Them All</sub-title>
+    <desc>While trying to give flowers to a girl, Cody accidentally gets entered in a beauty pageant.</desc>
+    <episode-num system="xmltv_ns">104</episode-num>
+  </programme>
+  <programme start="20270104040000 +0000" stop="20270104043000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>Maddie Checks In</sub-title>
+    <desc>Maddie pretends to be a hotel guest when asked out on a date.</desc>
+    <episode-num system="xmltv_ns">103</episode-num>
+  </programme>
+  <programme start="20270104043000 +0000" stop="20270104050000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>Hotel Inspector</sub-title>
+    <desc>An inspector seizes control of hotel operations from Mr. Moseby.</desc>
+    <episode-num system="xmltv_ns">107</episode-num>
+  </programme>
+  <programme start="20270104050000 +0000" stop="20270104053000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>Grounded on the 23rd Floor</sub-title>
+    <desc>The twins try to raise money by taking a picture of a celebrity couple.</desc>
+    <episode-num system="xmltv_ns">101</episode-num>
+  </programme>
+  <programme start="20270104053000 +0000" stop="20270104060000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>The Prince &amp;amp; the Plunger</sub-title>
+    <desc>The twins' mother has a secret admirer; Mr. Moseby waits for the owner of the hotel to arrive.</desc>
+    <episode-num system="xmltv_ns">106</episode-num>
+  </programme>
+  <programme start="20270104060000 +0000" stop="20270104063000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>Footloser</sub-title>
+    <desc>Cody doubts himself when Zack is chosen for a dance contest instead of him.</desc>
+    <episode-num system="xmltv_ns">105</episode-num>
+  </programme>
+  <programme start="20270104063000 +0000" stop="20270104070000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>A Prom Story</sub-title>
+    <desc>Maddie and the prom committee decide to have their prom at the Tipton.</desc>
+    <episode-num system="xmltv_ns">111</episode-num>
+  </programme>
+  <programme start="20270104070000 +0000" stop="20270104073000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>Band in Boston</sub-title>
+    <desc>The twins and Maddie compete in the Battle of the Bands at the Tipton.</desc>
+    <episode-num system="xmltv_ns">112</episode-num>
+  </programme>
+  <programme start="20270104073000 +0000" stop="20270104080000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>Cody Goes to Camp</sub-title>
+    <desc>Zack is excited when Cody goes away for two weeks; Mr. Moseby teaches London to drive.</desc>
+    <episode-num system="xmltv_ns">113</episode-num>
+  </programme>
+  <programme start="20270104080000 +0000" stop="20270104083000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>To Catch a Thief</sub-title>
+    <desc>Jewel thieves are in the Tipton Hotel; Zack and Cody try to clear someone's name.</desc>
+    <episode-num system="xmltv_ns">108</episode-num>
+  </programme>
+  <programme start="20270104083000 +0000" stop="20270104090000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>It's a Mad, Mad, Mad Hotel</sub-title>
+    <desc>The boys search for the treasure of mobster Alphonse </desc>
+    <episode-num system="xmltv_ns">114</episode-num>
+  </programme>
+  <programme start="20270104090000 +0000" stop="20270104093000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>Poor Little Rich Girl</sub-title>
+    <desc>London moves into Maddie's house; Zack and Cody wonder if they were mixed up as babies.</desc>
+    <episode-num system="xmltv_ns">110</episode-num>
+  </programme>
+  <programme start="20270104093000 +0000" stop="20270104100000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>Cookin' With Romeo &amp;amp; Juliet</sub-title>
+    <desc>London falls in love with Todd, the son of the manager of a rival hotel.</desc>
+    <episode-num system="xmltv_ns">115</episode-num>
+  </programme>
+  <programme start="20270104100000 +0000" stop="20270104103000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>Rumors</sub-title>
+    <desc>London starts a rumor about Maddie and the lifeguard; Zack fills in for Cody during an interview.</desc>
+    <episode-num system="xmltv_ns">116</episode-num>
+  </programme>
+  <programme start="20270104103000 +0000" stop="20270104110000 +0000" channel="disney-xd">
+    <title>The Suite Life of Zack &amp;amp; Cody</title>
+    <sub-title>Big Hair and Baseball</sub-title>
+    <desc>The twins attend a Boston Red Sox game with Mr. Moseby; London sets Maddie up on a blind date.</desc>
+    <episode-num system="xmltv_ns">117</episode-num>
+  </programme>
+</tv>
